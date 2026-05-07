@@ -1,0 +1,614 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1992967216359420381",
+    "created_at": "2025-11-25T15:54:32.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-11-25T16:54:32.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1993347582480073126"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "CoilofFaraday",
+          "id": "1355178308460187653"
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "username": "Rinko_zero8964",
+          "id": "1849043039496617984"
+        },
+        {
+          "start": 31,
+          "end": 43,
+          "username": "Edward_8964",
+          "id": "1911828872334831616"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1993347582480073126",
+    "in_reply_to_user_id": "1355178308460187653",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1993233279940804922"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CoilofFaraday @Rinko_zero8964 @Edward_8964 😋"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10050,
+          "following_count": 542,
+          "tweet_count": 13920,
+          "listed_count": 27,
+          "like_count": 8263,
+          "media_count": 1658
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-01-29T15:37:49.000Z",
+        "description": "no I don’t have a fucking profile 最爱的小豹@yoselindead🐆",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/dtOyzU5Rv6",
+                "expanded_url": "http://www.github.com/coiloffaraday",
+                "display_url": "github.com/coiloffaraday"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 39,
+                "end": 51,
+                "username": "yoselindead"
+              }
+            ]
+          }
+        },
+        "id": "1355178308460187653",
+        "location": "Zhejiang",
+        "name": "Faraday",
+        "pinned_tweet_id": "1966875019822477415",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1991511826216243200/141wtvL1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 414,
+          "following_count": 511,
+          "tweet_count": 2468,
+          "listed_count": 1,
+          "like_count": 446,
+          "media_count": 84
+        },
+        "url": "https://t.co/dtOyzU5Rv6",
+        "username": "CoilofFaraday",
+        "verified": false
+      },
+      {
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思即我在｜我是林子｜🥺@NashiMoe233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 12,
+                "end": 24,
+                "username": "NashiMoe233"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "location": "宛平南路600号",
+        "name": "Rinko",
+        "pinned_tweet_id": "1967335109767692560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1965923999197921280/V0d6smjx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 369,
+          "following_count": 338,
+          "tweet_count": 4756,
+          "listed_count": 1,
+          "like_count": 4990,
+          "media_count": 91
+        },
+        "username": "Rinko_zero8964",
+        "verified": false
+      },
+      {
+        "created_at": "2025-04-14T17:08:26.000Z",
+        "description": "南湖之虎｜第4次转生 生理男｜退役OIer｜OD｜重精神病｜ADHD｜右美沙芬 ｜freeODwiki参与者｜NEwiki维护员｜自由、梦想、进取｜没有任何盈利",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/l3ALBiDDXN",
+                "expanded_url": "http://nonexistent.wiki",
+                "display_url": "nonexistent.wiki"
+              }
+            ]
+          }
+        },
+        "id": "1911828872334831616",
+        "location": "NE",
+        "name": "💊爱德华",
+        "pinned_tweet_id": "1980238749427798365",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1983915986710667264/18Wn7FvD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 683,
+          "following_count": 553,
+          "tweet_count": 3633,
+          "listed_count": 2,
+          "like_count": 5542,
+          "media_count": 241
+        },
+        "url": "https://t.co/l3ALBiDDXN",
+        "username": "Edward_8964",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1992967216359420381",
+        "created_at": "2025-11-25T15:54:32.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-25T16:54:32.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1993347582480073126"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "CoilofFaraday",
+              "id": "1355178308460187653"
+            },
+            {
+              "start": 15,
+              "end": 30,
+              "username": "Rinko_zero8964",
+              "id": "1849043039496617984"
+            },
+            {
+              "start": 31,
+              "end": 43,
+              "username": "Edward_8964",
+              "id": "1911828872334831616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1993347582480073126",
+        "in_reply_to_user_id": "1355178308460187653",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1993233279940804922"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CoilofFaraday @Rinko_zero8964 @Edward_8964 😋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1355178308460187653",
+        "conversation_id": "1992967216359420381",
+        "created_at": "2025-11-25T08:20:21.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-25T09:20:21.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1993233279940804922"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "Rinko_zero8964",
+              "id": "1849043039496617984"
+            },
+            {
+              "start": 16,
+              "end": 28,
+              "username": "Edward_8964",
+              "id": "1911828872334831616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1993233279940804922",
+        "in_reply_to_user_id": "1849043039496617984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1993040468083720275"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rinko_zero8964 @Edward_8964 夏娜出去我带着她回杭州找你们玩🤗"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1993040468083720275": {
+        "version": 1,
+        "fetched_at": "2026-05-07T07:45:35Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1993040468083720275",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "conversation_id": "1992967216359420381",
+                "in_reply_to_user_id": "1911828872334831616",
+                "edit_history_tweet_ids": [
+                  "1993040468083720275"
+                ],
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1992967216359420381"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "Edward_8964",
+                      "id": "1911828872334831616"
+                    }
+                  ]
+                },
+                "author_id": "1849043039496617984",
+                "lang": "zh",
+                "text": "@Edward_8964 这个我觉得包火，我已经和对象炒上了",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-11-24T20:34:11.000Z"
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 3,
+                  "like_count": 4,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 225
+                },
+                "id": "1993040468083720275",
+                "possibly_sensitive": false,
+                "created_at": "2025-11-24T19:34:11.000Z"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "name": "Rinko",
+                    "id": "1849043039496617984",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+                    "username": "Rinko_zero8964",
+                    "location": "Ask me any u want→",
+                    "description": "我思う、ゆえに我あり｜ 我是林子｜性别为无、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜🧬今日也想成为biohacker｜好妈妈们@Misaki11137 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+                    "verified": false,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/zWqK1n9RJg",
+                            "expanded_url": "https://ngl.link/wakaba_rinko",
+                            "display_url": "ngl.link/wakaba_rinko"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 85,
+                            "end": 97,
+                            "username": "Misaki11137"
+                          },
+                          {
+                            "start": 98,
+                            "end": 113,
+                            "username": "loveforeversfy"
+                          },
+                          {
+                            "start": 118,
+                            "end": 134,
+                            "username": "BelovedUren8964"
+                          },
+                          {
+                            "start": 140,
+                            "end": 156,
+                            "username": "vicoOci_Olvidar"
+                          }
+                        ]
+                      }
+                    },
+                    "protected": false,
+                    "created_at": "2024-10-23T10:59:58.000Z",
+                    "public_metrics": {
+                      "followers_count": 713,
+                      "following_count": 701,
+                      "tweet_count": 8588,
+                      "listed_count": 1,
+                      "like_count": 17734,
+                      "media_count": 181
+                    },
+                    "url": "https://t.co/zWqK1n9RJg"
+                  },
+                  {
+                    "name": "💊Edward……",
+                    "id": "1911828872334831616",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2008623613470273536/BFTxYY73_normal.jpg",
+                    "username": "Edward_8964",
+                    "location": "红船上的炸弹旁",
+                    "description": "南湖之虎/FOW参与者/FOW网页端维护者/退役OIer转ODer/ADHD/MTX/生存、梦想、进取/不盈利不卖药/互fo🉑",
+                    "verified": false,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/2k0YxzO4Vn",
+                            "expanded_url": "http://freeod.wiki",
+                            "display_url": "freeod.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "protected": true,
+                    "created_at": "2025-04-14T17:08:26.000Z",
+                    "public_metrics": {
+                      "followers_count": 1143,
+                      "following_count": 762,
+                      "tweet_count": 5828,
+                      "listed_count": 5,
+                      "like_count": 9638,
+                      "media_count": 420
+                    },
+                    "url": "https://t.co/2k0YxzO4Vn"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1992967216359420381",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1992967216359420381",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1992967216359420381].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1992967216359420381",
+            "source": "wayback:20251124144306:https://twitter.com/Edward_8964/status/1992967216359420381",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1911828872334831616",
+                "conversation_id": "1992967216359420381",
+                "created_at": "2025-11-24T14:43:06.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-11-24T15:43:06.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1992967216359420381"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1992967216359420381",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "炒作性压抑没什么用，下次炒作恋爱试试？"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2025-04-14T17:08:26.000Z",
+                    "description": "南湖之虎｜第4次转生 生理男｜退役OIer｜OD｜重精神病｜ADHD｜右美沙芬 ｜freeODwiki参与者｜NEwiki维护员｜自由、梦想、进取｜没有任何盈利",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/l3ALBiDDXN",
+                            "expanded_url": "http://nonexistent.wiki",
+                            "display_url": "nonexistent.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1911828872334831616",
+                    "location": "NE",
+                    "name": "💊爱德华",
+                    "pinned_tweet_id": "1980238749427798365",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1983915986710667264/18Wn7FvD_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 681,
+                      "following_count": 549,
+                      "tweet_count": 3578,
+                      "listed_count": 2,
+                      "like_count": 5481,
+                      "media_count": 239
+                    },
+                    "url": "https://t.co/l3ALBiDDXN",
+                    "username": "Edward_8964",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1911828872334831616",
+                    "conversation_id": "1992967216359420381",
+                    "created_at": "2025-11-24T14:43:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-11-24T15:43:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1992967216359420381"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1992967216359420381",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "炒作性压抑没什么用，下次炒作恋爱试试？"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

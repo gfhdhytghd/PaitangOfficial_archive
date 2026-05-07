@@ -1,0 +1,3251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1888185468912845117",
+    "created_at": "2025-02-08T13:04:52.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-02-08T14:04:52.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1888212402367521196"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 11,
+          "username": "beiwoiscat",
+          "id": "1226849579951243266"
+        },
+        {
+          "start": 12,
+          "end": 26,
+          "username": "zqtlovekris99",
+          "id": "1390652924481527810"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1888212402367521196",
+    "in_reply_to_user_id": "1226849579951243266",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1888203112361673103"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@beiwoiscat @zqtlovekris99 关键词氧化应激反应和神经炎症"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 84,
+                "end": 98,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "Nootropic/向知性藥",
+        "name": "☯️🧬無極生物科技 棉米",
+        "pinned_tweet_id": "1886031541177835701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8680,
+          "following_count": 365,
+          "tweet_count": 11350,
+          "listed_count": 26,
+          "like_count": 6495,
+          "media_count": 1399
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2020-02-10T12:45:17.000Z",
+        "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+        "id": "1226849579951243266",
+        "location": "離我再近一點",
+        "name": "ゆめみ总有一天变成猫",
+        "pinned_tweet_id": "1885607533852958819",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1729,
+          "following_count": 1183,
+          "tweet_count": 7621,
+          "listed_count": 5,
+          "like_count": 13736,
+          "media_count": 1131
+        },
+        "username": "beiwoiscat",
+        "verified": false
+      },
+      {
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "翻车顺女 | 养tulpa中 | PTSD/OD💊/INFP→INTP | 颜性浪漫倾向无性恋+polyamory | HRT 2023.05.29 | 好友位🚪68搞黄128",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/aHC44HQHJX",
+                "expanded_url": "http://t.me/nekotonbo2",
+                "display_url": "t.me/nekotonbo2"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "location": "They/them",
+        "name": "🍀🍥竹蜻蜓🍥🍀（诚聘对象版）",
+        "pinned_tweet_id": "1884275894426165419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5714,
+          "following_count": 521,
+          "tweet_count": 14626,
+          "listed_count": 7,
+          "like_count": 16459,
+          "media_count": 1685
+        },
+        "url": "https://t.co/aHC44HQHJX",
+        "username": "zqtlovekris99",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1888185468912845117",
+        "created_at": "2025-02-08T13:04:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-08T14:04:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1888212402367521196"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "beiwoiscat",
+              "id": "1226849579951243266"
+            },
+            {
+              "start": 12,
+              "end": 26,
+              "username": "zqtlovekris99",
+              "id": "1390652924481527810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1888212402367521196",
+        "in_reply_to_user_id": "1226849579951243266",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1888203112361673103"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@beiwoiscat @zqtlovekris99 关键词氧化应激反应和神经炎症"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1226849579951243266",
+        "conversation_id": "1888185468912845117",
+        "created_at": "2025-02-08T12:27:57.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-08T13:27:57.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1888203112361673103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 31,
+              "username": "zqtlovekris99",
+              "id": "1390652924481527810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1888203112361673103",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1888199732146938324"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @zqtlovekris99 帮我看一下药理大神我看不懂"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1888199732146938324": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:27:59Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1888199732146938324",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1888185468912845117",
+                "created_at": "2025-02-08T12:14:31.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-02-08T13:14:31.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1888199732146938324"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 11,
+                      "username": "beiwoiscat",
+                      "id": "1226849579951243266"
+                    },
+                    {
+                      "start": 12,
+                      "end": 26,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1888199732146938324",
+                "in_reply_to_user_id": "1226849579951243266",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1888199499136565301"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@beiwoiscat @zqtlovekris99 有意思"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技 棉米",
+                    "pinned_tweet_id": "1886031541177835701",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8680,
+                      "following_count": 365,
+                      "tweet_count": 11348,
+                      "listed_count": 26,
+                      "like_count": 6491,
+                      "media_count": 1399
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2020-02-10T12:45:17.000Z",
+                    "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                    "id": "1226849579951243266",
+                    "location": "離我再近一點",
+                    "name": "ゆめみ总有一天变成猫",
+                    "pinned_tweet_id": "1885607533852958819",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1729,
+                      "following_count": 1183,
+                      "tweet_count": 7615,
+                      "listed_count": 5,
+                      "like_count": 13734,
+                      "media_count": 1130
+                    },
+                    "username": "beiwoiscat",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "翻车顺女 | 养tulpa中 | PTSD/OD💊/INFP→INTP | 颜性浪漫倾向无性恋+polyamory | HRT 2023.05.29 | 好友位🚪68搞黄128",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/aHC44HQHJX",
+                            "expanded_url": "http://t.me/nekotonbo2",
+                            "display_url": "t.me/nekotonbo2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀（诚聘对象版）",
+                    "pinned_tweet_id": "1884275894426165419",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5714,
+                      "following_count": 521,
+                      "tweet_count": 14626,
+                      "listed_count": 7,
+                      "like_count": 16459,
+                      "media_count": 1685
+                    },
+                    "url": "https://t.co/aHC44HQHJX",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1888185468912845117",
+                    "created_at": "2025-02-08T12:14:31.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-08T13:14:31.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1888199732146938324"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 11,
+                          "username": "beiwoiscat",
+                          "id": "1226849579951243266"
+                        },
+                        {
+                          "start": 12,
+                          "end": 26,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1888199732146938324",
+                    "in_reply_to_user_id": "1226849579951243266",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1888199499136565301"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@beiwoiscat @zqtlovekris99 有意思"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1226849579951243266",
+                    "conversation_id": "1888185468912845117",
+                    "created_at": "2025-02-08T12:13:36.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-08T13:13:36.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1888199499136565301"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        },
+                        {
+                          "start": 17,
+                          "end": 31,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1888199499136565301",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 4
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1888198661966053700"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial @zqtlovekris99 医生说这个药理方向有点新 目前书里很少有 反反正是能快速缓解急性抑郁的"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1888198661966053700": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T12:02:29Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1888198661966053700",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1888185468912845117",
+                            "created_at": "2025-02-08T12:10:16.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-02-08T13:10:16.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1888198661966053700"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 14,
+                                  "username": "zqtlovekris99",
+                                  "id": "1390652924481527810"
+                                },
+                                {
+                                  "start": 15,
+                                  "end": 26,
+                                  "username": "beiwoiscat",
+                                  "id": "1226849579951243266"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1888198661966053700",
+                            "in_reply_to_user_id": "1390652924481527810",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1888192351467897165"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqN78M",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技 棉米",
+                                "pinned_tweet_id": "1886031541177835701",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8680,
+                                  "following_count": 365,
+                                  "tweet_count": 11347,
+                                  "listed_count": 26,
+                                  "like_count": 6489,
+                                  "media_count": 1399
+                                },
+                                "url": "https://t.co/r6ojtqN78M",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2021-05-07T13:02:12.000Z",
+                                "description": "翻车顺女 | 养tulpa中 | PTSD/OD💊/INFP→INTP | 颜性浪漫倾向无性恋+polyamory | HRT 2023.05.29 | 好友位🚪68搞黄128",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/aHC44HQHJX",
+                                        "expanded_url": "http://t.me/nekotonbo2",
+                                        "display_url": "t.me/nekotonbo2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1390652924481527810",
+                                "location": "They/them",
+                                "name": "🍀🍥竹蜻蜓🍥🍀（诚聘对象版）",
+                                "pinned_tweet_id": "1884275894426165419",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 5714,
+                                  "following_count": 521,
+                                  "tweet_count": 14626,
+                                  "listed_count": 7,
+                                  "like_count": 16459,
+                                  "media_count": 1685
+                                },
+                                "url": "https://t.co/aHC44HQHJX",
+                                "username": "zqtlovekris99",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2020-02-10T12:45:17.000Z",
+                                "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                                "id": "1226849579951243266",
+                                "location": "離我再近一點",
+                                "name": "ゆめみ总有一天变成猫",
+                                "pinned_tweet_id": "1885607533852958819",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1729,
+                                  "following_count": 1183,
+                                  "tweet_count": 7614,
+                                  "listed_count": 5,
+                                  "like_count": 13734,
+                                  "media_count": 1130
+                                },
+                                "username": "beiwoiscat",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T12:10:16.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-02-08T13:10:16.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888198661966053700"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 14,
+                                      "username": "zqtlovekris99",
+                                      "id": "1390652924481527810"
+                                    },
+                                    {
+                                      "start": 15,
+                                      "end": 26,
+                                      "username": "beiwoiscat",
+                                      "id": "1226849579951243266"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888198661966053700",
+                                "in_reply_to_user_id": "1390652924481527810",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1888192351467897165"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1390652924481527810",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T11:45:12.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-02-08T12:45:12.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888192351467897165"
+                                ],
+                                "entities": {
+                                  "annotations": [
+                                    {
+                                      "start": 17,
+                                      "end": 22,
+                                      "probability": 0.155,
+                                      "type": "Person",
+                                      "normalized_text": "基酚能治抑郁"
+                                    }
+                                  ],
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 11,
+                                      "username": "beiwoiscat",
+                                      "id": "1226849579951243266"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888192351467897165",
+                                "in_reply_to_user_id": "1226849579951243266",
+                                "lang": "ja",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 3,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 16
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1888185468912845117"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@beiwoiscat ？对乙酰氨基酚能治抑郁？"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1888192351467897165",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1888185468912845117",
+                            "created_at": "2025-02-08T12:10:16.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-02-08T13:10:16.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1888198661966053700"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 14,
+                                  "username": "zqtlovekris99",
+                                  "id": "1390652924481527810"
+                                },
+                                {
+                                  "start": 15,
+                                  "end": 26,
+                                  "username": "beiwoiscat",
+                                  "id": "1226849579951243266"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1888198661966053700",
+                            "in_reply_to_user_id": "1390652924481527810",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1888192351467897165"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqN78M",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技 棉米",
+                                "pinned_tweet_id": "1886031541177835701",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8680,
+                                  "following_count": 365,
+                                  "tweet_count": 11347,
+                                  "listed_count": 26,
+                                  "like_count": 6489,
+                                  "media_count": 1399
+                                },
+                                "url": "https://t.co/r6ojtqN78M",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2021-05-07T13:02:12.000Z",
+                                "description": "翻车顺女 | 养tulpa中 | PTSD/OD💊/INFP→INTP | 颜性浪漫倾向无性恋+polyamory | HRT 2023.05.29 | 好友位🚪68搞黄128",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/aHC44HQHJX",
+                                        "expanded_url": "http://t.me/nekotonbo2",
+                                        "display_url": "t.me/nekotonbo2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1390652924481527810",
+                                "location": "They/them",
+                                "name": "🍀🍥竹蜻蜓🍥🍀（诚聘对象版）",
+                                "pinned_tweet_id": "1884275894426165419",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 5714,
+                                  "following_count": 521,
+                                  "tweet_count": 14626,
+                                  "listed_count": 7,
+                                  "like_count": 16459,
+                                  "media_count": 1685
+                                },
+                                "url": "https://t.co/aHC44HQHJX",
+                                "username": "zqtlovekris99",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2020-02-10T12:45:17.000Z",
+                                "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                                "id": "1226849579951243266",
+                                "location": "離我再近一點",
+                                "name": "ゆめみ总有一天变成猫",
+                                "pinned_tweet_id": "1885607533852958819",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1729,
+                                  "following_count": 1183,
+                                  "tweet_count": 7614,
+                                  "listed_count": 5,
+                                  "like_count": 13734,
+                                  "media_count": 1130
+                                },
+                                "username": "beiwoiscat",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T12:10:16.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-02-08T13:10:16.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888198661966053700"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 14,
+                                      "username": "zqtlovekris99",
+                                      "id": "1390652924481527810"
+                                    },
+                                    {
+                                      "start": 15,
+                                      "end": 26,
+                                      "username": "beiwoiscat",
+                                      "id": "1226849579951243266"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888198661966053700",
+                                "in_reply_to_user_id": "1390652924481527810",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1888192351467897165"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1390652924481527810",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T11:45:12.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-02-08T12:45:12.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888192351467897165"
+                                ],
+                                "entities": {
+                                  "annotations": [
+                                    {
+                                      "start": 17,
+                                      "end": 22,
+                                      "probability": 0.155,
+                                      "type": "Person",
+                                      "normalized_text": "基酚能治抑郁"
+                                    }
+                                  ],
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 11,
+                                      "username": "beiwoiscat",
+                                      "id": "1226849579951243266"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888192351467897165",
+                                "in_reply_to_user_id": "1226849579951243266",
+                                "lang": "ja",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 3,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 16
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1888185468912845117"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@beiwoiscat ？对乙酰氨基酚能治抑郁？"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1888185468912845117",
+                        "source": "wayback:20250208111751:https://twitter.com/beiwoiscat/status/1888185468912845117",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1226849579951243266",
+                            "conversation_id": "1888185468912845117",
+                            "created_at": "2025-02-08T11:17:51.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-02-08T12:17:51.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1888185468912845117"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 25,
+                                  "end": 48,
+                                  "url": "https://t.co/hmC0HG5rgn",
+                                  "expanded_url": "https://twitter.com/beiwoiscat/status/1888051358433165725",
+                                  "display_url": "x.com/beiwoiscat/sta…"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1888185468912845117",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "quoted",
+                                "id": "1888051358433165725"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "我去真的有效 一颗就行了 比普瑞巴林好 快冲！！ https://t.co/hmC0HG5rgn"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-02-10T12:45:17.000Z",
+                                "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                                "id": "1226849579951243266",
+                                "location": "離我再近一點",
+                                "name": "ゆめみ总有一天变成猫",
+                                "pinned_tweet_id": "1885607533852958819",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1728,
+                                  "following_count": 1182,
+                                  "tweet_count": 7611,
+                                  "listed_count": 5,
+                                  "like_count": 13734,
+                                  "media_count": 1130
+                                },
+                                "username": "beiwoiscat",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1226849579951243266",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T11:17:51.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-02-08T12:17:51.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888185468912845117"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 25,
+                                      "end": 48,
+                                      "url": "https://t.co/hmC0HG5rgn",
+                                      "expanded_url": "https://twitter.com/beiwoiscat/status/1888051358433165725",
+                                      "display_url": "x.com/beiwoiscat/sta…"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888185468912845117",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "quoted",
+                                    "id": "1888051358433165725"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "我去真的有效 一颗就行了 比普瑞巴林好 快冲！！ https://t.co/hmC0HG5rgn"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1888051345053335557"
+                                  ]
+                                },
+                                "author_id": "1226849579951243266",
+                                "conversation_id": "1888051358433165725",
+                                "created_at": "2025-02-08T02:24:56.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-02-08T03:24:56.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888051358433165725"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 12,
+                                      "end": 35,
+                                      "url": "https://t.co/9I0mWEo38k",
+                                      "expanded_url": "https://x.com/beiwoiscat/status/1888051358433165725/photo/1",
+                                      "display_url": "pic.x.com/9I0mWEo38k",
+                                      "media_key": "3_1888051345053335557"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888051358433165725",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 3,
+                                  "quote_count": 1,
+                                  "bookmark_count": 2,
+                                  "impression_count": 104
+                                },
+                                "reply_settings": "everyone",
+                                "text": "医生说急性抑郁吃这个！ https://t.co/9I0mWEo38k"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1888199499136565301",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1888185468912845117",
+                "created_at": "2025-02-08T12:14:31.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-02-08T13:14:31.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1888199732146938324"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 11,
+                      "username": "beiwoiscat",
+                      "id": "1226849579951243266"
+                    },
+                    {
+                      "start": 12,
+                      "end": 26,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1888199732146938324",
+                "in_reply_to_user_id": "1226849579951243266",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1888199499136565301"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@beiwoiscat @zqtlovekris99 有意思"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技 棉米",
+                    "pinned_tweet_id": "1886031541177835701",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8680,
+                      "following_count": 365,
+                      "tweet_count": 11348,
+                      "listed_count": 26,
+                      "like_count": 6491,
+                      "media_count": 1399
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2020-02-10T12:45:17.000Z",
+                    "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                    "id": "1226849579951243266",
+                    "location": "離我再近一點",
+                    "name": "ゆめみ总有一天变成猫",
+                    "pinned_tweet_id": "1885607533852958819",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1729,
+                      "following_count": 1183,
+                      "tweet_count": 7615,
+                      "listed_count": 5,
+                      "like_count": 13734,
+                      "media_count": 1130
+                    },
+                    "username": "beiwoiscat",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "翻车顺女 | 养tulpa中 | PTSD/OD💊/INFP→INTP | 颜性浪漫倾向无性恋+polyamory | HRT 2023.05.29 | 好友位🚪68搞黄128",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/aHC44HQHJX",
+                            "expanded_url": "http://t.me/nekotonbo2",
+                            "display_url": "t.me/nekotonbo2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀（诚聘对象版）",
+                    "pinned_tweet_id": "1884275894426165419",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5714,
+                      "following_count": 521,
+                      "tweet_count": 14626,
+                      "listed_count": 7,
+                      "like_count": 16459,
+                      "media_count": 1685
+                    },
+                    "url": "https://t.co/aHC44HQHJX",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1888185468912845117",
+                    "created_at": "2025-02-08T12:14:31.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-08T13:14:31.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1888199732146938324"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 11,
+                          "username": "beiwoiscat",
+                          "id": "1226849579951243266"
+                        },
+                        {
+                          "start": 12,
+                          "end": 26,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1888199732146938324",
+                    "in_reply_to_user_id": "1226849579951243266",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1888199499136565301"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@beiwoiscat @zqtlovekris99 有意思"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1226849579951243266",
+                    "conversation_id": "1888185468912845117",
+                    "created_at": "2025-02-08T12:13:36.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-08T13:13:36.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1888199499136565301"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        },
+                        {
+                          "start": 17,
+                          "end": 31,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1888199499136565301",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 4
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1888198661966053700"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial @zqtlovekris99 医生说这个药理方向有点新 目前书里很少有 反反正是能快速缓解急性抑郁的"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1888198661966053700": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T12:02:29Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1888198661966053700",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1888185468912845117",
+                            "created_at": "2025-02-08T12:10:16.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-02-08T13:10:16.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1888198661966053700"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 14,
+                                  "username": "zqtlovekris99",
+                                  "id": "1390652924481527810"
+                                },
+                                {
+                                  "start": 15,
+                                  "end": 26,
+                                  "username": "beiwoiscat",
+                                  "id": "1226849579951243266"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1888198661966053700",
+                            "in_reply_to_user_id": "1390652924481527810",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1888192351467897165"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqN78M",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技 棉米",
+                                "pinned_tweet_id": "1886031541177835701",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8680,
+                                  "following_count": 365,
+                                  "tweet_count": 11347,
+                                  "listed_count": 26,
+                                  "like_count": 6489,
+                                  "media_count": 1399
+                                },
+                                "url": "https://t.co/r6ojtqN78M",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2021-05-07T13:02:12.000Z",
+                                "description": "翻车顺女 | 养tulpa中 | PTSD/OD💊/INFP→INTP | 颜性浪漫倾向无性恋+polyamory | HRT 2023.05.29 | 好友位🚪68搞黄128",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/aHC44HQHJX",
+                                        "expanded_url": "http://t.me/nekotonbo2",
+                                        "display_url": "t.me/nekotonbo2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1390652924481527810",
+                                "location": "They/them",
+                                "name": "🍀🍥竹蜻蜓🍥🍀（诚聘对象版）",
+                                "pinned_tweet_id": "1884275894426165419",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 5714,
+                                  "following_count": 521,
+                                  "tweet_count": 14626,
+                                  "listed_count": 7,
+                                  "like_count": 16459,
+                                  "media_count": 1685
+                                },
+                                "url": "https://t.co/aHC44HQHJX",
+                                "username": "zqtlovekris99",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2020-02-10T12:45:17.000Z",
+                                "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                                "id": "1226849579951243266",
+                                "location": "離我再近一點",
+                                "name": "ゆめみ总有一天变成猫",
+                                "pinned_tweet_id": "1885607533852958819",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1729,
+                                  "following_count": 1183,
+                                  "tweet_count": 7614,
+                                  "listed_count": 5,
+                                  "like_count": 13734,
+                                  "media_count": 1130
+                                },
+                                "username": "beiwoiscat",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T12:10:16.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-02-08T13:10:16.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888198661966053700"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 14,
+                                      "username": "zqtlovekris99",
+                                      "id": "1390652924481527810"
+                                    },
+                                    {
+                                      "start": 15,
+                                      "end": 26,
+                                      "username": "beiwoiscat",
+                                      "id": "1226849579951243266"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888198661966053700",
+                                "in_reply_to_user_id": "1390652924481527810",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1888192351467897165"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1390652924481527810",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T11:45:12.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-02-08T12:45:12.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888192351467897165"
+                                ],
+                                "entities": {
+                                  "annotations": [
+                                    {
+                                      "start": 17,
+                                      "end": 22,
+                                      "probability": 0.155,
+                                      "type": "Person",
+                                      "normalized_text": "基酚能治抑郁"
+                                    }
+                                  ],
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 11,
+                                      "username": "beiwoiscat",
+                                      "id": "1226849579951243266"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888192351467897165",
+                                "in_reply_to_user_id": "1226849579951243266",
+                                "lang": "ja",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 3,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 16
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1888185468912845117"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@beiwoiscat ？对乙酰氨基酚能治抑郁？"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1888192351467897165",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1888185468912845117",
+                            "created_at": "2025-02-08T12:10:16.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-02-08T13:10:16.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1888198661966053700"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 14,
+                                  "username": "zqtlovekris99",
+                                  "id": "1390652924481527810"
+                                },
+                                {
+                                  "start": 15,
+                                  "end": 26,
+                                  "username": "beiwoiscat",
+                                  "id": "1226849579951243266"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1888198661966053700",
+                            "in_reply_to_user_id": "1390652924481527810",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1888192351467897165"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqN78M",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技 棉米",
+                                "pinned_tweet_id": "1886031541177835701",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8680,
+                                  "following_count": 365,
+                                  "tweet_count": 11347,
+                                  "listed_count": 26,
+                                  "like_count": 6489,
+                                  "media_count": 1399
+                                },
+                                "url": "https://t.co/r6ojtqN78M",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2021-05-07T13:02:12.000Z",
+                                "description": "翻车顺女 | 养tulpa中 | PTSD/OD💊/INFP→INTP | 颜性浪漫倾向无性恋+polyamory | HRT 2023.05.29 | 好友位🚪68搞黄128",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/aHC44HQHJX",
+                                        "expanded_url": "http://t.me/nekotonbo2",
+                                        "display_url": "t.me/nekotonbo2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1390652924481527810",
+                                "location": "They/them",
+                                "name": "🍀🍥竹蜻蜓🍥🍀（诚聘对象版）",
+                                "pinned_tweet_id": "1884275894426165419",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 5714,
+                                  "following_count": 521,
+                                  "tweet_count": 14626,
+                                  "listed_count": 7,
+                                  "like_count": 16459,
+                                  "media_count": 1685
+                                },
+                                "url": "https://t.co/aHC44HQHJX",
+                                "username": "zqtlovekris99",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2020-02-10T12:45:17.000Z",
+                                "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                                "id": "1226849579951243266",
+                                "location": "離我再近一點",
+                                "name": "ゆめみ总有一天变成猫",
+                                "pinned_tweet_id": "1885607533852958819",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1729,
+                                  "following_count": 1183,
+                                  "tweet_count": 7614,
+                                  "listed_count": 5,
+                                  "like_count": 13734,
+                                  "media_count": 1130
+                                },
+                                "username": "beiwoiscat",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T12:10:16.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-02-08T13:10:16.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888198661966053700"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 14,
+                                      "username": "zqtlovekris99",
+                                      "id": "1390652924481527810"
+                                    },
+                                    {
+                                      "start": 15,
+                                      "end": 26,
+                                      "username": "beiwoiscat",
+                                      "id": "1226849579951243266"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888198661966053700",
+                                "in_reply_to_user_id": "1390652924481527810",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1888192351467897165"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1390652924481527810",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T11:45:12.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-02-08T12:45:12.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888192351467897165"
+                                ],
+                                "entities": {
+                                  "annotations": [
+                                    {
+                                      "start": 17,
+                                      "end": 22,
+                                      "probability": 0.155,
+                                      "type": "Person",
+                                      "normalized_text": "基酚能治抑郁"
+                                    }
+                                  ],
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 11,
+                                      "username": "beiwoiscat",
+                                      "id": "1226849579951243266"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888192351467897165",
+                                "in_reply_to_user_id": "1226849579951243266",
+                                "lang": "ja",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 3,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 16
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1888185468912845117"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@beiwoiscat ？对乙酰氨基酚能治抑郁？"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1888185468912845117",
+                        "source": "wayback:20250208111751:https://twitter.com/beiwoiscat/status/1888185468912845117",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1226849579951243266",
+                            "conversation_id": "1888185468912845117",
+                            "created_at": "2025-02-08T11:17:51.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-02-08T12:17:51.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1888185468912845117"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 25,
+                                  "end": 48,
+                                  "url": "https://t.co/hmC0HG5rgn",
+                                  "expanded_url": "https://twitter.com/beiwoiscat/status/1888051358433165725",
+                                  "display_url": "x.com/beiwoiscat/sta…"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1888185468912845117",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "quoted",
+                                "id": "1888051358433165725"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "我去真的有效 一颗就行了 比普瑞巴林好 快冲！！ https://t.co/hmC0HG5rgn"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-02-10T12:45:17.000Z",
+                                "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                                "id": "1226849579951243266",
+                                "location": "離我再近一點",
+                                "name": "ゆめみ总有一天变成猫",
+                                "pinned_tweet_id": "1885607533852958819",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1728,
+                                  "following_count": 1182,
+                                  "tweet_count": 7611,
+                                  "listed_count": 5,
+                                  "like_count": 13734,
+                                  "media_count": 1130
+                                },
+                                "username": "beiwoiscat",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1226849579951243266",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T11:17:51.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-02-08T12:17:51.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888185468912845117"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 25,
+                                      "end": 48,
+                                      "url": "https://t.co/hmC0HG5rgn",
+                                      "expanded_url": "https://twitter.com/beiwoiscat/status/1888051358433165725",
+                                      "display_url": "x.com/beiwoiscat/sta…"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888185468912845117",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "quoted",
+                                    "id": "1888051358433165725"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "我去真的有效 一颗就行了 比普瑞巴林好 快冲！！ https://t.co/hmC0HG5rgn"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1888051345053335557"
+                                  ]
+                                },
+                                "author_id": "1226849579951243266",
+                                "conversation_id": "1888051358433165725",
+                                "created_at": "2025-02-08T02:24:56.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-02-08T03:24:56.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888051358433165725"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 12,
+                                      "end": 35,
+                                      "url": "https://t.co/9I0mWEo38k",
+                                      "expanded_url": "https://x.com/beiwoiscat/status/1888051358433165725/photo/1",
+                                      "display_url": "pic.x.com/9I0mWEo38k",
+                                      "media_key": "3_1888051345053335557"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888051358433165725",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 3,
+                                  "quote_count": 1,
+                                  "bookmark_count": 2,
+                                  "impression_count": 104
+                                },
+                                "reply_settings": "everyone",
+                                "text": "医生说急性抑郁吃这个！ https://t.co/9I0mWEo38k"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1888198661966053700",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1888185468912845117",
+                "created_at": "2025-02-08T12:10:16.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-02-08T13:10:16.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1888198661966053700"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    },
+                    {
+                      "start": 15,
+                      "end": 26,
+                      "username": "beiwoiscat",
+                      "id": "1226849579951243266"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1888198661966053700",
+                "in_reply_to_user_id": "1390652924481527810",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1888192351467897165"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技 棉米",
+                    "pinned_tweet_id": "1886031541177835701",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8680,
+                      "following_count": 365,
+                      "tweet_count": 11347,
+                      "listed_count": 26,
+                      "like_count": 6489,
+                      "media_count": 1399
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "翻车顺女 | 养tulpa中 | PTSD/OD💊/INFP→INTP | 颜性浪漫倾向无性恋+polyamory | HRT 2023.05.29 | 好友位🚪68搞黄128",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/aHC44HQHJX",
+                            "expanded_url": "http://t.me/nekotonbo2",
+                            "display_url": "t.me/nekotonbo2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀（诚聘对象版）",
+                    "pinned_tweet_id": "1884275894426165419",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5714,
+                      "following_count": 521,
+                      "tweet_count": 14626,
+                      "listed_count": 7,
+                      "like_count": 16459,
+                      "media_count": 1685
+                    },
+                    "url": "https://t.co/aHC44HQHJX",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2020-02-10T12:45:17.000Z",
+                    "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                    "id": "1226849579951243266",
+                    "location": "離我再近一點",
+                    "name": "ゆめみ总有一天变成猫",
+                    "pinned_tweet_id": "1885607533852958819",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1729,
+                      "following_count": 1183,
+                      "tweet_count": 7614,
+                      "listed_count": 5,
+                      "like_count": 13734,
+                      "media_count": 1130
+                    },
+                    "username": "beiwoiscat",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1888185468912845117",
+                    "created_at": "2025-02-08T12:10:16.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-08T13:10:16.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1888198661966053700"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        },
+                        {
+                          "start": 15,
+                          "end": 26,
+                          "username": "beiwoiscat",
+                          "id": "1226849579951243266"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1888198661966053700",
+                    "in_reply_to_user_id": "1390652924481527810",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1888192351467897165"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1390652924481527810",
+                    "conversation_id": "1888185468912845117",
+                    "created_at": "2025-02-08T11:45:12.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-08T12:45:12.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1888192351467897165"
+                    ],
+                    "entities": {
+                      "annotations": [
+                        {
+                          "start": 17,
+                          "end": 22,
+                          "probability": 0.155,
+                          "type": "Person",
+                          "normalized_text": "基酚能治抑郁"
+                        }
+                      ],
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 11,
+                          "username": "beiwoiscat",
+                          "id": "1226849579951243266"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1888192351467897165",
+                    "in_reply_to_user_id": "1226849579951243266",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 16
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1888185468912845117"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@beiwoiscat ？对乙酰氨基酚能治抑郁？"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1888185468912845117": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T12:04:12Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1888185468912845117",
+                        "source": "wayback:20250208111751:https://twitter.com/beiwoiscat/status/1888185468912845117",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1226849579951243266",
+                            "conversation_id": "1888185468912845117",
+                            "created_at": "2025-02-08T11:17:51.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-02-08T12:17:51.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1888185468912845117"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 25,
+                                  "end": 48,
+                                  "url": "https://t.co/hmC0HG5rgn",
+                                  "expanded_url": "https://twitter.com/beiwoiscat/status/1888051358433165725",
+                                  "display_url": "x.com/beiwoiscat/sta…"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1888185468912845117",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "quoted",
+                                "id": "1888051358433165725"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "我去真的有效 一颗就行了 比普瑞巴林好 快冲！！ https://t.co/hmC0HG5rgn"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-02-10T12:45:17.000Z",
+                                "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                                "id": "1226849579951243266",
+                                "location": "離我再近一點",
+                                "name": "ゆめみ总有一天变成猫",
+                                "pinned_tweet_id": "1885607533852958819",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1728,
+                                  "following_count": 1182,
+                                  "tweet_count": 7611,
+                                  "listed_count": 5,
+                                  "like_count": 13734,
+                                  "media_count": 1130
+                                },
+                                "username": "beiwoiscat",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1226849579951243266",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T11:17:51.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-02-08T12:17:51.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888185468912845117"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 25,
+                                      "end": 48,
+                                      "url": "https://t.co/hmC0HG5rgn",
+                                      "expanded_url": "https://twitter.com/beiwoiscat/status/1888051358433165725",
+                                      "display_url": "x.com/beiwoiscat/sta…"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888185468912845117",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "quoted",
+                                    "id": "1888051358433165725"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "我去真的有效 一颗就行了 比普瑞巴林好 快冲！！ https://t.co/hmC0HG5rgn"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1888051345053335557"
+                                  ]
+                                },
+                                "author_id": "1226849579951243266",
+                                "conversation_id": "1888051358433165725",
+                                "created_at": "2025-02-08T02:24:56.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-02-08T03:24:56.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888051358433165725"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 12,
+                                      "end": 35,
+                                      "url": "https://t.co/9I0mWEo38k",
+                                      "expanded_url": "https://x.com/beiwoiscat/status/1888051358433165725/photo/1",
+                                      "display_url": "pic.x.com/9I0mWEo38k",
+                                      "media_key": "3_1888051345053335557"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888051358433165725",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 3,
+                                  "quote_count": 1,
+                                  "bookmark_count": 2,
+                                  "impression_count": 104
+                                },
+                                "reply_settings": "everyone",
+                                "text": "医生说急性抑郁吃这个！ https://t.co/9I0mWEo38k"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1888192351467897165",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1888185468912845117",
+                "created_at": "2025-02-08T12:10:16.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-02-08T13:10:16.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1888198661966053700"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    },
+                    {
+                      "start": 15,
+                      "end": 26,
+                      "username": "beiwoiscat",
+                      "id": "1226849579951243266"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1888198661966053700",
+                "in_reply_to_user_id": "1390652924481527810",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1888192351467897165"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技 棉米",
+                    "pinned_tweet_id": "1886031541177835701",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8680,
+                      "following_count": 365,
+                      "tweet_count": 11347,
+                      "listed_count": 26,
+                      "like_count": 6489,
+                      "media_count": 1399
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "翻车顺女 | 养tulpa中 | PTSD/OD💊/INFP→INTP | 颜性浪漫倾向无性恋+polyamory | HRT 2023.05.29 | 好友位🚪68搞黄128",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/aHC44HQHJX",
+                            "expanded_url": "http://t.me/nekotonbo2",
+                            "display_url": "t.me/nekotonbo2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀（诚聘对象版）",
+                    "pinned_tweet_id": "1884275894426165419",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5714,
+                      "following_count": 521,
+                      "tweet_count": 14626,
+                      "listed_count": 7,
+                      "like_count": 16459,
+                      "media_count": 1685
+                    },
+                    "url": "https://t.co/aHC44HQHJX",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2020-02-10T12:45:17.000Z",
+                    "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                    "id": "1226849579951243266",
+                    "location": "離我再近一點",
+                    "name": "ゆめみ总有一天变成猫",
+                    "pinned_tweet_id": "1885607533852958819",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1729,
+                      "following_count": 1183,
+                      "tweet_count": 7614,
+                      "listed_count": 5,
+                      "like_count": 13734,
+                      "media_count": 1130
+                    },
+                    "username": "beiwoiscat",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1888185468912845117",
+                    "created_at": "2025-02-08T12:10:16.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-08T13:10:16.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1888198661966053700"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        },
+                        {
+                          "start": 15,
+                          "end": 26,
+                          "username": "beiwoiscat",
+                          "id": "1226849579951243266"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1888198661966053700",
+                    "in_reply_to_user_id": "1390652924481527810",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1888192351467897165"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@zqtlovekris99 @beiwoiscat 如果是神经痛头痛引起的不适某种意义上可以"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1390652924481527810",
+                    "conversation_id": "1888185468912845117",
+                    "created_at": "2025-02-08T11:45:12.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-08T12:45:12.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1888192351467897165"
+                    ],
+                    "entities": {
+                      "annotations": [
+                        {
+                          "start": 17,
+                          "end": 22,
+                          "probability": 0.155,
+                          "type": "Person",
+                          "normalized_text": "基酚能治抑郁"
+                        }
+                      ],
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 11,
+                          "username": "beiwoiscat",
+                          "id": "1226849579951243266"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1888192351467897165",
+                    "in_reply_to_user_id": "1226849579951243266",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 16
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1888185468912845117"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@beiwoiscat ？对乙酰氨基酚能治抑郁？"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1888185468912845117": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T12:04:12Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1888185468912845117",
+                        "source": "wayback:20250208111751:https://twitter.com/beiwoiscat/status/1888185468912845117",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1226849579951243266",
+                            "conversation_id": "1888185468912845117",
+                            "created_at": "2025-02-08T11:17:51.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-02-08T12:17:51.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1888185468912845117"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 25,
+                                  "end": 48,
+                                  "url": "https://t.co/hmC0HG5rgn",
+                                  "expanded_url": "https://twitter.com/beiwoiscat/status/1888051358433165725",
+                                  "display_url": "x.com/beiwoiscat/sta…"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1888185468912845117",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "quoted",
+                                "id": "1888051358433165725"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "我去真的有效 一颗就行了 比普瑞巴林好 快冲！！ https://t.co/hmC0HG5rgn"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-02-10T12:45:17.000Z",
+                                "description": "叫我被窝就行 ｜性别🐱（生理男） 06/150.9cm/44kg 雙相一型 重躁重鬱 ADHD |抱歉呢希望你這輩子不會再遇到像我一樣糟糕的人",
+                                "id": "1226849579951243266",
+                                "location": "離我再近一點",
+                                "name": "ゆめみ总有一天变成猫",
+                                "pinned_tweet_id": "1885607533852958819",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1840690366053564416/ullCQ_ls_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1728,
+                                  "following_count": 1182,
+                                  "tweet_count": 7611,
+                                  "listed_count": 5,
+                                  "like_count": 13734,
+                                  "media_count": 1130
+                                },
+                                "username": "beiwoiscat",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1226849579951243266",
+                                "conversation_id": "1888185468912845117",
+                                "created_at": "2025-02-08T11:17:51.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-02-08T12:17:51.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888185468912845117"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 25,
+                                      "end": 48,
+                                      "url": "https://t.co/hmC0HG5rgn",
+                                      "expanded_url": "https://twitter.com/beiwoiscat/status/1888051358433165725",
+                                      "display_url": "x.com/beiwoiscat/sta…"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888185468912845117",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "quoted",
+                                    "id": "1888051358433165725"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "我去真的有效 一颗就行了 比普瑞巴林好 快冲！！ https://t.co/hmC0HG5rgn"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1888051345053335557"
+                                  ]
+                                },
+                                "author_id": "1226849579951243266",
+                                "conversation_id": "1888051358433165725",
+                                "created_at": "2025-02-08T02:24:56.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-02-08T03:24:56.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1888051358433165725"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 12,
+                                      "end": 35,
+                                      "url": "https://t.co/9I0mWEo38k",
+                                      "expanded_url": "https://x.com/beiwoiscat/status/1888051358433165725/photo/1",
+                                      "display_url": "pic.x.com/9I0mWEo38k",
+                                      "media_key": "3_1888051345053335557"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1888051358433165725",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 3,
+                                  "quote_count": 1,
+                                  "bookmark_count": 2,
+                                  "impression_count": 104
+                                },
+                                "reply_settings": "everyone",
+                                "text": "医生说急性抑郁吃这个！ https://t.co/9I0mWEo38k"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1888185468912845117",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1888185468912845117]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1888185468912845117]."
+        }
+      }
+    }
+  }
+}

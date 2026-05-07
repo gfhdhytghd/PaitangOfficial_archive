@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1819142452873408723",
+    "created_at": "2024-08-03T10:59:33.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-03T11:59:33.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1819689559678222420"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "KawawaDiana8964",
+          "id": "1712071013637427200"
+        },
+        {
+          "start": 17,
+          "end": 32,
+          "username": "CamanoDiana444",
+          "id": "1470943033365438470"
+        },
+        {
+          "start": 33,
+          "end": 46,
+          "username": "Spenaxxramas",
+          "id": "1589203507852152832"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1819689559678222420",
+    "in_reply_to_user_id": "1712071013637427200",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1819609813539828102"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KawawaDiana8964 @CamanoDiana444 @Spenaxxramas 😨🫡"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8002,
+          "following_count": 357,
+          "tweet_count": 8983,
+          "listed_count": 24,
+          "like_count": 5372
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-10-11T11:42:03.000Z",
+        "description": "简中/English/嘉心糖🍓au/在🇬🇧枝江魂/友所有政见，理性交流/🏳️‍⚧️🏳️‍🌈/FORZA INTER💙🖤/欢迎互fo/拒绝任何形式的对线和汴京/此号专注于国际时评和 #中推名人评分 #世界名人评分，不涉及中国政治/#中推大选限定 枝江国际主席",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Mb191i5zIe",
+                "expanded_url": "http://space.bilibili.com/672328094/",
+                "display_url": "space.bilibili.com/672328094/"
+              }
+            ]
+          },
+          "description": {
+            "hashtags": [
+              {
+                "start": 90,
+                "end": 97,
+                "tag": "中推名人评分"
+              },
+              {
+                "start": 98,
+                "end": 105,
+                "tag": "世界名人评分"
+              },
+              {
+                "start": 114,
+                "end": 121,
+                "tag": "中推大选限定"
+              }
+            ]
+          }
+        },
+        "id": "1712071013637427200",
+        "location": "枝江国际ASI",
+        "name": "坂下蒂娜🇫🇮圣嘉然🍓",
+        "pinned_tweet_id": "1819415255350657408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811697396923224064/Iotfj0VQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4165,
+          "following_count": 1671,
+          "tweet_count": 8072,
+          "listed_count": 13,
+          "like_count": 24041
+        },
+        "url": "https://t.co/Mb191i5zIe",
+        "username": "KawawaDiana8964",
+        "verified": true
+      },
+      {
+        "created_at": "2021-12-15T02:25:55.000Z",
+        "description": "Queer🏳️‍⚧️ 生态主义 独身/不婚主义 社会化抚养 自发毛主义",
+        "id": "1470943033365438470",
+        "location": "社会主义城邦联盟",
+        "name": "🏳️‍⚧️❄️然书记🚩🌲",
+        "pinned_tweet_id": "1663076707853541376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1818881566640066560/QAJKIoUz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2400,
+          "following_count": 894,
+          "tweet_count": 12124,
+          "listed_count": 15,
+          "like_count": 20493
+        },
+        "username": "CamanoDiana444",
+        "verified": false
+      },
+      {
+        "created_at": "2022-11-06T10:30:25.000Z",
+        "description": "一个奇怪的人，人物志评分鼻祖\n兼娱乐与生活推\n支持互关fo(需要私信)꒰ *•ɷ•* ꒱\n一个能熬到10年以后的老博主，我封的九成神都会被我熬死\n@lyngxu3 逃生舱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 73,
+                "end": 81,
+                "username": "lyngxu3"
+              }
+            ]
+          }
+        },
+        "id": "1589203507852152832",
+        "location": "新西兰",
+        "name": "简律",
+        "pinned_tweet_id": "1810327259917783089",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811787803287822336/fPzOPdPf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2453,
+          "following_count": 664,
+          "tweet_count": 2302,
+          "listed_count": 10,
+          "like_count": 14014
+        },
+        "username": "Spenaxxramas",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1819142452873408723",
+        "created_at": "2024-08-03T10:59:33.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T11:59:33.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819689559678222420"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "KawawaDiana8964",
+              "id": "1712071013637427200"
+            },
+            {
+              "start": 17,
+              "end": 32,
+              "username": "CamanoDiana444",
+              "id": "1470943033365438470"
+            },
+            {
+              "start": 33,
+              "end": 46,
+              "username": "Spenaxxramas",
+              "id": "1589203507852152832"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819689559678222420",
+        "in_reply_to_user_id": "1712071013637427200",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819609813539828102"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KawawaDiana8964 @CamanoDiana444 @Spenaxxramas 😨🫡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1712071013637427200",
+        "conversation_id": "1819142452873408723",
+        "created_at": "2024-08-03T05:42:40.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T06:42:40.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819609813539828102"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "CamanoDiana444",
+              "id": "1470943033365438470"
+            },
+            {
+              "start": 16,
+              "end": 29,
+              "username": "Spenaxxramas",
+              "id": "1589203507852152832"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819609813539828102",
+        "in_reply_to_user_id": "1470943033365438470",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 11,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 557
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819606722727891151"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CamanoDiana444 @Spenaxxramas 大伤之前的蒂娜跑五公里要23分钟🥺"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1819606722727891151": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:15:04Z",
+        "max_depth": 63,
+        "posts": [],
+        "terminal_error": {
+          "id": "1819606722727891151",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1819606722727891151]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1819606722727891151]."
+        }
+      }
+    }
+  }
+}

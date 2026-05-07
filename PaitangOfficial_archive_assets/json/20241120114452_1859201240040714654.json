@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1859144215055528354",
+    "created_at": "2024-11-20T11:44:52.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-20T12:44:52.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1859201240040714654"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "ksaragi_chihaya",
+          "id": "1504546605147426816"
+        },
+        {
+          "start": 17,
+          "end": 27,
+          "username": "ChiliYiin",
+          "id": "1552602100634251265"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1859201240040714654",
+    "in_reply_to_user_id": "1504546605147426816",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1859146297577726261"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ksaragi_chihaya @ChiliYiin 985 student🥵"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5% #本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 107,
+                "end": 117,
+                "tag": "本店只销售合法物品"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 128,
+                "end": 137,
+                "username": "Hagakuru"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8356,
+          "following_count": 329,
+          "tweet_count": 10024,
+          "listed_count": 25,
+          "like_count": 5553
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-03-17T19:54:08.000Z",
+        "description": "一个群体的荣耀在于觉醒的人而不在沉默的猪",
+        "id": "1504546605147426816",
+        "location": "IP属地：北京市西城区西华门28号 ",
+        "name": "8964如月千早💙💛",
+        "pinned_tweet_id": "1694237723354427594",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1580545464553771008/JRJizRGo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14743,
+          "following_count": 339,
+          "tweet_count": 6577,
+          "listed_count": 84,
+          "like_count": 92756
+        },
+        "username": "ksaragi_chihaya",
+        "verified": false
+      },
+      {
+        "created_at": "2022-07-28T10:29:33.000Z",
+        "description": "陳巧弦是廣東香山土著雏草姬喵丨isfp丨大爱东亚❤️🇨🇳🇹🇼🇯🇵🇰🇷❤️丨Chili🌶️是喜欢乐队的前缀，Yin🎼是弦的粤语读音，但用户名被占辽所以多出个i😾丨叫小弦、陈巧弦、永雏弦都行丨\n#巧弦的置顶 （有塔照喵）\n#巧弦的翻唱\n#巧弦的切片",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/rhXAcjwhhK",
+                "expanded_url": "https://youtube.com/@chiliyin?si=LGU4ACqix6eS_odl",
+                "display_url": "youtube.com/@chiliyin?si=L…"
+              }
+            ]
+          },
+          "description": {
+            "hashtags": [
+              {
+                "start": 95,
+                "end": 101,
+                "tag": "巧弦的置顶"
+              },
+              {
+                "start": 109,
+                "end": 115,
+                "tag": "巧弦的翻唱"
+              },
+              {
+                "start": 116,
+                "end": 122,
+                "tag": "巧弦的切片"
+              }
+            ]
+          }
+        },
+        "id": "1552602100634251265",
+        "location": "廣東香山县",
+        "name": "永雏/弓玄🎼🔮🌊",
+        "pinned_tweet_id": "1858143309707047039",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840976017831473152/YBIi1NOC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1329,
+          "following_count": 1078,
+          "tweet_count": 16919,
+          "listed_count": 9,
+          "like_count": 84467
+        },
+        "url": "https://t.co/rhXAcjwhhK",
+        "username": "ChiliYiin",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1859144215055528354",
+        "created_at": "2024-11-20T11:44:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-20T12:44:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1859201240040714654"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "ksaragi_chihaya",
+              "id": "1504546605147426816"
+            },
+            {
+              "start": 17,
+              "end": 27,
+              "username": "ChiliYiin",
+              "id": "1552602100634251265"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1859201240040714654",
+        "in_reply_to_user_id": "1504546605147426816",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1859146297577726261"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ksaragi_chihaya @ChiliYiin 985 student🥵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1504546605147426816",
+        "conversation_id": "1859144215055528354",
+        "created_at": "2024-11-20T08:06:33.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-20T09:06:33.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1859146297577726261"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "ChiliYiin",
+              "id": "1552602100634251265"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1859146297577726261",
+        "in_reply_to_user_id": "1552602100634251265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 4,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 249
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1859144215055528354"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChiliYiin 能嗦到吗"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1859144215055528354": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:51:01Z",
+        "max_depth": 63,
+        "posts": [],
+        "terminal_error": {
+          "id": "1859144215055528354",
+          "message": "./.env: Could not find tweet with id: [1859144215055528354]. ./env.pale-fire: Could not find tweet with id: [1859144215055528354]."
+        }
+      }
+    }
+  }
+}

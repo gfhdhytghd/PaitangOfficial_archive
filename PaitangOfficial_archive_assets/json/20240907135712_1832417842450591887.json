@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1832403293739610359",
+    "created_at": "2024-09-07T13:57:12.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-07T14:57:12.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1832417842450591887"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "NanaNana_os",
+          "id": "1701474166392905729"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1832417842450591887",
+    "in_reply_to_user_id": "1701474166392905729",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1832406010805547499"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NanaNana_os 🥺"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8144,
+          "following_count": 398,
+          "tweet_count": 9473,
+          "listed_count": 24,
+          "like_count": 5487
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-09-12T05:54:01.000Z",
+        "description": "成分:好奇心50% @harehaneyuike 50%",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 10,
+                "end": 24,
+                "username": "harehaneyuike"
+              }
+            ]
+          }
+        },
+        "id": "1701474166392905729",
+        "location": "不知道",
+        "name": "7Na7Na",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1831347088434790400/d3v208pb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 646,
+          "following_count": 524,
+          "tweet_count": 1768,
+          "listed_count": 0,
+          "like_count": 18686
+        },
+        "username": "NanaNana_os",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1832403293739610359",
+        "created_at": "2024-09-07T13:57:12.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-07T14:57:12.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1832417842450591887"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "NanaNana_os",
+              "id": "1701474166392905729"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1832417842450591887",
+        "in_reply_to_user_id": "1701474166392905729",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1832406010805547499"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NanaNana_os 🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1701474166392905729",
+        "conversation_id": "1832403293739610359",
+        "created_at": "2024-09-07T13:10:12.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-07T14:10:12.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1832406010805547499"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1832406010805547499",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1832403293739610359"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial www被拿捏了（"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1832403293739610359": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:05:31Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1832403293739610359",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1832403277687988225"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696888568045569",
+                      "name": "Food & Beverage Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+                    }
+                  }
+                ],
+                "conversation_id": "1832403293739610359",
+                "created_at": "2024-09-07T12:59:24.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-09-07T13:59:24.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1832403293739610359"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/h79xNXL6I9",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1832403293739610359/photo/1",
+                      "display_url": "pic.x.com/h79xnxl6i9",
+                      "media_key": "3_1832403277687988225"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1832403293739610359",
+                "lang": "zxx",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "https://t.co/h79xNXL6I9"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1962,
+                    "media_key": "3_1832403277687988225",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GW4BEpPaoAEWTbn.jpg",
+                    "width": 2048
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD和抑郁症患者的耶稣",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1826563567556121041",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8142,
+                      "following_count": 398,
+                      "tweet_count": 9466,
+                      "listed_count": 24,
+                      "like_count": 5485
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1832403277687988225"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696888568045569",
+                          "name": "Food & Beverage Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+                        }
+                      }
+                    ],
+                    "conversation_id": "1832403293739610359",
+                    "created_at": "2024-09-07T12:59:24.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-09-07T13:59:24.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1832403293739610359"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/h79xNXL6I9",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1832403293739610359/photo/1",
+                          "display_url": "pic.x.com/h79xnxl6i9",
+                          "media_key": "3_1832403277687988225"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1832403293739610359",
+                    "lang": "zxx",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/h79xNXL6I9"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

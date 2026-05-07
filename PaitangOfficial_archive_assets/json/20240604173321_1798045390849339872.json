@@ -1,0 +1,716 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1798042559677333535",
+    "created_at": "2024-06-04T17:33:21.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-04T18:33:21.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1798045390849339872"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "Overdose_DBD",
+          "id": "1700948552078467072"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1798045390849339872",
+    "in_reply_to_user_id": "1700948552078467072",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1798045209558921257"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Overdose_DBD 抱抱徒弟"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1795817918145638508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7213,
+          "following_count": 321,
+          "tweet_count": 7947,
+          "listed_count": 24,
+          "like_count": 5132
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-09-10T19:05:21.000Z",
+        "description": "精神药理学？精神分析学？\n这是这是药师波奇，研究恢复术——比如反制药物副作用\n@BY801333 的附庸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/5ftoKDMGdw",
+                "expanded_url": "http://overdose.wiki",
+                "display_url": "overdose.wiki"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 39,
+                "end": 48,
+                "username": "BY801333"
+              }
+            ]
+          }
+        },
+        "id": "1700948552078467072",
+        "location": "卡莫纳电视台二楼控电室",
+        "name": "超级后后后藤",
+        "pinned_tweet_id": "1777999878117097536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1782801215476432896/G1iJf3DW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2831,
+          "following_count": 48,
+          "tweet_count": 4481,
+          "listed_count": 6,
+          "like_count": 1
+        },
+        "url": "https://t.co/5ftoKDMGdw",
+        "username": "Overdose_DBD",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1798042559677333535",
+        "created_at": "2024-06-04T17:33:21.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-04T18:33:21.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1798045390849339872"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "Overdose_DBD",
+              "id": "1700948552078467072"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1798045390849339872",
+        "in_reply_to_user_id": "1700948552078467072",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1798045209558921257"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Overdose_DBD 抱抱徒弟"
+      },
+      {
+        "attachments": {},
+        "author_id": "1700948552078467072",
+        "conversation_id": "1798042559677333535",
+        "created_at": "2024-06-04T17:32:38.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-04T18:32:38.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1798045209558921257"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1798045209558921257",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1798044067865243848"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 🥺"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1798044067865243848": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:30:19Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1798044067865243848",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1798042559677333535",
+                "created_at": "2024-06-04T17:28:06.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-04T18:28:06.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1798044067865243848"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "Overdose_DBD",
+                      "id": "1700948552078467072"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1798044067865243848",
+                "in_reply_to_user_id": "1700948552078467072",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1798043979549946051"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Overdose_DBD 🥺我懂你"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1795817918145638508",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7213,
+                      "following_count": 321,
+                      "tweet_count": 7955,
+                      "listed_count": 24,
+                      "like_count": 5132
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-09-10T19:05:21.000Z",
+                    "description": "精神药理学？精神分析学？\n这是这是药师波奇，研究恢复术——比如反制药物副作用\n@BY801333 的附庸",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/5ftoKDMGdw",
+                            "expanded_url": "http://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 39,
+                            "end": 48,
+                            "username": "BY801333"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1700948552078467072",
+                    "location": "卡莫纳电视台二楼控电室",
+                    "name": "超级后后后藤",
+                    "pinned_tweet_id": "1777999878117097536",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1782801215476432896/G1iJf3DW_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2831,
+                      "following_count": 48,
+                      "tweet_count": 4480,
+                      "listed_count": 6,
+                      "like_count": 1
+                    },
+                    "url": "https://t.co/5ftoKDMGdw",
+                    "username": "Overdose_DBD",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1798042559677333535",
+                    "created_at": "2024-06-04T17:28:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-04T18:28:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1798044067865243848"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "Overdose_DBD",
+                          "id": "1700948552078467072"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1798044067865243848",
+                    "in_reply_to_user_id": "1700948552078467072",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1798043979549946051"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Overdose_DBD 🥺我懂你"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1700948552078467072",
+                    "conversation_id": "1798042559677333535",
+                    "created_at": "2024-06-04T17:27:45.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-04T18:27:45.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1798043979549946051"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1798043979549946051",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "qme",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 1
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1798042559677333535"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 🥺"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1798043979549946051",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1798042559677333535",
+                "created_at": "2024-06-04T17:28:06.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-04T18:28:06.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1798044067865243848"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "Overdose_DBD",
+                      "id": "1700948552078467072"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1798044067865243848",
+                "in_reply_to_user_id": "1700948552078467072",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1798043979549946051"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Overdose_DBD 🥺我懂你"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1795817918145638508",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7213,
+                      "following_count": 321,
+                      "tweet_count": 7955,
+                      "listed_count": 24,
+                      "like_count": 5132
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-09-10T19:05:21.000Z",
+                    "description": "精神药理学？精神分析学？\n这是这是药师波奇，研究恢复术——比如反制药物副作用\n@BY801333 的附庸",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/5ftoKDMGdw",
+                            "expanded_url": "http://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 39,
+                            "end": 48,
+                            "username": "BY801333"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1700948552078467072",
+                    "location": "卡莫纳电视台二楼控电室",
+                    "name": "超级后后后藤",
+                    "pinned_tweet_id": "1777999878117097536",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1782801215476432896/G1iJf3DW_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2831,
+                      "following_count": 48,
+                      "tweet_count": 4480,
+                      "listed_count": 6,
+                      "like_count": 1
+                    },
+                    "url": "https://t.co/5ftoKDMGdw",
+                    "username": "Overdose_DBD",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1798042559677333535",
+                    "created_at": "2024-06-04T17:28:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-04T18:28:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1798044067865243848"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "Overdose_DBD",
+                          "id": "1700948552078467072"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1798044067865243848",
+                    "in_reply_to_user_id": "1700948552078467072",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1798043979549946051"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Overdose_DBD 🥺我懂你"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1700948552078467072",
+                    "conversation_id": "1798042559677333535",
+                    "created_at": "2024-06-04T17:27:45.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-04T18:27:45.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1798043979549946051"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1798043979549946051",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "qme",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 1
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1798042559677333535"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 🥺"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1798042559677333535",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1798042559677333535",
+                "created_at": "2024-06-04T17:22:06.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-06-04T18:22:06.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1798042559677333535"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1798042559677333535",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "千万记住我下面这句话\n\n聪明才智越高的人越需要忍耐\n\n否则你会被活活气死\n\n真正超前的理论都是被饱受攻击的\n\n因为一般人看不懂\n\n等到一般人都看得懂了\n\n已经事过境迁\n\n毫无作用\n\n你越懂得多\n\n越要学会忍耐\n\n一个懂得多的人\n\n他讲话不会很肯定\n\n他不会铁口直断\n\n因为充满变数\n\n随时有改变可能"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1795817918145638508",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7215,
+                      "following_count": 321,
+                      "tweet_count": 7953,
+                      "listed_count": 24,
+                      "like_count": 5131
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1798042559677333535",
+                    "created_at": "2024-06-04T17:22:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-06-04T18:22:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1798042559677333535"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1798042559677333535",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "千万记住我下面这句话\n\n聪明才智越高的人越需要忍耐\n\n否则你会被活活气死\n\n真正超前的理论都是被饱受攻击的\n\n因为一般人看不懂\n\n等到一般人都看得懂了\n\n已经事过境迁\n\n毫无作用\n\n你越懂得多\n\n越要学会忍耐\n\n一个懂得多的人\n\n他讲话不会很肯定\n\n他不会铁口直断\n\n因为充满变数\n\n随时有改变可能"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

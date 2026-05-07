@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1855612345751601465",
+    "created_at": "2024-11-10T15:50:05.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-10T16:50:05.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1855639071307030960"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "han_zi53015",
+          "id": "1756228033558843392"
+        },
+        {
+          "start": 13,
+          "end": 24,
+          "username": "TheWind___",
+          "id": "1413785364792176643"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1855639071307030960",
+    "in_reply_to_user_id": "1756228033558843392",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1855638656012431868"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@han_zi53015 @TheWind___ 星语的被窝好"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8319,
+          "following_count": 327,
+          "tweet_count": 9894,
+          "listed_count": 25,
+          "like_count": 5513
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-10T08:06:25.000Z",
+        "description": "点开我主页请看置顶！展开有详情！",
+        "id": "1756228033558843392",
+        "name": "星语",
+        "pinned_tweet_id": "1840264214851567828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 362,
+          "following_count": 376,
+          "tweet_count": 5018,
+          "listed_count": 0,
+          "like_count": 22619
+        },
+        "username": "han_zi53015",
+        "verified": false
+      },
+      {
+        "created_at": "2021-07-10T09:01:20.000Z",
+        "description": "这里是红狐，大家也可以叫我熊猫～～大证含糖｜最喜欢的地方角色是游戏《明日方舟》中的阿米娅｜Libretto, égalité, fraternité (自由、平等、博爱)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/JoZoDaC64t",
+                "expanded_url": "https://t.me/RedRedFox002",
+                "display_url": "t.me/RedRedFox002"
+              }
+            ]
+          }
+        },
+        "id": "1413785364792176643",
+        "name": "Red Fox🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "1843981831244521776",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1846340608652423168/S5Zb4Rw__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1474,
+          "following_count": 1670,
+          "tweet_count": 3075,
+          "listed_count": 21,
+          "like_count": 10688
+        },
+        "url": "https://t.co/JoZoDaC64t",
+        "username": "TheWind___",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1855612345751601465",
+        "created_at": "2024-11-10T15:50:05.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-10T16:50:05.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1855639071307030960"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "han_zi53015",
+              "id": "1756228033558843392"
+            },
+            {
+              "start": 13,
+              "end": 24,
+              "username": "TheWind___",
+              "id": "1413785364792176643"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1855639071307030960",
+        "in_reply_to_user_id": "1756228033558843392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1855638656012431868"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@han_zi53015 @TheWind___ 星语的被窝好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1756228033558843392",
+        "conversation_id": "1855612345751601465",
+        "created_at": "2024-11-10T15:48:26.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-10T16:48:26.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1855638656012431868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "TheWind___",
+              "id": "1413785364792176643"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1855638656012431868",
+        "in_reply_to_user_id": "1413785364792176643",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1855612345751601465"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TheWind___ 你一定要从两坨里面选吗（）"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1855612345751601465": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:57:56Z",
+        "max_depth": 63,
+        "posts": [],
+        "terminal_error": {
+          "id": "1855612345751601465",
+          "message": "./.env: Could not find tweet with id: [1855612345751601465]. ./env.pale-fire: Could not find tweet with id: [1855612345751601465]."
+        }
+      }
+    }
+  }
+}

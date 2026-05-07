@@ -1,0 +1,549 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "46",
+          "name": "Business Taxonomy",
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+        },
+        "entity": {
+          "id": "1557696848252391426",
+          "name": "Financial Services Business",
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks "
+        }
+      },
+      {
+        "domain": {
+          "id": "46",
+          "name": "Business Taxonomy",
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+        },
+        "entity": {
+          "id": "1557697333571112960",
+          "name": "Technology Business",
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+        }
+      },
+      {
+        "domain": {
+          "id": "10",
+          "name": "Person",
+          "description": "Named people in the world like Nelson Mandela"
+        },
+        "entity": {
+          "id": "808713037230157824",
+          "name": "Elon Musk",
+          "description": "Elon Musk"
+        }
+      },
+      {
+        "domain": {
+          "id": "65",
+          "name": "Interests and Hobbies Vertical",
+          "description": "Top level interests and hobbies groupings, like Food or Travel"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "id": "66",
+          "name": "Interests and Hobbies Category",
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+        },
+        "entity": {
+          "id": "857878777191211008",
+          "name": "Leadership",
+          "description": "Leadership"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "808713037230157824",
+          "name": "Elon Musk",
+          "description": "Elon Musk"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1091420346660470784",
+          "name": "Tech personalities",
+          "description": "Tech Professionals"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1166406108623163392",
+          "name": "Business personalities"
+        }
+      }
+    ],
+    "conversation_id": "1853975600987255020",
+    "created_at": "2024-11-06T04:26:53.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-06T05:26:53.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1854017588575281607"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "SapphireRapids_",
+          "id": "1195900004893908993"
+        },
+        {
+          "start": 17,
+          "end": 26,
+          "username": "elonmusk",
+          "id": "44196397"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1854017588575281607",
+    "in_reply_to_user_id": "1195900004893908993",
+    "lang": "qam",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1853976233555435893"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SapphireRapids_ @elonmusk"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8252,
+          "following_count": 323,
+          "tweet_count": 9812,
+          "listed_count": 25,
+          "like_count": 5480
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2019-11-17T03:02:42.000Z",
+        "description": "工科狗｜OCD｜死肥宅爆改美少女绝赞进行中｜PC发烧友｜固定翼FPV｜云沪国人｜老鼠@LibraryUnoffic1 我不是跨啊啊啊啊啊啊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/t5blu2xXxk",
+                "expanded_url": "https://brightspace.nyu.edu",
+                "display_url": "brightspace.nyu.edu"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 42,
+                "end": 58,
+                "username": "LibraryUnoffic1"
+              }
+            ]
+          }
+        },
+        "id": "1195900004893908993",
+        "location": "6 Metrotech Center",
+        "name": "Sapphire Rapids🌹🚩",
+        "pinned_tweet_id": "1833683756789760498",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1846337363556839424/lBzBdxNG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2058,
+          "following_count": 3206,
+          "tweet_count": 22318,
+          "listed_count": 9,
+          "like_count": 124354
+        },
+        "url": "https://t.co/t5blu2xXxk",
+        "username": "SapphireRapids_",
+        "verified": false
+      },
+      {
+        "created_at": "2009-06-02T20:12:29.000Z",
+        "description": "Read @America to understand why I’m supporting Trump for President",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/DjyKIO6ePx",
+                "expanded_url": "http://TheAmericaPAC.org",
+                "display_url": "TheAmericaPAC.org"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 5,
+                "end": 13,
+                "username": "America"
+              }
+            ]
+          }
+        },
+        "id": "44196397",
+        "name": "Elon Musk",
+        "pinned_tweet_id": "1853949501364383957",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1849727333617573888/HBgPUrjG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203172903,
+          "following_count": 803,
+          "tweet_count": 57191,
+          "listed_count": 153159,
+          "like_count": 86942
+        },
+        "url": "https://t.co/DjyKIO6ePx",
+        "username": "elonmusk",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696848252391426",
+              "name": "Financial Services Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks "
+            }
+          },
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557697333571112960",
+              "name": "Technology Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+            }
+          },
+          {
+            "domain": {
+              "id": "10",
+              "name": "Person",
+              "description": "Named people in the world like Nelson Mandela"
+            },
+            "entity": {
+              "id": "808713037230157824",
+              "name": "Elon Musk",
+              "description": "Elon Musk"
+            }
+          },
+          {
+            "domain": {
+              "id": "65",
+              "name": "Interests and Hobbies Vertical",
+              "description": "Top level interests and hobbies groupings, like Food or Travel"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "id": "66",
+              "name": "Interests and Hobbies Category",
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+            },
+            "entity": {
+              "id": "857878777191211008",
+              "name": "Leadership",
+              "description": "Leadership"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "808713037230157824",
+              "name": "Elon Musk",
+              "description": "Elon Musk"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1091420346660470784",
+              "name": "Tech personalities",
+              "description": "Tech Professionals"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1166406108623163392",
+              "name": "Business personalities"
+            }
+          }
+        ],
+        "conversation_id": "1853975600987255020",
+        "created_at": "2024-11-06T04:26:53.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-06T05:26:53.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1854017588575281607"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "SapphireRapids_",
+              "id": "1195900004893908993"
+            },
+            {
+              "start": 17,
+              "end": 26,
+              "username": "elonmusk",
+              "id": "44196397"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1854017588575281607",
+        "in_reply_to_user_id": "1195900004893908993",
+        "lang": "qam",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1853976233555435893"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SapphireRapids_ @elonmusk"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1195900004893908993",
+        "conversation_id": "1853975600987255020",
+        "created_at": "2024-11-06T01:42:33.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-06T02:42:33.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1853976233555435893"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1853976233555435893",
+        "in_reply_to_user_id": "1195900004893908993",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 3,
+          "like_count": 8,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 89
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1853975600987255020"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🐜🐲不会查过来把我号封了吧😨😨"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1853975600987255020": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:58:35Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1853975600987255020",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 44,
+                      "end": 67,
+                      "url": "https://t.co/hnO43Qf4aU",
+                      "expanded_url": "https://x.com/SapphireRapids_/status/1853975600987255020/photo/1",
+                      "display_url": "pic.x.com/hnO43Qf4aU",
+                      "media_key": "3_1853975597875089418"
+                    }
+                  ]
+                },
+                "edit_history_tweet_ids": [
+                  "1853975600987255020"
+                ],
+                "reply_settings": "everyone",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 2,
+                  "like_count": 18,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 399
+                },
+                "id": "1853975600987255020",
+                "conversation_id": "1853975600987255020",
+                "author_id": "1195900004893908993",
+                "lang": "zh",
+                "attachments": {
+                  "media_keys": [
+                    "3_1853975597875089418"
+                  ]
+                },
+                "created_at": "2024-11-06T01:40:03.000Z",
+                "possibly_sensitive": true,
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-06T02:40:03.000Z"
+                },
+                "text": "我其实本来没什么喜好的，直到后来马斯克站队特朗普，我说我无所谓谁赢，但马斯克必须死。。 https://t.co/hnO43Qf4aU"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/Gbqk-8WWUAomntX.jpg",
+                    "media_key": "3_1853975597875089418",
+                    "height": 1151,
+                    "width": 1170
+                  }
+                ],
+                "users": [
+                  {
+                    "verified": false,
+                    "location": "Jay Street Metrotech",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2018514044819218432/xQqJZ_wF_normal.png",
+                    "name": "栖鸦之绵🕊️",
+                    "url": "https://t.co/fhLZOHVZmy",
+                    "created_at": "2019-11-17T03:02:42.000Z",
+                    "username": "SapphireRapids_",
+                    "protected": false,
+                    "id": "1195900004893908993",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/fhLZOHVZmy",
+                            "expanded_url": "http://sapphire.rapids.moe",
+                            "display_url": "sapphire.rapids.moe"
+                          }
+                        ]
+                      }
+                    },
+                    "description": "Never tell me the odds",
+                    "public_metrics": {
+                      "followers_count": 2117,
+                      "following_count": 3767,
+                      "tweet_count": 26393,
+                      "listed_count": 9,
+                      "like_count": 176437,
+                      "media_count": 6248
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

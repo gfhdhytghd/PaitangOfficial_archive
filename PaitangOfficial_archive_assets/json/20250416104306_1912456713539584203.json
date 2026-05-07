@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1912456168888324439",
+    "created_at": "2025-04-16T10:43:06.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-04-16T11:43:06.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1912456713539584203"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "chrorine_17",
+          "id": "1505596113813876736"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1912456713539584203",
+    "in_reply_to_user_id": "1505596113813876736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1912456446631129109"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chrorine_17 能接上我几乎所有的话 她说的我不一定接的上"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 24,
+                "end": 38,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+        "name": "☯️🧬無極生命科学及研究化合物实验室供应商",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1910622977047072768/b7DaYSTk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9022,
+          "following_count": 412,
+          "tweet_count": 11979,
+          "listed_count": 28,
+          "like_count": 7032,
+          "media_count": 1489
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-03-20T17:24:36.000Z",
+        "description": "朝霞與晚霞都消失不見",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/S90iLDAKgt",
+                "expanded_url": "https://t.me/+ptrlC5rClZFlNjhl",
+                "display_url": "t.me/+ptrlC5rClZFlN…"
+              }
+            ]
+          }
+        },
+        "id": "1505596113813876736",
+        "location": "Fiume",
+        "name": "chrorinE",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1905899972077539328/oaS07Ug9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 430,
+          "following_count": 202,
+          "tweet_count": 4110,
+          "listed_count": 6,
+          "like_count": 11038,
+          "media_count": 152
+        },
+        "url": "https://t.co/S90iLDAKgt",
+        "username": "chrorine_17",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1912456168888324439",
+        "created_at": "2025-04-16T10:43:06.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-16T11:43:06.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1912456713539584203"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "chrorine_17",
+              "id": "1505596113813876736"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1912456713539584203",
+        "in_reply_to_user_id": "1505596113813876736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1912456446631129109"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chrorine_17 能接上我几乎所有的话 她说的我不一定接的上"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1505596113813876736",
+        "conversation_id": "1912456168888324439",
+        "created_at": "2025-04-16T10:42:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-16T11:42:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1912456446631129109"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1912456446631129109",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1912456168888324439"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 何出此言"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1912456168888324439": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:09:07Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1912456168888324439",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1912456168888324439",
+                "created_at": "2025-04-16T10:40:57.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-04-16T11:40:57.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1912456168888324439"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1912456168888324439",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "炽炽好聪明….不像个正常人了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 38,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生命科学及研究化合物实验室供应商",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1910622977047072768/b7DaYSTk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9022,
+                      "following_count": 412,
+                      "tweet_count": 11978,
+                      "listed_count": 28,
+                      "like_count": 7032,
+                      "media_count": 1489
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1912456168888324439",
+                    "created_at": "2025-04-16T10:40:57.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-04-16T11:40:57.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1912456168888324439"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1912456168888324439",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "炽炽好聪明….不像个正常人了"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1823650749605179539",
+    "created_at": "2024-08-14T09:54:28.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-14T10:54:28.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1823659447467577518"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "rinkawa_sakurai",
+          "id": "1675867625656840192"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1823659447467577518",
+    "in_reply_to_user_id": "1675867625656840192",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1823658837687279876"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rinkawa_sakurai 蟀吗"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "［Tao-Anarchist］一个小政府主义者| 在中原生活、学习、斗争|自由意志左派|朋克、摇滚、法革、文艺复兴|为一切平等与进步呼喊！（普通话）他/（EN）he/they/（DE）er| 顺男但是激进跨权战士🏳️‍⚧️_|为了安那其与公社！我们在道德里探索",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉醫生vs利他林",
+        "pinned_tweet_id": "1821780348117905811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1823048023238144000/ADhWUyje_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8065,
+          "following_count": 366,
+          "tweet_count": 9133,
+          "listed_count": 24,
+          "like_count": 5400
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-03T14:02:33.000Z",
+        "description": "06/上海/赛博百合mtx/吸血鬼/死宅萌豚lolicon",
+        "id": "1675867625656840192",
+        "name": "櫻井凛川 Ver.4.0",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1814671988860002304/ffd1D9y8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 439,
+          "tweet_count": 1986,
+          "listed_count": 0,
+          "like_count": 4985
+        },
+        "username": "rinkawa_sakurai",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1823650749605179539",
+        "created_at": "2024-08-14T09:54:28.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-14T10:54:28.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1823659447467577518"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "rinkawa_sakurai",
+              "id": "1675867625656840192"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1823659447467577518",
+        "in_reply_to_user_id": "1675867625656840192",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1823658837687279876"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rinkawa_sakurai 蟀吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1675867625656840192",
+        "conversation_id": "1823650749605179539",
+        "created_at": "2024-08-14T09:52:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-14T10:52:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1823658837687279876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1823658837687279876",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1823650749605179539"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 你来真的啊"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1823650749605179539": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:11:22Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1823650749605179539",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1823650732777558016"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1823650749605179539",
+                "created_at": "2024-08-14T09:19:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-14T10:19:55.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1823650749605179539"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 9,
+                      "end": 32,
+                      "url": "https://t.co/FXyv33IYhx",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1823650749605179539/photo/1",
+                      "display_url": "pic.x.com/fxyv33iyhx",
+                      "media_key": "3_1823650732777558016"
+                    },
+                    {
+                      "start": 33,
+                      "end": 56,
+                      "url": "https://t.co/bTDkHsJICM",
+                      "expanded_url": "https://twitter.com/uindog/status/1823642084253032792",
+                      "display_url": "x.com/uindog/status/…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1823650749605179539",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1823642084253032792"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "本人自拍照帅吗？ https://t.co/FXyv33IYhx https://t.co/bTDkHsJICM"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1599,
+                    "media_key": "3_1823650732777558016",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GU7oremWUAAcdFZ.jpg",
+                    "width": 1280
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "［Tao-Anarchist］一个小政府主义者| 在中原生活、学习、斗争|自由意志左派|朋克、摇滚、法革、文艺复兴|为一切平等与进步呼喊！（普通话）他/（EN）he/they/（DE）er| 顺男但是激进跨权战士🏳️‍⚧️_|为了安那其与公社！我们在道德里探索",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉醫生vs利他林",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1823048023238144000/ADhWUyje_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8066,
+                      "following_count": 366,
+                      "tweet_count": 9124,
+                      "listed_count": 24,
+                      "like_count": 5399
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-21T20:27:45.000Z",
+                    "description": "肉腿教大主教/波萨达斯主义者/精神不正常/人格分裂/女儿大和赤骥",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/URNogDuZce",
+                            "expanded_url": "https://xyz004.damoplane.xyz/#/register?code=nXeZDxFM",
+                            "display_url": "xyz004.damoplane.xyz/#/register?cod…"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1649510225341452288",
+                    "location": "子宫内壁",
+                    "name": "木子道",
+                    "pinned_tweet_id": "1822690860355682461",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1823317146421837824/yqYSqTQQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 925,
+                      "following_count": 1112,
+                      "tweet_count": 4995,
+                      "listed_count": 3,
+                      "like_count": 11230
+                    },
+                    "url": "https://t.co/URNogDuZce",
+                    "username": "uindog",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1823650732777558016"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1823650749605179539",
+                    "created_at": "2024-08-14T09:19:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-14T10:19:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1823650749605179539"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 9,
+                          "end": 32,
+                          "url": "https://t.co/FXyv33IYhx",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1823650749605179539/photo/1",
+                          "display_url": "pic.x.com/fxyv33iyhx",
+                          "media_key": "3_1823650732777558016"
+                        },
+                        {
+                          "start": 33,
+                          "end": 56,
+                          "url": "https://t.co/bTDkHsJICM",
+                          "expanded_url": "https://twitter.com/uindog/status/1823642084253032792",
+                          "display_url": "x.com/uindog/status/…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1823650749605179539",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1823642084253032792"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "本人自拍照帅吗？ https://t.co/FXyv33IYhx https://t.co/bTDkHsJICM"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1823642080436174849"
+                      ]
+                    },
+                    "author_id": "1649510225341452288",
+                    "conversation_id": "1823642084253032792",
+                    "created_at": "2024-08-14T08:45:29.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-14T09:45:29.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1823642084253032792"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 9,
+                          "end": 32,
+                          "url": "https://t.co/U9p0ZRuvkg",
+                          "expanded_url": "https://twitter.com/uindog/status/1823642084253032792/photo/1",
+                          "display_url": "pic.x.com/u9p0zruvkg",
+                          "media_key": "3_1823642080436174849"
+                        },
+                        {
+                          "start": 33,
+                          "end": 56,
+                          "url": "https://t.co/3tGSl1RWV9",
+                          "expanded_url": "https://twitter.com/owl8964cat/status/1823623199109570927",
+                          "display_url": "x.com/owl8964cat/sta…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1823642084253032792",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 4,
+                      "like_count": 9,
+                      "quote_count": 2,
+                      "bookmark_count": 0,
+                      "impression_count": 174
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1823623199109570927"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "本人自拍照 帅吗 https://t.co/U9p0ZRuvkg https://t.co/3tGSl1RWV9"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

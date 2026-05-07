@@ -1,0 +1,728 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "2033746168480731504",
+    "created_at": "2026-03-17T08:39:18.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2026-03-17T09:39:18.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "2033825492629909798"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "hototogisuStars",
+          "id": "1705416189256822784"
+        },
+        {
+          "start": 17,
+          "end": 31,
+          "username": "impress_watch",
+          "id": "33808769"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2033825492629909798",
+    "in_reply_to_user_id": "1705416189256822784",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "2033802102200537341"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hototogisuStars @impress_watch 🤣🤣🤣"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 679,
+        "media_key": "3_2033801023345905664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDmDQVRb0AABCdv.png",
+        "width": 824
+      },
+      {
+        "height": 688,
+        "media_key": "3_2033801112546119680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDmDVhkbEAAwITv.png",
+        "width": 846
+      },
+      {
+        "height": 888,
+        "media_key": "3_2033801281404604418",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDmDfWnbEAITnc8.png",
+        "width": 843
+      },
+      {
+        "height": 744,
+        "media_key": "3_2033801605716578312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDmDyOxbEAgEZ3i.png",
+        "width": 784
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” 客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 80,
+                "end": 94,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达🦞",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10010,
+          "following_count": 539,
+          "tweet_count": 14396,
+          "listed_count": 25,
+          "like_count": 8488,
+          "media_count": 1711
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-09-23T02:58:11.000Z",
+        "description": "鳴かぬならただただ眺めて愛でようホトトギスじゃ。ホトトギスを眺めてたらいつか天下統一もできるじゃろ。Let's ホトトギス天下統一じゃよ。",
+        "id": "1705416189256822784",
+        "name": "ホトトギス御三家",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1711581418407817216/MHMduu37_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3593,
+          "following_count": 2959,
+          "tweet_count": 3187,
+          "listed_count": 1,
+          "like_count": 3113,
+          "media_count": 27
+        },
+        "username": "hototogisuStars",
+        "verified": true
+      },
+      {
+        "created_at": "2009-04-21T04:17:45.000Z",
+        "description": "Impress Watchの公式Xアカウントです。ネットサービスやIT、ガジェット、マネーなど「くらしを変えるテクノロジー」や「新しいライフスタイル」を紹介してきます",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/nZEpBhOLgG",
+                "expanded_url": "https://www.watch.impress.co.jp/",
+                "display_url": "watch.impress.co.jp"
+              }
+            ]
+          }
+        },
+        "id": "33808769",
+        "location": "東京都千代田区",
+        "name": "Impress Watch",
+        "pinned_tweet_id": "2033322387274686630",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1042611424369864704/Vdq78CFJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70607,
+          "following_count": 46,
+          "tweet_count": 87126,
+          "listed_count": 4200,
+          "like_count": 72,
+          "media_count": 41681
+        },
+        "url": "https://t.co/nZEpBhOLgG",
+        "username": "impress_watch",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "2033746168480731504",
+        "created_at": "2026-03-17T08:39:18.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-17T09:39:18.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2033825492629909798"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "hototogisuStars",
+              "id": "1705416189256822784"
+            },
+            {
+              "start": 17,
+              "end": 31,
+              "username": "impress_watch",
+              "id": "33808769"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2033825492629909798",
+        "in_reply_to_user_id": "1705416189256822784",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2033802102200537341"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hototogisuStars @impress_watch 🤣🤣🤣"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2033801023345905664",
+            "3_2033801112546119680",
+            "3_2033801281404604418",
+            "3_2033801605716578312"
+          ]
+        },
+        "author_id": "1705416189256822784",
+        "conversation_id": "2033746168480731504",
+        "created_at": "2026-03-17T07:06:22.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-17T08:06:22.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2033802102200537341"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "start": 15,
+              "end": 16,
+              "probability": 0.6703,
+              "type": "Place",
+              "normalized_text": "中国"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "impress_watch",
+              "id": "33808769"
+            }
+          ],
+          "urls": [
+            {
+              "start": 47,
+              "end": 70,
+              "url": "https://t.co/tnBYRAzzIq",
+              "expanded_url": "https://x.com/hototogisuStars/status/2033802102200537341/photo/1",
+              "display_url": "pic.x.com/tnBYRAzzIq",
+              "media_key": "3_2033801023345905664"
+            },
+            {
+              "start": 47,
+              "end": 70,
+              "url": "https://t.co/tnBYRAzzIq",
+              "expanded_url": "https://x.com/hototogisuStars/status/2033802102200537341/photo/1",
+              "display_url": "pic.x.com/tnBYRAzzIq",
+              "media_key": "3_2033801112546119680"
+            },
+            {
+              "start": 47,
+              "end": 70,
+              "url": "https://t.co/tnBYRAzzIq",
+              "expanded_url": "https://x.com/hototogisuStars/status/2033802102200537341/photo/1",
+              "display_url": "pic.x.com/tnBYRAzzIq",
+              "media_key": "3_2033801281404604418"
+            },
+            {
+              "start": 47,
+              "end": 70,
+              "url": "https://t.co/tnBYRAzzIq",
+              "expanded_url": "https://x.com/hototogisuStars/status/2033802102200537341/photo/1",
+              "display_url": "pic.x.com/tnBYRAzzIq",
+              "media_key": "3_2033801605716578312"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2033802102200537341",
+        "in_reply_to_user_id": "33808769",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 7,
+          "quote_count": 0,
+          "bookmark_count": 1,
+          "impression_count": 831
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2033746168480731504"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@impress_watch 中国関連の質問は割と普通に答えておるように見える...のじゃ？ https://t.co/tnBYRAzzIq"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "2033746168480731504": {
+        "version": 1,
+        "fetched_at": "2026-05-07T06:43:26Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "2033746168480731504",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_2033956024072474628"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "2033746168480731504",
+                "created_at": "2026-03-17T17:18:05.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2026-03-17T18:18:05.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2033956048223322272"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "impress_watch",
+                      "id": "33808769"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 15,
+                      "end": 38,
+                      "url": "https://t.co/SbrY5aSVQg",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/2033956048223322272/photo/1",
+                      "display_url": "pic.x.com/SbrY5aSVQg",
+                      "media_key": "3_2033956024072474628"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2033956048223322272",
+                "in_reply_to_user_id": "33808769",
+                "lang": "qme",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2033746168480731504"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@impress_watch https://t.co/SbrY5aSVQg"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 619,
+                    "media_key": "3_2033956024072474628",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/HDoQOj-bEAQD0Ig.jpg",
+                    "width": 495
+                  },
+                  {
+                    "height": 596,
+                    "media_key": "3_2033746166501019648",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/HDlRXPmbEAAzOg5.jpg",
+                    "width": 894
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” 客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 80,
+                            "end": 94,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达🦞",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10017,
+                      "following_count": 541,
+                      "tweet_count": 14400,
+                      "listed_count": 25,
+                      "like_count": 8492,
+                      "media_count": 1713
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2009-04-21T04:17:45.000Z",
+                    "description": "Impress Watchの公式Xアカウントです。ネットサービスやIT、ガジェット、マネーなど「くらしを変えるテクノロジー」や「新しいライフスタイル」を紹介してきます",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/nZEpBhOLgG",
+                            "expanded_url": "https://www.watch.impress.co.jp/",
+                            "display_url": "watch.impress.co.jp"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "33808769",
+                    "location": "東京都千代田区",
+                    "name": "Impress Watch",
+                    "pinned_tweet_id": "2033322387274686630",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1042611424369864704/Vdq78CFJ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 70725,
+                      "following_count": 46,
+                      "tweet_count": 87136,
+                      "listed_count": 4203,
+                      "like_count": 72,
+                      "media_count": 41686
+                    },
+                    "url": "https://t.co/nZEpBhOLgG",
+                    "username": "impress_watch",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_2033956024072474628"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2033746168480731504",
+                    "created_at": "2026-03-17T17:18:05.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-17T18:18:05.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2033956048223322272"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "impress_watch",
+                          "id": "33808769"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 15,
+                          "end": 38,
+                          "url": "https://t.co/SbrY5aSVQg",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/2033956048223322272/photo/1",
+                          "display_url": "pic.x.com/SbrY5aSVQg",
+                          "media_key": "3_2033956024072474628"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2033956048223322272",
+                    "in_reply_to_user_id": "33808769",
+                    "lang": "qme",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2033746168480731504"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@impress_watch https://t.co/SbrY5aSVQg"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_2033746166501019648"
+                      ]
+                    },
+                    "author_id": "33808769",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "45",
+                          "name": "Brand Vertical",
+                          "description": "Top level entities that describe a Brands industry"
+                        },
+                        "entity": {
+                          "id": "781974596706635776",
+                          "name": "Retail industry"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "30",
+                          "name": "Entities [Entity Service]",
+                          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                        },
+                        "entity": {
+                          "id": "783335558466506752",
+                          "name": "Online - Retail"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "1038145750419435520",
+                          "name": "Rakuten",
+                          "description": "Rakuten (楽天)"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "1038145750419435520",
+                          "name": "Rakuten",
+                          "description": "Rakuten (楽天)"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "1407811550987972617",
+                          "name": "Industries"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "165",
+                          "name": "Technology",
+                          "description": "for individual and types of technology, e.g., food technology, 3D printing"
+                        },
+                        "entity": {
+                          "id": "1407812892909473795",
+                          "name": "eCommerce industry"
+                        }
+                      }
+                    ],
+                    "conversation_id": "2033746168480731504",
+                    "created_at": "2026-03-17T03:24:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2026-03-17T04:24:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2033746168480731504"
+                    ],
+                    "entities": {
+                      "annotations": [
+                        {
+                          "start": 9,
+                          "end": 22,
+                          "probability": 0.3834,
+                          "type": "Other",
+                          "normalized_text": "Rakuten AI 3.0"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 29,
+                          "end": 52,
+                          "url": "https://t.co/e9tO1CXRXZ",
+                          "expanded_url": "https://www.watch.impress.co.jp/docs/news/2093980.html",
+                          "display_url": "watch.impress.co.jp/docs/news/2093…",
+                          "status": 200,
+                          "title": "日本語特化LLM「Rakuten AI 3.0」提供開始",
+                          "description": "楽天グループは、経済産業省と新エネルギー・産業技術総合開発機構(NEDO)の「GENIAC」プロジェクトの一環として、国内最大規模のAIモデル「Rakuten AI 3.0」の提供を開始した。Apache 2.0ライセンスで無償公開される。",
+                          "unwound_url": "https://www.watch.impress.co.jp/docs/news/2093980.html"
+                        },
+                        {
+                          "start": 53,
+                          "end": 76,
+                          "url": "https://t.co/ucmiyH4gR4",
+                          "expanded_url": "https://x.com/impress_watch/status/2033746168480731504/photo/1",
+                          "display_url": "pic.x.com/ucmiyH4gR4",
+                          "media_key": "3_2033746166501019648"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2033746168480731504",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 672,
+                      "reply_count": 193,
+                      "like_count": 2978,
+                      "quote_count": 403,
+                      "bookmark_count": 1010,
+                      "impression_count": 1520954
+                    },
+                    "reply_settings": "everyone",
+                    "text": "日本語特化LLM「Rakuten AI 3.0」提供開始 https://t.co/e9tO1CXRXZ https://t.co/ucmiyH4gR4"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

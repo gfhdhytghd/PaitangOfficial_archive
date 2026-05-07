@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1856309444013109347",
+    "created_at": "2024-11-30T14:50:52.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-30T15:50:52.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1862871926840217910"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "whitething05",
+          "id": "1733183818960633856"
+        },
+        {
+          "start": 14,
+          "end": 30,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1862871926840217910",
+    "in_reply_to_user_id": "1733183818960633856",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1856346657589473658"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whitething05 @dDguwkiRkZcCSrt 搞了嘛"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8391,
+          "following_count": 345,
+          "tweet_count": 10157,
+          "listed_count": 25,
+          "like_count": 5568,
+          "media_count": 1197
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-12-08T17:56:55.000Z",
+        "description": "我的脑子缺了一块 丨药理学丨文学丨INFP-T丨overdose丨友🏳️‍⚧️丨照顾好自己丨一般会回fo",
+        "id": "1733183818960633856",
+        "location": "死无葬身之地",
+        "name": "有机化学",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861474547872210945/aqttihVs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 85,
+          "tweet_count": 139,
+          "listed_count": 0,
+          "like_count": 3063,
+          "media_count": 7
+        },
+        "username": "whitething05",
+        "verified": false
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "intp",
+        "id": "1456231777224347651",
+        "name": "徐翔",
+        "pinned_tweet_id": "1859300589068484657",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1456231862645428232/EwsAhO0p_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 36,
+          "tweet_count": 1046,
+          "listed_count": 0,
+          "like_count": 568,
+          "media_count": 76
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1856309444013109347",
+        "created_at": "2024-11-30T14:50:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-30T15:50:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1862871926840217910"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "whitething05",
+              "id": "1733183818960633856"
+            },
+            {
+              "start": 14,
+              "end": 30,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1862871926840217910",
+        "in_reply_to_user_id": "1733183818960633856",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1856346657589473658"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whitething05 @dDguwkiRkZcCSrt 搞了嘛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1733183818960633856",
+        "conversation_id": "1856309444013109347",
+        "created_at": "2024-11-12T14:41:47.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-12T15:41:47.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1856346657589473658"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1856346657589473658",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 4,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 110
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1856309444013109347"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt 看包装知哪家👀"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1856309444013109347": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:49:57Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1856309444013109347",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1856309444013109347",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-11-12T13:13:54.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1856309444013109347"
+                ],
+                "text": "最后就是某促智药商那里买的一些\nipph，alphagpc，idra21。感觉暂时也没啥别的特别想试的。 https://t.co/BTxtoCe3AA",
+                "created_at": "2024-11-12T12:13:54.000Z",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 53,
+                      "end": 76,
+                      "url": "https://t.co/BTxtoCe3AA",
+                      "expanded_url": "https://x.com/dDguwkiRkZcCSrt/status/1856309444013109347/photo/1",
+                      "display_url": "pic.x.com/BTxtoCe3AA",
+                      "media_key": "3_1856309440724774916"
+                    }
+                  ]
+                },
+                "author_id": "1456231777224347651",
+                "possibly_sensitive": false,
+                "lang": "zh",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 4,
+                  "like_count": 7,
+                  "quote_count": 0,
+                  "bookmark_count": 1,
+                  "impression_count": 1448
+                },
+                "conversation_id": "1856309444013109347",
+                "reply_settings": "everyone",
+                "attachments": {
+                  "media_keys": [
+                    "3_1856309440724774916"
+                  ]
+                }
+              },
+              "includes": {
+                "media": [
+                  {
+                    "type": "photo",
+                    "width": 2048,
+                    "media_key": "3_1856309440724774916",
+                    "url": "https://pbs.twimg.com/media/GcLvmeeasAQpvD-.jpg",
+                    "height": 1536
+                  }
+                ],
+                "users": [
+                  {
+                    "verified": false,
+                    "created_at": "2021-11-04T12:08:26.000Z",
+                    "name": "无名",
+                    "id": "1456231777224347651",
+                    "description": "江湖有缘再见",
+                    "protected": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+                    "username": "dDguwkiRkZcCSrt",
+                    "public_metrics": {
+                      "followers_count": 326,
+                      "following_count": 78,
+                      "tweet_count": 11142,
+                      "listed_count": 0,
+                      "like_count": 4163,
+                      "media_count": 797
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

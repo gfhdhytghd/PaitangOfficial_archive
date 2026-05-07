@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1921184034408800262",
+    "created_at": "2025-05-10T13:51:54.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-10T14:51:54.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1921201533112209849"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1921201533112209849",
+    "in_reply_to_user_id": "1456231777224347651",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1921184034408800262"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dDguwkiRkZcCSrt dude 👍"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 137,
+                "end": 151,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 Hanshirō Tsugumo",
+        "pinned_tweet_id": "1920395144102117445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9090,
+          "following_count": 360,
+          "tweet_count": 12240,
+          "listed_count": 25,
+          "like_count": 7242,
+          "media_count": 1488
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "intp",
+        "id": "1456231777224347651",
+        "name": "徐翔",
+        "pinned_tweet_id": "1896156483093778815",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1456231862645428232/EwsAhO0p_normal.png",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 43,
+          "tweet_count": 5936,
+          "listed_count": 0,
+          "like_count": 2424,
+          "media_count": 472
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1921184034408800262",
+        "created_at": "2025-05-10T13:51:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-10T14:51:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1921201533112209849"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1921201533112209849",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1921184034408800262"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt dude 👍"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1921184034408800262",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1921184034408800262",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1921184034408800262].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1921184034408800262": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:55:57Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1921184034408800262",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1921184034408800262",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/2EgjZkIyXX",
+                      "expanded_url": "https://www.mdpi.com/2076-3425/15/3/292",
+                      "display_url": "mdpi.com/2076-3425/15/3…",
+                      "status": 200,
+                      "unwound_url": "https://www.mdpi.com/2076-3425/15/3/292"
+                    }
+                  ]
+                },
+                "edit_history_tweet_ids": [
+                  "1921184034408800262"
+                ],
+                "text": "https://t.co/2EgjZkIyXX\n这个论文讲的是人们使用研究化学品治疗adhd的相关研究。",
+                "possibly_sensitive": false,
+                "conversation_id": "1921184034408800262",
+                "reply_settings": "everyone",
+                "created_at": "2025-05-10T12:42:22.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-05-10T13:42:22.000Z"
+                },
+                "lang": "zh",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 128
+                },
+                "author_id": "1456231777224347651"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2021-11-04T12:08:26.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+                    "name": "无名",
+                    "verified": false,
+                    "protected": false,
+                    "id": "1456231777224347651",
+                    "public_metrics": {
+                      "followers_count": 326,
+                      "following_count": 78,
+                      "tweet_count": 11138,
+                      "listed_count": 0,
+                      "like_count": 4164,
+                      "media_count": 797
+                    },
+                    "username": "dDguwkiRkZcCSrt",
+                    "description": "江湖有缘再见"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

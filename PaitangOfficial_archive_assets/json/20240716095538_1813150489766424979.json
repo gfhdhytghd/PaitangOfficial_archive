@@ -1,0 +1,336 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1813133035644330381",
+    "created_at": "2024-07-16T09:55:38.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-16T10:55:38.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1813150489766424979"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "VSanxi18865",
+          "id": "1679805896967483393"
+        },
+        {
+          "start": 13,
+          "end": 28,
+          "username": "theLostCypress",
+          "id": "1694437145035816960"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1813150489766424979",
+    "in_reply_to_user_id": "1679805896967483393",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1813148296078344234"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@VSanxi18865 @theLostCypress 优美本来就降低xy"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 | 雅牧和Efan最喜欢的学生| 不一定要卖药 但是一定要解决你的问题 |是服务不是零售| 擅长认知神经科学 精神药理学 | 曾经的政治公众人物| 梦想是人类智力总和+5%|",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7860,
+          "following_count": 353,
+          "tweet_count": 8767,
+          "listed_count": 25,
+          "like_count": 5332
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-14T10:51:58.000Z",
+        "description": "MtX/Non-binary/性别不明 | 取向不明 | INFP-T/INFP-O-H总之是INFP | 情绪不稳 边缘人格可能性警告 | 阿斯伯格可能性警告 | 发病时随机b人 被我b掉不一定是你的错 | 在我推文下回复黄推的直接b | 不键政 | 暂时锁推",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/WVdNPKKzl3",
+                "expanded_url": "http://overspeed.wiki",
+                "display_url": "overspeed.wiki"
+              }
+            ]
+          }
+        },
+        "id": "1679805896967483393",
+        "location": "南唐金陵",
+        "name": "雨晴守望Vack🏳️‍⚧️",
+        "pinned_tweet_id": "1808748053471383926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1679815423523692544/1GyMUJlk_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 734,
+          "following_count": 422,
+          "tweet_count": 4381,
+          "listed_count": 4,
+          "like_count": 10719
+        },
+        "url": "https://t.co/WVdNPKKzl3",
+        "username": "VSanxi18865",
+        "verified": false
+      },
+      {
+        "created_at": "2023-08-23T19:51:33.000Z",
+        "description": "取关请双取谢谢|成分复杂|17岁|INFJ-5w6-tritype593-sp/so|FtX🏳‍⚧️无性别&无性恋，双性浪漫，代词随意|精神分裂患者脑子有病|阿斯伯格倾向|抑郁状态|大概率回fo|屏蔽必回敬|点赞不代表本人观点|欢迎理性讨论别来犯贱|第二人格@theDarkCypress",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/C09I7wGzFu",
+                "expanded_url": "https://t.me/Cypress_Albert777",
+                "display_url": "t.me/Cypress_Albert…"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 129,
+                "end": 144,
+                "username": "theDarkCypress"
+              }
+            ]
+          }
+        },
+        "id": "1694437145035816960",
+        "location": "我才知道星期八的真名叫作schizophrenia",
+        "name": "住在星期八的柏树🏳‍⚧️🏳️‍🌈（淡推中）",
+        "pinned_tweet_id": "1802534523458240609",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1810297413875482625/SgPi1IjK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1380,
+          "following_count": 1179,
+          "tweet_count": 5125,
+          "listed_count": 3,
+          "like_count": 19272
+        },
+        "url": "https://t.co/C09I7wGzFu",
+        "username": "theLostCypress",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1813133035644330381",
+        "created_at": "2024-07-16T09:55:38.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-16T10:55:38.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1813150489766424979"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "VSanxi18865",
+              "id": "1679805896967483393"
+            },
+            {
+              "start": 13,
+              "end": 28,
+              "username": "theLostCypress",
+              "id": "1694437145035816960"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1813150489766424979",
+        "in_reply_to_user_id": "1679805896967483393",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1813148296078344234"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@VSanxi18865 @theLostCypress 优美本来就降低xy"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1813148296078344234",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1813148296078344234",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1813148296078344234].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1813148296078344234": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:17:53Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1813148296078344234",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "reply_settings": "everyone",
+                "in_reply_to_user_id": "1694437145035816960",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1813133035644330381"
+                  }
+                ],
+                "id": "1813148296078344234",
+                "conversation_id": "1813133035644330381",
+                "text": "@theLostCypress 右美有血清素能，可以戒色（确信）",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 62
+                },
+                "author_id": "1679805896967483393",
+                "edit_history_tweet_ids": [
+                  "1813148296078344234"
+                ],
+                "created_at": "2024-07-16T09:46:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-16T10:46:55.000Z"
+                },
+                "possibly_sensitive": false,
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "theLostCypress",
+                      "id": "1728464821501489152"
+                    }
+                  ]
+                },
+                "lang": "zh"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "id": "1679805896967483393",
+                    "created_at": "2023-07-14T10:51:58.000Z",
+                    "name": "雨晴守望Vack",
+                    "protected": false,
+                    "verified": false,
+                    "url": "https://t.co/PmvsNW3cTq",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/PmvsNW3cTq",
+                            "expanded_url": "https://overspeed.wiki/",
+                            "display_url": "overspeed.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "description": "INFP | ASD | ADHD | Transhumanism | Postgenderism | Biohacker",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2033003555121209344/i-Ez5-cI_normal.jpg",
+                    "location": "Melbourne, Victoria",
+                    "public_metrics": {
+                      "followers_count": 1122,
+                      "following_count": 494,
+                      "tweet_count": 5875,
+                      "listed_count": 6,
+                      "like_count": 22883,
+                      "media_count": 324
+                    },
+                    "username": "VSanxi18865"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "value": "1694437145035816960",
+                  "detail": "Could not find user with in_reply_to_user_id: [1694437145035816960].",
+                  "title": "Not Found Error",
+                  "resource_type": "user",
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1694437145035816960",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "value": "1813133035644330381",
+                  "detail": "Could not find tweet with referenced_tweets.id: [1813133035644330381].",
+                  "title": "Not Found Error",
+                  "resource_type": "tweet",
+                  "parameter": "referenced_tweets.id",
+                  "resource_id": "1813133035644330381",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                }
+              ]
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1813133035644330381",
+          "message": "./.env: Could not find tweet with id: [1813133035644330381]. ./env.pale-fire: Could not find tweet with id: [1813133035644330381]."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1932310558470209714",
+    "created_at": "2025-06-10T07:35:42.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-06-10T08:35:42.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1932340883304943998"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "Minokakay",
+          "id": "1597257668313260033"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1932340883304943998",
+    "in_reply_to_user_id": "1597257668313260033",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1932321858134901010"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Minokakay 超绝心血管"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 叶经理",
+        "pinned_tweet_id": "1932088309427450260",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9113,
+          "following_count": 405,
+          "tweet_count": 12420,
+          "listed_count": 25,
+          "like_count": 7407,
+          "media_count": 1509
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-11-28T15:54:46.000Z",
+        "description": "悲しくなるならそれでもいいなら，\nずっと一人で笑えよ。成渝半休学陰暗比高三生 阿斯ADHD Pansexual INFP MtX🇺🇦🏳️‍⚧️🏳️‍🌈买HRT/美白/减肥/促智/安眠/抗抑郁找 @ChosekiNoraneko",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 97,
+                "end": 113,
+                "username": "ChosekiNoraneko"
+              }
+            ]
+          }
+        },
+        "id": "1597257668313260033",
+        "location": "重庆市精神卫生中心门诊5楼",
+        "name": "Minokakay（泰补色诺",
+        "pinned_tweet_id": "1931676572479844795",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7565,
+          "following_count": 880,
+          "tweet_count": 18563,
+          "listed_count": 29,
+          "like_count": 43361,
+          "media_count": 1142
+        },
+        "username": "Minokakay",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1932310558470209714",
+        "created_at": "2025-06-10T07:35:42.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-06-10T08:35:42.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1932340883304943998"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "Minokakay",
+              "id": "1597257668313260033"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1932340883304943998",
+        "in_reply_to_user_id": "1597257668313260033",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1932321858134901010"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Minokakay 超绝心血管"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1597257668313260033",
+        "conversation_id": "1932310558470209714",
+        "created_at": "2025-06-10T06:20:06.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-06-10T07:20:06.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1932321858134901010"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1932321858134901010",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 58
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1932310558470209714"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 🤣"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1932310558470209714": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:44:33Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1932310558470209714",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1932314660277231616"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1932310558470209714",
+                "created_at": "2025-06-10T05:51:44.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-06-10T06:51:44.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1932314718305419586"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/GraWZ7j2oI",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1932314718305419586/photo/1",
+                      "display_url": "pic.x.com/GraWZ7j2oI",
+                      "media_key": "3_1932314660277231616"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1932314718305419586",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zxx",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1932310558470209714"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "https://t.co/GraWZ7j2oI"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1932314660277231616",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GtD18hgaoAAyhzr.jpg",
+                    "width": 946
+                  },
+                  {
+                    "height": 1536,
+                    "media_key": "3_1932310516611080192",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GtDyLVJa4AA0fAT.jpg",
+                    "width": 2048
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 叶经理",
+                    "pinned_tweet_id": "1932088309427450260",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9111,
+                      "following_count": 405,
+                      "tweet_count": 12418,
+                      "listed_count": 25,
+                      "like_count": 7406,
+                      "media_count": 1510
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1932314660277231616"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1932310558470209714",
+                    "created_at": "2025-06-10T05:51:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-06-10T06:51:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1932314718305419586"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/GraWZ7j2oI",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1932314718305419586/photo/1",
+                          "display_url": "pic.x.com/GraWZ7j2oI",
+                          "media_key": "3_1932314660277231616"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1932314718305419586",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1932310558470209714"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/GraWZ7j2oI"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1932310516611080192"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1932310558470209714",
+                    "created_at": "2025-06-10T05:35:12.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-06-10T06:35:12.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1932310558470209714"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 20,
+                          "end": 43,
+                          "url": "https://t.co/oIAjkvQUx8",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1932310558470209714/photo/1",
+                          "display_url": "pic.x.com/oIAjkvQUx8",
+                          "media_key": "3_1932310516611080192"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1932310558470209714",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 104
+                    },
+                    "reply_settings": "everyone",
+                    "text": "雅牧这个入 吃反苯第一次翻车被我见到了 https://t.co/oIAjkvQUx8"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

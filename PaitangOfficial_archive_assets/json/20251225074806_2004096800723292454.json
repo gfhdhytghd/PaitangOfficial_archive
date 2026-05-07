@@ -1,0 +1,639 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "10",
+          "name": "Person",
+          "description": "Named people in the world like Nelson Mandela"
+        },
+        "entity": {
+          "id": "819538160606539777",
+          "name": "Joe Rogan",
+          "description": "Joe Rogan"
+        }
+      },
+      {
+        "domain": {
+          "id": "58",
+          "name": "Entertainment Personality",
+          "description": "An entertainment personality in the world, like Anderson Cooper or Miranda Sings"
+        },
+        "entity": {
+          "id": "819538160606539777",
+          "name": "Joe Rogan",
+          "description": "Joe Rogan"
+        }
+      },
+      {
+        "domain": {
+          "id": "92",
+          "name": "Sports Personality",
+          "description": "A Sports Personality like 'Skip Bayless'"
+        },
+        "entity": {
+          "id": "819538160606539777",
+          "name": "Joe Rogan",
+          "description": "Joe Rogan"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "819538160606539777",
+          "name": "Joe Rogan",
+          "description": "Joe Rogan"
+        }
+      }
+    ],
+    "conversation_id": "2003626643336888380",
+    "created_at": "2025-12-25T07:48:06.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-12-25T08:48:06.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "2004096800723292454"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "start": 15,
+          "end": 27,
+          "probability": 0.2692,
+          "type": "Person",
+          "normalized_text": "让我想起Joe Rogan"
+        }
+      ],
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "Idontselldrug",
+          "id": "1986452594206838785"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2004096800723292454",
+    "in_reply_to_user_id": "1986452594206838785",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "2003896782984728591"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Idontselldrug 让我想起Joe Rogan"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10077,
+          "following_count": 544,
+          "tweet_count": 14138,
+          "listed_count": 26,
+          "like_count": 8376,
+          "media_count": 1682
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "description": "已转生，互关寻回中 人在加拿大 埃德蒙顿的推友快来找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/ZuiIe1P0h8",
+                "expanded_url": "https://ngl.link/vvv8964",
+                "display_url": "ngl.link/vvv8964"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "location": "Alberta, Canada",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 662,
+          "following_count": 201,
+          "tweet_count": 865,
+          "listed_count": 0,
+          "like_count": 501,
+          "media_count": 106
+        },
+        "url": "https://t.co/ZuiIe1P0h8",
+        "username": "Idontselldrug",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "10",
+              "name": "Person",
+              "description": "Named people in the world like Nelson Mandela"
+            },
+            "entity": {
+              "id": "819538160606539777",
+              "name": "Joe Rogan",
+              "description": "Joe Rogan"
+            }
+          },
+          {
+            "domain": {
+              "id": "58",
+              "name": "Entertainment Personality",
+              "description": "An entertainment personality in the world, like Anderson Cooper or Miranda Sings"
+            },
+            "entity": {
+              "id": "819538160606539777",
+              "name": "Joe Rogan",
+              "description": "Joe Rogan"
+            }
+          },
+          {
+            "domain": {
+              "id": "92",
+              "name": "Sports Personality",
+              "description": "A Sports Personality like 'Skip Bayless'"
+            },
+            "entity": {
+              "id": "819538160606539777",
+              "name": "Joe Rogan",
+              "description": "Joe Rogan"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "819538160606539777",
+              "name": "Joe Rogan",
+              "description": "Joe Rogan"
+            }
+          }
+        ],
+        "conversation_id": "2003626643336888380",
+        "created_at": "2025-12-25T07:48:06.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-12-25T08:48:06.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2004096800723292454"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "start": 15,
+              "end": 27,
+              "probability": 0.2692,
+              "type": "Person",
+              "normalized_text": "让我想起Joe Rogan"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "Idontselldrug",
+              "id": "1986452594206838785"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2004096800723292454",
+        "in_reply_to_user_id": "1986452594206838785",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2003896782984728591"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Idontselldrug 让我想起Joe Rogan"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2003626643336888380",
+        "created_at": "2025-12-24T18:33:18.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-12-24T19:33:18.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2003896782984728591"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2003896782984728591",
+        "in_reply_to_user_id": "1986452594206838785",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 63
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2003844108817989687"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 他算是主播，很潮酷烂梗蛆就是了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "2003844108817989687": {
+        "version": 1,
+        "fetched_at": "2026-05-07T16:45:59Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "2003844108817989687",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "lang": "zh",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2003826858874507662"
+                  }
+                ],
+                "id": "2003844108817989687",
+                "reply_settings": "everyone",
+                "conversation_id": "2003626643336888380",
+                "created_at": "2025-12-24T15:03:59.000Z",
+                "edit_history_tweet_ids": [
+                  "2003844108817989687"
+                ],
+                "text": "@PaitangOfficial nick，一个录视频做postcast的右友",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-12-24T16:03:59.000Z"
+                },
+                "in_reply_to_user_id": "1272405078683430913",
+                "possibly_sensitive": false,
+                "author_id": "1986452594206838785",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 177
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "id": "1986452594206838785",
+                    "created_at": "2025-11-06T15:16:27.000Z",
+                    "name": "VVV从头再来",
+                    "location": "Edmonton, Alberta",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/ZuiIe1Py6G",
+                            "expanded_url": "https://ngl.link/vvv8964",
+                            "display_url": "ngl.link/vvv8964"
+                          }
+                        ]
+                      }
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+                    "verified": false,
+                    "url": "https://t.co/ZuiIe1Py6G",
+                    "public_metrics": {
+                      "followers_count": 1323,
+                      "following_count": 283,
+                      "tweet_count": 2783,
+                      "listed_count": 1,
+                      "like_count": 2154,
+                      "media_count": 462
+                    },
+                    "username": "Idontselldrug",
+                    "protected": false,
+                    "description": "已转生，互关寻回中 人在加拿大 埃德蒙顿的推友快来找我玩"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "2003826858874507662",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "2003826858874507662",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2003826858874507662].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "2003626643336888380",
+            "source": "conversation_recovery:x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "conversation_id": "2003626643336888380",
+                "edit_history_tweet_ids": [
+                  "2003626643336888380"
+                ],
+                "text": "Charlie Clank 2032 https://t.co/P7Cka4eC8U",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-12-24T01:39:52.000Z"
+                },
+                "created_at": "2025-12-24T00:39:52.000Z",
+                "possibly_sensitive": false,
+                "lang": "en",
+                "reply_settings": "everyone",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 19,
+                      "end": 42,
+                      "url": "https://t.co/P7Cka4eC8U",
+                      "expanded_url": "https://twitter.com/politpostmeme/status/2003454510254235900",
+                      "display_url": "x.com/politpostmeme/…"
+                    }
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 9,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 2081
+                },
+                "id": "2003626643336888380",
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "2003454510254235900"
+                  }
+                ],
+                "author_id": "1986452594206838785"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "public_metrics": {
+                      "followers_count": 1323,
+                      "following_count": 283,
+                      "tweet_count": 2783,
+                      "listed_count": 1,
+                      "like_count": 2154,
+                      "media_count": 462
+                    },
+                    "protected": false,
+                    "url": "https://t.co/ZuiIe1Py6G",
+                    "description": "已转生，互关寻回中 人在加拿大 埃德蒙顿的推友快来找我玩",
+                    "location": "Edmonton, Alberta",
+                    "name": "VVV从头再来",
+                    "created_at": "2025-11-06T15:16:27.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+                    "id": "1986452594206838785",
+                    "username": "Idontselldrug",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/ZuiIe1Py6G",
+                            "expanded_url": "https://ngl.link/vvv8964",
+                            "display_url": "ngl.link/vvv8964"
+                          }
+                        ]
+                      }
+                    },
+                    "verified": false
+                  },
+                  {
+                    "public_metrics": {
+                      "followers_count": 3547,
+                      "following_count": 13,
+                      "tweet_count": 2370,
+                      "listed_count": 50,
+                      "like_count": 81,
+                      "media_count": 2154
+                    },
+                    "protected": false,
+                    "url": "https://t.co/Jpw4JqvnYV",
+                    "description": "",
+                    "name": "постіронічні політичні меми",
+                    "created_at": "2025-04-07T12:18:25.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1909219402362265600/Jplo73t2_normal.jpg",
+                    "id": "1909219169892978688",
+                    "username": "politpostmeme",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Jpw4JqvnYV",
+                            "expanded_url": "https://t.me/postironicpol",
+                            "display_url": "t.me/postironicpol"
+                          }
+                        ]
+                      }
+                    },
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "conversation_id": "2003454510254235900",
+                    "edit_history_tweet_ids": [
+                      "2003454510254235900"
+                    ],
+                    "text": "https://t.co/Vpamy5KBf3",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-12-23T14:15:52.000Z"
+                    },
+                    "created_at": "2025-12-23T13:15:52.000Z",
+                    "possibly_sensitive": false,
+                    "lang": "zxx",
+                    "reply_settings": "everyone",
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/Vpamy5KBf3",
+                          "expanded_url": "https://x.com/politpostmeme/status/2003454510254235900/photo/1",
+                          "display_url": "pic.x.com/Vpamy5KBf3",
+                          "media_key": "3_2003454501924061184"
+                        }
+                      ]
+                    },
+                    "attachments": {
+                      "media_keys": [
+                        "3_2003454501924061184"
+                      ]
+                    },
+                    "public_metrics": {
+                      "retweet_count": 959,
+                      "reply_count": 101,
+                      "like_count": 32468,
+                      "quote_count": 35,
+                      "bookmark_count": 1450,
+                      "impression_count": 650725
+                    },
+                    "id": "2003454510254235900",
+                    "author_id": "1909219169892978688"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "2003826858874507662",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [2003826858874507662]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [2003826858874507662]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "2003826858874507662"
+        }
+      }
+    }
+  }
+}

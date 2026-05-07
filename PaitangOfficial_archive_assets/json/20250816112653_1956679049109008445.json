@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1956366005350895821",
+    "created_at": "2025-08-16T11:26:53.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-08-16T12:26:53.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1956679049109008445"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "ClevelandJean9",
+          "id": "1577833009637564416"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1956679049109008445",
+    "in_reply_to_user_id": "1577833009637564416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1956669452986323005"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ClevelandJean9 我还是老老实实吃牛肉吧"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang tg客服 @paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              },
+              {
+                "start": 102,
+                "end": 116,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1955566211783389373",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9279,
+          "following_count": 506,
+          "tweet_count": 12839,
+          "listed_count": 25,
+          "like_count": 7521,
+          "media_count": 1536
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-10-06T01:27:59.000Z",
+        "description": "",
+        "id": "1577833009637564416",
+        "name": "Cleveland Jean",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1716441604880543744/eRVBWWyS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49,
+          "following_count": 435,
+          "tweet_count": 227,
+          "listed_count": 0,
+          "like_count": 35,
+          "media_count": 0
+        },
+        "username": "ClevelandJean9",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1956366005350895821",
+        "created_at": "2025-08-16T11:26:53.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-16T12:26:53.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1956679049109008445"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "ClevelandJean9",
+              "id": "1577833009637564416"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1956679049109008445",
+        "in_reply_to_user_id": "1577833009637564416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1956669452986323005"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ClevelandJean9 我还是老老实实吃牛肉吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1577833009637564416",
+        "conversation_id": "1956366005350895821",
+        "created_at": "2025-08-16T10:48:45.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-16T11:48:45.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1956669452986323005"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1956669452986323005",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1956366005350895821"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 不好吃，像牛肉，但是血腥味明显，纤维粗大，不好嚼"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1956366005350895821": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:13:00Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1956366005350895821",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1956366005350895821",
+                "created_at": "2025-08-15T14:42:57.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-08-15T15:42:57.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1956366005350895821"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1956366005350895821",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "有人吃过鹿肉吗 说说什么味道"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang tg客服 @paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          },
+                          {
+                            "start": 102,
+                            "end": 116,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1955566211783389373",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9285,
+                      "following_count": 506,
+                      "tweet_count": 12822,
+                      "listed_count": 25,
+                      "like_count": 7518,
+                      "media_count": 1536
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1956366005350895821",
+                    "created_at": "2025-08-15T14:42:57.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-08-15T15:42:57.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1956366005350895821"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1956366005350895821",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "有人吃过鹿肉吗 说说什么味道"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

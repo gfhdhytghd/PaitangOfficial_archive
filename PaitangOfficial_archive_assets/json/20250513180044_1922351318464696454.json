@@ -1,0 +1,3499 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1922196192903008288",
+    "created_at": "2025-05-13T18:00:44.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-13T19:00:44.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1922351318464696454"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "SalviaSWC",
+          "id": "1659962043460354050"
+        },
+        {
+          "start": 11,
+          "end": 21,
+          "username": "000_akiko",
+          "id": "1164086738261700610"
+        },
+        {
+          "start": 22,
+          "end": 37,
+          "username": "EffieLindraDom",
+          "id": "1429405137198452736"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1922351318464696454",
+    "in_reply_to_user_id": "1659962043460354050",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1922348080805867610"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SalviaSWC @000_akiko @EffieLindraDom 及其盐酸结构也有"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 137,
+                "end": 151,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 Hanshirō Tsugumo",
+        "pinned_tweet_id": "1921606596347494759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9095,
+          "following_count": 363,
+          "tweet_count": 12293,
+          "listed_count": 25,
+          "like_count": 7277,
+          "media_count": 1491
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "07丨上海丨退役OIer丨虚无主义者丨\n非必要不键政🥺\n会发各种东西 欢迎任何人🌈 互fo🉑🥰",
+        "id": "1659962043460354050",
+        "name": "鼠尾草～🌿",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1886008586339282944/fBJFdCp0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 72,
+          "tweet_count": 591,
+          "listed_count": 0,
+          "like_count": 1193,
+          "media_count": 19
+        },
+        "username": "SalviaSWC",
+        "verified": false
+      },
+      {
+        "created_at": "2019-08-21T08:08:11.000Z",
+        "description": "INTP/ADHD已确诊/可爱的女孩子欢迎互fo/不键政的mtf也OK 键政杠精勿扰 看黄男拉黑",
+        "id": "1164086738261700610",
+        "location": "Hubei",
+        "name": "あきこ🔪",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811451238179045376/fmAT5wYp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 232,
+          "tweet_count": 1114,
+          "listed_count": 2,
+          "like_count": 9935,
+          "media_count": 46
+        },
+        "username": "000_akiko",
+        "verified": false
+      },
+      {
+        "created_at": "2021-08-22T11:28:44.000Z",
+        "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Rnqnch2leD",
+                "expanded_url": "http://systemspaces.top",
+                "display_url": "systemspaces.top"
+              }
+            ]
+          }
+        },
+        "id": "1429405137198452736",
+        "location": "OtokonokoNeko Pharma (ØNPH)",
+        "name": "Effie Lingley Dorme🧬🔬",
+        "pinned_tweet_id": "1918368455381926271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9029,
+          "following_count": 840,
+          "tweet_count": 19615,
+          "listed_count": 35,
+          "like_count": 123573,
+          "media_count": 3349
+        },
+        "url": "https://t.co/Rnqnch2leD",
+        "username": "EffieLindraDom",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1922196192903008288",
+        "created_at": "2025-05-13T18:00:44.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-13T19:00:44.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1922351318464696454"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "SalviaSWC",
+              "id": "1659962043460354050"
+            },
+            {
+              "start": 11,
+              "end": 21,
+              "username": "000_akiko",
+              "id": "1164086738261700610"
+            },
+            {
+              "start": 22,
+              "end": 37,
+              "username": "EffieLindraDom",
+              "id": "1429405137198452736"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1922351318464696454",
+        "in_reply_to_user_id": "1659962043460354050",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1922348080805867610"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SalviaSWC @000_akiko @EffieLindraDom 及其盐酸结构也有"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "1922196192903008288",
+        "created_at": "2025-05-13T17:47:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-13T18:47:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1922348080805867610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 27,
+              "username": "000_akiko",
+              "id": "1164086738261700610"
+            },
+            {
+              "start": 28,
+              "end": 43,
+              "username": "EffieLindraDom",
+              "id": "1429405137198452736"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1922348080805867610",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1922346346746417195"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @000_akiko @EffieLindraDom 那不错了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1922346346746417195": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:16:21Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1922346346746417195",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1922196192903008288",
+                "created_at": "2025-05-13T17:40:59.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-13T18:40:59.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1922346346746417195"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "SalviaSWC",
+                      "id": "1659962043460354050"
+                    },
+                    {
+                      "start": 11,
+                      "end": 21,
+                      "username": "000_akiko",
+                      "id": "1164086738261700610"
+                    },
+                    {
+                      "start": 22,
+                      "end": 37,
+                      "username": "EffieLindraDom",
+                      "id": "1429405137198452736"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1922346346746417195",
+                "in_reply_to_user_id": "1659962043460354050",
+                "lang": "und",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1922345939043242415"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@SalviaSWC @000_akiko @EffieLindraDom 93148-46-0"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9095,
+                      "following_count": 362,
+                      "tweet_count": 12292,
+                      "listed_count": 25,
+                      "like_count": 7276,
+                      "media_count": 1491
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-05-20T16:39:35.000Z",
+                    "description": "07丨上海丨退役OIer丨虚无主义者丨\n非必要不键政🥺\n会发各种东西 欢迎任何人🌈 互fo🉑🥰",
+                    "id": "1659962043460354050",
+                    "name": "鼠尾草～🌿",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1886008586339282944/fBJFdCp0_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 88,
+                      "following_count": 72,
+                      "tweet_count": 589,
+                      "listed_count": 0,
+                      "like_count": 1187,
+                      "media_count": 19
+                    },
+                    "username": "SalviaSWC",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2019-08-21T08:08:11.000Z",
+                    "description": "INTP/ADHD已确诊/可爱的女孩子欢迎互fo/不键政的mtf也OK 键政杠精勿扰 看黄男拉黑",
+                    "id": "1164086738261700610",
+                    "location": "Hubei",
+                    "name": "あきこ🔪",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1811451238179045376/fmAT5wYp_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 97,
+                      "following_count": 232,
+                      "tweet_count": 1114,
+                      "listed_count": 2,
+                      "like_count": 9935,
+                      "media_count": 46
+                    },
+                    "username": "000_akiko",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-08-22T11:28:44.000Z",
+                    "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Rnqnch2leD",
+                            "expanded_url": "http://systemspaces.top",
+                            "display_url": "systemspaces.top"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1429405137198452736",
+                    "location": "OtokonokoNeko Pharma (ØNPH)",
+                    "name": "Effie Lingley Dorme🧬🔬",
+                    "pinned_tweet_id": "1918368455381926271",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9032,
+                      "following_count": 840,
+                      "tweet_count": 19615,
+                      "listed_count": 35,
+                      "like_count": 123573,
+                      "media_count": 3349
+                    },
+                    "url": "https://t.co/Rnqnch2leD",
+                    "username": "EffieLindraDom",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1922196192903008288",
+                    "created_at": "2025-05-13T17:40:59.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T18:40:59.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922346346746417195"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "SalviaSWC",
+                          "id": "1659962043460354050"
+                        },
+                        {
+                          "start": 11,
+                          "end": 21,
+                          "username": "000_akiko",
+                          "id": "1164086738261700610"
+                        },
+                        {
+                          "start": 22,
+                          "end": 37,
+                          "username": "EffieLindraDom",
+                          "id": "1429405137198452736"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922346346746417195",
+                    "in_reply_to_user_id": "1659962043460354050",
+                    "lang": "und",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1922345939043242415"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@SalviaSWC @000_akiko @EffieLindraDom 93148-46-0"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1659962043460354050",
+                    "conversation_id": "1922196192903008288",
+                    "created_at": "2025-05-13T17:39:21.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T18:39:21.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922345939043242415"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "000_akiko",
+                          "id": "1164086738261700610"
+                        },
+                        {
+                          "start": 11,
+                          "end": 26,
+                          "username": "EffieLindraDom",
+                          "id": "1429405137198452736"
+                        },
+                        {
+                          "start": 27,
+                          "end": 43,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922345939043242415",
+                    "in_reply_to_user_id": "1164086738261700610",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 4
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1922303387443355965"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@000_akiko @EffieLindraDom @PaitangOfficial 不是，是空间异构体\n根据哌甲酯相关研究可以推测，ipph的四个空间异构体中，只有一个有效，一个无效，另外两个无效且有心血管毒性"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1922303387443355965": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T10:55:57Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1922303387443355965",
+                        "source": "x_api_oauth1:./.env",
+                        "payload": {
+                          "data": {
+                            "possibly_sensitive": false,
+                            "edit_history_tweet_ids": [
+                              "1922303387443355965"
+                            ],
+                            "text": "@SalviaSWC @EffieLindraDom @PaitangOfficial 正哌丙酯？",
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 10,
+                                  "username": "SalviaSWC",
+                                  "id": "1659962043460354050"
+                                },
+                                {
+                                  "start": 27,
+                                  "end": 43,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "reply_settings": "everyone",
+                            "created_at": "2025-05-13T14:50:16.000Z",
+                            "lang": "ja",
+                            "conversation_id": "1922196192903008288",
+                            "author_id": "1164086738261700610",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T15:50:16.000Z"
+                            },
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 1,
+                              "like_count": 1,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 135
+                            },
+                            "in_reply_to_user_id": "1659962043460354050",
+                            "id": "1922303387443355965",
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1922288100404773220"
+                              }
+                            ]
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "description": "INTP/ADHD已确诊/可爱的女孩子欢迎互fo/不键政的mtf也OK 键政杠精勿扰 看黄男拉黑",
+                                "id": "1164086738261700610",
+                                "verified": false,
+                                "public_metrics": {
+                                  "followers_count": 108,
+                                  "following_count": 288,
+                                  "tweet_count": 1176,
+                                  "listed_count": 2,
+                                  "like_count": 9195,
+                                  "media_count": 46
+                                },
+                                "username": "000_akiko",
+                                "location": "Hubei",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1811451238179045376/fmAT5wYp_normal.jpg",
+                                "created_at": "2019-08-21T08:08:11.000Z",
+                                "protected": false,
+                                "name": "あきこ🔪"
+                              },
+                              {
+                                "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+                                "url": "https://t.co/20q0OtAeQd",
+                                "id": "1659962043460354050",
+                                "verified": false,
+                                "public_metrics": {
+                                  "followers_count": 4379,
+                                  "following_count": 1004,
+                                  "tweet_count": 7528,
+                                  "listed_count": 11,
+                                  "like_count": 23427,
+                                  "media_count": 499
+                                },
+                                "username": "SalviaSWC",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+                                "created_at": "2023-05-20T16:39:35.000Z",
+                                "protected": false,
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/20q0OtAeQd",
+                                        "expanded_url": "https://freeodwiki.org",
+                                        "display_url": "freeodwiki.org"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 92,
+                                        "end": 115,
+                                        "url": "https://t.co/ki2TerCl7C",
+                                        "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                                        "display_url": "github.com/SalviaSWC/Free…"
+                                      }
+                                    ],
+                                    "mentions": [
+                                      {
+                                        "start": 54,
+                                        "end": 65,
+                                        "username": "DXM8964LXM"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "name": "鼠尾草～🌿"
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "possibly_sensitive": false,
+                                "edit_history_tweet_ids": [
+                                  "1922288100404773220"
+                                ],
+                                "text": "@EffieLindraDom @PaitangOfficial 可以检测IPPH的异构体嘛，对这个比较关心()",
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 16,
+                                      "end": 32,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "reply_settings": "everyone",
+                                "created_at": "2025-05-13T13:49:32.000Z",
+                                "lang": "zh",
+                                "conversation_id": "1922196192903008288",
+                                "author_id": "1659962043460354050",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T14:49:32.000Z"
+                                },
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 162
+                                },
+                                "in_reply_to_user_id": "1429405137198452736",
+                                "id": "1922288100404773220",
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1922199410051530910"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1922288100404773220",
+                        "source": "x_api_oauth1:./.env",
+                        "payload": {
+                          "data": {
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1922199410051530910"
+                              }
+                            ],
+                            "conversation_id": "1922196192903008288",
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 16,
+                                  "end": 32,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "in_reply_to_user_id": "1429405137198452736",
+                            "edit_history_tweet_ids": [
+                              "1922288100404773220"
+                            ],
+                            "lang": "zh",
+                            "reply_settings": "everyone",
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 1,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 162
+                            },
+                            "id": "1922288100404773220",
+                            "created_at": "2025-05-13T13:49:32.000Z",
+                            "text": "@EffieLindraDom @PaitangOfficial 可以检测IPPH的异构体嘛，对这个比较关心()",
+                            "author_id": "1659962043460354050",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T14:49:32.000Z"
+                            }
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "username": "SalviaSWC",
+                                "name": "鼠尾草～🌿",
+                                "url": "https://t.co/20q0OtAeQd",
+                                "protected": false,
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/20q0OtAeQd",
+                                        "expanded_url": "https://freeodwiki.org",
+                                        "display_url": "freeodwiki.org"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 92,
+                                        "end": 115,
+                                        "url": "https://t.co/ki2TerCl7C",
+                                        "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                                        "display_url": "github.com/SalviaSWC/Free…"
+                                      }
+                                    ],
+                                    "mentions": [
+                                      {
+                                        "start": 54,
+                                        "end": 65,
+                                        "username": "DXM8964LXM"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "public_metrics": {
+                                  "followers_count": 4379,
+                                  "following_count": 1004,
+                                  "tweet_count": 7528,
+                                  "listed_count": 11,
+                                  "like_count": 23427,
+                                  "media_count": 499
+                                },
+                                "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+                                "created_at": "2023-05-20T16:39:35.000Z",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+                                "verified": false,
+                                "id": "1659962043460354050"
+                              }
+                            ]
+                          },
+                          "errors": [
+                            {
+                              "value": "1429405137198452736",
+                              "detail": "Could not find user with in_reply_to_user_id: [1429405137198452736].",
+                              "title": "Not Found Error",
+                              "resource_type": "user",
+                              "parameter": "in_reply_to_user_id",
+                              "resource_id": "1429405137198452736",
+                              "type": "https://api.twitter.com/2/problems/resource-not-found"
+                            },
+                            {
+                              "value": "1922199410051530910",
+                              "detail": "Could not find tweet with referenced_tweets.id: [1922199410051530910].",
+                              "title": "Not Found Error",
+                              "resource_type": "tweet",
+                              "parameter": "referenced_tweets.id",
+                              "resource_id": "1922199410051530910",
+                              "type": "https://api.twitter.com/2/problems/resource-not-found"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "1922199410051530910",
+                        "source": "wayback:20250513075706:https://twitter.com/EffieLindraDom/status/1922199410051530910",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1429405137198452736",
+                            "conversation_id": "1922196192903008288",
+                            "created_at": "2025-05-13T07:57:06.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T08:57:06.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1922199410051530910"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 16,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1922199410051530910",
+                            "in_reply_to_user_id": "1429405137198452736",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1922198655055888740"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@PaitangOfficial Isopropylphenidate(IPPH)\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证样品为Isopropylphenidate。\n备注：也许是个例，打出来有两个杂峰，推测为类似物杂质。"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2021-08-22T11:28:44.000Z",
+                                "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/Rnqnch2leD",
+                                        "expanded_url": "http://systemspaces.top",
+                                        "display_url": "systemspaces.top"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1429405137198452736",
+                                "location": "OtokonokoNeko Pharma (ØNPH)",
+                                "name": "Effie Lingley Dorme🧬🔬",
+                                "pinned_tweet_id": "1918368455381926271",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9029,
+                                  "following_count": 839,
+                                  "tweet_count": 19602,
+                                  "listed_count": 35,
+                                  "like_count": 123564,
+                                  "media_count": 3346
+                                },
+                                "url": "https://t.co/Rnqnch2leD",
+                                "username": "EffieLindraDom",
+                                "verified": true
+                              },
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 137,
+                                        "end": 151,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                                "name": "☯️🧬無極 Hanshirō Tsugumo",
+                                "pinned_tweet_id": "1921606596347494759",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9093,
+                                  "following_count": 362,
+                                  "tweet_count": 12282,
+                                  "listed_count": 25,
+                                  "like_count": 7266,
+                                  "media_count": 1491
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:57:06.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:57:06.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922199410051530910"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 16,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922199410051530910",
+                                "in_reply_to_user_id": "1429405137198452736",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1922198655055888740"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@PaitangOfficial Isopropylphenidate(IPPH)\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证样品为Isopropylphenidate。\n备注：也许是个例，打出来有两个杂峰，推测为类似物杂质。"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:54:06.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:54:06.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922198655055888740"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 16,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922198655055888740",
+                                "in_reply_to_user_id": "1429405137198452736",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 2,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 13
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1922196192903008288"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@PaitangOfficial IDRA-21\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证。\n备注：差点因为没查到公开的数据导致翻车"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1922198655055888740",
+                        "source": "wayback:20250513075406:https://twitter.com/EffieLindraDom/status/1922198655055888740",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1429405137198452736",
+                            "conversation_id": "1922196192903008288",
+                            "created_at": "2025-05-13T07:54:06.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T08:54:06.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1922198655055888740"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 16,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1922198655055888740",
+                            "in_reply_to_user_id": "1429405137198452736",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 1,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1922196192903008288"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@PaitangOfficial IDRA-21\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证。\n备注：差点因为没查到公开的数据导致翻车"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2021-08-22T11:28:44.000Z",
+                                "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/Rnqnch2leD",
+                                        "expanded_url": "http://systemspaces.top",
+                                        "display_url": "systemspaces.top"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1429405137198452736",
+                                "location": "OtokonokoNeko Pharma (ØNPH)",
+                                "name": "Effie Lingley Dorme🧬🔬",
+                                "pinned_tweet_id": "1918368455381926271",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9029,
+                                  "following_count": 839,
+                                  "tweet_count": 19601,
+                                  "listed_count": 35,
+                                  "like_count": 123564,
+                                  "media_count": 3346
+                                },
+                                "url": "https://t.co/Rnqnch2leD",
+                                "username": "EffieLindraDom",
+                                "verified": true
+                              },
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 137,
+                                        "end": 151,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                                "name": "☯️🧬無極 Hanshirō Tsugumo",
+                                "pinned_tweet_id": "1921606596347494759",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9093,
+                                  "following_count": 362,
+                                  "tweet_count": 12282,
+                                  "listed_count": 25,
+                                  "like_count": 7264,
+                                  "media_count": 1491
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:54:06.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:54:06.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922198655055888740"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 16,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922198655055888740",
+                                "in_reply_to_user_id": "1429405137198452736",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 1,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1922196192903008288"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@PaitangOfficial IDRA-21\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证。\n备注：差点因为没查到公开的数据导致翻车"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:44:19.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:44:19.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922196192903008288"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 4,
+                                      "end": 20,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922196192903008288",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 1,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 33
+                                },
+                                "reply_settings": "everyone",
+                                "text": "我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其餘部分見評論區↘️"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1922196192903008288",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1922216810230739388",
+                            "created_at": "2025-05-13T09:06:15.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T10:06:15.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1922216810230739388"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 3,
+                                  "end": 18,
+                                  "username": "EffieLindraDom",
+                                  "id": "1429405137198452736"
+                                },
+                                {
+                                  "start": 24,
+                                  "end": 40,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1922216810230739388",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 1,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "retweeted",
+                                "id": "1922196192903008288"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "RT @EffieLindraDom: 我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其…"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 137,
+                                        "end": 151,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                                "name": "☯️🧬無極 Hanshirō Tsugumo",
+                                "pinned_tweet_id": "1921606596347494759",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9094,
+                                  "following_count": 362,
+                                  "tweet_count": 12283,
+                                  "listed_count": 25,
+                                  "like_count": 7268,
+                                  "media_count": 1491
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2021-08-22T11:28:44.000Z",
+                                "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/Rnqnch2leD",
+                                        "expanded_url": "http://systemspaces.top",
+                                        "display_url": "systemspaces.top"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1429405137198452736",
+                                "location": "OtokonokoNeko Pharma (ØNPH)",
+                                "name": "Effie Lingley Dorme🧬🔬",
+                                "pinned_tweet_id": "1918368455381926271",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9032,
+                                  "following_count": 839,
+                                  "tweet_count": 19607,
+                                  "listed_count": 35,
+                                  "like_count": 123575,
+                                  "media_count": 3348
+                                },
+                                "url": "https://t.co/Rnqnch2leD",
+                                "username": "EffieLindraDom",
+                                "verified": true
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1922216810230739388",
+                                "created_at": "2025-05-13T09:06:15.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T10:06:15.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922216810230739388"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 3,
+                                      "end": 18,
+                                      "username": "EffieLindraDom",
+                                      "id": "1429405137198452736"
+                                    },
+                                    {
+                                      "start": 24,
+                                      "end": 40,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922216810230739388",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 1,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "retweeted",
+                                    "id": "1922196192903008288"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "RT @EffieLindraDom: 我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其…"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:44:19.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:44:19.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922196192903008288"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 4,
+                                      "end": 20,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922196192903008288",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 1,
+                                  "reply_count": 3,
+                                  "like_count": 13,
+                                  "quote_count": 0,
+                                  "bookmark_count": 1,
+                                  "impression_count": 332
+                                },
+                                "reply_settings": "everyone",
+                                "text": "我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其餘部分見評論區↘️"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1922345939043242415",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1922196192903008288",
+                "created_at": "2025-05-13T17:40:59.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-13T18:40:59.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1922346346746417195"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "SalviaSWC",
+                      "id": "1659962043460354050"
+                    },
+                    {
+                      "start": 11,
+                      "end": 21,
+                      "username": "000_akiko",
+                      "id": "1164086738261700610"
+                    },
+                    {
+                      "start": 22,
+                      "end": 37,
+                      "username": "EffieLindraDom",
+                      "id": "1429405137198452736"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1922346346746417195",
+                "in_reply_to_user_id": "1659962043460354050",
+                "lang": "und",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1922345939043242415"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@SalviaSWC @000_akiko @EffieLindraDom 93148-46-0"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9095,
+                      "following_count": 362,
+                      "tweet_count": 12292,
+                      "listed_count": 25,
+                      "like_count": 7276,
+                      "media_count": 1491
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-05-20T16:39:35.000Z",
+                    "description": "07丨上海丨退役OIer丨虚无主义者丨\n非必要不键政🥺\n会发各种东西 欢迎任何人🌈 互fo🉑🥰",
+                    "id": "1659962043460354050",
+                    "name": "鼠尾草～🌿",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1886008586339282944/fBJFdCp0_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 88,
+                      "following_count": 72,
+                      "tweet_count": 589,
+                      "listed_count": 0,
+                      "like_count": 1187,
+                      "media_count": 19
+                    },
+                    "username": "SalviaSWC",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2019-08-21T08:08:11.000Z",
+                    "description": "INTP/ADHD已确诊/可爱的女孩子欢迎互fo/不键政的mtf也OK 键政杠精勿扰 看黄男拉黑",
+                    "id": "1164086738261700610",
+                    "location": "Hubei",
+                    "name": "あきこ🔪",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1811451238179045376/fmAT5wYp_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 97,
+                      "following_count": 232,
+                      "tweet_count": 1114,
+                      "listed_count": 2,
+                      "like_count": 9935,
+                      "media_count": 46
+                    },
+                    "username": "000_akiko",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-08-22T11:28:44.000Z",
+                    "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Rnqnch2leD",
+                            "expanded_url": "http://systemspaces.top",
+                            "display_url": "systemspaces.top"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1429405137198452736",
+                    "location": "OtokonokoNeko Pharma (ØNPH)",
+                    "name": "Effie Lingley Dorme🧬🔬",
+                    "pinned_tweet_id": "1918368455381926271",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9032,
+                      "following_count": 840,
+                      "tweet_count": 19615,
+                      "listed_count": 35,
+                      "like_count": 123573,
+                      "media_count": 3349
+                    },
+                    "url": "https://t.co/Rnqnch2leD",
+                    "username": "EffieLindraDom",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1922196192903008288",
+                    "created_at": "2025-05-13T17:40:59.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T18:40:59.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922346346746417195"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "SalviaSWC",
+                          "id": "1659962043460354050"
+                        },
+                        {
+                          "start": 11,
+                          "end": 21,
+                          "username": "000_akiko",
+                          "id": "1164086738261700610"
+                        },
+                        {
+                          "start": 22,
+                          "end": 37,
+                          "username": "EffieLindraDom",
+                          "id": "1429405137198452736"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922346346746417195",
+                    "in_reply_to_user_id": "1659962043460354050",
+                    "lang": "und",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1922345939043242415"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@SalviaSWC @000_akiko @EffieLindraDom 93148-46-0"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1659962043460354050",
+                    "conversation_id": "1922196192903008288",
+                    "created_at": "2025-05-13T17:39:21.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T18:39:21.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922345939043242415"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "000_akiko",
+                          "id": "1164086738261700610"
+                        },
+                        {
+                          "start": 11,
+                          "end": 26,
+                          "username": "EffieLindraDom",
+                          "id": "1429405137198452736"
+                        },
+                        {
+                          "start": 27,
+                          "end": 43,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922345939043242415",
+                    "in_reply_to_user_id": "1164086738261700610",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 4
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1922303387443355965"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@000_akiko @EffieLindraDom @PaitangOfficial 不是，是空间异构体\n根据哌甲酯相关研究可以推测，ipph的四个空间异构体中，只有一个有效，一个无效，另外两个无效且有心血管毒性"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1922303387443355965": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T10:55:57Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1922303387443355965",
+                        "source": "x_api_oauth1:./.env",
+                        "payload": {
+                          "data": {
+                            "possibly_sensitive": false,
+                            "edit_history_tweet_ids": [
+                              "1922303387443355965"
+                            ],
+                            "text": "@SalviaSWC @EffieLindraDom @PaitangOfficial 正哌丙酯？",
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 10,
+                                  "username": "SalviaSWC",
+                                  "id": "1659962043460354050"
+                                },
+                                {
+                                  "start": 27,
+                                  "end": 43,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "reply_settings": "everyone",
+                            "created_at": "2025-05-13T14:50:16.000Z",
+                            "lang": "ja",
+                            "conversation_id": "1922196192903008288",
+                            "author_id": "1164086738261700610",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T15:50:16.000Z"
+                            },
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 1,
+                              "like_count": 1,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 135
+                            },
+                            "in_reply_to_user_id": "1659962043460354050",
+                            "id": "1922303387443355965",
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1922288100404773220"
+                              }
+                            ]
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "description": "INTP/ADHD已确诊/可爱的女孩子欢迎互fo/不键政的mtf也OK 键政杠精勿扰 看黄男拉黑",
+                                "id": "1164086738261700610",
+                                "verified": false,
+                                "public_metrics": {
+                                  "followers_count": 108,
+                                  "following_count": 288,
+                                  "tweet_count": 1176,
+                                  "listed_count": 2,
+                                  "like_count": 9195,
+                                  "media_count": 46
+                                },
+                                "username": "000_akiko",
+                                "location": "Hubei",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1811451238179045376/fmAT5wYp_normal.jpg",
+                                "created_at": "2019-08-21T08:08:11.000Z",
+                                "protected": false,
+                                "name": "あきこ🔪"
+                              },
+                              {
+                                "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+                                "url": "https://t.co/20q0OtAeQd",
+                                "id": "1659962043460354050",
+                                "verified": false,
+                                "public_metrics": {
+                                  "followers_count": 4379,
+                                  "following_count": 1004,
+                                  "tweet_count": 7528,
+                                  "listed_count": 11,
+                                  "like_count": 23427,
+                                  "media_count": 499
+                                },
+                                "username": "SalviaSWC",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+                                "created_at": "2023-05-20T16:39:35.000Z",
+                                "protected": false,
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/20q0OtAeQd",
+                                        "expanded_url": "https://freeodwiki.org",
+                                        "display_url": "freeodwiki.org"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 92,
+                                        "end": 115,
+                                        "url": "https://t.co/ki2TerCl7C",
+                                        "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                                        "display_url": "github.com/SalviaSWC/Free…"
+                                      }
+                                    ],
+                                    "mentions": [
+                                      {
+                                        "start": 54,
+                                        "end": 65,
+                                        "username": "DXM8964LXM"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "name": "鼠尾草～🌿"
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "possibly_sensitive": false,
+                                "edit_history_tweet_ids": [
+                                  "1922288100404773220"
+                                ],
+                                "text": "@EffieLindraDom @PaitangOfficial 可以检测IPPH的异构体嘛，对这个比较关心()",
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 16,
+                                      "end": 32,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "reply_settings": "everyone",
+                                "created_at": "2025-05-13T13:49:32.000Z",
+                                "lang": "zh",
+                                "conversation_id": "1922196192903008288",
+                                "author_id": "1659962043460354050",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T14:49:32.000Z"
+                                },
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 162
+                                },
+                                "in_reply_to_user_id": "1429405137198452736",
+                                "id": "1922288100404773220",
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1922199410051530910"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1922288100404773220",
+                        "source": "x_api_oauth1:./.env",
+                        "payload": {
+                          "data": {
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1922199410051530910"
+                              }
+                            ],
+                            "conversation_id": "1922196192903008288",
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 16,
+                                  "end": 32,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "in_reply_to_user_id": "1429405137198452736",
+                            "edit_history_tweet_ids": [
+                              "1922288100404773220"
+                            ],
+                            "lang": "zh",
+                            "reply_settings": "everyone",
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 1,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 162
+                            },
+                            "id": "1922288100404773220",
+                            "created_at": "2025-05-13T13:49:32.000Z",
+                            "text": "@EffieLindraDom @PaitangOfficial 可以检测IPPH的异构体嘛，对这个比较关心()",
+                            "author_id": "1659962043460354050",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T14:49:32.000Z"
+                            }
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "username": "SalviaSWC",
+                                "name": "鼠尾草～🌿",
+                                "url": "https://t.co/20q0OtAeQd",
+                                "protected": false,
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/20q0OtAeQd",
+                                        "expanded_url": "https://freeodwiki.org",
+                                        "display_url": "freeodwiki.org"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 92,
+                                        "end": 115,
+                                        "url": "https://t.co/ki2TerCl7C",
+                                        "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                                        "display_url": "github.com/SalviaSWC/Free…"
+                                      }
+                                    ],
+                                    "mentions": [
+                                      {
+                                        "start": 54,
+                                        "end": 65,
+                                        "username": "DXM8964LXM"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "public_metrics": {
+                                  "followers_count": 4379,
+                                  "following_count": 1004,
+                                  "tweet_count": 7528,
+                                  "listed_count": 11,
+                                  "like_count": 23427,
+                                  "media_count": 499
+                                },
+                                "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+                                "created_at": "2023-05-20T16:39:35.000Z",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+                                "verified": false,
+                                "id": "1659962043460354050"
+                              }
+                            ]
+                          },
+                          "errors": [
+                            {
+                              "value": "1429405137198452736",
+                              "detail": "Could not find user with in_reply_to_user_id: [1429405137198452736].",
+                              "title": "Not Found Error",
+                              "resource_type": "user",
+                              "parameter": "in_reply_to_user_id",
+                              "resource_id": "1429405137198452736",
+                              "type": "https://api.twitter.com/2/problems/resource-not-found"
+                            },
+                            {
+                              "value": "1922199410051530910",
+                              "detail": "Could not find tweet with referenced_tweets.id: [1922199410051530910].",
+                              "title": "Not Found Error",
+                              "resource_type": "tweet",
+                              "parameter": "referenced_tweets.id",
+                              "resource_id": "1922199410051530910",
+                              "type": "https://api.twitter.com/2/problems/resource-not-found"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "1922199410051530910",
+                        "source": "wayback:20250513075706:https://twitter.com/EffieLindraDom/status/1922199410051530910",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1429405137198452736",
+                            "conversation_id": "1922196192903008288",
+                            "created_at": "2025-05-13T07:57:06.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T08:57:06.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1922199410051530910"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 16,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1922199410051530910",
+                            "in_reply_to_user_id": "1429405137198452736",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1922198655055888740"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@PaitangOfficial Isopropylphenidate(IPPH)\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证样品为Isopropylphenidate。\n备注：也许是个例，打出来有两个杂峰，推测为类似物杂质。"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2021-08-22T11:28:44.000Z",
+                                "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/Rnqnch2leD",
+                                        "expanded_url": "http://systemspaces.top",
+                                        "display_url": "systemspaces.top"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1429405137198452736",
+                                "location": "OtokonokoNeko Pharma (ØNPH)",
+                                "name": "Effie Lingley Dorme🧬🔬",
+                                "pinned_tweet_id": "1918368455381926271",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9029,
+                                  "following_count": 839,
+                                  "tweet_count": 19602,
+                                  "listed_count": 35,
+                                  "like_count": 123564,
+                                  "media_count": 3346
+                                },
+                                "url": "https://t.co/Rnqnch2leD",
+                                "username": "EffieLindraDom",
+                                "verified": true
+                              },
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 137,
+                                        "end": 151,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                                "name": "☯️🧬無極 Hanshirō Tsugumo",
+                                "pinned_tweet_id": "1921606596347494759",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9093,
+                                  "following_count": 362,
+                                  "tweet_count": 12282,
+                                  "listed_count": 25,
+                                  "like_count": 7266,
+                                  "media_count": 1491
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:57:06.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:57:06.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922199410051530910"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 16,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922199410051530910",
+                                "in_reply_to_user_id": "1429405137198452736",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1922198655055888740"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@PaitangOfficial Isopropylphenidate(IPPH)\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证样品为Isopropylphenidate。\n备注：也许是个例，打出来有两个杂峰，推测为类似物杂质。"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:54:06.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:54:06.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922198655055888740"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 16,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922198655055888740",
+                                "in_reply_to_user_id": "1429405137198452736",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 2,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 13
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1922196192903008288"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@PaitangOfficial IDRA-21\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证。\n备注：差点因为没查到公开的数据导致翻车"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1922198655055888740",
+                        "source": "wayback:20250513075406:https://twitter.com/EffieLindraDom/status/1922198655055888740",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1429405137198452736",
+                            "conversation_id": "1922196192903008288",
+                            "created_at": "2025-05-13T07:54:06.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T08:54:06.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1922198655055888740"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 16,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1922198655055888740",
+                            "in_reply_to_user_id": "1429405137198452736",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 1,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1922196192903008288"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@PaitangOfficial IDRA-21\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证。\n备注：差点因为没查到公开的数据导致翻车"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2021-08-22T11:28:44.000Z",
+                                "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/Rnqnch2leD",
+                                        "expanded_url": "http://systemspaces.top",
+                                        "display_url": "systemspaces.top"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1429405137198452736",
+                                "location": "OtokonokoNeko Pharma (ØNPH)",
+                                "name": "Effie Lingley Dorme🧬🔬",
+                                "pinned_tweet_id": "1918368455381926271",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9029,
+                                  "following_count": 839,
+                                  "tweet_count": 19601,
+                                  "listed_count": 35,
+                                  "like_count": 123564,
+                                  "media_count": 3346
+                                },
+                                "url": "https://t.co/Rnqnch2leD",
+                                "username": "EffieLindraDom",
+                                "verified": true
+                              },
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 137,
+                                        "end": 151,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                                "name": "☯️🧬無極 Hanshirō Tsugumo",
+                                "pinned_tweet_id": "1921606596347494759",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9093,
+                                  "following_count": 362,
+                                  "tweet_count": 12282,
+                                  "listed_count": 25,
+                                  "like_count": 7264,
+                                  "media_count": 1491
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:54:06.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:54:06.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922198655055888740"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 16,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922198655055888740",
+                                "in_reply_to_user_id": "1429405137198452736",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 1,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1922196192903008288"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@PaitangOfficial IDRA-21\n——\n来源：送测\nHPLC+Q-TOF-MS结果：紫外吸收曲线和保留时间对比论文基本一致，Q-TOF-MS推测分子式和分子量可交叉验证。\n备注：差点因为没查到公开的数据导致翻车"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:44:19.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:44:19.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922196192903008288"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 4,
+                                      "end": 20,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922196192903008288",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 1,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 33
+                                },
+                                "reply_settings": "everyone",
+                                "text": "我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其餘部分見評論區↘️"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1922196192903008288",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1922216810230739388",
+                            "created_at": "2025-05-13T09:06:15.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-05-13T10:06:15.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1922216810230739388"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 3,
+                                  "end": 18,
+                                  "username": "EffieLindraDom",
+                                  "id": "1429405137198452736"
+                                },
+                                {
+                                  "start": 24,
+                                  "end": 40,
+                                  "username": "PaitangOfficial",
+                                  "id": "1272405078683430913"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1922216810230739388",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 1,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "retweeted",
+                                "id": "1922196192903008288"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "RT @EffieLindraDom: 我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其…"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 137,
+                                        "end": 151,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                                "name": "☯️🧬無極 Hanshirō Tsugumo",
+                                "pinned_tweet_id": "1921606596347494759",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9094,
+                                  "following_count": 362,
+                                  "tweet_count": 12283,
+                                  "listed_count": 25,
+                                  "like_count": 7268,
+                                  "media_count": 1491
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2021-08-22T11:28:44.000Z",
+                                "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/Rnqnch2leD",
+                                        "expanded_url": "http://systemspaces.top",
+                                        "display_url": "systemspaces.top"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1429405137198452736",
+                                "location": "OtokonokoNeko Pharma (ØNPH)",
+                                "name": "Effie Lingley Dorme🧬🔬",
+                                "pinned_tweet_id": "1918368455381926271",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 9032,
+                                  "following_count": 839,
+                                  "tweet_count": 19607,
+                                  "listed_count": 35,
+                                  "like_count": 123575,
+                                  "media_count": 3348
+                                },
+                                "url": "https://t.co/Rnqnch2leD",
+                                "username": "EffieLindraDom",
+                                "verified": true
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1922216810230739388",
+                                "created_at": "2025-05-13T09:06:15.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T10:06:15.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922216810230739388"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 3,
+                                      "end": 18,
+                                      "username": "EffieLindraDom",
+                                      "id": "1429405137198452736"
+                                    },
+                                    {
+                                      "start": 24,
+                                      "end": 40,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922216810230739388",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 1,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "retweeted",
+                                    "id": "1922196192903008288"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "RT @EffieLindraDom: 我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其…"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1429405137198452736",
+                                "conversation_id": "1922196192903008288",
+                                "created_at": "2025-05-13T07:44:19.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-05-13T08:44:19.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1922196192903008288"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 4,
+                                      "end": 20,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1922196192903008288",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 1,
+                                  "reply_count": 3,
+                                  "like_count": 13,
+                                  "quote_count": 0,
+                                  "bookmark_count": 1,
+                                  "impression_count": 332
+                                },
+                                "reply_settings": "everyone",
+                                "text": "我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其餘部分見評論區↘️"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1922303387443355965",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1922303387443355965",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "SalviaSWC",
+                      "id": "1659962043460354050"
+                    },
+                    {
+                      "start": 27,
+                      "end": 43,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "author_id": "1164086738261700610",
+                "lang": "ja",
+                "created_at": "2025-05-13T14:50:16.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-13T15:50:16.000Z"
+                },
+                "conversation_id": "1922196192903008288",
+                "reply_settings": "everyone",
+                "edit_history_tweet_ids": [
+                  "1922303387443355965"
+                ],
+                "in_reply_to_user_id": "1659962043460354050",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1922288100404773220"
+                  }
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 135
+                },
+                "possibly_sensitive": false,
+                "text": "@SalviaSWC @EffieLindraDom @PaitangOfficial 正哌丙酯？"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "description": "INTP/ADHD已确诊/可爱的女孩子欢迎互fo/不键政的mtf也OK 键政杠精勿扰 看黄男拉黑",
+                    "public_metrics": {
+                      "followers_count": 108,
+                      "following_count": 288,
+                      "tweet_count": 1176,
+                      "listed_count": 2,
+                      "like_count": 9189,
+                      "media_count": 46
+                    },
+                    "username": "000_akiko",
+                    "verified": false,
+                    "location": "Hubei",
+                    "id": "1164086738261700610",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1811451238179045376/fmAT5wYp_normal.jpg",
+                    "name": "あきこ🔪",
+                    "protected": false,
+                    "created_at": "2019-08-21T08:08:11.000Z"
+                  },
+                  {
+                    "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+                    "public_metrics": {
+                      "followers_count": 4389,
+                      "following_count": 1006,
+                      "tweet_count": 7535,
+                      "listed_count": 11,
+                      "like_count": 23467,
+                      "media_count": 500
+                    },
+                    "url": "https://t.co/20q0OtAeQd",
+                    "username": "SalviaSWC",
+                    "verified": false,
+                    "id": "1659962043460354050",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+                    "name": "鼠尾草～🌿",
+                    "protected": false,
+                    "created_at": "2023-05-20T16:39:35.000Z",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/20q0OtAeQd",
+                            "expanded_url": "https://freeodwiki.org",
+                            "display_url": "freeodwiki.org"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 92,
+                            "end": 115,
+                            "url": "https://t.co/ki2TerCl7C",
+                            "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                            "display_url": "github.com/SalviaSWC/Free…"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 65,
+                            "username": "DXM8964LXM"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "tweets": [
+                  {
+                    "id": "1922288100404773220",
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 16,
+                          "end": 32,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "author_id": "1659962043460354050",
+                    "lang": "zh",
+                    "created_at": "2025-05-13T13:49:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T14:49:32.000Z"
+                    },
+                    "conversation_id": "1922196192903008288",
+                    "reply_settings": "everyone",
+                    "edit_history_tweet_ids": [
+                      "1922288100404773220"
+                    ],
+                    "in_reply_to_user_id": "1429405137198452736",
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1922199410051530910"
+                      }
+                    ],
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 162
+                    },
+                    "possibly_sensitive": false,
+                    "text": "@EffieLindraDom @PaitangOfficial 可以检测IPPH的异构体嘛，对这个比较关心()"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1922288100404773220",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 162
+                },
+                "created_at": "2025-05-13T13:49:32.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-13T14:49:32.000Z"
+                },
+                "reply_settings": "everyone",
+                "lang": "zh",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 16,
+                      "end": 32,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "text": "@EffieLindraDom @PaitangOfficial 可以检测IPPH的异构体嘛，对这个比较关心()",
+                "id": "1922288100404773220",
+                "edit_history_tweet_ids": [
+                  "1922288100404773220"
+                ],
+                "author_id": "1659962043460354050",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1922199410051530910"
+                  }
+                ],
+                "in_reply_to_user_id": "1429405137198452736",
+                "possibly_sensitive": false,
+                "conversation_id": "1922196192903008288"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "verified": false,
+                    "url": "https://t.co/20q0OtAeQd",
+                    "username": "SalviaSWC",
+                    "name": "鼠尾草～🌿",
+                    "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+                    "id": "1659962043460354050",
+                    "protected": false,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/20q0OtAeQd",
+                            "expanded_url": "https://freeodwiki.org",
+                            "display_url": "freeodwiki.org"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 92,
+                            "end": 115,
+                            "url": "https://t.co/ki2TerCl7C",
+                            "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                            "display_url": "github.com/SalviaSWC/Free…"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 65,
+                            "username": "DXM8964LXM"
+                          }
+                        ]
+                      }
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+                    "public_metrics": {
+                      "followers_count": 4389,
+                      "following_count": 1006,
+                      "tweet_count": 7535,
+                      "listed_count": 11,
+                      "like_count": 23467,
+                      "media_count": 500
+                    },
+                    "created_at": "2023-05-20T16:39:35.000Z"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "value": "1429405137198452736",
+                  "detail": "Could not find user with in_reply_to_user_id: [1429405137198452736].",
+                  "title": "Not Found Error",
+                  "resource_type": "user",
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1429405137198452736",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "value": "1922199410051530910",
+                  "detail": "Could not find tweet with referenced_tweets.id: [1922199410051530910].",
+                  "title": "Not Found Error",
+                  "resource_type": "tweet",
+                  "parameter": "referenced_tweets.id",
+                  "resource_id": "1922199410051530910",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1922196192903008288",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1922216810230739388",
+                "created_at": "2025-05-13T09:06:15.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-13T10:06:15.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1922216810230739388"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 18,
+                      "username": "EffieLindraDom",
+                      "id": "1429405137198452736"
+                    },
+                    {
+                      "start": 24,
+                      "end": 40,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1922216810230739388",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 1,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1922196192903008288"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @EffieLindraDom: 我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其…"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9094,
+                      "following_count": 362,
+                      "tweet_count": 12283,
+                      "listed_count": 25,
+                      "like_count": 7268,
+                      "media_count": 1491
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-08-22T11:28:44.000Z",
+                    "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Rnqnch2leD",
+                            "expanded_url": "http://systemspaces.top",
+                            "display_url": "systemspaces.top"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1429405137198452736",
+                    "location": "OtokonokoNeko Pharma (ØNPH)",
+                    "name": "Effie Lingley Dorme🧬🔬",
+                    "pinned_tweet_id": "1918368455381926271",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9032,
+                      "following_count": 839,
+                      "tweet_count": 19607,
+                      "listed_count": 35,
+                      "like_count": 123575,
+                      "media_count": 3348
+                    },
+                    "url": "https://t.co/Rnqnch2leD",
+                    "username": "EffieLindraDom",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1922216810230739388",
+                    "created_at": "2025-05-13T09:06:15.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T10:06:15.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922216810230739388"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 18,
+                          "username": "EffieLindraDom",
+                          "id": "1429405137198452736"
+                        },
+                        {
+                          "start": 24,
+                          "end": 40,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922216810230739388",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1922196192903008288"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @EffieLindraDom: 我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其…"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1429405137198452736",
+                    "conversation_id": "1922196192903008288",
+                    "created_at": "2025-05-13T07:44:19.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T08:44:19.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922196192903008288"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 4,
+                          "end": 20,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922196192903008288",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 3,
+                      "like_count": 13,
+                      "quote_count": 0,
+                      "bookmark_count": 1,
+                      "impression_count": 332
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我们对 @PaitangOfficial 在售的部分药物进行了检测。\n* 若无标明，一般均采用70%乙醇提取进行HPLC检测，并辅以Q-TOF-MS检测。\n为避免和设备提供方交涉，不提供原有报告图，但会标明推测成分。\n——\n原创线程🧵 其餘部分見評論區↘️"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1922199410051530910",
+          "message": "./.env: Could not find tweet with id: [1922199410051530910]. ./env.pale-fire: Could not find tweet with id: [1922199410051530910]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1922199410051530910"
+        }
+      }
+    }
+  }
+}

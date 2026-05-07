@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1836003033861214398",
+    "created_at": "2024-09-18T00:10:04.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-18T01:10:04.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1836195953524773343"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "Alismatales_",
+          "id": "1796427186557100032"
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "username": "RDrugLab",
+          "id": "1464586716010921985"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836195953524773343",
+    "in_reply_to_user_id": "1796427186557100032",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1836189645706793208"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Alismatales_ @RDrugLab 你Adderall呢"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1834852021033144421",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8161,
+          "following_count": 400,
+          "tweet_count": 9527,
+          "listed_count": 24,
+          "like_count": 5505
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-31T06:23:36.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/E8tmKN4934",
+                "expanded_url": "https://pubmed.ncbi.nlm.nih.gov/",
+                "display_url": "pubmed.ncbi.nlm.nih.gov"
+              }
+            ]
+          }
+        },
+        "id": "1796427186557100032",
+        "location": "Province of Moscow, Russia",
+        "name": "Мотыльковые",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824575686595710976/PyyZ2Bra_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 154,
+          "tweet_count": 75,
+          "listed_count": 0,
+          "like_count": 159
+        },
+        "url": "https://t.co/E8tmKN4934",
+        "username": "Alismatales_",
+        "verified": false
+      },
+      {
+        "created_at": "2021-11-27T13:27:47.000Z",
+        "description": "以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "id": "1464586716010921985",
+        "location": "距您7945km 𝕏",
+        "name": "药物实验室",
+        "pinned_tweet_id": "1834909423854403793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1820173045639651328/jasu6zB0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4780,
+          "following_count": 23,
+          "tweet_count": 556,
+          "listed_count": 10,
+          "like_count": 6
+        },
+        "username": "RDrugLab",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1836003033861214398",
+        "created_at": "2024-09-18T00:10:04.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-18T01:10:04.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1836195953524773343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "Alismatales_",
+              "id": "1796427186557100032"
+            },
+            {
+              "start": 14,
+              "end": 23,
+              "username": "RDrugLab",
+              "id": "1464586716010921985"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1836195953524773343",
+        "in_reply_to_user_id": "1796427186557100032",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1836189645706793208"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Alismatales_ @RDrugLab 你Adderall呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1796427186557100032",
+        "conversation_id": "1836003033861214398",
+        "created_at": "2024-09-17T23:45:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-18T00:45:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1836189645706793208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "RDrugLab",
+              "id": "1464586716010921985"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1836189645706793208",
+        "in_reply_to_user_id": "1464586716010921985",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1836188456218956218"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RDrugLab 发检呢"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1836188456218956218": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:05:27Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1836003033861214398",
+            "source": "conversation_recovery:wayback:20240917112329:https://twitter.com/RDrugLab/status/1836003033861214398",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1464586716010921985",
+                "conversation_id": "1836003033861214398",
+                "created_at": "2024-09-17T11:23:29.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-09-17T12:23:29.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1836003033861214398"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1836003033861214398",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "我之前做过尿检测试，服用了苯丙胺后，甲基苯丙胺不会阳性。"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2021-11-27T13:27:47.000Z",
+                    "description": "以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+                    "id": "1464586716010921985",
+                    "location": "距您7945km 𝕏",
+                    "name": "药物实验室",
+                    "pinned_tweet_id": "1834909423854403793",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1820173045639651328/jasu6zB0_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4758,
+                      "following_count": 23,
+                      "tweet_count": 541,
+                      "listed_count": 10,
+                      "like_count": 6
+                    },
+                    "username": "RDrugLab",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1464586716010921985",
+                    "conversation_id": "1836003033861214398",
+                    "created_at": "2024-09-17T11:23:29.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-09-17T12:23:29.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1836003033861214398"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1836003033861214398",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我之前做过尿检测试，服用了苯丙胺后，甲基苯丙胺不会阳性。"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1836188456218956218",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1836188456218956218]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1836188456218956218]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1836188456218956218"
+        }
+      }
+    }
+  }
+}

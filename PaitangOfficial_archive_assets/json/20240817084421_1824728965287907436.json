@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1824699594233827441",
+    "created_at": "2024-08-17T08:44:21.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-17T09:44:21.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1824728965287907436"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "kita_kita002",
+          "id": "1689614132872617984"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1824728965287907436",
+    "in_reply_to_user_id": "1689614132872617984",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1824728712996405555"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kita_kita002 正解"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "［Tao-Anarchist］一个小政府主义者| 在中原生活、学习、斗争|自由意志左派|朋克、摇滚、法革、文艺复兴|为一切平等与进步呼喊！（普通话）他/（EN）he/they/（DE）er| 顺男但是激进跨权战士🏳️‍⚧️_|为了安那其与公社！我们在道德里探索",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉醫生vs利他林",
+        "pinned_tweet_id": "1821780348117905811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1823048023238144000/ADhWUyje_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8077,
+          "following_count": 377,
+          "tweet_count": 9204,
+          "listed_count": 24,
+          "like_count": 5411
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-08-10T12:26:36.000Z",
+        "description": "是一个很幸福的人",
+        "id": "1689614132872617984",
+        "name": "Kita",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1689614342793420800/yJokkim3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1035,
+          "following_count": 35,
+          "tweet_count": 351,
+          "listed_count": 0,
+          "like_count": 731
+        },
+        "username": "kita_kita002",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1824699594233827441",
+        "created_at": "2024-08-17T08:44:21.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-17T09:44:21.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1824728965287907436"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "kita_kita002",
+              "id": "1689614132872617984"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1824728965287907436",
+        "in_reply_to_user_id": "1689614132872617984",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1824728712996405555"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kita_kita002 正解"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1689614132872617984",
+        "conversation_id": "1824699594233827441",
+        "created_at": "2024-08-17T08:43:21.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-17T09:43:21.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1824728712996405555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1824728712996405555",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1824699594233827441"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 顺女也有py啊"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1824699594233827441": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:11:01Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1824699594233827441",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1824699594233827441",
+                "created_at": "2024-08-17T06:47:39.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-17T07:47:39.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1824699594233827441"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1824699594233827441",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "男娘的py比顺女的批紧多了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "［Tao-Anarchist］一个小政府主义者| 在中原生活、学习、斗争|自由意志左派|朋克、摇滚、法革、文艺复兴|为一切平等与进步呼喊！（普通话）他/（EN）he/they/（DE）er| 顺男但是激进跨权战士🏳️‍⚧️_|为了安那其与公社！我们在道德里探索",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉醫生vs利他林",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1823048023238144000/ADhWUyje_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8072,
+                      "following_count": 376,
+                      "tweet_count": 9195,
+                      "listed_count": 24,
+                      "like_count": 5410
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1824699594233827441",
+                    "created_at": "2024-08-17T06:47:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-17T07:47:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1824699594233827441"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1824699594233827441",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "男娘的py比顺女的批紧多了"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

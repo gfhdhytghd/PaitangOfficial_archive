@@ -1,0 +1,739 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1903866214558117890",
+    "created_at": "2025-03-24T04:16:55.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-03-24T05:16:55.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1904024603992772878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 7,
+          "username": "8964_Y",
+          "id": "1732356232290222080"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1904024603992772878",
+    "in_reply_to_user_id": "1732356232290222080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1904024514134225166"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@8964_Y 对 我做的"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林替代品｜Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大商｜ADHD/ASD贴贴大欢迎～ ｜ENG OK👌不接单、X/✈️：客服@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 80,
+                "end": 94,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+        "name": "☯️🧬無極生物科技会社",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1903380621906583552/O1eCdTts_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8853,
+          "following_count": 389,
+          "tweet_count": 11815,
+          "listed_count": 28,
+          "like_count": 6877,
+          "media_count": 1461
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "全身心投入去演绎吧 全力以赴就这点程度？ ｜@yeye828282 此乃暗夜魔女：@00Mio007｜ダンダダン全员推｜想发什么发什么｜绘画/药物/音乐/漫画/甜品｜👓🍑",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 22,
+                "end": 33,
+                "username": "yeye828282"
+              },
+              {
+                "start": 41,
+                "end": 50,
+                "username": "00Mio007"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "location": "神域市",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "1876965888588447811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1900745047026638848/lYUe4VUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5282,
+          "following_count": 949,
+          "tweet_count": 8434,
+          "listed_count": 7,
+          "like_count": 11108,
+          "media_count": 567
+        },
+        "username": "8964_Y",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1903866214558117890",
+        "created_at": "2025-03-24T04:16:55.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-03-24T05:16:55.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1904024603992772878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 7,
+              "username": "8964_Y",
+              "id": "1732356232290222080"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1904024603992772878",
+        "in_reply_to_user_id": "1732356232290222080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1904024514134225166"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@8964_Y 对 我做的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "1903866214558117890",
+        "created_at": "2025-03-24T04:16:33.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-03-24T05:16:33.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1904024514134225166"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1904024514134225166",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1904014396726321549"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 原来是你的吗"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1904014396726321549": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:29:43Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1904014396726321549",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1903866214558117890",
+                "created_at": "2025-03-24T03:36:21.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-03-24T04:36:21.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1904014396726321549"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 7,
+                      "username": "8964_Y",
+                      "id": "1732356232290222080"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1904014396726321549",
+                "in_reply_to_user_id": "1732356232290222080",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1903866214558117890"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@8964_Y 补药盗我图啊"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 603,
+                    "media_key": "3_1903866205209026560",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GmvkOf1a4AAdTk5.jpg",
+                    "width": 827
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林替代品｜Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大商｜ADHD/ASD贴贴大欢迎～ ｜ENG OK👌不接单、X/✈️：客服@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 80,
+                            "end": 94,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生物科技会社",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1903380621906583552/O1eCdTts_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8851,
+                      "following_count": 389,
+                      "tweet_count": 11812,
+                      "listed_count": 28,
+                      "like_count": 6876,
+                      "media_count": 1461
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-12-06T11:08:15.000Z",
+                    "description": "全身心投入去演绎吧 全力以赴就这点程度？ ｜@yeye828282 此乃暗夜魔女：@00Mio007｜ダンダダン全员推｜想发什么发什么｜绘画/药物/音乐/漫画/甜品｜👓🍑",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 22,
+                            "end": 33,
+                            "username": "yeye828282"
+                          },
+                          {
+                            "start": 41,
+                            "end": 50,
+                            "username": "00Mio007"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1732356232290222080",
+                    "location": "神域市",
+                    "name": "洇魔女だ",
+                    "pinned_tweet_id": "1876965888588447811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1900745047026638848/lYUe4VUF_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5281,
+                      "following_count": 949,
+                      "tweet_count": 8432,
+                      "listed_count": 7,
+                      "like_count": 11107,
+                      "media_count": 567
+                    },
+                    "username": "8964_Y",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1903866214558117890",
+                    "created_at": "2025-03-24T03:36:21.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-03-24T04:36:21.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1904014396726321549"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 7,
+                          "username": "8964_Y",
+                          "id": "1732356232290222080"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1904014396726321549",
+                    "in_reply_to_user_id": "1732356232290222080",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1903866214558117890"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@8964_Y 补药盗我图啊"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1903866205209026560"
+                      ]
+                    },
+                    "author_id": "1732356232290222080",
+                    "conversation_id": "1903866214558117890",
+                    "created_at": "2025-03-23T17:47:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-03-23T18:47:32.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1903866214558117890"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/9qhWqs2YJA",
+                          "expanded_url": "https://x.com/8964_Y/status/1903866214558117890/photo/1",
+                          "display_url": "pic.x.com/9qhWqs2YJA",
+                          "media_key": "3_1903866205209026560"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1903866214558117890",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 14,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 337
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/9qhWqs2YJA"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1903866214558117890",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1903866214558117890",
+                "created_at": "2025-03-24T03:36:21.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-03-24T04:36:21.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1904014396726321549"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 7,
+                      "username": "8964_Y",
+                      "id": "1732356232290222080"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1904014396726321549",
+                "in_reply_to_user_id": "1732356232290222080",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1903866214558117890"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@8964_Y 补药盗我图啊"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 603,
+                    "media_key": "3_1903866205209026560",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GmvkOf1a4AAdTk5.jpg",
+                    "width": 827
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林替代品｜Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大商｜ADHD/ASD贴贴大欢迎～ ｜ENG OK👌不接单、X/✈️：客服@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 80,
+                            "end": 94,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生物科技会社",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1903380621906583552/O1eCdTts_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8851,
+                      "following_count": 389,
+                      "tweet_count": 11812,
+                      "listed_count": 28,
+                      "like_count": 6876,
+                      "media_count": 1461
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-12-06T11:08:15.000Z",
+                    "description": "全身心投入去演绎吧 全力以赴就这点程度？ ｜@yeye828282 此乃暗夜魔女：@00Mio007｜ダンダダン全员推｜想发什么发什么｜绘画/药物/音乐/漫画/甜品｜👓🍑",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 22,
+                            "end": 33,
+                            "username": "yeye828282"
+                          },
+                          {
+                            "start": 41,
+                            "end": 50,
+                            "username": "00Mio007"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1732356232290222080",
+                    "location": "神域市",
+                    "name": "洇魔女だ",
+                    "pinned_tweet_id": "1876965888588447811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1900745047026638848/lYUe4VUF_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5281,
+                      "following_count": 949,
+                      "tweet_count": 8432,
+                      "listed_count": 7,
+                      "like_count": 11107,
+                      "media_count": 567
+                    },
+                    "username": "8964_Y",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1903866214558117890",
+                    "created_at": "2025-03-24T03:36:21.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-03-24T04:36:21.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1904014396726321549"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 7,
+                          "username": "8964_Y",
+                          "id": "1732356232290222080"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1904014396726321549",
+                    "in_reply_to_user_id": "1732356232290222080",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1903866214558117890"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@8964_Y 补药盗我图啊"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1903866205209026560"
+                      ]
+                    },
+                    "author_id": "1732356232290222080",
+                    "conversation_id": "1903866214558117890",
+                    "created_at": "2025-03-23T17:47:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-03-23T18:47:32.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1903866214558117890"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/9qhWqs2YJA",
+                          "expanded_url": "https://x.com/8964_Y/status/1903866214558117890/photo/1",
+                          "display_url": "pic.x.com/9qhWqs2YJA",
+                          "media_key": "3_1903866205209026560"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1903866214558117890",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 14,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 337
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/9qhWqs2YJA"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

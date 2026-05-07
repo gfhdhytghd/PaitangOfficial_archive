@@ -1,0 +1,733 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1903855249909334181",
+    "created_at": "2025-03-24T09:09:58.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-03-24T10:09:58.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1904098354684137788"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "nianyeqiu",
+          "id": "1622921797111775233"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1904098354684137788",
+    "in_reply_to_user_id": "1622921797111775233",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1904098264942780554"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nianyeqiu 我知道了"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林替代品｜Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大商｜ADHD/ASD贴贴大欢迎～ ｜ENG OK👌不接单、X/✈️：客服@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 80,
+                "end": 94,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+        "name": "☯️🧬無極生物科技会社",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1903380621906583552/O1eCdTts_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8850,
+          "following_count": 389,
+          "tweet_count": 11830,
+          "listed_count": 28,
+          "like_count": 6887,
+          "media_count": 1461
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-02-07T11:37:07.000Z",
+        "description": "177/51/16/0/INFP|坐标内蒙呼市|欢迎互 fo 约饭扩列出勤|乌蒙痴/焦虑抑郁/ADHD|激推丹恒/美团月付|梦想是有很多很多好朋友😈🇨🇳🏳️‍🌈🏳️‍⚧️🇺🇸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/YWGaQ3QUdu",
+                "expanded_url": "http://t.me/mc_nianyeqiu",
+                "display_url": "t.me/mc_nianyeqiu"
+              }
+            ]
+          }
+        },
+        "id": "1622921797111775233",
+        "location": "1.3km",
+        "name": "粘液球·AAA下水道专业添堵",
+        "pinned_tweet_id": "1854730365921046852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1843856596562259971/pxyFK0LY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1618,
+          "following_count": 550,
+          "tweet_count": 1713,
+          "listed_count": 0,
+          "like_count": 6941,
+          "media_count": 335
+        },
+        "url": "https://t.co/YWGaQ3QUdu",
+        "username": "nianyeqiu",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1903855249909334181",
+        "created_at": "2025-03-24T09:09:58.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-03-24T10:09:58.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1904098354684137788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "nianyeqiu",
+              "id": "1622921797111775233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1904098354684137788",
+        "in_reply_to_user_id": "1622921797111775233",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1904098264942780554"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nianyeqiu 我知道了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1622921797111775233",
+        "conversation_id": "1903855249909334181",
+        "created_at": "2025-03-24T09:09:37.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-03-24T10:09:37.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1904098264942780554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1904098264942780554",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1904071270372909474"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 对"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1904071270372909474": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:28:59Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1904071270372909474",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1903855249909334181",
+                "created_at": "2025-03-24T07:22:21.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-03-24T08:22:21.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1904071270372909474"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "nianyeqiu",
+                      "id": "1622921797111775233"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1904071270372909474",
+                "in_reply_to_user_id": "1622921797111775233",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1903855249909334181"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@nianyeqiu 内蒙人？"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1903855240035934208",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GmvaQPYboAAEF6j.jpg",
+                    "width": 1536
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林替代品｜Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大商｜ADHD/ASD贴贴大欢迎～ ｜ENG OK👌不接单、X/✈️：客服@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 80,
+                            "end": 94,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生物科技会社",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1903380621906583552/O1eCdTts_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8849,
+                      "following_count": 389,
+                      "tweet_count": 11820,
+                      "listed_count": 28,
+                      "like_count": 6884,
+                      "media_count": 1461
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-02-07T11:37:07.000Z",
+                    "description": "177/51/16/0/INFP|坐标内蒙呼市|欢迎互 fo 约饭扩列出勤|乌蒙痴/焦虑抑郁/ADHD|激推丹恒/美团月付|梦想是有很多很多好朋友😈🇨🇳🏳️‍🌈🏳️‍⚧️🇺🇸",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YWGaQ3QUdu",
+                            "expanded_url": "http://t.me/mc_nianyeqiu",
+                            "display_url": "t.me/mc_nianyeqiu"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1622921797111775233",
+                    "location": "1.3km",
+                    "name": "粘液球·AAA下水道专业添堵",
+                    "pinned_tweet_id": "1854730365921046852",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1843856596562259971/pxyFK0LY_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1618,
+                      "following_count": 550,
+                      "tweet_count": 1712,
+                      "listed_count": 0,
+                      "like_count": 6941,
+                      "media_count": 335
+                    },
+                    "url": "https://t.co/YWGaQ3QUdu",
+                    "username": "nianyeqiu",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1903855249909334181",
+                    "created_at": "2025-03-24T07:22:21.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-03-24T08:22:21.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1904071270372909474"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "nianyeqiu",
+                          "id": "1622921797111775233"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1904071270372909474",
+                    "in_reply_to_user_id": "1622921797111775233",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1903855249909334181"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@nianyeqiu 内蒙人？"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1903855240035934208"
+                      ]
+                    },
+                    "author_id": "1622921797111775233",
+                    "conversation_id": "1903855249909334181",
+                    "created_at": "2025-03-23T17:03:58.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-03-23T18:03:58.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1903855249909334181"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 47,
+                          "end": 70,
+                          "url": "https://t.co/DaGtqvp8Gi",
+                          "expanded_url": "https://x.com/nianyeqiu/status/1903855249909334181/photo/1",
+                          "display_url": "pic.x.com/DaGtqvp8Gi",
+                          "media_key": "3_1903855240035934208"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1903855249909334181",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 8,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 490
+                    },
+                    "reply_settings": "everyone",
+                    "text": "这个东西有什么讲究吗\n会对我造成什么影响吗\n有没有懂的可以跟我讲讲吗\n为什么放在我房间旁边… https://t.co/DaGtqvp8Gi"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1903855249909334181",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1903855249909334181",
+                "created_at": "2025-03-24T07:22:21.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-03-24T08:22:21.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1904071270372909474"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "nianyeqiu",
+                      "id": "1622921797111775233"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1904071270372909474",
+                "in_reply_to_user_id": "1622921797111775233",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1903855249909334181"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@nianyeqiu 内蒙人？"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1903855240035934208",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GmvaQPYboAAEF6j.jpg",
+                    "width": 1536
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林替代品｜Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大商｜ADHD/ASD贴贴大欢迎～ ｜ENG OK👌不接单、X/✈️：客服@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 80,
+                            "end": 94,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生物科技会社",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1903380621906583552/O1eCdTts_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8849,
+                      "following_count": 389,
+                      "tweet_count": 11820,
+                      "listed_count": 28,
+                      "like_count": 6884,
+                      "media_count": 1461
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-02-07T11:37:07.000Z",
+                    "description": "177/51/16/0/INFP|坐标内蒙呼市|欢迎互 fo 约饭扩列出勤|乌蒙痴/焦虑抑郁/ADHD|激推丹恒/美团月付|梦想是有很多很多好朋友😈🇨🇳🏳️‍🌈🏳️‍⚧️🇺🇸",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YWGaQ3QUdu",
+                            "expanded_url": "http://t.me/mc_nianyeqiu",
+                            "display_url": "t.me/mc_nianyeqiu"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1622921797111775233",
+                    "location": "1.3km",
+                    "name": "粘液球·AAA下水道专业添堵",
+                    "pinned_tweet_id": "1854730365921046852",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1843856596562259971/pxyFK0LY_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1618,
+                      "following_count": 550,
+                      "tweet_count": 1712,
+                      "listed_count": 0,
+                      "like_count": 6941,
+                      "media_count": 335
+                    },
+                    "url": "https://t.co/YWGaQ3QUdu",
+                    "username": "nianyeqiu",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1903855249909334181",
+                    "created_at": "2025-03-24T07:22:21.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-03-24T08:22:21.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1904071270372909474"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "nianyeqiu",
+                          "id": "1622921797111775233"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1904071270372909474",
+                    "in_reply_to_user_id": "1622921797111775233",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1903855249909334181"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@nianyeqiu 内蒙人？"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1903855240035934208"
+                      ]
+                    },
+                    "author_id": "1622921797111775233",
+                    "conversation_id": "1903855249909334181",
+                    "created_at": "2025-03-23T17:03:58.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-03-23T18:03:58.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1903855249909334181"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 47,
+                          "end": 70,
+                          "url": "https://t.co/DaGtqvp8Gi",
+                          "expanded_url": "https://x.com/nianyeqiu/status/1903855249909334181/photo/1",
+                          "display_url": "pic.x.com/DaGtqvp8Gi",
+                          "media_key": "3_1903855240035934208"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1903855249909334181",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 8,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 490
+                    },
+                    "reply_settings": "everyone",
+                    "text": "这个东西有什么讲究吗\n会对我造成什么影响吗\n有没有懂的可以跟我讲讲吗\n为什么放在我房间旁边… https://t.co/DaGtqvp8Gi"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

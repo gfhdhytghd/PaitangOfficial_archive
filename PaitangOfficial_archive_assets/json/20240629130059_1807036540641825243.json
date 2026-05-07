@@ -1,0 +1,315 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1807034857396273187",
+    "created_at": "2024-06-29T13:00:59.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-29T14:00:59.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1807036540641825243"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "wuren_Ltd",
+          "id": "1578364241362309120"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1807036540641825243",
+    "in_reply_to_user_id": "1578364241362309120",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1807036231647429063"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wuren_Ltd 张天师"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%  小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 150,
+                "end": 160,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1805268628465647833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7335,
+          "following_count": 348,
+          "tweet_count": 8489,
+          "listed_count": 24,
+          "like_count": 5265
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-10-07T12:39:05.000Z",
+        "description": "关于我在想什么\n满洲人属\n政治观点大约是坐标系平面卷成球，原点与对点连线上的任意点\n功德箱开放，不知道你为什么想给我钱但是来者不拒\ntelegram开放，与私信一起随机回复，看心情\n加我steam好友：1055344426\n招梦2记，collective unconscious搭子\n吉祥动物：🦉",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/iFROPBi7fT",
+                "expanded_url": "http://t.me/siham20020",
+                "display_url": "t.me/siham20020"
+              }
+            ]
+          }
+        },
+        "id": "1578364241362309120",
+        "location": "龙转回",
+        "name": "无人™",
+        "pinned_tweet_id": "1783063814873001993",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1665396934222417920/uaQI3fmq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1858,
+          "following_count": 1181,
+          "tweet_count": 14008,
+          "listed_count": 19,
+          "like_count": 14329
+        },
+        "url": "https://t.co/iFROPBi7fT",
+        "username": "wuren_Ltd",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1807034857396273187",
+        "created_at": "2024-06-29T13:00:59.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-29T14:00:59.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1807036540641825243"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "wuren_Ltd",
+              "id": "1578364241362309120"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1807036540641825243",
+        "in_reply_to_user_id": "1578364241362309120",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1807036231647429063"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wuren_Ltd 张天师"
+      },
+      {
+        "attachments": {},
+        "author_id": "1578364241362309120",
+        "conversation_id": "1807034857396273187",
+        "created_at": "2024-06-29T12:59:45.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-29T13:59:45.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1807036231647429063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1807036231647429063",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1807034857396273187"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 什么祖师爷，哪一行的"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1807034857396273187": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:21:07Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1807034857396273187",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1807034857396273187",
+                "created_at": "2024-06-29T12:54:17.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-06-29T13:54:17.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1807034857396273187"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1807034857396273187",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "刚上山在心里问完祖师爷一个自己困惑已久的问题\n\n我下山的时候马上派了一个他的人告诉我了答案，并开车送我下山🥺"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%  小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 150,
+                            "end": 160,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1805268628465647833",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7336,
+                      "following_count": 348,
+                      "tweet_count": 8488,
+                      "listed_count": 24,
+                      "like_count": 5263
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1807034857396273187",
+                    "created_at": "2024-06-29T12:54:17.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-06-29T13:54:17.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1807034857396273187"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1807034857396273187",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "刚上山在心里问完祖师爷一个自己困惑已久的问题\n\n我下山的时候马上派了一个他的人告诉我了答案，并开车送我下山🥺"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

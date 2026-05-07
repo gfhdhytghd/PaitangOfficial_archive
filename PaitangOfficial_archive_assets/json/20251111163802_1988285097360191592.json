@@ -1,0 +1,587 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1988198686657274105",
+    "created_at": "2025-11-11T16:38:02.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-11-11T17:38:02.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1988285097360191592"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1988285097360191592",
+    "in_reply_to_user_id": "1456231777224347651",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1988205708404465891"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dDguwkiRkZcCSrt 你不发自己照片哪来的对象"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9846,
+          "following_count": 543,
+          "tweet_count": 13703,
+          "listed_count": 27,
+          "like_count": 8017,
+          "media_count": 1639
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "江湖有缘再见",
+        "id": "1456231777224347651",
+        "name": "无名",
+        "pinned_tweet_id": "1971865828070248539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 312,
+          "following_count": 72,
+          "tweet_count": 8902,
+          "listed_count": 0,
+          "like_count": 3313,
+          "media_count": 653
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1988198686657274105",
+        "created_at": "2025-11-11T16:38:02.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-11T17:38:02.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1988285097360191592"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1988285097360191592",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1988205708404465891"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt 你不发自己照片哪来的对象"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1988205708404465891",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1988205708404465891",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1988205708404465891].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1988205708404465891": {
+        "version": 1,
+        "fetched_at": "2026-05-07T08:32:00Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1988205708404465891",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "in_reply_to_user_id": "1272405078683430913",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 3,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 75
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-11-11T12:22:34.000Z"
+                },
+                "id": "1988205708404465891",
+                "reply_settings": "everyone",
+                "lang": "zh",
+                "created_at": "2025-11-11T11:22:34.000Z",
+                "possibly_sensitive": false,
+                "conversation_id": "1988198686657274105",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1988198686657274105"
+                  }
+                ],
+                "edit_history_tweet_ids": [
+                  "1988205708404465891"
+                ],
+                "author_id": "1456231777224347651",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "text": "@PaitangOfficial 申请加入💊圈，小女友去哪领🥺"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "username": "dDguwkiRkZcCSrt",
+                    "verified": false,
+                    "protected": false,
+                    "id": "1456231777224347651",
+                    "description": "江湖有缘再见",
+                    "created_at": "2021-11-04T12:08:26.000Z",
+                    "public_metrics": {
+                      "followers_count": 326,
+                      "following_count": 78,
+                      "tweet_count": 11138,
+                      "listed_count": 0,
+                      "like_count": 4164,
+                      "media_count": 797
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+                    "name": "无名"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1988198686657274105",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1988198686657274105",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1988198686657274105].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1988198686657274105",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1988198686657274105",
+                "created_at": "2025-11-11T10:56:21.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-11-11T11:56:21.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1988199111842230348"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 4,
+                      "end": 18,
+                      "username": "Idontselldrug",
+                      "id": "1986452594206838785"
+                    },
+                    {
+                      "start": 20,
+                      "end": 32,
+                      "username": "NashiMoe233",
+                      "id": "1726969617850286080"
+                    },
+                    {
+                      "start": 34,
+                      "end": 48,
+                      "username": "CoilofFaraday",
+                      "id": "1355178308460187653"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1988199111842230348",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1988198686657274105"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "说的就是@Idontselldrug  @NashiMoe233  @CoilofFaraday"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9838,
+                      "following_count": 542,
+                      "tweet_count": 13686,
+                      "listed_count": 27,
+                      "like_count": 8004,
+                      "media_count": 1638
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-11-06T15:16:27.000Z",
+                    "description": "已转生，互关寻回中 人在加拿大 埃德蒙顿的推友快来找我玩",
+                    "id": "1986452594206838785",
+                    "location": "Alberta, Canada",
+                    "name": "VVV从头再来",
+                    "pinned_tweet_id": "1986495207203086489",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 291,
+                      "following_count": 130,
+                      "tweet_count": 71,
+                      "listed_count": 0,
+                      "like_count": 63,
+                      "media_count": 9
+                    },
+                    "username": "Idontselldrug",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-11-21T14:23:48.000Z",
+                    "description": "我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨不回答药物滥用相关问题丨💜@Rinko_zero8964",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 49,
+                            "end": 64,
+                            "username": "Rinko_zero8964"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1726969617850286080",
+                    "location": "天目山路305号",
+                    "name": "涙の販売機",
+                    "pinned_tweet_id": "1942953404315394445",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1978850989756014592/OU24UMSh_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1806,
+                      "following_count": 195,
+                      "tweet_count": 11836,
+                      "listed_count": 3,
+                      "like_count": 20694,
+                      "media_count": 586
+                    },
+                    "username": "NashiMoe233",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-01-29T15:37:49.000Z",
+                    "description": "no I don’t have a fucking profile 最爱的小豹@yoselindead🐆",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/dtOyzU5Rv6",
+                            "expanded_url": "http://www.github.com/coiloffaraday",
+                            "display_url": "github.com/coiloffaraday"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 39,
+                            "end": 51,
+                            "username": "yoselindead"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1355178308460187653",
+                    "location": "Zhejiang",
+                    "name": "Faraday",
+                    "pinned_tweet_id": "1966875019822477415",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1987410658934358016/69Dk5ABQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 408,
+                      "following_count": 506,
+                      "tweet_count": 2412,
+                      "listed_count": 1,
+                      "like_count": 434,
+                      "media_count": 83
+                    },
+                    "url": "https://t.co/dtOyzU5Rv6",
+                    "username": "CoilofFaraday",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1988198686657274105",
+                    "created_at": "2025-11-11T10:56:21.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-11-11T11:56:21.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1988199111842230348"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 4,
+                          "end": 18,
+                          "username": "Idontselldrug",
+                          "id": "1986452594206838785"
+                        },
+                        {
+                          "start": 20,
+                          "end": 32,
+                          "username": "NashiMoe233",
+                          "id": "1726969617850286080"
+                        },
+                        {
+                          "start": 34,
+                          "end": 48,
+                          "username": "CoilofFaraday",
+                          "id": "1355178308460187653"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1988199111842230348",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1988198686657274105"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "说的就是@Idontselldrug  @NashiMoe233  @CoilofFaraday"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1988198686657274105",
+                    "created_at": "2025-11-11T10:54:40.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-11-11T11:54:40.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1988198686657274105"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1988198686657274105",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 3
+                    },
+                    "reply_settings": "everyone",
+                    "text": "笑死了 你们药圈人怎么一个个都有小女友🤣"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

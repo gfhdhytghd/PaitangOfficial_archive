@@ -1,0 +1,404 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1964729355436982451",
+    "created_at": "2025-09-07T16:51:04.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-09-07T17:51:04.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1964733165416992868"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1964733165416992868",
+    "in_reply_to_user_id": "1456231777224347651",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1964733008680026475"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dDguwkiRkZcCSrt 成期货了 比黄金保值"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1964228445598011661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9518,
+          "following_count": 525,
+          "tweet_count": 13284,
+          "listed_count": 27,
+          "like_count": 7660,
+          "media_count": 1591
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "",
+        "id": "1456231777224347651",
+        "name": "无名",
+        "pinned_tweet_id": "1922871209764560922",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 63,
+          "tweet_count": 8416,
+          "listed_count": 0,
+          "like_count": 3051,
+          "media_count": 596
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1964729355436982451",
+        "created_at": "2025-09-07T16:51:04.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-07T17:51:04.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1964733165416992868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1964733165416992868",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1964733008680026475"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt 成期货了 比黄金保值"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1964733008680026475",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1964733008680026475",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1964733008680026475].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1964733008680026475": {
+        "version": 1,
+        "fetched_at": "2026-05-07T09:23:33Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1964733008680026475",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "author_id": "1456231777224347651",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-07T17:50:26.000Z"
+                },
+                "text": "@PaitangOfficial 支持🙄",
+                "conversation_id": "1964729355436982451",
+                "possibly_sensitive": false,
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "lang": "ja",
+                "id": "1964733008680026475",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 56
+                },
+                "in_reply_to_user_id": "1272405078683430913",
+                "created_at": "2025-09-07T16:50:26.000Z",
+                "edit_history_tweet_ids": [
+                  "1964733008680026475"
+                ],
+                "reply_settings": "everyone",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1964729355436982451"
+                  }
+                ]
+              },
+              "includes": {
+                "users": [
+                  {
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+                    "protected": false,
+                    "description": "江湖有缘再见",
+                    "username": "dDguwkiRkZcCSrt",
+                    "id": "1456231777224347651",
+                    "name": "无名",
+                    "created_at": "2021-11-04T12:08:26.000Z",
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 326,
+                      "following_count": 78,
+                      "tweet_count": 11138,
+                      "listed_count": 0,
+                      "like_count": 4164,
+                      "media_count": 797
+                    }
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1964729355436982451",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1964729355436982451",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1964729355436982451].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1964729355436982451",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1964729355436982451",
+                "created_at": "2025-09-07T16:35:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-09-07T17:35:55.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1964729355436982451"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1964729355436982451",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "哈人 我🍄总共就100个被人一次性买掉20个 😱😱😱接下来要涨到788了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1964228445598011661",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9518,
+                      "following_count": 525,
+                      "tweet_count": 13280,
+                      "listed_count": 27,
+                      "like_count": 7660,
+                      "media_count": 1591
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1964729355436982451",
+                    "created_at": "2025-09-07T16:35:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-09-07T17:35:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1964729355436982451"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1964729355436982451",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "哈人 我🍄总共就100个被人一次性买掉20个 😱😱😱接下来要涨到788了"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

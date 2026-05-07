@@ -1,0 +1,397 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1956366005350895821",
+    "created_at": "2025-08-16T03:20:09.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-08-16T04:20:09.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1956556560257491396"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "han_zi53015",
+          "id": "1756228033558843392"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1956556560257491396",
+    "in_reply_to_user_id": "1756228033558843392",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1956521357325524992"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@han_zi53015 白切鸡点豉油"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_1956521354280468480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Gyb1zj1agAA1Srp.jpg",
+        "width": 1538
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang tg客服 @paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              },
+              {
+                "start": 102,
+                "end": 116,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1955566211783389373",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9282,
+          "following_count": 507,
+          "tweet_count": 12838,
+          "listed_count": 25,
+          "like_count": 7521,
+          "media_count": 1536
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-10T08:06:25.000Z",
+        "description": "阴暗b罢了（）",
+        "id": "1756228033558843392",
+        "name": "星语",
+        "pinned_tweet_id": "1857289377023774871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 369,
+          "following_count": 492,
+          "tweet_count": 6087,
+          "listed_count": 1,
+          "like_count": 25279,
+          "media_count": 355
+        },
+        "username": "han_zi53015",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1956366005350895821",
+        "created_at": "2025-08-16T03:20:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-16T04:20:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1956556560257491396"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "han_zi53015",
+              "id": "1756228033558843392"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1956556560257491396",
+        "in_reply_to_user_id": "1756228033558843392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1956521357325524992"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@han_zi53015 白切鸡点豉油"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1956521354280468480"
+          ]
+        },
+        "author_id": "1756228033558843392",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+            }
+          }
+        ],
+        "conversation_id": "1956366005350895821",
+        "created_at": "2025-08-16T01:00:16.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-16T02:00:16.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1956521357325524992"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ],
+          "urls": [
+            {
+              "start": 44,
+              "end": 67,
+              "url": "https://t.co/ZOQx3fDPlw",
+              "expanded_url": "https://x.com/han_zi53015/status/1956521357325524992/photo/1",
+              "display_url": "pic.x.com/ZOQx3fDPlw",
+              "media_key": "3_1956521354280468480"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1956521357325524992",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1956366005350895821"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 之前去广州餐厅有做，但是我一个人吃吃不了那么多就没点 https://t.co/ZOQx3fDPlw"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1956366005350895821": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:13:09Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1956366005350895821",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1956366005350895821",
+                "created_at": "2025-08-15T14:42:57.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-08-15T15:42:57.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1956366005350895821"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1956366005350895821",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "有人吃过鹿肉吗 说说什么味道"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang tg客服 @paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          },
+                          {
+                            "start": 102,
+                            "end": 116,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1955566211783389373",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9285,
+                      "following_count": 506,
+                      "tweet_count": 12822,
+                      "listed_count": 25,
+                      "like_count": 7518,
+                      "media_count": 1536
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1956366005350895821",
+                    "created_at": "2025-08-15T14:42:57.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-08-15T15:42:57.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1956366005350895821"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1956366005350895821",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "有人吃过鹿肉吗 说说什么味道"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

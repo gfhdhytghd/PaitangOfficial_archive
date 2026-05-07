@@ -1,0 +1,460 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1819669144452911272",
+    "created_at": "2024-08-03T09:40:02.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-03T10:40:02.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1819669546435002603"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "zhngl180356",
+          "id": "1743637177630601216"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1819669546435002603",
+    "in_reply_to_user_id": "1743637177630601216",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1819669434950467848"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhngl180356 我是阿风"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8006,
+          "following_count": 357,
+          "tweet_count": 8971,
+          "listed_count": 24,
+          "like_count": 5368
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-06T14:15:01.000Z",
+        "description": "学习中适应能力强肉体修炼者，强大意志力下限低，提高上限中，神经科学初学者，药理学初学者，骇道教，理性主义，生物黑客，反对滥用药物，娱乐用药",
+        "id": "1743637177630601216",
+        "name": "GABA",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745123935451250688/qpWOXoDT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 27,
+          "tweet_count": 83,
+          "listed_count": 0,
+          "like_count": 190
+        },
+        "username": "zhngl180356",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1819669144452911272",
+        "created_at": "2024-08-03T09:40:02.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T10:40:02.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819669546435002603"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "zhngl180356",
+              "id": "1743637177630601216"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819669546435002603",
+        "in_reply_to_user_id": "1743637177630601216",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819669434950467848"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhngl180356 我是阿风"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1819669424997388288"
+          ]
+        },
+        "author_id": "1743637177630601216",
+        "conversation_id": "1819669144452911272",
+        "created_at": "2024-08-03T09:39:35.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T10:39:35.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819669434950467848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ],
+          "urls": [
+            {
+              "start": 17,
+              "end": 40,
+              "url": "https://t.co/ypkXCiJmNK",
+              "expanded_url": "https://twitter.com/zhngl180356/status/1819669434950467848/photo/1",
+              "display_url": "pic.twitter.com/ypkXCiJmNK",
+              "media_key": "3_1819669424997388288"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819669434950467848",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819669144452911272"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial https://t.co/ypkXCiJmNK"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1819669434950467848": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:13:55Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1819669434950467848",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-03T10:39:35.000Z"
+                },
+                "possibly_sensitive": false,
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 17,
+                      "end": 40,
+                      "url": "https://t.co/ypkXCiJmNK",
+                      "expanded_url": "https://x.com/zhngl180356/status/1819669434950467848/photo/1",
+                      "display_url": "pic.x.com/ypkXCiJmNK",
+                      "media_key": "3_1819669424997388288"
+                    }
+                  ],
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "author_id": "1743637177630601216",
+                "id": "1819669434950467848",
+                "in_reply_to_user_id": "1272405078683430913",
+                "reply_settings": "everyone",
+                "text": "@PaitangOfficial https://t.co/ypkXCiJmNK",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1819669144452911272"
+                  }
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 132
+                },
+                "attachments": {
+                  "media_keys": [
+                    "3_1819669424997388288"
+                  ]
+                },
+                "created_at": "2024-08-03T09:39:35.000Z",
+                "lang": "qme",
+                "edit_history_tweet_ids": [
+                  "1819669434950467848"
+                ],
+                "conversation_id": "1819669144452911272"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1588,
+                    "type": "photo",
+                    "width": 1079,
+                    "url": "https://pbs.twimg.com/media/GUDDs3Wb0AAPJY5.jpg",
+                    "media_key": "3_1819669424997388288"
+                  }
+                ],
+                "users": [
+                  {
+                    "verified": false,
+                    "name": "☯️🧬大型神经元",
+                    "created_at": "2024-01-06T14:15:01.000Z",
+                    "username": "zhngl180356",
+                    "protected": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1859532769594048512/bwdC5h00_normal.jpg",
+                    "public_metrics": {
+                      "followers_count": 136,
+                      "following_count": 71,
+                      "tweet_count": 208,
+                      "listed_count": 1,
+                      "like_count": 329,
+                      "media_count": 55
+                    },
+                    "description": "肌肥大训练两年|体脂管理｜生物黑客｜合理使用药物｜互帮互助｜劳二次元｜性取向正常｜180cm/85kg",
+                    "id": "1743637177630601216",
+                    "location": "西伯利亚挖红薯"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1819669144452911272",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1819669144452911272",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1819669144452911272].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "1819669144452911272": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:13:55Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1819669144452911272",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1819669138891313152"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1819669144452911272",
+                "created_at": "2024-08-03T09:38:26.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-03T10:38:26.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1819669144452911272"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 13,
+                      "end": 36,
+                      "url": "https://t.co/v4kplHGlc5",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1819669144452911272/photo/1",
+                      "display_url": "pic.twitter.com/v4kplHGlc5",
+                      "media_key": "3_1819669138891313152"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1819669144452911272",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 1
+                },
+                "reply_settings": "everyone",
+                "text": "这东西不能我一个人看到😋 https://t.co/v4kplHGlc5"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1065,
+                    "media_key": "3_1819669138891313152",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GUDDcNhbkAAxB3l.jpg",
+                    "width": 1079
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8006,
+                      "following_count": 357,
+                      "tweet_count": 8970,
+                      "listed_count": 24,
+                      "like_count": 5368
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1819669138891313152"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1819669144452911272",
+                    "created_at": "2024-08-03T09:38:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-03T10:38:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819669144452911272"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 13,
+                          "end": 36,
+                          "url": "https://t.co/v4kplHGlc5",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1819669144452911272/photo/1",
+                          "display_url": "pic.twitter.com/v4kplHGlc5",
+                          "media_key": "3_1819669138891313152"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819669144452911272",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 1
+                    },
+                    "reply_settings": "everyone",
+                    "text": "这东西不能我一个人看到😋 https://t.co/v4kplHGlc5"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

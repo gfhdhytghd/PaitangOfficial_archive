@@ -1,0 +1,727 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1980285826094489951",
+    "created_at": "2025-10-22T10:23:44.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-10-22T11:23:44.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1980943144318640438"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "zwzsbytt",
+          "id": "1730288727271075840"
+        },
+        {
+          "start": 10,
+          "end": 26,
+          "username": "Cheese_Ghostfox",
+          "id": "1620506107306479617"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1980943144318640438",
+    "in_reply_to_user_id": "1730288727271075840",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1980942655900271008"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zwzsbytt @Cheese_Ghostfox 你很有趣"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1980887590195859503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1967686157631987712/DUjlsOQP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9625,
+          "following_count": 537,
+          "tweet_count": 13438,
+          "listed_count": 26,
+          "like_count": 7725,
+          "media_count": 1610
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2023-11-30T18:12:43.000Z",
+        "description": "称呼我为121，努力复学中，➕V🚪88/188嘘寒问暖不如直接打钱，我真的真的很缺钱TT我喜欢安定的生活。女孩子看成分fo，谢谢…祝大家都永远幸福，永远永远幸福。不要随便和我说话我的信息处理暂时出了问题。接受口令和赞赏码",
+        "id": "1730288727271075840",
+        "location": "有🚪88+仅聊天你开心的话可以给我更多，请安静地认识我吧",
+        "name": "不要和我说话除非给我钱",
+        "pinned_tweet_id": "1956284046381551940",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902335179605389312/WAlqEaux_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 345,
+          "following_count": 320,
+          "tweet_count": 3109,
+          "listed_count": 0,
+          "like_count": 1610,
+          "media_count": 428
+        },
+        "username": "zwzsbytt",
+        "verified": false
+      },
+      {
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "单线程狐狐与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨MtX无证药娘(?)🏳️‍⚧️丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨燦若花火的生命，无法用只言片语概括丨裡推 @HEX_Ghostfox丨恋人 @YekaseSuiso2022",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 123,
+                "end": 136,
+                "username": "HEX_Ghostfox"
+              },
+              {
+                "start": 140,
+                "end": 156,
+                "username": "YekaseSuiso2022"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "location": "-0.15m",
+        "name": "☯️🧬暗号通貨戦士霊狐🏳️‍⚧️",
+        "pinned_tweet_id": "1971908706771304723",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1945506638892355584/vuuDoKyJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 615,
+          "following_count": 988,
+          "tweet_count": 2487,
+          "listed_count": 2,
+          "like_count": 8817,
+          "media_count": 260
+        },
+        "username": "Cheese_Ghostfox",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1980285826094489951",
+        "created_at": "2025-10-22T10:23:44.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-10-22T11:23:44.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1980943144318640438"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "zwzsbytt",
+              "id": "1730288727271075840"
+            },
+            {
+              "start": 10,
+              "end": 26,
+              "username": "Cheese_Ghostfox",
+              "id": "1620506107306479617"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1980943144318640438",
+        "in_reply_to_user_id": "1730288727271075840",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1980942655900271008"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zwzsbytt @Cheese_Ghostfox 你很有趣"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1730288727271075840",
+        "conversation_id": "1980285826094489951",
+        "created_at": "2025-10-22T10:21:47.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-10-22T11:21:47.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1980942655900271008"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 33,
+              "username": "Cheese_Ghostfox",
+              "id": "1620506107306479617"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1980942655900271008",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1980923804932243913"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @Cheese_Ghostfox 确实是这样的啊 时间本来就是人造观念"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1980923804932243913": {
+        "version": 1,
+        "fetched_at": "2026-05-07T09:04:29Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1980923804932243913",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1980285826094489951",
+                "created_at": "2025-10-22T09:06:53.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-10-22T10:06:53.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1980923804932243913"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cheese_Ghostfox",
+                      "id": "1620506107306479617"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1980923804932243913",
+                "in_reply_to_user_id": "1620506107306479617",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1980285826094489951"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Cheese_Ghostfox 我在怀疑转世的时间线不一定是线性的"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1980887590195859503",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1967686157631987712/DUjlsOQP_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9621,
+                      "following_count": 535,
+                      "tweet_count": 13431,
+                      "listed_count": 26,
+                      "like_count": 7719,
+                      "media_count": 1610
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "description": "单线程狐狐与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨MtX无证药娘(?)🏳️‍⚧️丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨燦若花火的生命，无法用只言片语概括丨裡推 @HEX_Ghostfox丨恋人 @YekaseSuiso2022",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 123,
+                            "end": 136,
+                            "username": "HEX_Ghostfox"
+                          },
+                          {
+                            "start": 140,
+                            "end": 156,
+                            "username": "YekaseSuiso2022"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1620506107306479617",
+                    "location": "-0.15m",
+                    "name": "☯️🧬暗号通貨戦士霊狐🏳️‍⚧️",
+                    "pinned_tweet_id": "1971908706771304723",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1945506638892355584/vuuDoKyJ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 616,
+                      "following_count": 988,
+                      "tweet_count": 2482,
+                      "listed_count": 2,
+                      "like_count": 8807,
+                      "media_count": 260
+                    },
+                    "username": "Cheese_Ghostfox",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1980285826094489951",
+                    "created_at": "2025-10-22T09:06:53.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-10-22T10:06:53.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1980923804932243913"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "Cheese_Ghostfox",
+                          "id": "1620506107306479617"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1980923804932243913",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1980285826094489951"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Cheese_Ghostfox 我在怀疑转世的时间线不一定是线性的"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1620506107306479617",
+                    "conversation_id": "1980285826094489951",
+                    "created_at": "2025-10-20T14:51:47.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-10-20T15:51:47.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1980285826094489951"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1980285826094489951",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 8,
+                      "like_count": 17,
+                      "quote_count": 0,
+                      "bookmark_count": 2,
+                      "impression_count": 1509
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我们没必要害怕死亡–关于相对论，时间，主观意识与死亡的遐思\n所谓「时间」无非是生物的一种主观概念。时间单位，计时工具，这些无非是为了在不同个体(或者说不同系统–一种物理学概念)中统一时间这个概念，而实际的主观时间流速只有这个个体有实感\n(回复续)"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1980285826094489951",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1980285826094489951",
+                "created_at": "2025-10-22T09:06:53.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-10-22T10:06:53.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1980923804932243913"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cheese_Ghostfox",
+                      "id": "1620506107306479617"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1980923804932243913",
+                "in_reply_to_user_id": "1620506107306479617",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1980285826094489951"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Cheese_Ghostfox 我在怀疑转世的时间线不一定是线性的"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1980887590195859503",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1967686157631987712/DUjlsOQP_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9621,
+                      "following_count": 535,
+                      "tweet_count": 13431,
+                      "listed_count": 26,
+                      "like_count": 7719,
+                      "media_count": 1610
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "description": "单线程狐狐与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨MtX无证药娘(?)🏳️‍⚧️丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨燦若花火的生命，无法用只言片语概括丨裡推 @HEX_Ghostfox丨恋人 @YekaseSuiso2022",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 123,
+                            "end": 136,
+                            "username": "HEX_Ghostfox"
+                          },
+                          {
+                            "start": 140,
+                            "end": 156,
+                            "username": "YekaseSuiso2022"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1620506107306479617",
+                    "location": "-0.15m",
+                    "name": "☯️🧬暗号通貨戦士霊狐🏳️‍⚧️",
+                    "pinned_tweet_id": "1971908706771304723",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1945506638892355584/vuuDoKyJ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 616,
+                      "following_count": 988,
+                      "tweet_count": 2482,
+                      "listed_count": 2,
+                      "like_count": 8807,
+                      "media_count": 260
+                    },
+                    "username": "Cheese_Ghostfox",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1980285826094489951",
+                    "created_at": "2025-10-22T09:06:53.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-10-22T10:06:53.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1980923804932243913"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "Cheese_Ghostfox",
+                          "id": "1620506107306479617"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1980923804932243913",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1980285826094489951"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Cheese_Ghostfox 我在怀疑转世的时间线不一定是线性的"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1620506107306479617",
+                    "conversation_id": "1980285826094489951",
+                    "created_at": "2025-10-20T14:51:47.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-10-20T15:51:47.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1980285826094489951"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1980285826094489951",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 8,
+                      "like_count": 17,
+                      "quote_count": 0,
+                      "bookmark_count": 2,
+                      "impression_count": 1509
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我们没必要害怕死亡–关于相对论，时间，主观意识与死亡的遐思\n所谓「时间」无非是生物的一种主观概念。时间单位，计时工具，这些无非是为了在不同个体(或者说不同系统–一种物理学概念)中统一时间这个概念，而实际的主观时间流速只有这个个体有实感\n(回复续)"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1824867004064715196",
+    "created_at": "2024-08-17T19:01:20.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-17T20:01:20.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1824884231761547413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "HKAssaultRifle",
+          "id": "1675814004378468355"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1824884231761547413",
+    "in_reply_to_user_id": "1675814004378468355",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1824884034247540917"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HKAssaultRifle 毁灭恋童癖"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "🚪114.51 可抵非绿 186/70 bady-fat 7-8.5%",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1824859930236740057",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824776780462587904/LDj8DvsQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8081,
+          "following_count": 391,
+          "tweet_count": 9282,
+          "listed_count": 24,
+          "like_count": 5435
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-03T10:29:33.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/2nOn9TfWyo",
+                "expanded_url": "http://specialforce.731.gov.jp",
+                "display_url": "specialforce.731.gov.jp"
+              }
+            ]
+          }
+        },
+        "id": "1675814004378468355",
+        "location": "💛🤍💜🖤🏳️‍🌈🏳️‍⚧️",
+        "name": "咏子姐",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1722839587289169920/LWTxoLbp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 739,
+          "tweet_count": 5090,
+          "listed_count": 1,
+          "like_count": 21666
+        },
+        "url": "https://t.co/2nOn9TfWyo",
+        "username": "HKAssaultRifle",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1824867004064715196",
+        "created_at": "2024-08-17T19:01:20.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-17T20:01:20.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1824884231761547413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "HKAssaultRifle",
+              "id": "1675814004378468355"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1824884231761547413",
+        "in_reply_to_user_id": "1675814004378468355",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1824884034247540917"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HKAssaultRifle 毁灭恋童癖"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1675814004378468355",
+        "conversation_id": "1824867004064715196",
+        "created_at": "2024-08-17T19:00:33.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-17T20:00:33.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1824884034247540917"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1824884034247540917",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1824867004064715196"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 111111大哥真毁灭人类吗"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1824867004064715196": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:07:23Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1824867004064715196",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1824867004064715196",
+                "created_at": "2024-08-17T17:58:13.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-17T18:58:13.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1824868350230712341"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1824868350230712341",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1824867004064715196"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "他们的目的\n\n1创造单一种族犯罪这一概念\n2不断自我转变以制造混乱\n3向儿童灌输色情及同性恋相关的知识\n4破坏学校和教师的教学\n5通过外来移民破坏社会治安\n6提倡药物滥用\n7使教会空洞化\n8制造对犯罪受害者有偏见的、不可靠的法律体系\n9造成人们依赖政府和国家福利\n10控制并愚弄媒体\n11鼓动家庭破裂"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "🚪114.51 可抵非绿 186/70 bady-fat 7-8.5%",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1824859930236740057",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1824776780462587904/LDj8DvsQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8083,
+                      "following_count": 390,
+                      "tweet_count": 9274,
+                      "listed_count": 24,
+                      "like_count": 5435
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1824867004064715196",
+                    "created_at": "2024-08-17T17:58:13.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-17T18:58:13.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1824868350230712341"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1824868350230712341",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1824867004064715196"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "他们的目的\n\n1创造单一种族犯罪这一概念\n2不断自我转变以制造混乱\n3向儿童灌输色情及同性恋相关的知识\n4破坏学校和教师的教学\n5通过外来移民破坏社会治安\n6提倡药物滥用\n7使教会空洞化\n8制造对犯罪受害者有偏见的、不可靠的法律体系\n9造成人们依赖政府和国家福利\n10控制并愚弄媒体\n11鼓动家庭破裂"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1824867004064715196",
+                    "created_at": "2024-08-17T17:52:52.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-17T18:52:52.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1824867004064715196"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1824867004064715196",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 46
+                    },
+                    "reply_settings": "everyone",
+                    "text": "删除后现代主义者\n\n删除法兰克福学派\n\n删除文化马克思主义者\n\n删除所有迷幻药物及大麻以及阿片\n\n这是真正人类的寄生虫和毁灭人类文明的东西"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1757012277838958725",
+    "created_at": "2024-11-14T07:14:01.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-14T08:14:01.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1856958749866693080"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "NANnan868",
+          "id": "1729161158924353536"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1856958749866693080",
+    "in_reply_to_user_id": "1729161158924353536",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1757012277838958725"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "@NANnan868 啊😧"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5% #本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 107,
+                "end": 117,
+                "tag": "本店只销售合法物品"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 128,
+                "end": 137,
+                "username": "Hagakuru"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1856891005976662307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8337,
+          "following_count": 331,
+          "tweet_count": 9971,
+          "listed_count": 25,
+          "like_count": 5534
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-27T15:32:03.000Z",
+        "description": "https://t.co/PF3VDaDa8F",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/PF3VDaDa8F",
+                "expanded_url": "https://xnmoe.com",
+                "display_url": "xnmoe.com"
+              }
+            ]
+          }
+        },
+        "id": "1729161158924353536",
+        "name": "未来鼠科技",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1850536249767198720/o8H9FoQH_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 77,
+          "tweet_count": 73,
+          "listed_count": 1,
+          "like_count": 366
+        },
+        "username": "NANnan868",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1757012277838958725",
+        "created_at": "2024-11-14T07:14:01.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-14T08:14:01.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1856958749866693080"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "NANnan868",
+              "id": "1729161158924353536"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1856958749866693080",
+        "in_reply_to_user_id": "1729161158924353536",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1757012277838958725"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "@NANnan868 啊😧"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1757012277838958725",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1757012277838958725",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1757012277838958725].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1757012277838958725": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:53:41Z",
+        "max_depth": 64,
+        "posts": [],
+        "terminal_error": {
+          "id": "1757012277838958725",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1757012277838958725]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1757012277838958725]."
+        }
+      }
+    }
+  }
+}

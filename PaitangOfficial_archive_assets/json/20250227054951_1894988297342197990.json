@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1894981930330005631",
+    "created_at": "2025-02-27T05:49:51.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-02-27T06:49:51.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1894988297342197990"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "Minokakay",
+          "id": "1597257668313260033"
+        }
+      ],
+      "urls": [
+        {
+          "start": 11,
+          "end": 34,
+          "url": "https://t.co/qTeNrmjCOn",
+          "expanded_url": "https://www.hubermanlab.com/newsletter/the-science-and-use-of-cold-exposure-for-health-and-performance",
+          "display_url": "hubermanlab.com/newsletter/the…",
+          "images": [
+            {
+              "url": "https://pbs.twimg.com/news_img/1892337226597437440/xurieddK?format=jpg&name=orig",
+              "width": 1516,
+              "height": 852
+            },
+            {
+              "url": "https://pbs.twimg.com/news_img/1892337226597437440/xurieddK?format=jpg&name=150x150",
+              "width": 150,
+              "height": 150
+            }
+          ],
+          "status": 200,
+          "title": "The Science & Use of Cold Exposure for Health & Performance",
+          "description": "Done correctly, deliberate cold exposure can positively affect brain and body health. I detail some of those benefits and how best to access them.",
+          "unwound_url": "https://www.hubermanlab.com/newsletter/the-science-and-use-of-cold-exposure-for-health-and-performance"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1894988297342197990",
+    "in_reply_to_user_id": "1597257668313260033",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1894982331238359219"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Minokakay https://t.co/qTeNrmjCOn"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌 #让人类保持理智确实是一种奢求",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "hashtags": [
+              {
+                "start": 111,
+                "end": 126,
+                "tag": "让人类保持理智确实是一种奢求"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 84,
+                "end": 98,
+                "username": "paitangcuzhi3"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "Nootropic/向知性藥",
+        "name": "☯️🧬無極生物科技公司",
+        "pinned_tweet_id": "1893902253808910351",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1893507154717315072/V2x7ffGN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8777,
+          "following_count": 377,
+          "tweet_count": 11534,
+          "listed_count": 26,
+          "like_count": 6665,
+          "media_count": 1412
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-11-28T15:54:46.000Z",
+        "description": "悲しくなるならそれでもいいなら，\nずっと一人で笑えよ。成渝半休学陰暗比高三生 阿斯ADHD Pansexual INFP MtX🇺🇦🏳️‍⚧️🏳️‍🌈 https://t.co/jLmgEIa7Rt",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 76,
+                "end": 99,
+                "url": "https://t.co/jLmgEIa7Rt",
+                "expanded_url": "http://t.me/minokakay",
+                "display_url": "t.me/minokakay"
+              }
+            ]
+          }
+        },
+        "id": "1597257668313260033",
+        "location": "重庆市精神卫生中心门诊5楼",
+        "name": "Minokakay （日雌泰补色诺",
+        "pinned_tweet_id": "1891554377909010835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5220,
+          "following_count": 809,
+          "tweet_count": 16329,
+          "listed_count": 26,
+          "like_count": 36428,
+          "media_count": 1020
+        },
+        "username": "Minokakay",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1894981930330005631",
+        "created_at": "2025-02-27T05:49:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-27T06:49:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1894988297342197990"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "Minokakay",
+              "id": "1597257668313260033"
+            }
+          ],
+          "urls": [
+            {
+              "start": 11,
+              "end": 34,
+              "url": "https://t.co/qTeNrmjCOn",
+              "expanded_url": "https://www.hubermanlab.com/newsletter/the-science-and-use-of-cold-exposure-for-health-and-performance",
+              "display_url": "hubermanlab.com/newsletter/the…",
+              "images": [
+                {
+                  "url": "https://pbs.twimg.com/news_img/1892337226597437440/xurieddK?format=jpg&name=orig",
+                  "width": 1516,
+                  "height": 852
+                },
+                {
+                  "url": "https://pbs.twimg.com/news_img/1892337226597437440/xurieddK?format=jpg&name=150x150",
+                  "width": 150,
+                  "height": 150
+                }
+              ],
+              "status": 200,
+              "title": "The Science & Use of Cold Exposure for Health & Performance",
+              "description": "Done correctly, deliberate cold exposure can positively affect brain and body health. I detail some of those benefits and how best to access them.",
+              "unwound_url": "https://www.hubermanlab.com/newsletter/the-science-and-use-of-cold-exposure-for-health-and-performance"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1894988297342197990",
+        "in_reply_to_user_id": "1597257668313260033",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1894982331238359219"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Minokakay https://t.co/qTeNrmjCOn"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1597257668313260033",
+        "conversation_id": "1894981930330005631",
+        "created_at": "2025-02-27T05:26:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-27T06:26:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1894982331238359219"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1894982331238359219",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 4,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 64
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1894981930330005631"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 跟老毛学的？"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1894981930330005631": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:41:11Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1894981930330005631",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1894981930330005631",
+                "created_at": "2025-02-27T05:24:33.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-02-27T06:24:33.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1894981930330005631"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1894981930330005631",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "13:24 开始冰水浴"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌 #让人类保持理智确实是一种奢求",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 111,
+                            "end": 126,
+                            "tag": "让人类保持理智确实是一种奢求"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi3"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技公司",
+                    "pinned_tweet_id": "1893902253808910351",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1893507154717315072/V2x7ffGN_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8777,
+                      "following_count": 377,
+                      "tweet_count": 11533,
+                      "listed_count": 26,
+                      "like_count": 6665,
+                      "media_count": 1412
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1894981930330005631",
+                    "created_at": "2025-02-27T05:24:33.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-02-27T06:24:33.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1894981930330005631"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1894981930330005631",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "13:24 开始冰水浴"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

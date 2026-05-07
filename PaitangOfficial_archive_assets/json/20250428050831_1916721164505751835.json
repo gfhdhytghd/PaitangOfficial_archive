@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1916531914342572507",
+    "created_at": "2025-04-28T05:08:31.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-04-28T06:08:31.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1916721164505751835"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "suk1202xwast3d",
+          "id": "1909859675530797056"
+        },
+        {
+          "start": 16,
+          "end": 26,
+          "username": "Minokakay",
+          "id": "1597257668313260033"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1916721164505751835",
+    "in_reply_to_user_id": "1909859675530797056",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1916653010794717548"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@suk1202xwast3d @Minokakay 可能B12"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️推特号私信目前几乎不回 TG信息100%会回😼：@paitangcuzhi3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 24,
+                "end": 38,
+                "username": "paipaipaitang"
+              },
+              {
+                "start": 93,
+                "end": 107,
+                "username": "paitangcuzhi3"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+        "name": "☯️🧬無極生命科学及研究化合物实验室供应商",
+        "pinned_tweet_id": "1913497862714831028",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1910622977047072768/b7DaYSTk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9048,
+          "following_count": 420,
+          "tweet_count": 12088,
+          "listed_count": 26,
+          "like_count": 7125,
+          "media_count": 1498
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2025-04-09T06:43:41.000Z",
+        "description": "",
+        "id": "1909859675530797056",
+        "name": ".",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909861142387998720/PLVZSOB0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274,
+          "following_count": 190,
+          "tweet_count": 245,
+          "listed_count": 0,
+          "like_count": 882,
+          "media_count": 14
+        },
+        "username": "suk1202xwast3d",
+        "verified": false
+      },
+      {
+        "created_at": "2022-11-28T15:54:46.000Z",
+        "description": "悲しくなるならそれでもいいなら，\nずっと一人で笑えよ。成渝半休学陰暗比高三生 阿斯ADHD Pansexual INFP MtX🇺🇦🏳️‍⚧️🏳️‍🌈买药找@ChosekiNoraneko\nMino私人TG https://t.co/jLmgEIa7Rt",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 104,
+                "end": 127,
+                "url": "https://t.co/jLmgEIa7Rt",
+                "expanded_url": "http://t.me/minokakay",
+                "display_url": "t.me/minokakay"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 78,
+                "end": 94,
+                "username": "ChosekiNoraneko"
+              }
+            ]
+          }
+        },
+        "id": "1597257668313260033",
+        "location": "重庆市精神卫生中心门诊5楼",
+        "name": "Minokakay（日雌泰补色诺",
+        "pinned_tweet_id": "1916475690863726978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6517,
+          "following_count": 867,
+          "tweet_count": 16673,
+          "listed_count": 29,
+          "like_count": 41262,
+          "media_count": 857
+        },
+        "username": "Minokakay",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1916531914342572507",
+        "created_at": "2025-04-28T05:08:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-28T06:08:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1916721164505751835"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "suk1202xwast3d",
+              "id": "1909859675530797056"
+            },
+            {
+              "start": 16,
+              "end": 26,
+              "username": "Minokakay",
+              "id": "1597257668313260033"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1916721164505751835",
+        "in_reply_to_user_id": "1909859675530797056",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1916653010794717548"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@suk1202xwast3d @Minokakay 可能B12"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1909859675530797056",
+        "conversation_id": "1916531914342572507",
+        "created_at": "2025-04-28T00:37:42.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-28T01:37:42.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1916653010794717548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "Minokakay",
+              "id": "1597257668313260033"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1916653010794717548",
+        "in_reply_to_user_id": "1597257668313260033",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 5,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 84
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1916531914342572507"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Minokakay 吃过一瓶，一天20000iu，于我而言没啥可感的效果"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1916531914342572507": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:00:15Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1916531914342572507",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 18,
+                      "end": 41,
+                      "url": "https://t.co/wLxUrbUDZp",
+                      "expanded_url": "https://x.com/Minokakay/status/1916531914342572507/photo/1",
+                      "display_url": "pic.x.com/wLxUrbUDZp",
+                      "media_key": "3_1916531909980786688"
+                    }
+                  ]
+                },
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696888568045569",
+                      "name": "Food & Beverage Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+                    }
+                  }
+                ],
+                "conversation_id": "1916531914342572507",
+                "lang": "zh",
+                "edit_history_tweet_ids": [
+                  "1916531914342572507"
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 8,
+                  "like_count": 46,
+                  "quote_count": 0,
+                  "bookmark_count": 1,
+                  "impression_count": 2795
+                },
+                "attachments": {
+                  "media_keys": [
+                    "3_1916531909980786688"
+                  ]
+                },
+                "id": "1916531914342572507",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-04-27T17:36:30.000Z"
+                },
+                "author_id": "1597257668313260033",
+                "reply_settings": "everyone",
+                "created_at": "2025-04-27T16:36:30.000Z",
+                "possibly_sensitive": false,
+                "text": "抗抑郁的可能选择\n大剂量维生素D3 https://t.co/wLxUrbUDZp"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1536,
+                    "media_key": "3_1916531909980786688",
+                    "width": 2048,
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/Gpjjni8bEAAwDE3.jpg"
+                  }
+                ],
+                "users": [
+                  {
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+                    "protected": false,
+                    "location": "Tokyo",
+                    "created_at": "2022-11-28T15:54:46.000Z",
+                    "name": "Minokakay",
+                    "description": "发着光的半平米，胡乱哼唱的旋律，\n但是还想拯救你，同时拯救我自己。 \n成都大阪随机刷新✝️🍬找choseki见https://t.co/hStQSlMtBp",
+                    "username": "Minokakay",
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 14425,
+                      "following_count": 1055,
+                      "tweet_count": 26062,
+                      "listed_count": 52,
+                      "like_count": 44002,
+                      "media_count": 1809
+                    },
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 55,
+                            "end": 78,
+                            "url": "https://t.co/hStQSlMtBp",
+                            "expanded_url": "http://linktr.ee/choseki111",
+                            "display_url": "linktr.ee/choseki111"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1597257668313260033"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

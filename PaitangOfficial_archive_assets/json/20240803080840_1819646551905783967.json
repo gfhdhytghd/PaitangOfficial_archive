@@ -1,0 +1,475 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1812109753830813727",
+    "created_at": "2024-08-03T08:08:40.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-03T09:08:40.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1819646551905783967"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "lewissue0505",
+          "id": "2895526231"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1819646551905783967",
+    "in_reply_to_user_id": "2895526231",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1819625745435840945"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lewissue0505 类似物"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8009,
+          "following_count": 356,
+          "tweet_count": 8964,
+          "listed_count": 24,
+          "like_count": 5366
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2014-11-10T10:02:00.000Z",
+        "description": "",
+        "id": "2895526231",
+        "name": "lewis sue",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 42,
+          "tweet_count": 13,
+          "listed_count": 0,
+          "like_count": 3
+        },
+        "username": "lewissue0505",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1812109753830813727",
+        "created_at": "2024-08-03T08:08:40.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T09:08:40.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819646551905783967"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "lewissue0505",
+              "id": "2895526231"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819646551905783967",
+        "in_reply_to_user_id": "2895526231",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819625745435840945"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lewissue0505 类似物"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2895526231",
+        "conversation_id": "1812109753830813727",
+        "created_at": "2024-08-03T06:45:59.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T07:45:59.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819625745435840945"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819625745435840945",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1812109753830813727"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 赛洛西宾是精一，和哌醋甲酯一样"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1812109753830813727": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:13:57Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1812109753830813727",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1812109743885787136",
+                    "3_1812109743902613504",
+                    "3_1812109743873208320"
+                  ],
+                  "media_source_tweet_id": [
+                    "1812109753830813727",
+                    "1812109753830813727",
+                    "1812109753830813727"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1817408114720968844",
+                "created_at": "2024-07-28T03:53:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-28T04:53:55.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1817408114720968844"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 19,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 38,
+                      "end": 61,
+                      "url": "https://t.co/OusgDJCG37",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1812109753830813727/photo/1",
+                      "display_url": "pic.twitter.com/OusgDJCG37",
+                      "media_key": "3_1812109743885787136"
+                    },
+                    {
+                      "start": 38,
+                      "end": 61,
+                      "url": "https://t.co/OusgDJCG37",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1812109753830813727/photo/1",
+                      "display_url": "pic.twitter.com/OusgDJCG37",
+                      "media_key": "3_1812109743902613504"
+                    },
+                    {
+                      "start": 38,
+                      "end": 61,
+                      "url": "https://t.co/OusgDJCG37",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1812109753830813727/photo/1",
+                      "display_url": "pic.twitter.com/OusgDJCG37",
+                      "media_key": "3_1812109743873208320"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1817408114720968844",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 8,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1812109753830813727"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @PaitangOfficial: 发一下所有产品的简介以及老价格图 https://t.co/OusgDJCG37"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2000,
+                    "media_key": "3_1812109743885787136",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GSXoNgpWIAAOXic.jpg",
+                    "width": 800
+                  },
+                  {
+                    "height": 2048,
+                    "media_key": "3_1812109743902613504",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GSXoNgtW4AAeFEg.jpg",
+                    "width": 946
+                  },
+                  {
+                    "height": 641,
+                    "media_key": "3_1812109743873208320",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GSXoNgmWMAAnwDV.jpg",
+                    "width": 1280
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7996,
+                      "following_count": 357,
+                      "tweet_count": 8919,
+                      "listed_count": 24,
+                      "like_count": 5364
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1812109743885787136",
+                        "3_1812109743902613504",
+                        "3_1812109743873208320"
+                      ],
+                      "media_source_tweet_id": [
+                        "1812109753830813727",
+                        "1812109753830813727",
+                        "1812109753830813727"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1817408114720968844",
+                    "created_at": "2024-07-28T03:53:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-28T04:53:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1817408114720968844"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 19,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 38,
+                          "end": 61,
+                          "url": "https://t.co/OusgDJCG37",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1812109753830813727/photo/1",
+                          "display_url": "pic.twitter.com/OusgDJCG37",
+                          "media_key": "3_1812109743885787136"
+                        },
+                        {
+                          "start": 38,
+                          "end": 61,
+                          "url": "https://t.co/OusgDJCG37",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1812109753830813727/photo/1",
+                          "display_url": "pic.twitter.com/OusgDJCG37",
+                          "media_key": "3_1812109743902613504"
+                        },
+                        {
+                          "start": 38,
+                          "end": 61,
+                          "url": "https://t.co/OusgDJCG37",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1812109753830813727/photo/1",
+                          "display_url": "pic.twitter.com/OusgDJCG37",
+                          "media_key": "3_1812109743873208320"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1817408114720968844",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 8,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1812109753830813727"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @PaitangOfficial: 发一下所有产品的简介以及老价格图 https://t.co/OusgDJCG37"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1812109743885787136",
+                        "3_1812109743902613504",
+                        "3_1812109743873208320"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1812109753830813727",
+                    "created_at": "2024-07-13T13:00:07.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-13T14:00:07.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1812109753830813727"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 17,
+                          "end": 40,
+                          "url": "https://t.co/OusgDJCG37",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1812109753830813727/photo/1",
+                          "display_url": "pic.twitter.com/OusgDJCG37",
+                          "media_key": "3_1812109743885787136"
+                        },
+                        {
+                          "start": 17,
+                          "end": 40,
+                          "url": "https://t.co/OusgDJCG37",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1812109753830813727/photo/1",
+                          "display_url": "pic.twitter.com/OusgDJCG37",
+                          "media_key": "3_1812109743902613504"
+                        },
+                        {
+                          "start": 17,
+                          "end": 40,
+                          "url": "https://t.co/OusgDJCG37",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1812109753830813727/photo/1",
+                          "display_url": "pic.twitter.com/OusgDJCG37",
+                          "media_key": "3_1812109743873208320"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1812109753830813727",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 8,
+                      "reply_count": 4,
+                      "like_count": 48,
+                      "quote_count": 4,
+                      "bookmark_count": 26,
+                      "impression_count": 14887
+                    },
+                    "reply_settings": "everyone",
+                    "text": "发一下所有产品的简介以及老价格图 https://t.co/OusgDJCG37"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

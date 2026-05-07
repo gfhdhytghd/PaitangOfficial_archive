@@ -1,0 +1,474 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1873671304517402814",
+    "created_at": "2024-12-30T11:54:29.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-30T12:54:29.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1873699175533367630"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "0Shimokitazawa0",
+          "id": "1645782504157364224"
+        },
+        {
+          "start": 17,
+          "end": 26,
+          "username": "DotothyU",
+          "id": "1789653924225728512"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1873699175533367630",
+    "in_reply_to_user_id": "1645782504157364224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1873699079592825094"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0Shimokitazawa0 @DotothyU 打错了 10后"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "有利他林合法替代品，有大量高性价比促智药、抗抑郁药（抗抑郁促智双效）、不销售任何非法产品想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️Ye經理不是利他林",
+        "pinned_tweet_id": "1871958384796418049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8445,
+          "following_count": 330,
+          "tweet_count": 10559,
+          "listed_count": 24,
+          "like_count": 5878,
+          "media_count": 1257
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2023-04-11T13:35:13.000Z",
+        "description": "大麦果汁爱好者。无聊的左右之分只为占领伪善高地，不负责照顾情绪，小鬼请自重。",
+        "id": "1645782504157364224",
+        "name": "真夏夜の鍋夢",
+        "pinned_tweet_id": "1863024468341453015",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1816824591047938048/hpiEGkbt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 438,
+          "tweet_count": 10312,
+          "listed_count": 0,
+          "like_count": 1451,
+          "media_count": 303
+        },
+        "username": "0Shimokitazawa0",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-12T13:48:55.000Z",
+        "description": "II型发作性睡病，寻找合适的药物/补剂中｜CS2，旧时代的残党｜某低水平中学生重型乐队贝斯手｜死核/残死/黑金/前卫/…｜",
+        "id": "1789653924225728512",
+        "location": "VA-11 Hall-A",
+        "name": "BrandT1ni__u",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1855271367069036544/-ibMiIgg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 173,
+          "tweet_count": 39,
+          "listed_count": 0,
+          "like_count": 1340,
+          "media_count": 12
+        },
+        "username": "DotothyU",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1873671304517402814",
+        "created_at": "2024-12-30T11:54:29.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-30T12:54:29.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1873699175533367630"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "0Shimokitazawa0",
+              "id": "1645782504157364224"
+            },
+            {
+              "start": 17,
+              "end": 26,
+              "username": "DotothyU",
+              "id": "1789653924225728512"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1873699175533367630",
+        "in_reply_to_user_id": "1645782504157364224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1873699079592825094"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0Shimokitazawa0 @DotothyU 打错了 10后"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1645782504157364224",
+        "conversation_id": "1873671304517402814",
+        "created_at": "2024-12-30T11:54:06.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-30T12:54:06.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1873699079592825094"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 26,
+              "username": "DotothyU",
+              "id": "1789653924225728512"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1873699079592825094",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1873675355242066424"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @DotothyU 我懂是谁了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1873675355242066424": {
+        "version": 1,
+        "fetched_at": "2026-05-07T13:39:03Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1873671304517402814",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1873671304517402814",
+                "created_at": "2024-12-30T10:03:44.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-12-30T11:03:44.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1873671304517402814"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 7,
+                      "end": 30,
+                      "url": "https://t.co/LdnevZascd",
+                      "expanded_url": "https://twitter.com/myangelank/status/1873396839602700716",
+                      "display_url": "x.com/myangelank/sta…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1873671304517402814",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1873396839602700716"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "烧 真的很烧 https://t.co/LdnevZascd"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "有利他林合法替代品，有大量高性价比促智药、抗抑郁药（抗抑郁促智双效）、不销售任何非法产品想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️Ye經理不是利他林",
+                    "pinned_tweet_id": "1871958384796418049",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8446,
+                      "following_count": 330,
+                      "tweet_count": 10553,
+                      "listed_count": 24,
+                      "like_count": 5872,
+                      "media_count": 1255
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2022-01-18T21:47:33.000Z",
+                    "description": "大概率互fo/高中生/恶魔😈@mydemonank/只交朋友/匿名问答➡️ https://t.co/e0KOTEgteO",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 38,
+                            "end": 61,
+                            "url": "https://t.co/e0KOTEgteO",
+                            "expanded_url": "https://ngl.link/mydemonank",
+                            "display_url": "ngl.link/mydemonank"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 14,
+                            "end": 25,
+                            "username": "mydemonank"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1483556622337257472",
+                    "location": "沙发(つ´ω`)つ",
+                    "name": "安可",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1833680081467682817/s7nZwQZH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 460,
+                      "following_count": 432,
+                      "tweet_count": 202,
+                      "listed_count": 0,
+                      "like_count": 294,
+                      "media_count": 23
+                    },
+                    "username": "myangelank",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1873671304517402814",
+                    "created_at": "2024-12-30T10:03:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-30T11:03:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1873671304517402814"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 7,
+                          "end": 30,
+                          "url": "https://t.co/LdnevZascd",
+                          "expanded_url": "https://twitter.com/myangelank/status/1873396839602700716",
+                          "display_url": "x.com/myangelank/sta…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1873671304517402814",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1873396839602700716"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "烧 真的很烧 https://t.co/LdnevZascd"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1483556622337257472",
+                    "conversation_id": "1873396839602700716",
+                    "created_at": "2024-12-29T15:53:07.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-29T16:53:07.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1873396839602700716"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1873396839602700716",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 3,
+                      "reply_count": 199,
+                      "like_count": 226,
+                      "quote_count": 11,
+                      "bookmark_count": 15,
+                      "impression_count": 31140
+                    },
+                    "reply_settings": "everyone",
+                    "text": "大家对10后上推怎么看？"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1873675355242066424",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1873675355242066424]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1873675355242066424]. Wayback fallback: Wayback fallback did not find archived JSON for tweet id 1873675355242066424."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1873675355242066424"
+        }
+      }
+    }
+  }
+}

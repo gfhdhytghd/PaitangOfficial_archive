@@ -1,0 +1,403 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1912856930680189046",
+    "created_at": "2025-04-18T07:52:52.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-04-18T08:52:52.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1913138646711943556"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "zhngyxu67836448",
+          "id": "1579832344243949568"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1913138646711943556",
+    "in_reply_to_user_id": "1579832344243949568",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1913132765287248249"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhngyxu67836448 我不知道"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 24,
+                "end": 38,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+        "name": "☯️🧬無極生命科学及研究化合物实验室供应商",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1910622977047072768/b7DaYSTk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9032,
+          "following_count": 414,
+          "tweet_count": 12019,
+          "listed_count": 27,
+          "like_count": 7066,
+          "media_count": 1495
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-10-11T13:52:52.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/QfJLQ8rWaZ",
+                "expanded_url": "http://www.coptye.com.gov",
+                "display_url": "coptye.com.gov"
+              }
+            ]
+          }
+        },
+        "id": "1579832344243949568",
+        "location": "Manhattan, NY",
+        "name": "leslie",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1828051223292837888/MW7RRJ-6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 136,
+          "tweet_count": 96,
+          "listed_count": 0,
+          "like_count": 455,
+          "media_count": 2
+        },
+        "url": "https://t.co/QfJLQ8rWaZ",
+        "username": "zhngyxu67836448",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1912856930680189046",
+        "created_at": "2025-04-18T07:52:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-18T08:52:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1913138646711943556"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "zhngyxu67836448",
+              "id": "1579832344243949568"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1913138646711943556",
+        "in_reply_to_user_id": "1579832344243949568",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1913132765287248249"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhngyxu67836448 我不知道"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1579832344243949568",
+        "conversation_id": "1912856930680189046",
+        "created_at": "2025-04-18T07:29:30.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-18T08:29:30.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1913132765287248249"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1913132765287248249",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1912856930680189046"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial wc哪里有卖"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1912856930680189046": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:07:17Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1912856930680189046",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1912856889362153472"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1912856930680189046",
+                "created_at": "2025-04-17T13:13:26.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-04-17T14:13:26.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1912856930680189046"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 10,
+                      "end": 33,
+                      "url": "https://t.co/LV8a9AuMPF",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1912856930680189046/photo/1",
+                      "display_url": "pic.x.com/LV8a9AuMPF",
+                      "media_key": "3_1912856889362153472"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1912856930680189046",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "哇塞 还有这东西！ https://t.co/LV8a9AuMPF"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1536,
+                    "media_key": "3_1912856889362153472",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GovVNMSXAAAFuXp.jpg",
+                    "width": 2048
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 38,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生命科学及研究化合物实验室供应商",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1910622977047072768/b7DaYSTk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9027,
+                      "following_count": 413,
+                      "tweet_count": 12001,
+                      "listed_count": 27,
+                      "like_count": 7048,
+                      "media_count": 1491
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1912856889362153472"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1912856930680189046",
+                    "created_at": "2025-04-17T13:13:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-04-17T14:13:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1912856930680189046"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 10,
+                          "end": 33,
+                          "url": "https://t.co/LV8a9AuMPF",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1912856930680189046/photo/1",
+                          "display_url": "pic.x.com/LV8a9AuMPF",
+                          "media_key": "3_1912856889362153472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1912856930680189046",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "哇塞 还有这东西！ https://t.co/LV8a9AuMPF"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

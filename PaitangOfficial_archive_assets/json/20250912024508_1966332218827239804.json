@@ -1,0 +1,507 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1959339916489626039",
+    "created_at": "2025-09-12T02:45:08.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-09-12T03:45:08.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1966332218827239804"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "zhaojia98",
+          "id": "1786947416597708800"
+        },
+        {
+          "start": 11,
+          "end": 21,
+          "username": "Minokakay",
+          "id": "1597257668313260033"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1966332218827239804",
+    "in_reply_to_user_id": "1786947416597708800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1959545664947511439"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhaojia98 @Minokakay 问一下 这个没有什么指的是？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1965978169992691781",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9530,
+          "following_count": 523,
+          "tweet_count": 13331,
+          "listed_count": 26,
+          "like_count": 7687,
+          "media_count": 1596
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2024-05-05T02:34:20.000Z",
+        "description": "涛山阻绝秦帝船，汉宫彻夜捧金盘。玉肌枉然生白骨,\n不如剑啸易水寒。",
+        "id": "1786947416597708800",
+        "name": "宋晨",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1786947593588920320/u8CRHswg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 169,
+          "following_count": 165,
+          "tweet_count": 6488,
+          "listed_count": 4,
+          "like_count": 1298,
+          "media_count": 146
+        },
+        "username": "zhaojia98",
+        "verified": false
+      },
+      {
+        "created_at": "2022-11-28T15:54:46.000Z",
+        "description": "悲しくなるならそれでもいいなら， ずっと一人で笑えよ。阿斯ADHD精分抑鬱焦慮 Pansexual MtX🏳️‍⚧️🏳️‍🌈买HRT补佳乐色普龙诺坤复/美白/减肥/促智找 @ChosekiNoraneko，我朋友开的我在做客服。买电子烟找@weita2024。买抗癌药物找@LuciusPharmacy",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 86,
+                "end": 102,
+                "username": "ChosekiNoraneko"
+              },
+              {
+                "start": 119,
+                "end": 129,
+                "username": "weita2024"
+              },
+              {
+                "start": 136,
+                "end": 151,
+                "username": "LuciusPharmacy"
+              }
+            ]
+          }
+        },
+        "id": "1597257668313260033",
+        "location": "重庆市精神卫生中心门诊5楼",
+        "name": "Minokakay（泰补色诺",
+        "pinned_tweet_id": "1965082149155184692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9542,
+          "following_count": 940,
+          "tweet_count": 20933,
+          "listed_count": 33,
+          "like_count": 44534,
+          "media_count": 1420
+        },
+        "username": "Minokakay",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1959339916489626039",
+        "created_at": "2025-09-12T02:45:08.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-12T03:45:08.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1966332218827239804"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "zhaojia98",
+              "id": "1786947416597708800"
+            },
+            {
+              "start": 11,
+              "end": 21,
+              "username": "Minokakay",
+              "id": "1597257668313260033"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1966332218827239804",
+        "in_reply_to_user_id": "1786947416597708800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1959545664947511439"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhaojia98 @Minokakay 问一下 这个没有什么指的是？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1786947416597708800",
+        "conversation_id": "1959339916489626039",
+        "created_at": "2025-08-24T09:17:47.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-24T10:17:47.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1959545664947511439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "Minokakay",
+              "id": "1597257668313260033"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1959545664947511439",
+        "in_reply_to_user_id": "1597257668313260033",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1959339916489626039"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Minokakay 香港已经没有什么了，光去日本就好啦"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1959339916489626039": {
+        "version": 1,
+        "fetched_at": "2026-05-07T09:16:25Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1959339916489626039",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1959339916489626039",
+                "created_at": "2025-09-12T02:44:45.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-12T03:44:45.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1966332123050291687"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "Minokakay",
+                      "id": "1597257668313260033"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1966332123050291687",
+                "in_reply_to_user_id": "1597257668313260033",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1959339916489626039"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Minokakay 来找我🥰"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1965978169992691781",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9530,
+                      "following_count": 523,
+                      "tweet_count": 13330,
+                      "listed_count": 26,
+                      "like_count": 7687,
+                      "media_count": 1596
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2022-11-28T15:54:46.000Z",
+                    "description": "悲しくなるならそれでもいいなら， ずっと一人で笑えよ。阿斯ADHD精分抑鬱焦慮 Pansexual MtX🏳️‍⚧️🏳️‍🌈买HRT补佳乐色普龙诺坤复/美白/减肥/促智找 @ChosekiNoraneko，我朋友开的我在做客服。买电子烟找@weita2024。买抗癌药物找@LuciusPharmacy",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 86,
+                            "end": 102,
+                            "username": "ChosekiNoraneko"
+                          },
+                          {
+                            "start": 119,
+                            "end": 129,
+                            "username": "weita2024"
+                          },
+                          {
+                            "start": 136,
+                            "end": 151,
+                            "username": "LuciusPharmacy"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1597257668313260033",
+                    "location": "重庆市精神卫生中心门诊5楼",
+                    "name": "Minokakay（泰补色诺",
+                    "pinned_tweet_id": "1965082149155184692",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9542,
+                      "following_count": 940,
+                      "tweet_count": 20933,
+                      "listed_count": 33,
+                      "like_count": 44534,
+                      "media_count": 1420
+                    },
+                    "username": "Minokakay",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1959339916489626039",
+                    "created_at": "2025-09-12T02:44:45.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-12T03:44:45.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966332123050291687"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "Minokakay",
+                          "id": "1597257668313260033"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966332123050291687",
+                    "in_reply_to_user_id": "1597257668313260033",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1959339916489626039"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Minokakay 来找我🥰"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1597257668313260033",
+                    "conversation_id": "1959339916489626039",
+                    "created_at": "2025-08-23T19:40:13.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-08-23T20:40:13.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1959339916489626039"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1959339916489626039",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 4,
+                      "like_count": 27,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2117
+                    },
+                    "reply_settings": "everyone",
+                    "text": "今年下半年可能会去日本 香港"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

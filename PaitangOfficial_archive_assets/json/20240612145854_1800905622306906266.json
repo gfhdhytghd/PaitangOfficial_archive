@@ -1,0 +1,431 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "46",
+          "name": "Business Taxonomy",
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+        },
+        "entity": {
+          "id": "1557697333571112960",
+          "name": "Technology Business",
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+        }
+      },
+      {
+        "domain": {
+          "id": "47",
+          "name": "Brand",
+          "description": "Brands and Companies"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "id": "48",
+          "name": "Product",
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone."
+        },
+        "entity": {
+          "id": "10024011738",
+          "name": "Apple - iPhone"
+        }
+      },
+      {
+        "domain": {
+          "id": "30",
+          "name": "Entities [Entity Service]",
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+        },
+        "entity": {
+          "id": "848920371311001600",
+          "name": "Technology",
+          "description": "Technology and computing"
+        }
+      },
+      {
+        "domain": {
+          "id": "30",
+          "name": "Entities [Entity Service]",
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+        },
+        "entity": {
+          "id": "848985956778561538",
+          "name": "Mobile",
+          "description": "Mobile"
+        }
+      }
+    ],
+    "conversation_id": "1800889216039325965",
+    "created_at": "2024-06-12T14:58:54.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-12T15:58:54.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1800905622306906266"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "SUKI_2023wasted",
+          "id": "1664988013406089217"
+        },
+        {
+          "start": 17,
+          "end": 31,
+          "username": "OVERDOSE_Wiki",
+          "id": "1747138924450029568"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1800905622306906266",
+    "in_reply_to_user_id": "1664988013406089217",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1800901213866905851"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SUKI_2023wasted @OVERDOSE_Wiki +500 买 iphone13 有锁 128"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1795821275992269003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7242,
+          "following_count": 328,
+          "tweet_count": 8124,
+          "listed_count": 24,
+          "like_count": 5192
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-06-03T13:31:13.000Z",
+        "description": "ftx🏳️‍⚧️｜泛｜🚩Ⓐ 🏴｜18⬆️｜0.5switch｜妹妹：@EwayYii  日常号：@donk1llmyv1b3",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 34,
+                "end": 42,
+                "username": "EwayYii"
+              },
+              {
+                "start": 48,
+                "end": 62,
+                "username": "donk1llmyv1b3"
+              }
+            ]
+          }
+        },
+        "id": "1664988013406089217",
+        "name": "SUKI-2.0｜",
+        "pinned_tweet_id": "1800546439921340592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1796051320518086657/cbvtCnnU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 764,
+          "following_count": 339,
+          "tweet_count": 2895,
+          "listed_count": 0,
+          "like_count": 11604
+        },
+        "username": "SUKI_2023wasted",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-16T06:09:23.000Z",
+        "description": "欢迎来到 overdose维基！\n这里是或许可以给予帮助的地方...\nhttps://t.co/Se3CfE5xNq 致力于成为一个免费且持续更新的入门参考od 知识整合站点\n\nwiki主比较nb，会乱关注人，会乱向别人发私信，请见谅\n该账号由多名人员运营，有些东西是wiki主发的，有些东西是后藤发的，请仔细鉴别",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/UVKr7EgL3R",
+                "expanded_url": "https://overdose.wiki",
+                "display_url": "overdose.wiki"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 35,
+                "end": 58,
+                "url": "https://t.co/Se3CfE5xNq",
+                "expanded_url": "http://overdose.wiki",
+                "display_url": "overdose.wiki"
+              }
+            ]
+          }
+        },
+        "id": "1747138924450029568",
+        "location": "✝️天国✝️",
+        "name": "Overdose Wiki（维护中）",
+        "pinned_tweet_id": "1796780832750989603",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1786914046882516992/r_sKIFUd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5017,
+          "following_count": 2633,
+          "tweet_count": 933,
+          "listed_count": 4,
+          "like_count": 1516
+        },
+        "url": "https://t.co/UVKr7EgL3R",
+        "username": "OVERDOSE_Wiki",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557697333571112960",
+              "name": "Technology Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+            }
+          },
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "id": "48",
+              "name": "Product",
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone."
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "id": "30",
+              "name": "Entities [Entity Service]",
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+            },
+            "entity": {
+              "id": "848920371311001600",
+              "name": "Technology",
+              "description": "Technology and computing"
+            }
+          },
+          {
+            "domain": {
+              "id": "30",
+              "name": "Entities [Entity Service]",
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+            },
+            "entity": {
+              "id": "848985956778561538",
+              "name": "Mobile",
+              "description": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "1800889216039325965",
+        "created_at": "2024-06-12T14:58:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-12T15:58:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1800905622306906266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "SUKI_2023wasted",
+              "id": "1664988013406089217"
+            },
+            {
+              "start": 17,
+              "end": 31,
+              "username": "OVERDOSE_Wiki",
+              "id": "1747138924450029568"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1800905622306906266",
+        "in_reply_to_user_id": "1664988013406089217",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1800901213866905851"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SUKI_2023wasted @OVERDOSE_Wiki +500 买 iphone13 有锁 128"
+      },
+      {
+        "attachments": {},
+        "author_id": "1664988013406089217",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "45",
+              "name": "Brand Vertical",
+              "description": "Top level entities that describe a Brands industry"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "id": "30",
+              "name": "Entities [Entity Service]",
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "1800889216039325965",
+        "created_at": "2024-06-12T14:41:23.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-12T15:41:23.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1800901213866905851"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "OVERDOSE_Wiki",
+              "id": "1747138924450029568"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1800901213866905851",
+        "in_reply_to_user_id": "1747138924450029568",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 39
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1800889216039325965"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OVERDOSE_Wiki xsmax，别的别买华为就行了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1800889216039325965": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:29:31Z",
+        "max_depth": 63,
+        "posts": [],
+        "terminal_error": {
+          "id": "1800889216039325965",
+          "message": "./.env: Could not find tweet with id: [1800889216039325965]. ./env.pale-fire: Could not find tweet with id: [1800889216039325965]."
+        }
+      }
+    }
+  }
+}

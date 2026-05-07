@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1837830046624423985",
+    "created_at": "2024-09-22T13:17:09.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-22T14:17:09.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1837843577818218697"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 7,
+          "username": "mAlvfu",
+          "id": "1757631030352338944"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1837843577818218697",
+    "in_reply_to_user_id": "1757631030352338944",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1837830046624423985"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mAlvfu 宝宝 看看我"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1836740883733254217",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8172,
+          "following_count": 414,
+          "tweet_count": 9563,
+          "listed_count": 24,
+          "like_count": 5511
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-14T05:01:19.000Z",
+        "description": "🚪52/99/188/288/520/1314/2888",
+        "id": "1757631030352338944",
+        "location": "1.6km",
+        "name": "雪代巴",
+        "pinned_tweet_id": "1830637013160345725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824787818310447104/jDuE7WAM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4045,
+          "following_count": 76,
+          "tweet_count": 107,
+          "listed_count": 10,
+          "like_count": 56
+        },
+        "username": "mAlvfu",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1837830046624423985",
+        "created_at": "2024-09-22T13:17:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-22T14:17:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1837843577818218697"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 7,
+              "username": "mAlvfu",
+              "id": "1757631030352338944"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1837843577818218697",
+        "in_reply_to_user_id": "1757631030352338944",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1837830046624423985"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mAlvfu 宝宝 看看我"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1837830035392417792",
+            "3_1837830035363057664",
+            "3_1837830035409195008"
+          ]
+        },
+        "author_id": "1757631030352338944",
+        "conversation_id": "1837830046624423985",
+        "created_at": "2024-09-22T12:23:23.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-09-22T13:23:23.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1837830046624423985"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 5,
+              "end": 28,
+              "url": "https://t.co/yF04xzqGxQ",
+              "expanded_url": "https://twitter.com/mAlvfu/status/1837830046624423985/photo/1",
+              "display_url": "pic.x.com/yf04xzqgxq",
+              "media_key": "3_1837830035392417792"
+            },
+            {
+              "start": 5,
+              "end": 28,
+              "url": "https://t.co/yF04xzqGxQ",
+              "expanded_url": "https://twitter.com/mAlvfu/status/1837830046624423985/photo/1",
+              "display_url": "pic.x.com/yf04xzqgxq",
+              "media_key": "3_1837830035363057664"
+            },
+            {
+              "start": 5,
+              "end": 28,
+              "url": "https://t.co/yF04xzqGxQ",
+              "expanded_url": "https://twitter.com/mAlvfu/status/1837830046624423985/photo/1",
+              "display_url": "pic.x.com/yf04xzqgxq",
+              "media_key": "3_1837830035409195008"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1837830046624423985",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 137
+        },
+        "reply_settings": "everyone",
+        "text": "此人骗子 https://t.co/yF04xzqGxQ"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1837830046624423985": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:02:20Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1837830046624423985",
+          "message": "./.env: Could not find tweet with id: [1837830046624423985]. ./env.pale-fire: Could not find tweet with id: [1837830046624423985]."
+        }
+      }
+    }
+  }
+}

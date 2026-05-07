@@ -1,0 +1,475 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1804771655933473258",
+    "created_at": "2024-06-23T08:22:17.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-23T09:22:17.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1804792079777693889"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "MizukiStarNeko",
+          "id": "2840236608"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1804792079777693889",
+    "in_reply_to_user_id": "2840236608",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1804791440243146803"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MizukiStarNeko 😎😎😭😭😭"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7305,
+          "following_count": 346,
+          "tweet_count": 8322,
+          "listed_count": 24,
+          "like_count": 5242
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2014-10-04T14:35:52.000Z",
+        "description": "Backend, Algorithm, Cybersecurity | Dev Team Lead | MSCS at @CUBoulder | 🎹, 🎸, 🏹, 🚲, 🏎️ | Pansexuality | MtX | INFJ | bpd",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/sVsVzRY4Uq",
+                "expanded_url": "https://misakabit.com/profile",
+                "display_url": "misakabit.com/profile"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 60,
+                "end": 70,
+                "username": "CUBoulder"
+              }
+            ]
+          }
+        },
+        "id": "2840236608",
+        "location": "Hong Kong",
+        "name": "星喵",
+        "pinned_tweet_id": "1795480902124114051",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1781537534293733376/UCgQpaw8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2642,
+          "following_count": 996,
+          "tweet_count": 3452,
+          "listed_count": 6,
+          "like_count": 13142
+        },
+        "url": "https://t.co/sVsVzRY4Uq",
+        "username": "MizukiStarNeko",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1804771655933473258",
+        "created_at": "2024-06-23T08:22:17.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-23T09:22:17.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1804792079777693889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "MizukiStarNeko",
+              "id": "2840236608"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1804792079777693889",
+        "in_reply_to_user_id": "2840236608",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1804791440243146803"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MizukiStarNeko 😎😎😭😭😭"
+      },
+      {
+        "attachments": {},
+        "author_id": "2840236608",
+        "conversation_id": "1804771655933473258",
+        "created_at": "2024-06-23T08:19:45.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-23T09:19:45.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1804791440243146803"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1804791440243146803",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1804771655933473258"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 教我藥學"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1804771655933473258": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:25:31Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1804771655933473258",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1804771650120085504"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1804771655933473258",
+                "created_at": "2024-06-23T07:01:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-06-23T08:01:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1804771655933473258"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/q0hXlgrFqg",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1804771655933473258/photo/1",
+                      "display_url": "pic.twitter.com/q0hXlgrFqg",
+                      "media_key": "3_1804771650120085504"
+                    },
+                    {
+                      "start": 24,
+                      "end": 47,
+                      "url": "https://t.co/EsemI8Rkdi",
+                      "expanded_url": "https://twitter.com/cuindog57460/status/1804722575609864660",
+                      "display_url": "x.com/cuindog57460/s…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1804771655933473258",
+                "lang": "zxx",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1804722575609864660"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "https://t.co/q0hXlgrFqg https://t.co/EsemI8Rkdi"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 845,
+                    "media_key": "3_1804771650120085504",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GQvWQPIacAA6Xhy.jpg",
+                    "width": 874
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7305,
+                      "following_count": 346,
+                      "tweet_count": 8318,
+                      "listed_count": 24,
+                      "like_count": 5241
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-21T20:27:45.000Z",
+                    "description": "门槛89.64纯绿/♂🏴‍☠️图图党老大哥🏴‍☠️肉腿教，面食爱好者，梦想是图光全部人类，核爆全地球/披着左皮的右/世界上的另一个我@KawawaDiana8964/骚革命伴侣@xeon_stayz @Rococo90933671",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/oK5El00jl9",
+                            "expanded_url": "https://zhpartyball.miraheze.org/wiki",
+                            "display_url": "zhpartyball.miraheze.org/wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 66,
+                            "end": 82,
+                            "username": "KawawaDiana8964"
+                          },
+                          {
+                            "start": 88,
+                            "end": 99,
+                            "username": "xeon_stayz"
+                          },
+                          {
+                            "start": 100,
+                            "end": 115,
+                            "username": "Rococo90933671"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1649510225341452288",
+                    "location": "距离你0.1km",
+                    "name": "☢️❤︎川和大和❤︎☢️",
+                    "pinned_tweet_id": "1804182129905205662",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1802058313573789696/6gaqTUIm_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 347,
+                      "following_count": 438,
+                      "tweet_count": 2088,
+                      "listed_count": 1,
+                      "like_count": 3826
+                    },
+                    "url": "https://t.co/oK5El00jl9",
+                    "username": "cuindog57460",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1804771650120085504"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1804771655933473258",
+                    "created_at": "2024-06-23T07:01:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-06-23T08:01:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804771655933473258"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/q0hXlgrFqg",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1804771655933473258/photo/1",
+                          "display_url": "pic.twitter.com/q0hXlgrFqg",
+                          "media_key": "3_1804771650120085504"
+                        },
+                        {
+                          "start": 24,
+                          "end": 47,
+                          "url": "https://t.co/EsemI8Rkdi",
+                          "expanded_url": "https://twitter.com/cuindog57460/status/1804722575609864660",
+                          "display_url": "x.com/cuindog57460/s…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1804771655933473258",
+                    "lang": "zxx",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1804722575609864660"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/q0hXlgrFqg https://t.co/EsemI8Rkdi"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1804722573265301504"
+                      ]
+                    },
+                    "author_id": "1649510225341452288",
+                    "conversation_id": "1804722575609864660",
+                    "created_at": "2024-06-23T03:46:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-06-23T04:46:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804722575609864660"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 2,
+                          "end": 25,
+                          "url": "https://t.co/tT0VyEkXpq",
+                          "expanded_url": "https://twitter.com/cuindog57460/status/1804722575609864660/photo/1",
+                          "display_url": "pic.twitter.com/tT0VyEkXpq",
+                          "media_key": "3_1804722573265301504"
+                        },
+                        {
+                          "start": 26,
+                          "end": 49,
+                          "url": "https://t.co/7lNMAIJHO3",
+                          "expanded_url": "https://twitter.com/hhhhhhhhhh68887/status/1804381450449621438",
+                          "display_url": "x.com/hhhhhhhhhh6888…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1804722575609864660",
+                    "lang": "qme",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 3,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 135
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1804381450449621438"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "🥵 https://t.co/tT0VyEkXpq https://t.co/7lNMAIJHO3"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1919317371056992673",
+    "created_at": "2025-05-05T09:46:40.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-05T10:46:40.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1919327880057659723"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 8,
+          "username": "B17w153",
+          "id": "1849183768445353984"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1919327880057659723",
+    "in_reply_to_user_id": "1849183768445353984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1919321518527729860"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@B17w153 对的 我认知退行了"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9076,
+          "following_count": 362,
+          "tweet_count": 12206,
+          "listed_count": 26,
+          "like_count": 7212,
+          "media_count": 1490
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-10-23T20:19:21.000Z",
+        "description": "c'est la vie",
+        "id": "1849183768445353984",
+        "name": "B17w153",
+        "pinned_tweet_id": "1917545524636573850",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917862637607718912/s4EWT3Mw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 87,
+          "tweet_count": 185,
+          "listed_count": 0,
+          "like_count": 350,
+          "media_count": 14
+        },
+        "username": "B17w153",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1919317371056992673",
+        "created_at": "2025-05-05T09:46:40.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-05T10:46:40.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1919327880057659723"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 8,
+              "username": "B17w153",
+              "id": "1849183768445353984"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1919327880057659723",
+        "in_reply_to_user_id": "1849183768445353984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1919321518527729860"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@B17w153 对的 我认知退行了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849183768445353984",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557697333571112960",
+              "name": "Technology Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+            }
+          },
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "id": "48",
+              "name": "Product",
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone."
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "848920371311001600",
+              "name": "Technology",
+              "description": "Technology and computing"
+            }
+          }
+        ],
+        "conversation_id": "1919317371056992673",
+        "created_at": "2025-05-05T09:21:23.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-05T10:21:23.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1919321518527729860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1919321518527729860",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1919317371056992673"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 一直放弃主动思考而去依赖grok吗？叶洪文你确实该吃点促智药了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1919317371056992673": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:56:46Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1919317371056992673",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1919317371056992673",
+                "created_at": "2025-05-05T09:04:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-05-05T10:04:55.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1919317371056992673"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/aYDgEf8ZS7",
+                      "expanded_url": "https://x.com/i/grok/share/0l8U1fowYJcFUzgOrqe70sCKl",
+                      "display_url": "x.com/i/grok/share/0…",
+                      "status": 200,
+                      "title": "X",
+                      "description": "根据reddit 描述 Vinpocetine 的效果时间有多长？什么不同剂量下有什么不同 总结pubmed上对于Vinpocetine的药理研究/靶点研究的权威论文",
+                      "unwound_url": "https://x.com/i/grok/share/0l8U1fowYJcFUzgOrqe70sCKl"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1919317371056992673",
+                "lang": "zxx",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "https://t.co/aYDgEf8ZS7"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9076,
+                      "following_count": 362,
+                      "tweet_count": 12205,
+                      "listed_count": 26,
+                      "like_count": 7212,
+                      "media_count": 1490
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1919317371056992673",
+                    "created_at": "2025-05-05T09:04:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-05-05T10:04:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1919317371056992673"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/aYDgEf8ZS7",
+                          "expanded_url": "https://x.com/i/grok/share/0l8U1fowYJcFUzgOrqe70sCKl",
+                          "display_url": "x.com/i/grok/share/0…",
+                          "status": 200,
+                          "title": "X",
+                          "description": "根据reddit 描述 Vinpocetine 的效果时间有多长？什么不同剂量下有什么不同 总结pubmed上对于Vinpocetine的药理研究/靶点研究的权威论文",
+                          "unwound_url": "https://x.com/i/grok/share/0l8U1fowYJcFUzgOrqe70sCKl"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1919317371056992673",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/aYDgEf8ZS7"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

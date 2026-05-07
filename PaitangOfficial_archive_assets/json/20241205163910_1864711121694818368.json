@@ -1,0 +1,453 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1864662662464102506",
+    "created_at": "2024-12-05T16:39:10.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-05T17:39:10.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1864711121694818368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        },
+        {
+          "start": 11,
+          "end": 26,
+          "username": "lan_shang32900",
+          "id": "1749719755119071232"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1864711121694818368",
+    "in_reply_to_user_id": "1650760116918943744",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1864710840445964335"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yusanyyy8 @lan_shang32900 看成黄曲霉好吃"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8406,
+          "following_count": 345,
+          "tweet_count": 10238,
+          "listed_count": 25,
+          "like_count": 5630,
+          "media_count": 1208
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "",
+        "id": "1650760116918943744",
+        "location": "   ",
+        "name": "TFEI终端机",
+        "pinned_tweet_id": "1851282744200015873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3447,
+          "following_count": 883,
+          "tweet_count": 8489,
+          "listed_count": 5,
+          "like_count": 43127,
+          "media_count": 289
+        },
+        "username": "yusanyyy8",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-23T09:04:44.000Z",
+        "description": "#自傷行為 #shtwt #精神疾病 #自杀 #躁郁 #sm #ddlg #traumacore #babycore #ratcore #Yamikawaii #画性恋 #钱性恋 🚪80非典型地蕾女‖非二元‖开放式关系",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 0,
+                "end": 5,
+                "tag": "自傷行為"
+              },
+              {
+                "start": 6,
+                "end": 12,
+                "tag": "shtwt"
+              },
+              {
+                "start": 13,
+                "end": 18,
+                "tag": "精神疾病"
+              },
+              {
+                "start": 19,
+                "end": 22,
+                "tag": "自杀"
+              },
+              {
+                "start": 23,
+                "end": 26,
+                "tag": "躁郁"
+              },
+              {
+                "start": 27,
+                "end": 30,
+                "tag": "sm"
+              },
+              {
+                "start": 31,
+                "end": 36,
+                "tag": "ddlg"
+              },
+              {
+                "start": 37,
+                "end": 48,
+                "tag": "traumacore"
+              },
+              {
+                "start": 49,
+                "end": 58,
+                "tag": "babycore"
+              },
+              {
+                "start": 59,
+                "end": 67,
+                "tag": "ratcore"
+              },
+              {
+                "start": 68,
+                "end": 79,
+                "tag": "Yamikawaii"
+              },
+              {
+                "start": 80,
+                "end": 84,
+                "tag": "画性恋"
+              },
+              {
+                "start": 85,
+                "end": 89,
+                "tag": "钱性恋"
+              }
+            ]
+          }
+        },
+        "id": "1749719755119071232",
+        "name": "めふき2.0（希望绝缘体）",
+        "pinned_tweet_id": "1754759780609196120",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854826963166543874/JSecUOQa_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 404,
+          "following_count": 635,
+          "tweet_count": 6252,
+          "listed_count": 0,
+          "like_count": 28554,
+          "media_count": 384
+        },
+        "username": "lan_shang32900",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1864662662464102506",
+        "created_at": "2024-12-05T16:39:10.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-05T17:39:10.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1864711121694818368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            },
+            {
+              "start": 11,
+              "end": 26,
+              "username": "lan_shang32900",
+              "id": "1749719755119071232"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1864711121694818368",
+        "in_reply_to_user_id": "1650760116918943744",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1864710840445964335"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yusanyyy8 @lan_shang32900 看成黄曲霉好吃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650760116918943744",
+        "conversation_id": "1864662662464102506",
+        "created_at": "2024-12-05T16:38:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-05T17:38:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1864710840445964335"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "lan_shang32900",
+              "id": "1749719755119071232"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1864710840445964335",
+        "in_reply_to_user_id": "1749719755119071232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1864709546046022067"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lan_shang32900 我去尝尝～"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1864709546046022067": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:43:25Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1864709546046022067",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1864662662464102506"
+                  }
+                ],
+                "edit_history_tweet_ids": [
+                  "1864709546046022067"
+                ],
+                "conversation_id": "1864662662464102506",
+                "in_reply_to_user_id": "1650760116918943744",
+                "created_at": "2024-12-05T16:32:55.000Z",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 27
+                },
+                "author_id": "1749719755119071232",
+                "text": "@yusanyyy8 赛百味的曲奇也好吃",
+                "lang": "zh",
+                "reply_settings": "everyone",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-05T17:32:55.000Z"
+                },
+                "possibly_sensitive": false,
+                "id": "1864709546046022067"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "verified": false,
+                    "location": "自用稳定梯子👇🏻",
+                    "created_at": "2024-01-23T09:04:44.000Z",
+                    "protected": false,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/zDqHJOTESS",
+                            "expanded_url": "https://www.kuainiao.online/#/register?code=sbLZe3k7",
+                            "display_url": "kuainiao.online/#/register?cod…"
+                          }
+                        ]
+                      }
+                    },
+                    "public_metrics": {
+                      "followers_count": 1282,
+                      "following_count": 799,
+                      "tweet_count": 11991,
+                      "listed_count": 5,
+                      "like_count": 48876,
+                      "media_count": 802
+                    },
+                    "name": "めふき2.0（低浮上）",
+                    "username": "lan_shang32900",
+                    "url": "https://t.co/zDqHJOTESS",
+                    "id": "1749719755119071232",
+                    "description": "🚪男的必须128\n猫分别叫小狗和耗子，鼠叫巧克力和糯米糍",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2041067272266248192/qcH_nf_m_normal.jpg"
+                  },
+                  {
+                    "verified": false,
+                    "location": "鼠鼠星",
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "protected": true,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/OXuM4vbTaK",
+                            "expanded_url": "http://xnmoe.com",
+                            "display_url": "xnmoe.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 25,
+                            "end": 35,
+                            "username": "NNNullptr"
+                          }
+                        ]
+                      }
+                    },
+                    "public_metrics": {
+                      "followers_count": 3277,
+                      "following_count": 878,
+                      "tweet_count": 12906,
+                      "listed_count": 5,
+                      "like_count": 56467,
+                      "media_count": 599
+                    },
+                    "name": "🍀南南南南南",
+                    "username": "minami886886",
+                    "url": "https://t.co/OXuM4vbTaK",
+                    "id": "1650760116918943744",
+                    "description": "我是南，这个号不想再更新了大概也不太会登了，冲浪用@NNNullptr",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1993369268914917376/XvDfQ5d7_normal.jpg"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1864662662464102506",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1864662662464102506",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1864662662464102506].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1864662662464102506",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1864662662464102506]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1864662662464102506]."
+        }
+      }
+    }
+  }
+}

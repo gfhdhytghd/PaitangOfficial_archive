@@ -1,0 +1,765 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1923752709976715377",
+    "created_at": "2025-05-17T15:07:17.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-17T16:07:17.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1923757220615098547"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "MukugeOvO",
+          "id": "1695830828461514752"
+        },
+        {
+          "start": 11,
+          "end": 26,
+          "username": "suk1202xwast3d",
+          "id": "1909859675530797056"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1923757220615098547",
+    "in_reply_to_user_id": "1695830828461514752",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1923756286539346262"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MukugeOvO @suk1202xwast3d 桌胶"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 137,
+                "end": 151,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 Hanshirō Tsugumo",
+        "pinned_tweet_id": "1921606596347494759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9090,
+          "following_count": 363,
+          "tweet_count": 12323,
+          "listed_count": 25,
+          "like_count": 7313,
+          "media_count": 1492
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-08-27T16:09:20.000Z",
+        "description": "愿我们在虚无中永存",
+        "id": "1695830828461514752",
+        "location": "Synthwave",
+        "name": "小根=^._.^=",
+        "pinned_tweet_id": "1920580395210338757",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1865286330596704256/-t1a9n7A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61,
+          "following_count": 275,
+          "tweet_count": 1328,
+          "listed_count": 0,
+          "like_count": 5245,
+          "media_count": 157
+        },
+        "username": "MukugeOvO",
+        "verified": false
+      },
+      {
+        "created_at": "2025-04-09T06:43:41.000Z",
+        "description": "",
+        "id": "1909859675530797056",
+        "name": ".",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1919626873979731970/hJoHIbkU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 337,
+          "following_count": 221,
+          "tweet_count": 442,
+          "listed_count": 0,
+          "like_count": 1619,
+          "media_count": 24
+        },
+        "username": "suk1202xwast3d",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1923752709976715377",
+        "created_at": "2025-05-17T15:07:17.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-17T16:07:17.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1923757220615098547"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "MukugeOvO",
+              "id": "1695830828461514752"
+            },
+            {
+              "start": 11,
+              "end": 26,
+              "username": "suk1202xwast3d",
+              "id": "1909859675530797056"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1923757220615098547",
+        "in_reply_to_user_id": "1695830828461514752",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1923756286539346262"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MukugeOvO @suk1202xwast3d 桌胶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1695830828461514752",
+        "conversation_id": "1923752709976715377",
+        "created_at": "2025-05-17T15:03:35.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-17T16:03:35.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1923756286539346262"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "suk1202xwast3d",
+              "id": "1909859675530797056"
+            },
+            {
+              "start": 16,
+              "end": 32,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1923756286539346262",
+        "in_reply_to_user_id": "1909859675530797056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1923755700339212731"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@suk1202xwast3d @PaitangOfficial 你就拿双筷子，把胶囊倒桌上，当下酒菜来，吃几粒喝一口，贼几把爽哥们"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1923755700339212731": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:50:32Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1923755700339212731",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 129
+                },
+                "created_at": "2025-05-17T15:01:15.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-17T16:01:15.000Z"
+                },
+                "reply_settings": "everyone",
+                "lang": "qam",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "text": "@PaitangOfficial ，，，",
+                "id": "1923755700339212731",
+                "edit_history_tweet_ids": [
+                  "1923755700339212731"
+                ],
+                "author_id": "1909859675530797056",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1923755418964328819"
+                  }
+                ],
+                "in_reply_to_user_id": "1272405078683430913",
+                "possibly_sensitive": false,
+                "conversation_id": "1923752709976715377"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "verified": false,
+                    "username": "suk1202xwast3d",
+                    "name": ".",
+                    "description": "",
+                    "id": "1909859675530797056",
+                    "protected": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1945843375824883712/T2PFrMVv_normal.jpg",
+                    "public_metrics": {
+                      "followers_count": 582,
+                      "following_count": 310,
+                      "tweet_count": 1213,
+                      "listed_count": 2,
+                      "like_count": 4643,
+                      "media_count": 64
+                    },
+                    "created_at": "2025-04-09T06:43:41.000Z"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1923755418964328819",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1923755418964328819",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1923755418964328819].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1923755418964328819",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1923752709976715377",
+                "created_at": "2025-05-17T15:00:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-17T16:00:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1923755418964328819"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "suk1202xwast3d",
+                      "id": "1909859675530797056"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1923755418964328819",
+                "in_reply_to_user_id": "1909859675530797056",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1923752709976715377"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@suk1202xwast3d 顺序颠倒"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9090,
+                      "following_count": 363,
+                      "tweet_count": 12322,
+                      "listed_count": 25,
+                      "like_count": 7312,
+                      "media_count": 1492
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-04-09T06:43:41.000Z",
+                    "description": "",
+                    "id": "1909859675530797056",
+                    "name": ".",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1919626873979731970/hJoHIbkU_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 337,
+                      "following_count": 221,
+                      "tweet_count": 440,
+                      "listed_count": 0,
+                      "like_count": 1618,
+                      "media_count": 24
+                    },
+                    "username": "suk1202xwast3d",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1923752709976715377",
+                    "created_at": "2025-05-17T15:00:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-17T16:00:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1923755418964328819"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "suk1202xwast3d",
+                          "id": "1909859675530797056"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1923755418964328819",
+                    "in_reply_to_user_id": "1909859675530797056",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1923752709976715377"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@suk1202xwast3d 顺序颠倒"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1909859675530797056",
+                    "conversation_id": "1923752709976715377",
+                    "created_at": "2025-05-17T14:49:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-05-17T15:49:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1923752709976715377"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1923752709976715377",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 22
+                    },
+                    "reply_settings": "everyone",
+                    "text": "拿酒送NAC这辈子有了"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1923752709976715377",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1923752709976715377",
+                "created_at": "2025-05-17T15:00:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-17T16:00:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1923755418964328819"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "suk1202xwast3d",
+                      "id": "1909859675530797056"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1923755418964328819",
+                "in_reply_to_user_id": "1909859675530797056",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1923752709976715377"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@suk1202xwast3d 顺序颠倒"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9090,
+                      "following_count": 363,
+                      "tweet_count": 12322,
+                      "listed_count": 25,
+                      "like_count": 7312,
+                      "media_count": 1492
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-04-09T06:43:41.000Z",
+                    "description": "",
+                    "id": "1909859675530797056",
+                    "name": ".",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1919626873979731970/hJoHIbkU_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 337,
+                      "following_count": 221,
+                      "tweet_count": 440,
+                      "listed_count": 0,
+                      "like_count": 1618,
+                      "media_count": 24
+                    },
+                    "username": "suk1202xwast3d",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1923752709976715377",
+                    "created_at": "2025-05-17T15:00:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-17T16:00:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1923755418964328819"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "suk1202xwast3d",
+                          "id": "1909859675530797056"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1923755418964328819",
+                    "in_reply_to_user_id": "1909859675530797056",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1923752709976715377"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@suk1202xwast3d 顺序颠倒"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1909859675530797056",
+                    "conversation_id": "1923752709976715377",
+                    "created_at": "2025-05-17T14:49:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-05-17T15:49:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1923752709976715377"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1923752709976715377",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 22
+                    },
+                    "reply_settings": "everyone",
+                    "text": "拿酒送NAC这辈子有了"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

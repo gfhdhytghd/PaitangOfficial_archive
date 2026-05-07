@@ -1,0 +1,836 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1871973658706759680"
+      ]
+    },
+    "author_id": "1272405078683430913",
+    "conversation_id": "1871887342493212951",
+    "created_at": "2024-12-25T17:37:56.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-25T18:37:56.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1871973665317011502"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "LTorrie68205",
+          "id": "1753931776786067456"
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "username": "AcboxLiu",
+          "id": "1601893417549967360"
+        }
+      ],
+      "urls": [
+        {
+          "start": 24,
+          "end": 47,
+          "url": "https://t.co/JmPwPqAZB8",
+          "expanded_url": "https://x.com/PaitangOfficial/status/1871973665317011502/photo/1",
+          "display_url": "pic.x.com/JmPwPqAZB8",
+          "media_key": "3_1871973658706759680"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1871973665317011502",
+    "in_reply_to_user_id": "1753931776786067456",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1871959700063088869"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LTorrie68205 @AcboxLiu https://t.co/JmPwPqAZB8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 568,
+        "media_key": "3_1871973658706759680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GfqWH9wa0AA9y8e.jpg",
+        "width": 522
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "有利他林合法替代品，有大量高性价比促智药、抗抑郁药（抗抑郁促智双效）、不销售任何非法产品想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️Ye經理不是利他林",
+        "pinned_tweet_id": "1871270605137588575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8441,
+          "following_count": 326,
+          "tweet_count": 10493,
+          "listed_count": 24,
+          "like_count": 5836,
+          "media_count": 1249
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2024-02-04T00:01:49.000Z",
+        "description": "友跨顺女/07年jk/坐标山东/欢迎贴贴/3.0绝赞转生中",
+        "id": "1753931776786067456",
+        "name": "不是，哥们",
+        "pinned_tweet_id": "1792074904474648669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1781732310687313920/T6nKeCJp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 100,
+          "following_count": 845,
+          "tweet_count": 608,
+          "listed_count": 0,
+          "like_count": 1522,
+          "media_count": 63
+        },
+        "username": "LTorrie68205",
+        "verified": false
+      },
+      {
+        "created_at": "2022-12-11T10:55:41.000Z",
+        "description": "🇨🇳🇬🇧 | 🏳️‍⚧️Non-binary | 💻OSS Developer | Founder of @bugduckteam | 15yo | Github sheepbox8646 | Author of VueMotion",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/kJvOSjAt1j",
+                "expanded_url": "https://acbox.lol",
+                "display_url": "acbox.lol"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 53,
+                "end": 65,
+                "username": "bugduckteam"
+              }
+            ]
+          }
+        },
+        "id": "1601893417549967360",
+        "location": "Shenzhen",
+        "name": "Acbox",
+        "pinned_tweet_id": "1866804398590218496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1814737217748934658/d6ehQOjC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2787,
+          "following_count": 2139,
+          "tweet_count": 2520,
+          "listed_count": 4,
+          "like_count": 1644,
+          "media_count": 442
+        },
+        "url": "https://t.co/kJvOSjAt1j",
+        "username": "AcboxLiu",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1871973658706759680"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1871887342493212951",
+        "created_at": "2024-12-25T17:37:56.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-25T18:37:56.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1871973665317011502"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "LTorrie68205",
+              "id": "1753931776786067456"
+            },
+            {
+              "start": 14,
+              "end": 23,
+              "username": "AcboxLiu",
+              "id": "1601893417549967360"
+            }
+          ],
+          "urls": [
+            {
+              "start": 24,
+              "end": 47,
+              "url": "https://t.co/JmPwPqAZB8",
+              "expanded_url": "https://x.com/PaitangOfficial/status/1871973665317011502/photo/1",
+              "display_url": "pic.x.com/JmPwPqAZB8",
+              "media_key": "3_1871973658706759680"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1871973665317011502",
+        "in_reply_to_user_id": "1753931776786067456",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1871959700063088869"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LTorrie68205 @AcboxLiu https://t.co/JmPwPqAZB8"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1753931776786067456",
+        "conversation_id": "1871887342493212951",
+        "created_at": "2024-12-25T16:42:26.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-25T17:42:26.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1871959700063088869"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "AcboxLiu",
+              "id": "1601893417549967360"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1871959700063088869",
+        "in_reply_to_user_id": "1601893417549967360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 39
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1871887342493212951"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AcboxLiu 等到16岁吧，15岁没有那家正规公司敢雇你😔"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1871887342493212951": {
+        "version": 1,
+        "fetched_at": "2026-05-07T13:54:12Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1871887342493212951",
+            "source": "wayback:20241225115455:https://twitter.com/AcboxLiu/status/1871887342493212951",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1871887267746439168",
+                    "3_1871887268794990592",
+                    "3_1871887269113827328",
+                    "3_1871887269751316480"
+                  ]
+                },
+                "author_id": "1601893417549967360",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557697333571112960",
+                      "name": "Technology Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+                    }
+                  }
+                ],
+                "conversation_id": "1871887342493212951",
+                "created_at": "2024-12-25T11:54:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 4,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-12-25T12:54:38.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1871887273681354827",
+                  "1871887342493212951"
+                ],
+                "entities": {
+                  "hashtags": [
+                    {
+                      "start": 73,
+                      "end": 81,
+                      "tag": "findjob"
+                    },
+                    {
+                      "start": 82,
+                      "end": 99,
+                      "tag": "jobopportunities"
+                    },
+                    {
+                      "start": 100,
+                      "end": 104,
+                      "tag": "找工作"
+                    },
+                    {
+                      "start": 105,
+                      "end": 108,
+                      "tag": "前端"
+                    },
+                    {
+                      "start": 109,
+                      "end": 112,
+                      "tag": "AI"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 113,
+                      "end": 136,
+                      "url": "https://t.co/UAdiB6YuGj",
+                      "expanded_url": "https://x.com/AcboxLiu/status/1871887342493212951/photo/1",
+                      "display_url": "pic.x.com/UAdiB6YuGj",
+                      "media_key": "3_1871887267746439168"
+                    },
+                    {
+                      "start": 113,
+                      "end": 136,
+                      "url": "https://t.co/UAdiB6YuGj",
+                      "expanded_url": "https://x.com/AcboxLiu/status/1871887342493212951/photo/1",
+                      "display_url": "pic.x.com/UAdiB6YuGj",
+                      "media_key": "3_1871887268794990592"
+                    },
+                    {
+                      "start": 113,
+                      "end": 136,
+                      "url": "https://t.co/UAdiB6YuGj",
+                      "expanded_url": "https://x.com/AcboxLiu/status/1871887342493212951/photo/1",
+                      "display_url": "pic.x.com/UAdiB6YuGj",
+                      "media_key": "3_1871887269113827328"
+                    },
+                    {
+                      "start": 113,
+                      "end": 136,
+                      "url": "https://t.co/UAdiB6YuGj",
+                      "expanded_url": "https://x.com/AcboxLiu/status/1871887342493212951/photo/1",
+                      "display_url": "pic.x.com/UAdiB6YuGj",
+                      "media_key": "3_1871887269751316480"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1871887342493212951",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {
+                    "hashtags": [
+                      {
+                        "start": 73,
+                        "end": 81,
+                        "tag": "findjob"
+                      },
+                      {
+                        "start": 82,
+                        "end": 99,
+                        "tag": "jobopportunities"
+                      },
+                      {
+                        "start": 100,
+                        "end": 104,
+                        "tag": "找工作"
+                      },
+                      {
+                        "start": 105,
+                        "end": 108,
+                        "tag": "前端"
+                      },
+                      {
+                        "start": 109,
+                        "end": 112,
+                        "tag": "AI"
+                      }
+                    ]
+                  },
+                  "text": "找工作求转\n09年15岁会AI的前端程序员，希望找一份前端或者AI的工作，最好在深圳，求转发\n可以私信我要完整的简历以及相关的连接。\n感谢大家!\n#findjob #jobopportunities #找工作 #前端 #AI"
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "找工作求转\n09年15岁会AI的前端程序员，希望找一份前端或者AI的工作，最好在深圳，求转发\n可以私信我要完整的简历以及相关的连接。\n感谢大家!\n#findjob #jobopportunities #找工作 #前端 #AI https://t.co/UAdiB6YuGj"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1871887267746439168",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GfpHjWWaYAAtqeg.jpg",
+                    "width": 1449
+                  },
+                  {
+                    "height": 2048,
+                    "media_key": "3_1871887268794990592",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GfpHjaQaAAAIx8t.jpg",
+                    "width": 1449
+                  },
+                  {
+                    "height": 2048,
+                    "media_key": "3_1871887269113827328",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GfpHjbcbEAA_l0B.jpg",
+                    "width": 1449
+                  },
+                  {
+                    "height": 2048,
+                    "media_key": "3_1871887269751316480",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GfpHjd0aYAAItku.jpg",
+                    "width": 1449
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2022-12-11T10:55:41.000Z",
+                    "description": "🇨🇳🇬🇧 | 🏳️‍⚧️Non-binary | 💻OSS Developer | Founder of @bugduckteam | 15yo | Github sheepbox8646 | Author of VueMotion",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/kJvOSjAt1j",
+                            "expanded_url": "https://acbox.lol",
+                            "display_url": "acbox.lol"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 53,
+                            "end": 65,
+                            "username": "bugduckteam"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1601893417549967360",
+                    "location": "Shenzhen",
+                    "name": "Acbox",
+                    "pinned_tweet_id": "1866804398590218496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1814737217748934658/d6ehQOjC_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2743,
+                      "following_count": 2128,
+                      "tweet_count": 2514,
+                      "listed_count": 4,
+                      "like_count": 1641,
+                      "media_count": 442
+                    },
+                    "url": "https://t.co/kJvOSjAt1j",
+                    "username": "AcboxLiu",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1871887267746439168",
+                        "3_1871887268794990592",
+                        "3_1871887269113827328",
+                        "3_1871887269751316480"
+                      ]
+                    },
+                    "author_id": "1601893417549967360",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557697333571112960",
+                          "name": "Technology Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1871887273681354827",
+                    "created_at": "2024-12-25T11:54:38.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 4,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-25T12:54:38.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1871887273681354827",
+                      "1871887342493212951"
+                    ],
+                    "entities": {
+                      "hashtags": [
+                        {
+                          "start": 70,
+                          "end": 78,
+                          "tag": "findjob"
+                        },
+                        {
+                          "start": 79,
+                          "end": 96,
+                          "tag": "jobopportunities"
+                        },
+                        {
+                          "start": 97,
+                          "end": 101,
+                          "tag": "找工作"
+                        },
+                        {
+                          "start": 102,
+                          "end": 105,
+                          "tag": "前端"
+                        },
+                        {
+                          "start": 106,
+                          "end": 109,
+                          "tag": "AI"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 110,
+                          "end": 133,
+                          "url": "https://t.co/8l1ya2XNvS",
+                          "expanded_url": "https://x.com/AcboxLiu/status/1871887273681354827/photo/1",
+                          "display_url": "pic.x.com/8l1ya2XNvS",
+                          "media_key": "3_1871887267746439168"
+                        },
+                        {
+                          "start": 110,
+                          "end": 133,
+                          "url": "https://t.co/8l1ya2XNvS",
+                          "expanded_url": "https://x.com/AcboxLiu/status/1871887273681354827/photo/1",
+                          "display_url": "pic.x.com/8l1ya2XNvS",
+                          "media_key": "3_1871887268794990592"
+                        },
+                        {
+                          "start": 110,
+                          "end": 133,
+                          "url": "https://t.co/8l1ya2XNvS",
+                          "expanded_url": "https://x.com/AcboxLiu/status/1871887273681354827/photo/1",
+                          "display_url": "pic.x.com/8l1ya2XNvS",
+                          "media_key": "3_1871887269113827328"
+                        },
+                        {
+                          "start": 110,
+                          "end": 133,
+                          "url": "https://t.co/8l1ya2XNvS",
+                          "expanded_url": "https://x.com/AcboxLiu/status/1871887273681354827/photo/1",
+                          "display_url": "pic.x.com/8l1ya2XNvS",
+                          "media_key": "3_1871887269751316480"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1871887273681354827",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {
+                        "hashtags": [
+                          {
+                            "start": 70,
+                            "end": 78,
+                            "tag": "findjob"
+                          },
+                          {
+                            "start": 79,
+                            "end": 96,
+                            "tag": "jobopportunities"
+                          },
+                          {
+                            "start": 97,
+                            "end": 101,
+                            "tag": "找工作"
+                          },
+                          {
+                            "start": 102,
+                            "end": 105,
+                            "tag": "前端"
+                          },
+                          {
+                            "start": 106,
+                            "end": 109,
+                            "tag": "AI"
+                          }
+                        ]
+                      },
+                      "text": "找工作求转\n09年会AI的前端程序员，希望找一份前端或者AI的工作，最好在深圳，求转发\n可以私信我要完整的简历以及相关的连接。\n感谢大家!\n#findjob #jobopportunities #找工作 #前端 #AI"
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "找工作求转\n09年会AI的前端程序员，希望找一份前端或者AI的工作，最好在深圳，求转发\n可以私信我要完整的简历以及相关的连接。\n感谢大家!\n#findjob #jobopportunities #找工作 #前端 #AI https://t.co/8l1ya2XNvS"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1871887267746439168",
+                        "3_1871887268794990592",
+                        "3_1871887269113827328",
+                        "3_1871887269751316480"
+                      ]
+                    },
+                    "author_id": "1601893417549967360",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557697333571112960",
+                          "name": "Technology Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1871887342493212951",
+                    "created_at": "2024-12-25T11:54:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 4,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-25T12:54:38.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1871887273681354827",
+                      "1871887342493212951"
+                    ],
+                    "entities": {
+                      "hashtags": [
+                        {
+                          "start": 73,
+                          "end": 81,
+                          "tag": "findjob"
+                        },
+                        {
+                          "start": 82,
+                          "end": 99,
+                          "tag": "jobopportunities"
+                        },
+                        {
+                          "start": 100,
+                          "end": 104,
+                          "tag": "找工作"
+                        },
+                        {
+                          "start": 105,
+                          "end": 108,
+                          "tag": "前端"
+                        },
+                        {
+                          "start": 109,
+                          "end": 112,
+                          "tag": "AI"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 113,
+                          "end": 136,
+                          "url": "https://t.co/UAdiB6YuGj",
+                          "expanded_url": "https://x.com/AcboxLiu/status/1871887342493212951/photo/1",
+                          "display_url": "pic.x.com/UAdiB6YuGj",
+                          "media_key": "3_1871887267746439168"
+                        },
+                        {
+                          "start": 113,
+                          "end": 136,
+                          "url": "https://t.co/UAdiB6YuGj",
+                          "expanded_url": "https://x.com/AcboxLiu/status/1871887342493212951/photo/1",
+                          "display_url": "pic.x.com/UAdiB6YuGj",
+                          "media_key": "3_1871887268794990592"
+                        },
+                        {
+                          "start": 113,
+                          "end": 136,
+                          "url": "https://t.co/UAdiB6YuGj",
+                          "expanded_url": "https://x.com/AcboxLiu/status/1871887342493212951/photo/1",
+                          "display_url": "pic.x.com/UAdiB6YuGj",
+                          "media_key": "3_1871887269113827328"
+                        },
+                        {
+                          "start": 113,
+                          "end": 136,
+                          "url": "https://t.co/UAdiB6YuGj",
+                          "expanded_url": "https://x.com/AcboxLiu/status/1871887342493212951/photo/1",
+                          "display_url": "pic.x.com/UAdiB6YuGj",
+                          "media_key": "3_1871887269751316480"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1871887342493212951",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {
+                        "hashtags": [
+                          {
+                            "start": 73,
+                            "end": 81,
+                            "tag": "findjob"
+                          },
+                          {
+                            "start": 82,
+                            "end": 99,
+                            "tag": "jobopportunities"
+                          },
+                          {
+                            "start": 100,
+                            "end": 104,
+                            "tag": "找工作"
+                          },
+                          {
+                            "start": 105,
+                            "end": 108,
+                            "tag": "前端"
+                          },
+                          {
+                            "start": 109,
+                            "end": 112,
+                            "tag": "AI"
+                          }
+                        ]
+                      },
+                      "text": "找工作求转\n09年15岁会AI的前端程序员，希望找一份前端或者AI的工作，最好在深圳，求转发\n可以私信我要完整的简历以及相关的连接。\n感谢大家!\n#findjob #jobopportunities #找工作 #前端 #AI"
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "找工作求转\n09年15岁会AI的前端程序员，希望找一份前端或者AI的工作，最好在深圳，求转发\n可以私信我要完整的简历以及相关的连接。\n感谢大家!\n#findjob #jobopportunities #找工作 #前端 #AI https://t.co/UAdiB6YuGj"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

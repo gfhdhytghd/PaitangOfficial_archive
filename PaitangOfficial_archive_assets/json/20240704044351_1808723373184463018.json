@@ -1,0 +1,315 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1808708849173762415",
+    "created_at": "2024-07-04T04:43:51.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-04T05:43:51.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1808723373184463018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "phenovuoido",
+          "id": "1779154402588172288"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808723373184463018",
+    "in_reply_to_user_id": "1779154402588172288",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1808711639459639493"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@phenovuoido 😋"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "邋遢的中年大叔 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 11,
+                "end": 21,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7349,
+          "following_count": 345,
+          "tweet_count": 8582,
+          "listed_count": 24,
+          "like_count": 5289
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-04-13T14:35:04.000Z",
+        "description": "Liberté, Egalité, Fraternité | DX RATING 13627 🍥",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/PCMUG1NLu6",
+                "expanded_url": "http://just-a-wip.lamia.fm",
+                "display_url": "just-a-wip.lamia.fm"
+              }
+            ]
+          }
+        },
+        "id": "1779154402588172288",
+        "location": "/ Amoy, FJ / Kingston, ON /",
+        "name": "小虚空，风铃海的游鱼。",
+        "pinned_tweet_id": "1787384727248454085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800037469272092672/UDs1HlRG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 488,
+          "following_count": 214,
+          "tweet_count": 5935,
+          "listed_count": 0,
+          "like_count": 33507
+        },
+        "url": "https://t.co/PCMUG1NLu6",
+        "username": "phenovuoido",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808708849173762415",
+        "created_at": "2024-07-04T04:43:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-04T05:43:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808723373184463018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "phenovuoido",
+              "id": "1779154402588172288"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808723373184463018",
+        "in_reply_to_user_id": "1779154402588172288",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808711639459639493"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@phenovuoido 😋"
+      },
+      {
+        "attachments": {},
+        "author_id": "1779154402588172288",
+        "conversation_id": "1808708849173762415",
+        "created_at": "2024-07-04T03:57:13.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-04T04:57:13.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808711639459639493"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808711639459639493",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808708849173762415"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 真好啊真好啊……"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1808708849173762415": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:51Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1808708849173762415",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808708849173762415",
+                "created_at": "2024-07-04T03:46:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-04T04:46:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808708849173762415"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1808708849173762415",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "我小女友很小一只才150….我怕上街被👮带走，虽然她已经19岁了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7349,
+                      "following_count": 345,
+                      "tweet_count": 8577,
+                      "listed_count": 24,
+                      "like_count": 5286
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808708849173762415",
+                    "created_at": "2024-07-04T03:46:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-04T04:46:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808708849173762415"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1808708849173762415",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我小女友很小一只才150….我怕上街被👮带走，虽然她已经19岁了"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

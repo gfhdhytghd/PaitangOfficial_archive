@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1861388126142304465",
+    "created_at": "2024-11-26T12:37:01.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-26T13:37:01.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1861388691333079144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "Nico1_Fn",
+          "id": "4258489634"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1861388691333079144",
+    "in_reply_to_user_id": "4258489634",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1861388612111343933"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Nico1_Fn 三退了"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 29,
+                "username": "Hagakuru"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8380,
+          "following_count": 331,
+          "tweet_count": 10055,
+          "listed_count": 25,
+          "like_count": 5552
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2015-11-16T16:38:11.000Z",
+        "description": "温和安那其主义者\n食髓知味*（判定成功）",
+        "id": "4258489634",
+        "location": "Chuo-ku, Tokyo",
+        "name": "FN 酚鍩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1517345190217805824/M1XW1zYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 665,
+          "following_count": 339,
+          "tweet_count": 1829,
+          "listed_count": 1,
+          "like_count": 3350
+        },
+        "username": "Nico1_Fn",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1861388126142304465",
+        "created_at": "2024-11-26T12:37:01.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-26T13:37:01.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1861388691333079144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "Nico1_Fn",
+              "id": "4258489634"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1861388691333079144",
+        "in_reply_to_user_id": "4258489634",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1861388612111343933"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nico1_Fn 三退了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4258489634",
+        "conversation_id": "1861388126142304465",
+        "created_at": "2024-11-26T12:36:42.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-26T13:36:42.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1861388612111343933"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1861388612111343933",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1861388126142304465"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 退"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1861388126142304465": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:50:15Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1861388126142304465",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1861388126142304465",
+                "created_at": "2024-11-26T12:34:46.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-11-26T13:34:46.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1861388126142304465"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1861388126142304465",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "想退了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 29,
+                            "username": "Hagakuru"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1848717596360904886",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8380,
+                      "following_count": 331,
+                      "tweet_count": 10054,
+                      "listed_count": 25,
+                      "like_count": 5552
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1861388126142304465",
+                    "created_at": "2024-11-26T12:34:46.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-26T13:34:46.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1861388126142304465"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1861388126142304465",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "想退了"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

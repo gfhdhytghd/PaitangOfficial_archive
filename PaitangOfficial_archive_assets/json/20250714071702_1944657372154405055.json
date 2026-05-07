@@ -1,0 +1,1798 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1944648230127735140",
+    "created_at": "2025-07-14T07:17:02.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-07-14T08:17:02.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1944657372154405055"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "pyke2076",
+          "id": "1481172876589821952"
+        },
+        {
+          "start": 10,
+          "end": 26,
+          "username": "AnIncandescence",
+          "id": "1741993395910811648"
+        },
+        {
+          "start": 27,
+          "end": 42,
+          "username": "yayadezahuopu_",
+          "id": "1298038130063208449"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1944657372154405055",
+    "in_reply_to_user_id": "1481172876589821952",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1944657112229199910"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pyke2076 @AnIncandescence @yayadezahuopu_ 坏  了"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1943745368799257059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9119,
+          "following_count": 412,
+          "tweet_count": 12448,
+          "listed_count": 24,
+          "like_count": 7346,
+          "media_count": 1512
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-01-12T07:55:43.000Z",
+        "description": "当你离去之后，你仍在我的视线里。",
+        "id": "1481172876589821952",
+        "name": "bunny",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1739460199323435008/cSDInbKL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5569,
+          "following_count": 1170,
+          "tweet_count": 15479,
+          "listed_count": 7,
+          "like_count": 58503,
+          "media_count": 2671
+        },
+        "username": "pyke2076",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-02T01:22:57.000Z",
+        "description": "猫，诗歌，精神动力学。艺术，C#，波粒二象性。不断寻找着广播塔的星际候鸟。 | “我们彻夜飞旋，直至没入火焰。” | 匿名提问箱⬇️ | 🚪88/158 | 不卖东西",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/MuEKSg4tIS",
+                "expanded_url": "https://ngl.link/anincandescence",
+                "display_url": "ngl.link/anincandescence"
+              }
+            ]
+          }
+        },
+        "id": "1741993395910811648",
+        "location": "天鹅座X-1",
+        "name": "炽烈已极",
+        "pinned_tweet_id": "1926637878257311824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1930288376399155200/A42NAeD9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1049,
+          "following_count": 204,
+          "tweet_count": 3231,
+          "listed_count": 1,
+          "like_count": 9018,
+          "media_count": 660
+        },
+        "url": "https://t.co/MuEKSg4tIS",
+        "username": "AnIncandescence",
+        "verified": false
+      },
+      {
+        "created_at": "2020-08-24T23:23:11.000Z",
+        "description": "小玩具淘宝店：鸭鸭的杂货铺，可以发全球🌍，需要微信购买，需要玩具推荐请私信，找客服说推特来的给大家优惠！！！有比我便宜，我就改价格，请直接私信我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Ts2WoiOdwJ",
+                "expanded_url": "https://m.tb.cn/h.UuRchai",
+                "display_url": "m.tb.cn/h.UuRchai"
+              }
+            ]
+          }
+        },
+        "id": "1298038130063208449",
+        "location": "一爱情侣，玩具由女朋友测评，说性骚扰请举证",
+        "name": "🍑：鸭鸭的杂货铺（送对象，送优惠）",
+        "pinned_tweet_id": "1944407820423639312",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800053920905244672/fWXFshAL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27593,
+          "following_count": 1081,
+          "tweet_count": 38223,
+          "listed_count": 32,
+          "like_count": 84724,
+          "media_count": 1128
+        },
+        "url": "https://t.co/Ts2WoiOdwJ",
+        "username": "yayadezahuopu_",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1944648230127735140",
+        "created_at": "2025-07-14T07:17:02.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-07-14T08:17:02.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1944657372154405055"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "pyke2076",
+              "id": "1481172876589821952"
+            },
+            {
+              "start": 10,
+              "end": 26,
+              "username": "AnIncandescence",
+              "id": "1741993395910811648"
+            },
+            {
+              "start": 27,
+              "end": 42,
+              "username": "yayadezahuopu_",
+              "id": "1298038130063208449"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1944657372154405055",
+        "in_reply_to_user_id": "1481172876589821952",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1944657112229199910"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pyke2076 @AnIncandescence @yayadezahuopu_ 坏  了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1481172876589821952",
+        "conversation_id": "1944648230127735140",
+        "created_at": "2025-07-14T07:16:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-07-14T08:16:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1944657112229199910"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 33,
+              "username": "AnIncandescence",
+              "id": "1741993395910811648"
+            },
+            {
+              "start": 34,
+              "end": 49,
+              "username": "yayadezahuopu_",
+              "id": "1298038130063208449"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1944657112229199910",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1944656639438811503"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @AnIncandescence @yayadezahuopu_ 家长：咦这吹风机怎么没有风（哈哈哈哈哈哈哈哈）"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1944656639438811503": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:42:27Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1944656639438811503",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1944648230127735140",
+                "created_at": "2025-07-14T07:14:07.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-14T08:14:07.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1944656639438811503"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "AnIncandescence",
+                      "id": "1741993395910811648"
+                    },
+                    {
+                      "start": 17,
+                      "end": 26,
+                      "username": "pyke2076",
+                      "id": "1481172876589821952"
+                    },
+                    {
+                      "start": 27,
+                      "end": 42,
+                      "username": "yayadezahuopu_",
+                      "id": "1298038130063208449"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1944656639438811503",
+                "in_reply_to_user_id": "1741993395910811648",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 44
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1944656272596603236"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@AnIncandescence @pyke2076 @yayadezahuopu_ 故意这样设计的 不怕被发现的尴尬"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1000,
+                    "media_key": "3_1944656266602668032",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GvzOkj0W4AANnMZ.jpg",
+                    "width": 750
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1943745368799257059",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9117,
+                      "following_count": 412,
+                      "tweet_count": 12448,
+                      "listed_count": 24,
+                      "like_count": 7346,
+                      "media_count": 1512
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-01-02T01:22:57.000Z",
+                    "description": "猫，诗歌，精神动力学。艺术，C#，波粒二象性。不断寻找着广播塔的星际候鸟。 | “我们彻夜飞旋，直至没入火焰。” | 匿名提问箱⬇️ | 🚪88/158 | 不卖东西",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/MuEKSg4tIS",
+                            "expanded_url": "https://ngl.link/anincandescence",
+                            "display_url": "ngl.link/anincandescence"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1741993395910811648",
+                    "location": "天鹅座X-1",
+                    "name": "炽烈已极",
+                    "pinned_tweet_id": "1926637878257311824",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1930288376399155200/A42NAeD9_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1050,
+                      "following_count": 204,
+                      "tweet_count": 3233,
+                      "listed_count": 1,
+                      "like_count": 9020,
+                      "media_count": 661
+                    },
+                    "url": "https://t.co/MuEKSg4tIS",
+                    "username": "AnIncandescence",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-01-12T07:55:43.000Z",
+                    "description": "当你离去之后，你仍在我的视线里。",
+                    "id": "1481172876589821952",
+                    "name": "bunny",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1739460199323435008/cSDInbKL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5589,
+                      "following_count": 1173,
+                      "tweet_count": 15492,
+                      "listed_count": 7,
+                      "like_count": 58548,
+                      "media_count": 2671
+                    },
+                    "username": "pyke2076",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2020-08-24T23:23:11.000Z",
+                    "description": "小玩具淘宝店：鸭鸭的杂货铺，可以发全球🌍，需要微信购买，需要玩具推荐请私信，找客服说推特来的给大家优惠！！！有比我便宜，我就改价格，请直接私信我",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Ts2WoiOdwJ",
+                            "expanded_url": "https://m.tb.cn/h.UuRchai",
+                            "display_url": "m.tb.cn/h.UuRchai"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1298038130063208449",
+                    "location": "一爱情侣，玩具由女朋友测评，说性骚扰请举证",
+                    "name": "🍑：鸭鸭的杂货铺（送对象，送优惠）",
+                    "pinned_tweet_id": "1944407820423639312",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1800053920905244672/fWXFshAL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 27604,
+                      "following_count": 1082,
+                      "tweet_count": 38230,
+                      "listed_count": 32,
+                      "like_count": 84735,
+                      "media_count": 1128
+                    },
+                    "url": "https://t.co/Ts2WoiOdwJ",
+                    "username": "yayadezahuopu_",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1944648230127735140",
+                    "created_at": "2025-07-14T07:14:07.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-14T08:14:07.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944656639438811503"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "AnIncandescence",
+                          "id": "1741993395910811648"
+                        },
+                        {
+                          "start": 17,
+                          "end": 26,
+                          "username": "pyke2076",
+                          "id": "1481172876589821952"
+                        },
+                        {
+                          "start": 27,
+                          "end": 42,
+                          "username": "yayadezahuopu_",
+                          "id": "1298038130063208449"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1944656639438811503",
+                    "in_reply_to_user_id": "1741993395910811648",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 44
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1944656272596603236"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@AnIncandescence @pyke2076 @yayadezahuopu_ 故意这样设计的 不怕被发现的尴尬"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1944656266602668032"
+                      ]
+                    },
+                    "author_id": "1741993395910811648",
+                    "conversation_id": "1944648230127735140",
+                    "created_at": "2025-07-14T07:12:40.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-14T08:12:40.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944656272596603236"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        },
+                        {
+                          "start": 17,
+                          "end": 26,
+                          "username": "pyke2076",
+                          "id": "1481172876589821952"
+                        },
+                        {
+                          "start": 27,
+                          "end": 42,
+                          "username": "yayadezahuopu_",
+                          "id": "1298038130063208449"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 51,
+                          "end": 74,
+                          "url": "https://t.co/vxMjpmoN84",
+                          "expanded_url": "https://x.com/AnIncandescence/status/1944656272596603236/photo/1",
+                          "display_url": "pic.x.com/vxMjpmoN84",
+                          "media_key": "3_1944656266602668032"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1944656272596603236",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 51
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1944655053249184195"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial @pyke2076 @yayadezahuopu_ 泥就说像不像吧 https://t.co/vxMjpmoN84"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1944656272596603236",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1944648230127735140",
+                "created_at": "2025-07-14T07:14:07.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-14T08:14:07.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1944656639438811503"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "AnIncandescence",
+                      "id": "1741993395910811648"
+                    },
+                    {
+                      "start": 17,
+                      "end": 26,
+                      "username": "pyke2076",
+                      "id": "1481172876589821952"
+                    },
+                    {
+                      "start": 27,
+                      "end": 42,
+                      "username": "yayadezahuopu_",
+                      "id": "1298038130063208449"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1944656639438811503",
+                "in_reply_to_user_id": "1741993395910811648",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 44
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1944656272596603236"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@AnIncandescence @pyke2076 @yayadezahuopu_ 故意这样设计的 不怕被发现的尴尬"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1000,
+                    "media_key": "3_1944656266602668032",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GvzOkj0W4AANnMZ.jpg",
+                    "width": 750
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1943745368799257059",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9117,
+                      "following_count": 412,
+                      "tweet_count": 12448,
+                      "listed_count": 24,
+                      "like_count": 7346,
+                      "media_count": 1512
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-01-02T01:22:57.000Z",
+                    "description": "猫，诗歌，精神动力学。艺术，C#，波粒二象性。不断寻找着广播塔的星际候鸟。 | “我们彻夜飞旋，直至没入火焰。” | 匿名提问箱⬇️ | 🚪88/158 | 不卖东西",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/MuEKSg4tIS",
+                            "expanded_url": "https://ngl.link/anincandescence",
+                            "display_url": "ngl.link/anincandescence"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1741993395910811648",
+                    "location": "天鹅座X-1",
+                    "name": "炽烈已极",
+                    "pinned_tweet_id": "1926637878257311824",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1930288376399155200/A42NAeD9_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1050,
+                      "following_count": 204,
+                      "tweet_count": 3233,
+                      "listed_count": 1,
+                      "like_count": 9020,
+                      "media_count": 661
+                    },
+                    "url": "https://t.co/MuEKSg4tIS",
+                    "username": "AnIncandescence",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-01-12T07:55:43.000Z",
+                    "description": "当你离去之后，你仍在我的视线里。",
+                    "id": "1481172876589821952",
+                    "name": "bunny",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1739460199323435008/cSDInbKL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5589,
+                      "following_count": 1173,
+                      "tweet_count": 15492,
+                      "listed_count": 7,
+                      "like_count": 58548,
+                      "media_count": 2671
+                    },
+                    "username": "pyke2076",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2020-08-24T23:23:11.000Z",
+                    "description": "小玩具淘宝店：鸭鸭的杂货铺，可以发全球🌍，需要微信购买，需要玩具推荐请私信，找客服说推特来的给大家优惠！！！有比我便宜，我就改价格，请直接私信我",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Ts2WoiOdwJ",
+                            "expanded_url": "https://m.tb.cn/h.UuRchai",
+                            "display_url": "m.tb.cn/h.UuRchai"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1298038130063208449",
+                    "location": "一爱情侣，玩具由女朋友测评，说性骚扰请举证",
+                    "name": "🍑：鸭鸭的杂货铺（送对象，送优惠）",
+                    "pinned_tweet_id": "1944407820423639312",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1800053920905244672/fWXFshAL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 27604,
+                      "following_count": 1082,
+                      "tweet_count": 38230,
+                      "listed_count": 32,
+                      "like_count": 84735,
+                      "media_count": 1128
+                    },
+                    "url": "https://t.co/Ts2WoiOdwJ",
+                    "username": "yayadezahuopu_",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1944648230127735140",
+                    "created_at": "2025-07-14T07:14:07.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-14T08:14:07.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944656639438811503"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "AnIncandescence",
+                          "id": "1741993395910811648"
+                        },
+                        {
+                          "start": 17,
+                          "end": 26,
+                          "username": "pyke2076",
+                          "id": "1481172876589821952"
+                        },
+                        {
+                          "start": 27,
+                          "end": 42,
+                          "username": "yayadezahuopu_",
+                          "id": "1298038130063208449"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1944656639438811503",
+                    "in_reply_to_user_id": "1741993395910811648",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 44
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1944656272596603236"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@AnIncandescence @pyke2076 @yayadezahuopu_ 故意这样设计的 不怕被发现的尴尬"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1944656266602668032"
+                      ]
+                    },
+                    "author_id": "1741993395910811648",
+                    "conversation_id": "1944648230127735140",
+                    "created_at": "2025-07-14T07:12:40.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-14T08:12:40.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944656272596603236"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        },
+                        {
+                          "start": 17,
+                          "end": 26,
+                          "username": "pyke2076",
+                          "id": "1481172876589821952"
+                        },
+                        {
+                          "start": 27,
+                          "end": 42,
+                          "username": "yayadezahuopu_",
+                          "id": "1298038130063208449"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 51,
+                          "end": 74,
+                          "url": "https://t.co/vxMjpmoN84",
+                          "expanded_url": "https://x.com/AnIncandescence/status/1944656272596603236/photo/1",
+                          "display_url": "pic.x.com/vxMjpmoN84",
+                          "media_key": "3_1944656266602668032"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1944656272596603236",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 51
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1944655053249184195"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial @pyke2076 @yayadezahuopu_ 泥就说像不像吧 https://t.co/vxMjpmoN84"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1944655053249184195",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1944648230127735140",
+                "created_at": "2025-07-14T07:07:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-14T08:07:49.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1944655053249184195"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "AnIncandescence",
+                      "id": "1741993395910811648"
+                    },
+                    {
+                      "start": 17,
+                      "end": 26,
+                      "username": "pyke2076",
+                      "id": "1481172876589821952"
+                    },
+                    {
+                      "start": 27,
+                      "end": 42,
+                      "username": "yayadezahuopu_",
+                      "id": "1298038130063208449"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1944655053249184195",
+                "in_reply_to_user_id": "1741993395910811648",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1944652928377307549"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@AnIncandescence @pyke2076 @yayadezahuopu_ 小孩子不给看这种！"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1943745368799257059",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9118,
+                      "following_count": 411,
+                      "tweet_count": 12446,
+                      "listed_count": 24,
+                      "like_count": 7346,
+                      "media_count": 1512
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-01-02T01:22:57.000Z",
+                    "description": "猫，诗歌，精神动力学。艺术，C#，波粒二象性。不断寻找着广播塔的星际候鸟。 | “我们彻夜飞旋，直至没入火焰。” | 匿名提问箱⬇️ | 🚪88/158 | 不卖东西",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/MuEKSg4tIS",
+                            "expanded_url": "https://ngl.link/anincandescence",
+                            "display_url": "ngl.link/anincandescence"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1741993395910811648",
+                    "location": "天鹅座X-1",
+                    "name": "炽烈已极",
+                    "pinned_tweet_id": "1926637878257311824",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1930288376399155200/A42NAeD9_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1049,
+                      "following_count": 204,
+                      "tweet_count": 3230,
+                      "listed_count": 1,
+                      "like_count": 9012,
+                      "media_count": 659
+                    },
+                    "url": "https://t.co/MuEKSg4tIS",
+                    "username": "AnIncandescence",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-01-12T07:55:43.000Z",
+                    "description": "当你离去之后，你仍在我的视线里。",
+                    "id": "1481172876589821952",
+                    "name": "bunny",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1739460199323435008/cSDInbKL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5568,
+                      "following_count": 1169,
+                      "tweet_count": 15473,
+                      "listed_count": 7,
+                      "like_count": 58492,
+                      "media_count": 2671
+                    },
+                    "username": "pyke2076",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2020-08-24T23:23:11.000Z",
+                    "description": "小玩具淘宝店：鸭鸭的杂货铺，可以发全球🌍，需要微信购买，需要玩具推荐请私信，找客服说推特来的给大家优惠！！！有比我便宜，我就改价格，请直接私信我",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Ts2WoiOdwJ",
+                            "expanded_url": "https://m.tb.cn/h.UuRchai",
+                            "display_url": "m.tb.cn/h.UuRchai"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1298038130063208449",
+                    "location": "一爱情侣，玩具由女朋友测评，说性骚扰请举证",
+                    "name": "🍑：鸭鸭的杂货铺（送对象，送优惠）",
+                    "pinned_tweet_id": "1944407820423639312",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1800053920905244672/fWXFshAL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 27592,
+                      "following_count": 1081,
+                      "tweet_count": 38223,
+                      "listed_count": 32,
+                      "like_count": 84724,
+                      "media_count": 1128
+                    },
+                    "url": "https://t.co/Ts2WoiOdwJ",
+                    "username": "yayadezahuopu_",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1944648230127735140",
+                    "created_at": "2025-07-14T07:07:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-14T08:07:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944655053249184195"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "AnIncandescence",
+                          "id": "1741993395910811648"
+                        },
+                        {
+                          "start": 17,
+                          "end": 26,
+                          "username": "pyke2076",
+                          "id": "1481172876589821952"
+                        },
+                        {
+                          "start": 27,
+                          "end": 42,
+                          "username": "yayadezahuopu_",
+                          "id": "1298038130063208449"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1944655053249184195",
+                    "in_reply_to_user_id": "1741993395910811648",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1944652928377307549"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@AnIncandescence @pyke2076 @yayadezahuopu_ 小孩子不给看这种！"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1741993395910811648",
+                    "conversation_id": "1944648230127735140",
+                    "created_at": "2025-07-14T06:59:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-14T07:59:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944652928377307549"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 9,
+                          "username": "pyke2076",
+                          "id": "1481172876589821952"
+                        },
+                        {
+                          "start": 10,
+                          "end": 25,
+                          "username": "yayadezahuopu_",
+                          "id": "1298038130063208449"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1944652928377307549",
+                    "in_reply_to_user_id": "1481172876589821952",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 15
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1944648230127735140"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@pyke2076 @yayadezahuopu_ p3是吹风机吗（？？）"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1944652928377307549",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1944648230127735140",
+                "created_at": "2025-07-14T07:07:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-14T08:07:49.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1944655053249184195"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "AnIncandescence",
+                      "id": "1741993395910811648"
+                    },
+                    {
+                      "start": 17,
+                      "end": 26,
+                      "username": "pyke2076",
+                      "id": "1481172876589821952"
+                    },
+                    {
+                      "start": 27,
+                      "end": 42,
+                      "username": "yayadezahuopu_",
+                      "id": "1298038130063208449"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1944655053249184195",
+                "in_reply_to_user_id": "1741993395910811648",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1944652928377307549"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@AnIncandescence @pyke2076 @yayadezahuopu_ 小孩子不给看这种！"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1943745368799257059",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9118,
+                      "following_count": 411,
+                      "tweet_count": 12446,
+                      "listed_count": 24,
+                      "like_count": 7346,
+                      "media_count": 1512
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-01-02T01:22:57.000Z",
+                    "description": "猫，诗歌，精神动力学。艺术，C#，波粒二象性。不断寻找着广播塔的星际候鸟。 | “我们彻夜飞旋，直至没入火焰。” | 匿名提问箱⬇️ | 🚪88/158 | 不卖东西",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/MuEKSg4tIS",
+                            "expanded_url": "https://ngl.link/anincandescence",
+                            "display_url": "ngl.link/anincandescence"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1741993395910811648",
+                    "location": "天鹅座X-1",
+                    "name": "炽烈已极",
+                    "pinned_tweet_id": "1926637878257311824",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1930288376399155200/A42NAeD9_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1049,
+                      "following_count": 204,
+                      "tweet_count": 3230,
+                      "listed_count": 1,
+                      "like_count": 9012,
+                      "media_count": 659
+                    },
+                    "url": "https://t.co/MuEKSg4tIS",
+                    "username": "AnIncandescence",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-01-12T07:55:43.000Z",
+                    "description": "当你离去之后，你仍在我的视线里。",
+                    "id": "1481172876589821952",
+                    "name": "bunny",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1739460199323435008/cSDInbKL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5568,
+                      "following_count": 1169,
+                      "tweet_count": 15473,
+                      "listed_count": 7,
+                      "like_count": 58492,
+                      "media_count": 2671
+                    },
+                    "username": "pyke2076",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2020-08-24T23:23:11.000Z",
+                    "description": "小玩具淘宝店：鸭鸭的杂货铺，可以发全球🌍，需要微信购买，需要玩具推荐请私信，找客服说推特来的给大家优惠！！！有比我便宜，我就改价格，请直接私信我",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Ts2WoiOdwJ",
+                            "expanded_url": "https://m.tb.cn/h.UuRchai",
+                            "display_url": "m.tb.cn/h.UuRchai"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1298038130063208449",
+                    "location": "一爱情侣，玩具由女朋友测评，说性骚扰请举证",
+                    "name": "🍑：鸭鸭的杂货铺（送对象，送优惠）",
+                    "pinned_tweet_id": "1944407820423639312",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1800053920905244672/fWXFshAL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 27592,
+                      "following_count": 1081,
+                      "tweet_count": 38223,
+                      "listed_count": 32,
+                      "like_count": 84724,
+                      "media_count": 1128
+                    },
+                    "url": "https://t.co/Ts2WoiOdwJ",
+                    "username": "yayadezahuopu_",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1944648230127735140",
+                    "created_at": "2025-07-14T07:07:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-14T08:07:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944655053249184195"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "AnIncandescence",
+                          "id": "1741993395910811648"
+                        },
+                        {
+                          "start": 17,
+                          "end": 26,
+                          "username": "pyke2076",
+                          "id": "1481172876589821952"
+                        },
+                        {
+                          "start": 27,
+                          "end": 42,
+                          "username": "yayadezahuopu_",
+                          "id": "1298038130063208449"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1944655053249184195",
+                    "in_reply_to_user_id": "1741993395910811648",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1944652928377307549"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@AnIncandescence @pyke2076 @yayadezahuopu_ 小孩子不给看这种！"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1741993395910811648",
+                    "conversation_id": "1944648230127735140",
+                    "created_at": "2025-07-14T06:59:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-14T07:59:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944652928377307549"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 9,
+                          "username": "pyke2076",
+                          "id": "1481172876589821952"
+                        },
+                        {
+                          "start": 10,
+                          "end": 25,
+                          "username": "yayadezahuopu_",
+                          "id": "1298038130063208449"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1944652928377307549",
+                    "in_reply_to_user_id": "1481172876589821952",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 15
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1944648230127735140"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@pyke2076 @yayadezahuopu_ p3是吹风机吗（？？）"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1944648230127735140",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1944648230127735140",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 38,
+                      "end": 53,
+                      "username": "yayadezahuopu_",
+                      "id": "1298038130063208449"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 122,
+                      "end": 145,
+                      "url": "https://t.co/Ye5MsjI5TJ",
+                      "expanded_url": "https://x.com/pyke2076/status/1944648230127735140/photo/1",
+                      "display_url": "pic.x.com/Ye5MsjI5TJ",
+                      "media_key": "3_1944648217645449216"
+                    },
+                    {
+                      "start": 122,
+                      "end": 145,
+                      "url": "https://t.co/Ye5MsjI5TJ",
+                      "expanded_url": "https://x.com/pyke2076/status/1944648230127735140/photo/1",
+                      "display_url": "pic.x.com/Ye5MsjI5TJ",
+                      "media_key": "3_1944648217808773120"
+                    },
+                    {
+                      "start": 122,
+                      "end": 145,
+                      "url": "https://t.co/Ye5MsjI5TJ",
+                      "expanded_url": "https://x.com/pyke2076/status/1944648230127735140/photo/1",
+                      "display_url": "pic.x.com/Ye5MsjI5TJ",
+                      "media_key": "3_1944648217662312448"
+                    }
+                  ]
+                },
+                "author_id": "1481172876589821952",
+                "lang": "zh",
+                "created_at": "2025-07-14T06:40:42.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-14T07:40:42.000Z"
+                },
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  }
+                ],
+                "conversation_id": "1944648230127735140",
+                "reply_settings": "everyone",
+                "edit_history_tweet_ids": [
+                  "1944648230127735140"
+                ],
+                "attachments": {
+                  "media_keys": [
+                    "3_1944648217645449216",
+                    "3_1944648217808773120",
+                    "3_1944648217662312448"
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 188,
+                  "reply_count": 367,
+                  "like_count": 353,
+                  "quote_count": 12,
+                  "bookmark_count": 11,
+                  "impression_count": 139055
+                },
+                "possibly_sensitive": false,
+                "text": "5555fo 了，抽个有点抽象的奖（），哈哈哈哈，抽一个人送秒潮或者杯子，是@yayadezahuopu_ 家的，到时候由他家发货\n参与方式：转发+评论，这周四晚上 8 点开，然后再抽两个：KFCv 你 50\n（os： 这个不是推广啊啊啊啊） https://t.co/Ye5MsjI5TJ"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "type": "photo",
+                    "height": 1192,
+                    "media_key": "3_1944648217645449216",
+                    "url": "https://pbs.twimg.com/media/GvzHQDHagAABiwa.jpg",
+                    "width": 1170
+                  },
+                  {
+                    "type": "photo",
+                    "height": 800,
+                    "media_key": "3_1944648217808773120",
+                    "url": "https://pbs.twimg.com/media/GvzHQDuWoAA59d5.jpg",
+                    "width": 800
+                  },
+                  {
+                    "type": "photo",
+                    "height": 800,
+                    "media_key": "3_1944648217662312448",
+                    "url": "https://pbs.twimg.com/media/GvzHQDLb0AAzH9C.jpg",
+                    "width": 800
+                  }
+                ],
+                "users": [
+                  {
+                    "description": "Don't let it be the day",
+                    "public_metrics": {
+                      "followers_count": 8320,
+                      "following_count": 1191,
+                      "tweet_count": 18486,
+                      "listed_count": 8,
+                      "like_count": 64830,
+                      "media_count": 3028
+                    },
+                    "username": "pyke2076",
+                    "verified": false,
+                    "location": "地狱 ",
+                    "id": "1481172876589821952",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1739460199323435008/cSDInbKL_normal.jpg",
+                    "name": "bunny",
+                    "protected": true,
+                    "created_at": "2022-01-12T07:55:43.000Z"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1983900381496406313",
+    "created_at": "2025-10-30T15:03:25.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-10-30T16:03:25.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1983912633620152554"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "godspeedyou50",
+          "id": "1518404201168007168"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1983912633620152554",
+    "in_reply_to_user_id": "1518404201168007168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1983912419517682071"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@godspeedyou50 轮着说话好不好"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1969373866742202735",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1983897328022122496/VDJn_uIN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9750,
+          "following_count": 541,
+          "tweet_count": 13541,
+          "listed_count": 27,
+          "like_count": 7817,
+          "media_count": 1621
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-04-25T01:39:19.000Z",
+        "description": "路人。and这段日子我愿意聊天，欢迎找我解惑，定期批量回fo或者私我",
+        "id": "1518404201168007168",
+        "name": "Jahseh",
+        "pinned_tweet_id": "1983757018830663844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1983898805037907968/yWWpDEO3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 411,
+          "following_count": 250,
+          "tweet_count": 595,
+          "listed_count": 2,
+          "like_count": 99,
+          "media_count": 53
+        },
+        "username": "godspeedyou50",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1983900381496406313",
+        "created_at": "2025-10-30T15:03:25.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-10-30T16:03:25.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1983912633620152554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "godspeedyou50",
+              "id": "1518404201168007168"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1983912633620152554",
+        "in_reply_to_user_id": "1518404201168007168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1983912419517682071"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@godspeedyou50 轮着说话好不好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1518404201168007168",
+        "conversation_id": "1983900381496406313",
+        "created_at": "2025-10-30T15:02:34.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-10-30T16:02:34.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1983912419517682071"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1983912419517682071",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1983900381496406313"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 我要申气了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1983900381496406313": {
+        "version": 1,
+        "fetched_at": "2026-05-07T08:52:59Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1983900381496406313",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1983901060516475377",
+                "created_at": "2025-10-30T14:17:26.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-10-30T15:17:26.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1983901060516475377"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 19,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 21,
+                      "end": 44,
+                      "url": "https://t.co/HNNahPCBdF",
+                      "expanded_url": "https://x.com/i/spaces/1PlKQOkYQVYJE",
+                      "display_url": "x.com/i/spaces/1PlKQ…",
+                      "images": [
+                        {
+                          "url": "https://pbs.twimg.com/news_img/1983900423963762688/LGjYfOoS?format=jpg&name=orig",
+                          "width": 1200,
+                          "height": 630
+                        },
+                        {
+                          "url": "https://pbs.twimg.com/news_img/1983900423963762688/LGjYfOoS?format=jpg&name=150x150",
+                          "width": 150,
+                          "height": 150
+                        }
+                      ],
+                      "status": 200,
+                      "title": "Happening now: Spring风！集结！",
+                      "description": "☯️🧬無極 利他林和专注达’s Space · 0 listening · Where live audio conversations happen",
+                      "unwound_url": "https://twitter.com/i/spaces/1PlKQOkYQVYJE/peek"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1983901060516475377",
+                "lang": "zxx",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 1,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1983900381496406313"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @PaitangOfficial: https://t.co/HNNahPCBdF"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1969373866742202735",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1983897328022122496/VDJn_uIN_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9746,
+                      "following_count": 539,
+                      "tweet_count": 13534,
+                      "listed_count": 27,
+                      "like_count": 7812,
+                      "media_count": 1619
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1983901060516475377",
+                    "created_at": "2025-10-30T14:17:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-10-30T15:17:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1983901060516475377"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 19,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 21,
+                          "end": 44,
+                          "url": "https://t.co/HNNahPCBdF",
+                          "expanded_url": "https://x.com/i/spaces/1PlKQOkYQVYJE",
+                          "display_url": "x.com/i/spaces/1PlKQ…",
+                          "images": [
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1983900423963762688/LGjYfOoS?format=jpg&name=orig",
+                              "width": 1200,
+                              "height": 630
+                            },
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1983900423963762688/LGjYfOoS?format=jpg&name=150x150",
+                              "width": 150,
+                              "height": 150
+                            }
+                          ],
+                          "status": 200,
+                          "title": "Happening now: Spring风！集结！",
+                          "description": "☯️🧬無極 利他林和专注达’s Space · 0 listening · Where live audio conversations happen",
+                          "unwound_url": "https://twitter.com/i/spaces/1PlKQOkYQVYJE/peek"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1983901060516475377",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1983900381496406313"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @PaitangOfficial: https://t.co/HNNahPCBdF"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1983900381496406313",
+                    "created_at": "2025-10-30T14:14:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-10-30T15:14:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1983900381496406313"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/HNNahPCBdF",
+                          "expanded_url": "https://x.com/i/spaces/1PlKQOkYQVYJE",
+                          "display_url": "x.com/i/spaces/1PlKQ…",
+                          "images": [
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1983900423963762688/LGjYfOoS?format=jpg&name=orig",
+                              "width": 1200,
+                              "height": 630
+                            },
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1983900423963762688/LGjYfOoS?format=jpg&name=150x150",
+                              "width": 150,
+                              "height": 150
+                            }
+                          ],
+                          "status": 200,
+                          "title": "Happening now: Spring风！集结！",
+                          "description": "☯️🧬無極 利他林和专注达’s Space · 0 listening · Where live audio conversations happen",
+                          "unwound_url": "https://twitter.com/i/spaces/1PlKQOkYQVYJE/peek"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1983900381496406313",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 8
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/HNNahPCBdF"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

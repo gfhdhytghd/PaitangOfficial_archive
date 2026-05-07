@@ -1,0 +1,354 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1809458223600320667",
+    "created_at": "2024-07-06T06:04:10.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-06T07:04:10.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1809468360931045533"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "DNzkx7P7wiSw4Ib",
+          "id": "821561198491549697"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1809468360931045533",
+    "in_reply_to_user_id": "821561198491549697",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1809460853030474180"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DNzkx7P7wiSw4Ib 女的！"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7360,
+          "following_count": 348,
+          "tweet_count": 8614,
+          "listed_count": 23,
+          "like_count": 5294
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2017-01-18T03:33:48.000Z",
+        "description": "一個癮君子而已\n\n我的名字來源於一個遊戲  strangeland",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/iWRzh70stm",
+                "expanded_url": "https://youtu.be/pz7k9aVjMVQ",
+                "display_url": "youtu.be/pz7k9aVjMVQ"
+              }
+            ]
+          }
+        },
+        "id": "821561198491549697",
+        "location": "支那佔領區",
+        "name": "Hollow Rotta",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1633116497093484544/k7-bbzdp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 336,
+          "following_count": 1889,
+          "tweet_count": 22155,
+          "listed_count": 5,
+          "like_count": 68435
+        },
+        "url": "https://t.co/iWRzh70stm",
+        "username": "DNzkx7P7wiSw4Ib",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1809458223600320667",
+        "created_at": "2024-07-06T06:04:10.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-06T07:04:10.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809468360931045533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "DNzkx7P7wiSw4Ib",
+              "id": "821561198491549697"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809468360931045533",
+        "in_reply_to_user_id": "821561198491549697",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809460853030474180"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DNzkx7P7wiSw4Ib 女的！"
+      },
+      {
+        "attachments": {},
+        "author_id": "821561198491549697",
+        "conversation_id": "1809458223600320667",
+        "created_at": "2024-07-06T05:34:20.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-06T06:34:20.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809460853030474180"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809460853030474180",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809458223600320667"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 這是那個對著別人內褲打膠的膠佬嗎？"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1809458223600320667": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:39Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1809458223600320667",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1809458217875042304"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1809458223600320667",
+                "created_at": "2024-07-06T05:23:53.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-06T06:23:53.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1809458223600320667"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/8SbLyS8wTf",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1809458223600320667/photo/1",
+                      "display_url": "pic.twitter.com/8SbLyS8wTf",
+                      "media_key": "3_1809458217875042304"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1809458223600320667",
+                "lang": "zxx",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "https://t.co/8SbLyS8wTf"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 239,
+                    "media_key": "3_1809458217875042304",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GRx8qYhacAAa6Tg.jpg",
+                    "width": 678
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 8,
+                            "end": 18,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7359,
+                      "following_count": 348,
+                      "tweet_count": 8612,
+                      "listed_count": 23,
+                      "like_count": 5294
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1809458217875042304"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1809458223600320667",
+                    "created_at": "2024-07-06T05:23:53.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-06T06:23:53.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809458223600320667"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/8SbLyS8wTf",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1809458223600320667/photo/1",
+                          "display_url": "pic.twitter.com/8SbLyS8wTf",
+                          "media_key": "3_1809458217875042304"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809458223600320667",
+                    "lang": "zxx",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/8SbLyS8wTf"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

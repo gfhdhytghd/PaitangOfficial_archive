@@ -1,0 +1,731 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1809874775839523278",
+    "created_at": "2024-07-07T09:25:11.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-07T10:25:11.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1809881336338919450"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "Cavaradossi1010",
+          "id": "1682687182375636992"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1809881336338919450",
+    "in_reply_to_user_id": "1682687182375636992",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1809881264461435203"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cavaradossi1010 机车"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7365,
+          "following_count": 349,
+          "tweet_count": 8656,
+          "listed_count": 23,
+          "like_count": 5308
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-22T09:41:26.000Z",
+        "description": "实名上网 | 吃饭 | 神棍  | 支黑民国派 | 印度教基督徒       \n\nसत्य है ईश्वर शिव है जीवन",
+        "id": "1682687182375636992",
+        "location": "kailash",
+        "name": "Joseph.Vasudeva.HEARN🕉️🇮🇳🇮🇱",
+        "pinned_tweet_id": "1807974067091526128",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1804202854401609730/KbzHW1BF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 800,
+          "following_count": 987,
+          "tweet_count": 6169,
+          "listed_count": 7,
+          "like_count": 71172
+        },
+        "username": "Cavaradossi1010",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1809874775839523278",
+        "created_at": "2024-07-07T09:25:11.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-07T10:25:11.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809881336338919450"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "Cavaradossi1010",
+              "id": "1682687182375636992"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809881336338919450",
+        "in_reply_to_user_id": "1682687182375636992",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809881264461435203"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cavaradossi1010 机车"
+      },
+      {
+        "attachments": {},
+        "author_id": "1682687182375636992",
+        "conversation_id": "1809874775839523278",
+        "created_at": "2024-07-07T09:24:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-07T10:24:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809881264461435203"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809881264461435203",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809880263343927467"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial ?高手，教我怎么一天走500km"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1809880263343927467": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:19:58Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1809880263343927467",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1809874775839523278",
+                "created_at": "2024-07-07T09:20:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-07T10:20:55.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1809880263343927467"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cavaradossi1010",
+                      "id": "1682687182375636992"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1809880263343927467",
+                "in_reply_to_user_id": "1682687182375636992",
+                "lang": "und",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1809880219190440231"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Cavaradossi1010 500"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 8,
+                            "end": 18,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7365,
+                      "following_count": 349,
+                      "tweet_count": 8654,
+                      "listed_count": 23,
+                      "like_count": 5307
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-07-22T09:41:26.000Z",
+                    "description": "实名上网 | 吃饭 | 神棍  | 支黑民国派 | 印度教基督徒       \n\nसत्य है ईश्वर शिव है जीवन",
+                    "id": "1682687182375636992",
+                    "location": "kailash",
+                    "name": "Joseph.Vasudeva.HEARN🕉️🇮🇳🇮🇱",
+                    "pinned_tweet_id": "1807974067091526128",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1804202854401609730/KbzHW1BF_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 800,
+                      "following_count": 987,
+                      "tweet_count": 6167,
+                      "listed_count": 7,
+                      "like_count": 71169
+                    },
+                    "username": "Cavaradossi1010",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1809874775839523278",
+                    "created_at": "2024-07-07T09:20:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-07T10:20:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809880263343927467"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "Cavaradossi1010",
+                          "id": "1682687182375636992"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809880263343927467",
+                    "in_reply_to_user_id": "1682687182375636992",
+                    "lang": "und",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1809880219190440231"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Cavaradossi1010 500"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1682687182375636992",
+                    "conversation_id": "1809874775839523278",
+                    "created_at": "2024-07-07T09:20:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-07T10:20:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809880219190440231"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809880219190440231",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1809874775839523278"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 一天走四千公里?"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1809880219190440231",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1809874775839523278",
+                "created_at": "2024-07-07T09:20:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-07T10:20:55.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1809880263343927467"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cavaradossi1010",
+                      "id": "1682687182375636992"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1809880263343927467",
+                "in_reply_to_user_id": "1682687182375636992",
+                "lang": "und",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1809880219190440231"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Cavaradossi1010 500"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 8,
+                            "end": 18,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7365,
+                      "following_count": 349,
+                      "tweet_count": 8654,
+                      "listed_count": 23,
+                      "like_count": 5307
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-07-22T09:41:26.000Z",
+                    "description": "实名上网 | 吃饭 | 神棍  | 支黑民国派 | 印度教基督徒       \n\nसत्य है ईश्वर शिव है जीवन",
+                    "id": "1682687182375636992",
+                    "location": "kailash",
+                    "name": "Joseph.Vasudeva.HEARN🕉️🇮🇳🇮🇱",
+                    "pinned_tweet_id": "1807974067091526128",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1804202854401609730/KbzHW1BF_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 800,
+                      "following_count": 987,
+                      "tweet_count": 6167,
+                      "listed_count": 7,
+                      "like_count": 71169
+                    },
+                    "username": "Cavaradossi1010",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1809874775839523278",
+                    "created_at": "2024-07-07T09:20:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-07T10:20:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809880263343927467"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "Cavaradossi1010",
+                          "id": "1682687182375636992"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809880263343927467",
+                    "in_reply_to_user_id": "1682687182375636992",
+                    "lang": "und",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1809880219190440231"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Cavaradossi1010 500"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1682687182375636992",
+                    "conversation_id": "1809874775839523278",
+                    "created_at": "2024-07-07T09:20:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-07T10:20:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809880219190440231"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809880219190440231",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1809874775839523278"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 一天走四千公里?"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1809874775839523278",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1809874760450637824"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1809874775839523278",
+                "created_at": "2024-07-07T08:59:07.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-07T09:59:07.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1809874775839523278"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 17,
+                      "end": 40,
+                      "url": "https://t.co/22ELQ6moC9",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1809874775839523278/photo/1",
+                      "display_url": "pic.twitter.com/22ELQ6moC9",
+                      "media_key": "3_1809874760450637824"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1809874775839523278",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "明天 \n\n一个人\n\n4000km https://t.co/22ELQ6moC9"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1809874760450637824",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GR33gWibAAAFM2D.jpg",
+                    "width": 1536
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 8,
+                            "end": 18,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7365,
+                      "following_count": 349,
+                      "tweet_count": 8644,
+                      "listed_count": 23,
+                      "like_count": 5305
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1809874760450637824"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1809874775839523278",
+                    "created_at": "2024-07-07T08:59:07.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-07T09:59:07.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809874775839523278"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 17,
+                          "end": 40,
+                          "url": "https://t.co/22ELQ6moC9",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1809874775839523278/photo/1",
+                          "display_url": "pic.twitter.com/22ELQ6moC9",
+                          "media_key": "3_1809874760450637824"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809874775839523278",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "明天 \n\n一个人\n\n4000km https://t.co/22ELQ6moC9"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

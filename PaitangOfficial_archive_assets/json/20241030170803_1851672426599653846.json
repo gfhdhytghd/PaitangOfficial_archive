@@ -1,0 +1,678 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1848044464083726414",
+    "created_at": "2024-10-30T17:08:03.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-10-30T18:08:03.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1851672426599653846"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "S40P7c917p35584",
+          "id": "1813279580461101058"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1851672426599653846",
+    "in_reply_to_user_id": "1813279580461101058",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1851671116315853193"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@S40P7c917p35584 我有资本装 不想买可以去别家😎"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1848044464083726414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8236,
+          "following_count": 407,
+          "tweet_count": 9749,
+          "listed_count": 24,
+          "like_count": 5454
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-07-16T18:28:46.000Z",
+        "description": "",
+        "id": "1813279580461101058",
+        "name": "张三",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 7,
+          "tweet_count": 2,
+          "listed_count": 0,
+          "like_count": 0
+        },
+        "username": "S40P7c917p35584",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1848044464083726414",
+        "created_at": "2024-10-30T17:08:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-10-30T18:08:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1851672426599653846"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "S40P7c917p35584",
+              "id": "1813279580461101058"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1851672426599653846",
+        "in_reply_to_user_id": "1813279580461101058",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1851671116315853193"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@S40P7c917p35584 我有资本装 不想买可以去别家😎"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1813279580461101058",
+        "conversation_id": "1848044464083726414",
+        "created_at": "2024-10-30T17:02:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-10-30T18:02:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1851671116315853193"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1851671116315853193",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1851660433675231535"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 6，做这生意还搁这装逼"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1851660433675231535": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:01:12Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1851660433675231535",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1848044464083726414",
+                "created_at": "2024-10-30T16:20:24.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-10-30T17:20:24.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1851660433675231535"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "S40P7c917p35584",
+                      "id": "1813279580461101058"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1851660433675231535",
+                "in_reply_to_user_id": "1813279580461101058",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1851654442854347212"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@S40P7c917p35584 凭什么？"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1848044464083726414",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8236,
+                      "following_count": 407,
+                      "tweet_count": 9748,
+                      "listed_count": 24,
+                      "like_count": 5454
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-07-16T18:28:46.000Z",
+                    "description": "",
+                    "id": "1813279580461101058",
+                    "name": "张三",
+                    "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 0,
+                      "following_count": 7,
+                      "tweet_count": 1,
+                      "listed_count": 0,
+                      "like_count": 0
+                    },
+                    "username": "S40P7c917p35584",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1848044464083726414",
+                    "created_at": "2024-10-30T16:20:24.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-10-30T17:20:24.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1851660433675231535"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "S40P7c917p35584",
+                          "id": "1813279580461101058"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1851660433675231535",
+                    "in_reply_to_user_id": "1813279580461101058",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1851654442854347212"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@S40P7c917p35584 凭什么？"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1813279580461101058",
+                    "conversation_id": "1848044464083726414",
+                    "created_at": "2024-10-30T15:56:35.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-10-30T16:56:35.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1851654442854347212"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1851654442854347212",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1848044464083726414"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 在？看下私信或电报"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1851654442854347212",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1848044464083726414",
+                "created_at": "2024-10-30T16:20:24.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-10-30T17:20:24.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1851660433675231535"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "S40P7c917p35584",
+                      "id": "1813279580461101058"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1851660433675231535",
+                "in_reply_to_user_id": "1813279580461101058",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1851654442854347212"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@S40P7c917p35584 凭什么？"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1848044464083726414",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8236,
+                      "following_count": 407,
+                      "tweet_count": 9748,
+                      "listed_count": 24,
+                      "like_count": 5454
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-07-16T18:28:46.000Z",
+                    "description": "",
+                    "id": "1813279580461101058",
+                    "name": "张三",
+                    "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 0,
+                      "following_count": 7,
+                      "tweet_count": 1,
+                      "listed_count": 0,
+                      "like_count": 0
+                    },
+                    "username": "S40P7c917p35584",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1848044464083726414",
+                    "created_at": "2024-10-30T16:20:24.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-10-30T17:20:24.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1851660433675231535"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "S40P7c917p35584",
+                          "id": "1813279580461101058"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1851660433675231535",
+                    "in_reply_to_user_id": "1813279580461101058",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1851654442854347212"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@S40P7c917p35584 凭什么？"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1813279580461101058",
+                    "conversation_id": "1848044464083726414",
+                    "created_at": "2024-10-30T15:56:35.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-10-30T16:56:35.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1851654442854347212"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1851654442854347212",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1848044464083726414"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 在？看下私信或电报"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1848044464083726414",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "author_id": "1272405078683430913",
+                "edit_history_tweet_ids": [
+                  "1848044464083726414"
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 7,
+                  "quote_count": 0,
+                  "bookmark_count": 3,
+                  "impression_count": 3337
+                },
+                "created_at": "2024-10-20T16:51:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-10-20T17:51:49.000Z"
+                },
+                "conversation_id": "1848044464083726414",
+                "text": "想快速回复 咨询TG ：\n\nhttps://t.co/6jUu2vQ4J4\n\n推特私信实在麻烦 https://t.co/xZvK0T5VKV",
+                "lang": "zh",
+                "id": "1848044464083726414",
+                "reply_settings": "everyone",
+                "possibly_sensitive": false,
+                "attachments": {
+                  "media_keys": [
+                    "3_1848044453032030209"
+                  ]
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "verified": false,
+                    "protected": false,
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "location": "既見未來 為何不拜？",
+                    "id": "1272405078683430913",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "public_metrics": {
+                      "followers_count": 8380,
+                      "following_count": 331,
+                      "tweet_count": 10053,
+                      "listed_count": 25,
+                      "like_count": 5552
+                    },
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 29,
+                            "username": "Hagakuru"
+                          }
+                        ]
+                      }
+                    },
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "pinned_tweet_id": "1848717596360904886",
+                    "username": "PaitangOfficial"
+                  }
+                ],
+                "tweets": [
+                  {
+                    "author_id": "1272405078683430913",
+                    "edit_history_tweet_ids": [
+                      "1848044464083726414"
+                    ],
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 7,
+                      "quote_count": 0,
+                      "bookmark_count": 3,
+                      "impression_count": 3337
+                    },
+                    "created_at": "2024-10-20T16:51:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-10-20T17:51:49.000Z"
+                    },
+                    "conversation_id": "1848044464083726414",
+                    "text": "想快速回复 咨询TG ：\n\nhttps://t.co/6jUu2vQ4J4\n\n推特私信实在麻烦 https://t.co/xZvK0T5VKV",
+                    "lang": "zh",
+                    "id": "1848044464083726414",
+                    "reply_settings": "everyone",
+                    "possibly_sensitive": false,
+                    "attachments": {
+                      "media_keys": [
+                        "3_1848044453032030209"
+                      ]
+                    }
+                  }
+                ],
+                "media": [
+                  {
+                    "media_key": "3_1848044453032030209",
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GaWSo4Aa8AE-8X1.jpg",
+                    "width": 946,
+                    "height": 2048
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1869663668721606852",
+    "created_at": "2024-12-19T10:06:00.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-19T11:06:00.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1869685606621839695"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "whitething03",
+          "id": "1733183818960633856"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1869685606621839695",
+    "in_reply_to_user_id": "1733183818960633856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1869663668721606852"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whitething03 我吃这个三天内眯眼就睡"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "鉴证圈最会药理的 药圈最会冲塔的 ADHD+轻躁狂 “能救一个是一个” 本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 56,
+                "end": 70,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8412,
+          "following_count": 347,
+          "tweet_count": 10403,
+          "listed_count": 24,
+          "like_count": 5746,
+          "media_count": 1234
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2023-12-08T17:56:55.000Z",
+        "description": "或许你还会想起我，像想起一朵不重开的花。",
+        "id": "1733183818960633856",
+        "name": "4.48 Psychosis",
+        "pinned_tweet_id": "1869488893827207516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861474547872210945/aqttihVs_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 325,
+          "following_count": 209,
+          "tweet_count": 260,
+          "listed_count": 0,
+          "like_count": 6014,
+          "media_count": 3
+        },
+        "username": "whitething03",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1869663668721606852",
+        "created_at": "2024-12-19T10:06:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-19T11:06:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1869685606621839695"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "whitething03",
+              "id": "1733183818960633856"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1869685606621839695",
+        "in_reply_to_user_id": "1733183818960633856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1869663668721606852"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whitething03 我吃这个三天内眯眼就睡"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1869663668721606852",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1869663668721606852",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1869663668721606852].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1869663668721606852": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:42:53Z",
+        "max_depth": 64,
+        "posts": [],
+        "terminal_error": {
+          "id": "1869663668721606852",
+          "message": "./.env: Could not find tweet with id: [1869663668721606852]. ./env.pale-fire: Could not find tweet with id: [1869663668721606852]."
+        }
+      }
+    }
+  }
+}

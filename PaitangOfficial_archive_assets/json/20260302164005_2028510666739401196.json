@@ -1,0 +1,611 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "3",
+          "name": "TV Shows",
+          "description": "Television shows from around the world"
+        },
+        "entity": {
+          "id": "10033247448",
+          "name": "笑点"
+        }
+      },
+      {
+        "domain": {
+          "id": "22",
+          "name": "TV Genres",
+          "description": "Television Show Genres"
+        },
+        "entity": {
+          "id": "1281311445355905024",
+          "name": "Comedy TV"
+        }
+      },
+      {
+        "domain": {
+          "id": "46",
+          "name": "Business Taxonomy",
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+        },
+        "entity": {
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business",
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1072937043393560576",
+          "name": "Television",
+          "description": "Television"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1281311445355905024",
+          "name": "Comedy TV"
+        }
+      }
+    ],
+    "conversation_id": "2028400949694210218",
+    "created_at": "2026-03-02T16:40:05.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2026-03-02T17:40:05.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "2028510666739401196"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "CryptoNite360",
+          "id": "1955190014444441601"
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "username": "andrewlawrence",
+          "id": "19343824"
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "username": "grok",
+          "id": "1720665183188922368"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2028510666739401196",
+    "in_reply_to_user_id": "1955190014444441601",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "2028421774757474696"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CryptoNite360 @andrewlawrence @grok 解析笑点"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 840,
+        "media_key": "3_2028421772199051264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HCZm2tKXwAAyU1v.jpg",
+        "width": 572
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9992,
+          "following_count": 525,
+          "tweet_count": 14232,
+          "listed_count": 25,
+          "like_count": 8382,
+          "media_count": 1696
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2025-08-12T08:50:38.000Z",
+        "description": "You live and you learn",
+        "id": "1955190014444441601",
+        "name": "CryptoKnight",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955190888818266112/Ouoplu0L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 102,
+          "tweet_count": 777,
+          "listed_count": 1,
+          "like_count": 1803,
+          "media_count": 142
+        },
+        "username": "CryptoNite360",
+        "verified": true
+      },
+      {
+        "created_at": "2009-01-22T15:49:11.000Z",
+        "description": "Comedian, find me on Patreon- https://t.co/VtMuTCvyJl\nLive dates: https://t.co/X4ZjQaECQ7",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Hrz1sQLgrn",
+                "expanded_url": "http://www.andrewlawrencecomedy.co.uk",
+                "display_url": "andrewlawrencecomedy.co.uk"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 30,
+                "end": 53,
+                "url": "https://t.co/VtMuTCvyJl",
+                "expanded_url": "https://www.patreon.com/c/AndrewLawrenceComedy",
+                "display_url": "patreon.com/c/AndrewLawren…"
+              },
+              {
+                "start": 66,
+                "end": 89,
+                "url": "https://t.co/X4ZjQaECQ7",
+                "expanded_url": "https://linktr.ee/andrewlawrencetourdates",
+                "display_url": "linktr.ee/andrewlawrence…"
+              }
+            ]
+          }
+        },
+        "id": "19343824",
+        "location": "Cancelled bin.",
+        "name": "Andrew Lawrence",
+        "pinned_tweet_id": "2027350509258981682",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787432056219144192/lY33fQgR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133964,
+          "following_count": 1226,
+          "tweet_count": 15020,
+          "listed_count": 424,
+          "like_count": 72806,
+          "media_count": 2819
+        },
+        "url": "https://t.co/Hrz1sQLgrn",
+        "username": "andrewlawrence",
+        "verified": true
+      },
+      {
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "https://t.co/fqNKQSiLQB\n@grok it",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/BFoTHXcJ8D",
+                "expanded_url": "https://grok.com",
+                "display_url": "grok.com"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/fqNKQSiLQB",
+                "expanded_url": "http://grok.com/download",
+                "display_url": "grok.com/download"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 24,
+                "end": 29,
+                "username": "grok"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "location": "wherever you are",
+        "name": "Grok",
+        "pinned_tweet_id": "1955006865332638036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8202912,
+          "following_count": 3,
+          "tweet_count": 111190455,
+          "listed_count": 6269,
+          "like_count": 85,
+          "media_count": 8523188
+        },
+        "url": "https://t.co/BFoTHXcJ8D",
+        "username": "grok",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "3",
+              "name": "TV Shows",
+              "description": "Television shows from around the world"
+            },
+            "entity": {
+              "id": "10033247448",
+              "name": "笑点"
+            }
+          },
+          {
+            "domain": {
+              "id": "22",
+              "name": "TV Genres",
+              "description": "Television Show Genres"
+            },
+            "entity": {
+              "id": "1281311445355905024",
+              "name": "Comedy TV"
+            }
+          },
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1072937043393560576",
+              "name": "Television",
+              "description": "Television"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1281311445355905024",
+              "name": "Comedy TV"
+            }
+          }
+        ],
+        "conversation_id": "2028400949694210218",
+        "created_at": "2026-03-02T16:40:05.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-02T17:40:05.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2028510666739401196"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "CryptoNite360",
+              "id": "1955190014444441601"
+            },
+            {
+              "start": 15,
+              "end": 30,
+              "username": "andrewlawrence",
+              "id": "19343824"
+            },
+            {
+              "start": 31,
+              "end": 36,
+              "username": "grok",
+              "id": "1720665183188922368"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2028510666739401196",
+        "in_reply_to_user_id": "1955190014444441601",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2028421774757474696"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CryptoNite360 @andrewlawrence @grok 解析笑点"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2028421772199051264"
+          ]
+        },
+        "author_id": "1955190014444441601",
+        "conversation_id": "2028400949694210218",
+        "created_at": "2026-03-02T10:46:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-02T11:46:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2028421774757474696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "andrewlawrence",
+              "id": "19343824"
+            }
+          ],
+          "urls": [
+            {
+              "start": 39,
+              "end": 62,
+              "url": "https://t.co/GfvkBIY8tG",
+              "expanded_url": "https://x.com/CryptoNite360/status/2028421774757474696/photo/1",
+              "display_url": "pic.x.com/GfvkBIY8tG",
+              "media_key": "3_2028421772199051264"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2028421774757474696",
+        "in_reply_to_user_id": "19343824",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 12,
+          "reply_count": 12,
+          "like_count": 504,
+          "quote_count": 1,
+          "bookmark_count": 20,
+          "impression_count": 36866
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2028400949694210218"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@andrewlawrence Refugees leaving Dubai https://t.co/GfvkBIY8tG"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "2028400949694210218": {
+        "version": 1,
+        "fetched_at": "2026-05-07T06:49:59Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "2028400949694210218",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "possibly_sensitive": false,
+                "id": "2028400949694210218",
+                "lang": "en",
+                "created_at": "2026-03-02T09:24:06.000Z",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 122,
+                      "end": 145,
+                      "url": "https://t.co/Hy3AATfOr4",
+                      "expanded_url": "https://x.com/andrewlawrence/status/2028400949694210218/photo/1",
+                      "display_url": "pic.x.com/Hy3AATfOr4",
+                      "media_key": "3_2028400942828380160"
+                    }
+                  ]
+                },
+                "edit_history_tweet_ids": [
+                  "2028397595182195176",
+                  "2028400949694210218"
+                ],
+                "edit_controls": {
+                  "edits_remaining": 4,
+                  "is_edit_eligible": true,
+                  "editable_until": "2026-03-02T10:10:47.000Z"
+                },
+                "text": "This is the geography of Dubai. It's not safe and it never will be. If you've moved your life there, you've been scammed. https://t.co/Hy3AATfOr4",
+                "conversation_id": "2028400949694210218",
+                "author_id": "19343824",
+                "attachments": {
+                  "media_keys": [
+                    "3_2028400942828380160"
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 1313,
+                  "reply_count": 918,
+                  "like_count": 12280,
+                  "quote_count": 157,
+                  "bookmark_count": 662,
+                  "impression_count": 1427447
+                },
+                "reply_settings": "everyone"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "url": "https://pbs.twimg.com/media/HCZT6RtaYAA2Jr9.jpg",
+                    "height": 2214,
+                    "type": "photo",
+                    "width": 1080,
+                    "media_key": "3_2028400942828380160"
+                  }
+                ],
+                "users": [
+                  {
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Hrz1sQLgrn",
+                            "expanded_url": "http://www.andrewlawrencecomedy.co.uk",
+                            "display_url": "andrewlawrencecomedy.co.uk"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 30,
+                            "end": 53,
+                            "url": "https://t.co/VtMuTCvyJl",
+                            "expanded_url": "https://www.patreon.com/c/AndrewLawrenceComedy",
+                            "display_url": "patreon.com/c/AndrewLawren…"
+                          },
+                          {
+                            "start": 66,
+                            "end": 89,
+                            "url": "https://t.co/X4ZjQaECQ7",
+                            "expanded_url": "https://linktr.ee/andrewlawrencetourdates",
+                            "display_url": "linktr.ee/andrewlawrence…"
+                          }
+                        ]
+                      }
+                    },
+                    "protected": false,
+                    "name": "Andrew Lawrence",
+                    "description": "Comedian, find me on Patreon- https://t.co/VtMuTCvyJl\nLive dates: https://t.co/X4ZjQaECQ7",
+                    "id": "19343824",
+                    "public_metrics": {
+                      "followers_count": 135487,
+                      "following_count": 1231,
+                      "tweet_count": 15215,
+                      "listed_count": 421,
+                      "like_count": 73998,
+                      "media_count": 2897
+                    },
+                    "verified": false,
+                    "username": "andrewlawrence",
+                    "url": "https://t.co/Hrz1sQLgrn",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787432056219144192/lY33fQgR_normal.jpg",
+                    "created_at": "2009-01-22T15:49:11.000Z",
+                    "location": "Cancelled bin."
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

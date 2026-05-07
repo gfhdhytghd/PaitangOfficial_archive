@@ -1,0 +1,773 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1896464666592968904",
+    "created_at": "2025-03-03T14:50:48.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-03-03T15:50:48.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1896573982389989488"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 7,
+          "username": "IXXA00",
+          "id": "1739391734491086848"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1896573982389989488",
+    "in_reply_to_user_id": "1739391734491086848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1896571923758530884"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IXXA00 这方面我没有深度"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ASD+ADHD+INTP｜东方生物黑客｜合法过检利他林替代品｜ADHD弥赛亚｜逆转抑郁症｜消灭失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌 #让人类保持理智确实是一种奢求",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "hashtags": [
+              {
+                "start": 141,
+                "end": 156,
+                "tag": "让人类保持理智确实是一种奢求"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 114,
+                "end": 128,
+                "username": "paitangcuzhi3"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+        "name": "☯️🧬無極生物科技公司",
+        "pinned_tweet_id": "1896553667043663880",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1895373899451203584/iYVTiUNb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8807,
+          "following_count": 378,
+          "tweet_count": 11617,
+          "listed_count": 26,
+          "like_count": 6754,
+          "media_count": 1428
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "description": "这个人什么也不会，只会爱你。/主号@GNMB00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 17,
+                "end": 24,
+                "username": "GNMB00"
+              }
+            ]
+          }
+        },
+        "id": "1739391734491086848",
+        "location": "别看了我是男",
+        "name": "isla",
+        "pinned_tweet_id": "1895683343162958170",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1894112531394048000/SwC8VagU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3375,
+          "following_count": 2589,
+          "tweet_count": 16388,
+          "listed_count": 6,
+          "like_count": 17137,
+          "media_count": 1204
+        },
+        "username": "IXXA00",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1896464666592968904",
+        "created_at": "2025-03-03T14:50:48.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-03-03T15:50:48.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1896573982389989488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 7,
+              "username": "IXXA00",
+              "id": "1739391734491086848"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1896573982389989488",
+        "in_reply_to_user_id": "1739391734491086848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1896571923758530884"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IXXA00 这方面我没有深度"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "1896464666592968904",
+        "created_at": "2025-03-03T14:42:37.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-03-03T15:42:37.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1896571923758530884"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1896571923758530884",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1896571072964899245"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 你是生物科技公司，有必要吗？"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1896571072964899245": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:38:50Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1896571072964899245",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1896464666592968904",
+                "created_at": "2025-03-03T14:39:15.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-03-03T15:39:15.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1896571072964899245"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 7,
+                      "username": "IXXA00",
+                      "id": "1739391734491086848"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1896571072964899245",
+                "in_reply_to_user_id": "1739391734491086848",
+                "lang": "und",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1896464666592968904"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@IXXA00 woc"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2127,
+                    "media_key": "3_1896464653212913664",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GlGYjd_XEAAwv7W.jpg",
+                    "width": 1260
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ASD+ADHD+INTP｜东方生物黑客｜合法过检利他林替代品｜ADHD弥赛亚｜逆转抑郁症｜消灭失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌 #让人类保持理智确实是一种奢求",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 141,
+                            "end": 156,
+                            "tag": "让人类保持理智确实是一种奢求"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 114,
+                            "end": 128,
+                            "username": "paitangcuzhi3"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生物科技公司",
+                    "pinned_tweet_id": "1896553667043663880",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1895373899451203584/iYVTiUNb_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8807,
+                      "following_count": 378,
+                      "tweet_count": 11616,
+                      "listed_count": 26,
+                      "like_count": 6754,
+                      "media_count": 1428
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-12-25T21:04:51.000Z",
+                    "description": "这个人什么也不会，只会爱你。/主号@GNMB00",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 17,
+                            "end": 24,
+                            "username": "GNMB00"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1739391734491086848",
+                    "location": "别看了我是男",
+                    "name": "isla",
+                    "pinned_tweet_id": "1895683343162958170",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1894112531394048000/SwC8VagU_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3375,
+                      "following_count": 2589,
+                      "tweet_count": 16386,
+                      "listed_count": 6,
+                      "like_count": 17137,
+                      "media_count": 1204
+                    },
+                    "username": "IXXA00",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1896464666592968904",
+                    "created_at": "2025-03-03T14:39:15.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-03-03T15:39:15.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1896571072964899245"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 7,
+                          "username": "IXXA00",
+                          "id": "1739391734491086848"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1896571072964899245",
+                    "in_reply_to_user_id": "1739391734491086848",
+                    "lang": "und",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1896464666592968904"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@IXXA00 woc"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1896464653212913664"
+                      ]
+                    },
+                    "author_id": "1739391734491086848",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1896464666592968904",
+                    "created_at": "2025-03-03T07:36:25.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-03-03T08:36:25.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1896464666592968904"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 8,
+                          "end": 31,
+                          "url": "https://t.co/voddJcykaO",
+                          "expanded_url": "https://x.com/IXXA00/status/1896464666592968904/photo/1",
+                          "display_url": "pic.x.com/voddJcykaO",
+                          "media_key": "3_1896464653212913664"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1896464666592968904",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 4,
+                      "like_count": 16,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 368
+                    },
+                    "reply_settings": "everyone",
+                    "text": "开始手搓火箭。 https://t.co/voddJcykaO"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1896464666592968904",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1896464666592968904",
+                "created_at": "2025-03-03T14:39:15.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-03-03T15:39:15.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1896571072964899245"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 7,
+                      "username": "IXXA00",
+                      "id": "1739391734491086848"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1896571072964899245",
+                "in_reply_to_user_id": "1739391734491086848",
+                "lang": "und",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1896464666592968904"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@IXXA00 woc"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2127,
+                    "media_key": "3_1896464653212913664",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GlGYjd_XEAAwv7W.jpg",
+                    "width": 1260
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ASD+ADHD+INTP｜东方生物黑客｜合法过检利他林替代品｜ADHD弥赛亚｜逆转抑郁症｜消灭失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌 #让人类保持理智确实是一种奢求",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 141,
+                            "end": 156,
+                            "tag": "让人类保持理智确实是一种奢求"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 114,
+                            "end": 128,
+                            "username": "paitangcuzhi3"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生物科技公司",
+                    "pinned_tweet_id": "1896553667043663880",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1895373899451203584/iYVTiUNb_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8807,
+                      "following_count": 378,
+                      "tweet_count": 11616,
+                      "listed_count": 26,
+                      "like_count": 6754,
+                      "media_count": 1428
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-12-25T21:04:51.000Z",
+                    "description": "这个人什么也不会，只会爱你。/主号@GNMB00",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 17,
+                            "end": 24,
+                            "username": "GNMB00"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1739391734491086848",
+                    "location": "别看了我是男",
+                    "name": "isla",
+                    "pinned_tweet_id": "1895683343162958170",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1894112531394048000/SwC8VagU_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3375,
+                      "following_count": 2589,
+                      "tweet_count": 16386,
+                      "listed_count": 6,
+                      "like_count": 17137,
+                      "media_count": 1204
+                    },
+                    "username": "IXXA00",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1896464666592968904",
+                    "created_at": "2025-03-03T14:39:15.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-03-03T15:39:15.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1896571072964899245"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 7,
+                          "username": "IXXA00",
+                          "id": "1739391734491086848"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1896571072964899245",
+                    "in_reply_to_user_id": "1739391734491086848",
+                    "lang": "und",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1896464666592968904"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@IXXA00 woc"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1896464653212913664"
+                      ]
+                    },
+                    "author_id": "1739391734491086848",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1896464666592968904",
+                    "created_at": "2025-03-03T07:36:25.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-03-03T08:36:25.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1896464666592968904"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 8,
+                          "end": 31,
+                          "url": "https://t.co/voddJcykaO",
+                          "expanded_url": "https://x.com/IXXA00/status/1896464666592968904/photo/1",
+                          "display_url": "pic.x.com/voddJcykaO",
+                          "media_key": "3_1896464653212913664"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1896464666592968904",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 4,
+                      "like_count": 16,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 368
+                    },
+                    "reply_settings": "everyone",
+                    "text": "开始手搓火箭。 https://t.co/voddJcykaO"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

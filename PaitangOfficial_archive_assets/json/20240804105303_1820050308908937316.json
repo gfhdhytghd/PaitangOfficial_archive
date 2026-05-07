@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1820028040828825742",
+    "created_at": "2024-08-04T10:53:03.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-04T11:53:03.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1820050308908937316"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "LTorrie68205",
+          "id": "1753931776786067456"
+        },
+        {
+          "start": 14,
+          "end": 29,
+          "username": "OverSpeed_Wiki",
+          "id": "1804587925805596672"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1820050308908937316",
+    "in_reply_to_user_id": "1753931776786067456",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1820047988599005568"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LTorrie68205 @OverSpeed_Wiki 不高"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1819718753149759729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8010,
+          "following_count": 357,
+          "tweet_count": 9015,
+          "listed_count": 24,
+          "like_count": 5379
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-04T00:01:49.000Z",
+        "description": "友跨顺女/07年jk/坐标山东/欢迎贴贴/3.0绝赞转生中",
+        "id": "1753931776786067456",
+        "name": "不是，哥们",
+        "pinned_tweet_id": "1792074904474648669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1781732310687313920/T6nKeCJp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89,
+          "following_count": 527,
+          "tweet_count": 436,
+          "listed_count": 0,
+          "like_count": 844
+        },
+        "username": "LTorrie68205",
+        "verified": false
+      },
+      {
+        "created_at": "2024-06-22T18:51:15.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/tnegj5Lbot",
+                "expanded_url": "https://overspeed.wiki/about/",
+                "display_url": "overspeed.wiki/about/"
+              }
+            ]
+          }
+        },
+        "id": "1804587925805596672",
+        "location": "白云山右美沙芬制药厂",
+        "name": "OverSpeed Wiki",
+        "pinned_tweet_id": "1810253570194976859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806463087572393984/YX1f9713_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1051,
+          "following_count": 375,
+          "tweet_count": 1104,
+          "listed_count": 0,
+          "like_count": 4193
+        },
+        "url": "https://t.co/tnegj5Lbot",
+        "username": "OverSpeed_Wiki",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1820028040828825742",
+        "created_at": "2024-08-04T10:53:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-04T11:53:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1820050308908937316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "LTorrie68205",
+              "id": "1753931776786067456"
+            },
+            {
+              "start": 14,
+              "end": 29,
+              "username": "OverSpeed_Wiki",
+              "id": "1804587925805596672"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1820050308908937316",
+        "in_reply_to_user_id": "1753931776786067456",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1820047988599005568"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LTorrie68205 @OverSpeed_Wiki 不高"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1753931776786067456",
+        "conversation_id": "1820028040828825742",
+        "created_at": "2024-08-04T10:43:49.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-04T11:43:49.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1820047988599005568"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "OverSpeed_Wiki",
+              "id": "1804587925805596672"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1820047988599005568",
+        "in_reply_to_user_id": "1804587925805596672",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1820028040828825742"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OverSpeed_Wiki 可信度高吗🤔🤔"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1820028040828825742": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:12:33Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1820028040828825742",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_history_tweet_ids": [
+                  "1820028040828825742"
+                ],
+                "possibly_sensitive": false,
+                "created_at": "2024-08-04T09:24:34.000Z",
+                "author_id": "1804587925805596672",
+                "public_metrics": {
+                  "retweet_count": 5,
+                  "reply_count": 28,
+                  "like_count": 250,
+                  "quote_count": 5,
+                  "bookmark_count": 18,
+                  "impression_count": 53270
+                },
+                "reply_settings": "everyone",
+                "conversation_id": "1820028040828825742",
+                "lang": "zh",
+                "id": "1820028040828825742",
+                "text": "小道消息：上层里面有些老人需要普瑞止痛，所以开绿灯，短期内不会禁，媒体也很少吱声。",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-04T10:24:34.000Z"
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "id": "1804587925805596672",
+                    "username": "OverSpring_wiki",
+                    "protected": false,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/9RfFlFZcqo",
+                            "expanded_url": "https://xuyamu.com/",
+                            "display_url": "xuyamu.com"
+                          }
+                        ]
+                      }
+                    },
+                    "public_metrics": {
+                      "followers_count": 4948,
+                      "following_count": 965,
+                      "tweet_count": 7341,
+                      "listed_count": 11,
+                      "like_count": 32247,
+                      "media_count": 502
+                    },
+                    "description": "Friend of transhumanist Yamu (not herself)/Left-libertarian/Free market+UBI/Cultural liberty/Agorism/Open source/Agnostic atheist/Non-binary with any pronouns",
+                    "verified": false,
+                    "location": "Transhumanism Paradise",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2006715684043317248/HW4v0b-l_normal.jpg",
+                    "created_at": "2024-06-22T18:51:15.000Z",
+                    "url": "https://t.co/9RfFlFZcqo",
+                    "name": "OverSpring Wiki (AnH+/acc)🏴"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

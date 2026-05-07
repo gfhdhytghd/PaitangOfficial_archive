@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "2030271027255595177",
+    "created_at": "2026-03-07T19:29:16.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2026-03-07T20:29:16.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "2030365182762123768"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "W1619790656",
+          "id": "1044139860410347521"
+        },
+        {
+          "start": 13,
+          "end": 26,
+          "username": "VincentLogic",
+          "id": "1861449351328854016"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2030365182762123768",
+    "in_reply_to_user_id": "1044139860410347521",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "2030298092097212776"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@W1619790656 @VincentLogic 你咋知道没有"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” 客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 80,
+                "end": 94,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达🦞",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9987,
+          "following_count": 524,
+          "tweet_count": 14273,
+          "listed_count": 25,
+          "like_count": 8414,
+          "media_count": 1703
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2018-09-24T08:21:56.000Z",
+        "description": "煞笔一个",
+        "id": "1044139860410347521",
+        "location": "黑龙江",
+        "name": "jim",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1233478670326603779/0ypD399o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 175,
+          "tweet_count": 1251,
+          "listed_count": 4,
+          "like_count": 10754,
+          "media_count": 10
+        },
+        "username": "W1619790656",
+        "verified": false
+      },
+      {
+        "created_at": "2024-11-26T16:38:22.000Z",
+        "description": "逻辑玩家 | AI风口实操，私域运营 | 分享避坑经验，硬核搞钱",
+        "id": "1861449351328854016",
+        "name": "Vincent",
+        "pinned_tweet_id": "2029173049761906924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010360210008023040/tDA3CwgH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2755,
+          "following_count": 822,
+          "tweet_count": 1967,
+          "listed_count": 7,
+          "like_count": 490,
+          "media_count": 35
+        },
+        "username": "VincentLogic",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "2030271027255595177",
+        "created_at": "2026-03-07T19:29:16.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-07T20:29:16.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2030365182762123768"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "W1619790656",
+              "id": "1044139860410347521"
+            },
+            {
+              "start": 13,
+              "end": 26,
+              "username": "VincentLogic",
+              "id": "1861449351328854016"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2030365182762123768",
+        "in_reply_to_user_id": "1044139860410347521",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2030298092097212776"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@W1619790656 @VincentLogic 你咋知道没有"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1044139860410347521",
+        "conversation_id": "2030271027255595177",
+        "created_at": "2026-03-07T15:02:40.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-07T16:02:40.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2030298092097212776"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "VincentLogic",
+              "id": "1861449351328854016"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2030298092097212776",
+        "in_reply_to_user_id": "1861449351328854016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 3,
+          "like_count": 178,
+          "quote_count": 1,
+          "bookmark_count": 4,
+          "impression_count": 21898
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2030271027255595177"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@VincentLogic 影视飓风真的该请个公关团队，花点钱养着，真的，就 Tim 他的舆论敏感度和发言积极性，在不远的未来绝对会大翻车。我看他在微博 b站上的迷之发言，真的，蠢死了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "2030271027255595177": {
+        "version": 1,
+        "fetched_at": "2026-05-07T06:47:54Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "2030271027255595177",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2026-03-07T14:15:08.000Z"
+                },
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  }
+                ],
+                "possibly_sensitive": false,
+                "created_at": "2026-03-07T13:15:08.000Z",
+                "author_id": "1861449351328854016",
+                "id": "2030271027255595177",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 139,
+                      "end": 162,
+                      "url": "https://t.co/IOOkaawX7K",
+                      "expanded_url": "https://x.com/VincentLogic/status/2030271027255595177/photo/1",
+                      "display_url": "pic.x.com/IOOkaawX7K",
+                      "media_key": "3_2030270836880658432"
+                    }
+                  ]
+                },
+                "lang": "zh",
+                "note_tweet": {
+                  "text": "影视飓风离大翻车不远了。\n\n不是咒他，是规律。\n\n当一个创作者开始沉迷输出价值观，但他的价值观是高高在上的精英叙事。\n结局就已经注定了。\n\nTim什么水平？\n技术没得说，设备国内顶尖，团队专业。\n但问题就出在，他觉得自己代表正确。\n\n加纳视频，白左文案。\n猛推网贷百万的博主。\n相亲角事件，专门做视频说我们没有错。\n\n每一件事，都在脱离群众。\n\n最致命的是什么？\n\n他们真的觉得自己没有任何问题。\n真的已经很真诚很用心。\n意识不到自己在逐步脱离群众。\n\n脱离群众，但还要输出价值观。\n不断证明我是对的。\n这是翻车前兆。\n\n我见过太多这种案例。\n\n有点名气，就开始教人做人。\n有点粉丝，就开始输出观点。\n有点成绩，就开始俯视普通人。\n\n最后呢？\n人设崩了，粉丝跑了，商业价值没了。\n\n马东说过一句话。\n被误解是表达者的宿命，我们只能尽量减少误解。\n\nTim的做法是什么？\n都是sb营销号曲解我们。\n我是很真诚的。\n我说话态度很礼貌。\n\n用礼貌掩盖俯视心态。\n用真诚掩盖钓鱼行为。\n\n为什么这会翻车？\n\n因为观众不傻。\n你用抽象简历去相亲角钓鱼，背后是什么心态？\n是觉得那些人好玩，是觉得能出片。\n\n你推网贷博主，背后是什么逻辑？\n是钱到位了，还是真觉得那东西靠谱？\n\n观众感受得到。\n\n创作者最大的坑，不是内容不行。\n是觉得自己行了。\n\n开始讲大道理，开始教育观众，开始证明自己对。\n忘了自己是怎么起来的。\n\n影视飓风怎么起来的？\n靠技术，靠干货，靠实打实的内容。\n不是靠价值观输出。\n\n给做内容的人三条保命建议。\n\n第一，别碰价值观。\n这东西吃力不讨好。\n你觉得自己正确，观众觉得你装。\n\n第二，别俯视你的观众。\n他们可能没你有钱，没你有设备。\n但他们是给你饭吃的人。\n\n得罪金主，是最蠢的行为。\n\n第三，争议来了，认怂比硬刚强。\n不是让你没底线，是别证明自己没错。\n\n观众要的是态度，不是辩论。\n你赢了道理，输了人心。\n\n很多人问，那还能输出观点吗？\n\n能。\n但前提是，别觉得自己代表正确。\n\n你可以说我是这么想的。\n别说你们都应该这么想。\n这两者区别大了。\n\n最后说句实话。\n\n影视飓风这轮，能不能缓过来，看Tim怎么选择。\n\n继续证明自己对，翻车是迟早的事。\n认下问题，回归内容，还有救。\n\n创作者最大的敌人，不是竞争对手。\n是自己那点膨胀的 ego。\n\n别端着，别教人，别装。\n好好做内容，比什么都重要。\n\n慢点，稳点，别急。\n活着，比什么都重要。"
+                },
+                "edit_history_tweet_ids": [
+                  "2030271027255595177"
+                ],
+                "attachments": {
+                  "media_keys": [
+                    "3_2030270836880658432"
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 79,
+                  "reply_count": 234,
+                  "like_count": 1777,
+                  "quote_count": 18,
+                  "bookmark_count": 758,
+                  "impression_count": 835205
+                },
+                "conversation_id": "2030271027255595177",
+                "text": "影视飓风离大翻车不远了。\n\n不是咒他，是规律。\n\n当一个创作者开始沉迷输出价值观，但他的价值观是高高在上的精英叙事。\n结局就已经注定了。\n\nTim什么水平？\n技术没得说，设备国内顶尖，团队专业。\n但问题就出在，他觉得自己代表正确。\n\n加纳视频，白左文案。\n猛推网贷百万的博主。 https://t.co/IOOkaawX7K",
+                "reply_settings": "everyone"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 827,
+                    "media_key": "3_2030270836880658432",
+                    "width": 1223,
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/HCz4kb4bUAA_suc.jpg"
+                  }
+                ],
+                "users": [
+                  {
+                    "description": "信号＞噪音 📡 Vincent Logic\nAI · 商业 · 工具 · 投资\n高密度洞察，Zero fluff",
+                    "public_metrics": {
+                      "followers_count": 44110,
+                      "following_count": 680,
+                      "tweet_count": 3858,
+                      "listed_count": 178,
+                      "like_count": 507,
+                      "media_count": 858
+                    },
+                    "username": "VincentLogic",
+                    "id": "1861449351328854016",
+                    "verified": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2010360210008023040/tDA3CwgH_normal.jpg",
+                    "created_at": "2024-11-26T16:38:22.000Z",
+                    "protected": false,
+                    "name": "Vincent Logic | 信号＞噪音"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

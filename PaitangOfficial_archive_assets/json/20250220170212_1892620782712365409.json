@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1892603462031904946",
+    "created_at": "2025-02-20T17:02:12.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-02-20T18:02:12.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1892620782712365409"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "chrorin3",
+          "id": "1505596113813876736"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1892620782712365409",
+    "in_reply_to_user_id": "1505596113813876736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1892616273843896458"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chrorin3 为什么"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 84,
+                "end": 98,
+                "username": "paitangcuzhi3"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "Nootropic/向知性藥",
+        "name": "☯️🧬無極生物科技公司",
+        "pinned_tweet_id": "1892588424797761935",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8719,
+          "following_count": 368,
+          "tweet_count": 11443,
+          "listed_count": 26,
+          "like_count": 6671,
+          "media_count": 1398
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-03-20T17:24:36.000Z",
+        "description": "泛 | 05 | 雙相(躁鬱)  | 重鬱 | 焦慮 | 休學",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/S90iLDAKgt",
+                "expanded_url": "https://t.me/+ptrlC5rClZFlNjhl",
+                "display_url": "t.me/+ptrlC5rClZFlN…"
+              }
+            ]
+          }
+        },
+        "id": "1505596113813876736",
+        "location": "Fiume",
+        "name": "ChrorinE",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1862559051327979520/Vc82Kgkt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 383,
+          "following_count": 200,
+          "tweet_count": 3649,
+          "listed_count": 6,
+          "like_count": 10150,
+          "media_count": 131
+        },
+        "url": "https://t.co/S90iLDAKgt",
+        "username": "chrorin3",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1892603462031904946",
+        "created_at": "2025-02-20T17:02:12.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-20T18:02:12.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1892620782712365409"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "chrorin3",
+              "id": "1505596113813876736"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1892620782712365409",
+        "in_reply_to_user_id": "1505596113813876736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1892616273843896458"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chrorin3 为什么"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1505596113813876736",
+        "conversation_id": "1892603462031904946",
+        "created_at": "2025-02-20T16:44:17.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-20T17:44:17.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1892616273843896458"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1892616273843896458",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1892603462031904946"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 我说实话我建议你少发这种"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1892603462031904946": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:27:41Z",
+        "max_depth": 63,
+        "posts": [],
+        "terminal_error": {
+          "id": "1892603462031904946",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1892603462031904946]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1892603462031904946]."
+        }
+      }
+    }
+  }
+}

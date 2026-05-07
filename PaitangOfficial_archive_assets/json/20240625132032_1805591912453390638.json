@@ -1,0 +1,279 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1805583657706602849",
+    "created_at": "2024-06-25T13:20:32.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-25T14:20:32.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1805591912453390638"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "HiLSDcom",
+          "id": "1669413308091498497"
+        },
+        {
+          "start": 10,
+          "end": 25,
+          "username": "bakwasnakarain",
+          "id": "2180748607"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1805591912453390638",
+    "in_reply_to_user_id": "1669413308091498497",
+    "lang": "qam",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1805583657706602849"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HiLSDcom @bakwasnakarain"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1805268628465647833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7325,
+          "following_count": 351,
+          "tweet_count": 8423,
+          "listed_count": 24,
+          "like_count": 5264
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-06-15T18:35:31.000Z",
+        "description": "https://t.co/qOxM8xNSdS的中文频道。不支持通过X私信。 HiLSD是基于荷兰的化学品供应商，向全球提供最高质量的合法研究化学品。Say Hi to LSD! 😉 Linktree: https://t.co/1HIbwWnsU4",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/qOxM8xNSdS",
+                "expanded_url": "http://HiLSD.com",
+                "display_url": "HiLSD.com"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/qOxM8xNSdS",
+                "expanded_url": "http://HiLSD.com",
+                "display_url": "HiLSD.com"
+              },
+              {
+                "start": 102,
+                "end": 125,
+                "url": "https://t.co/1HIbwWnsU4",
+                "expanded_url": "https://linktr.ee/HiLSD",
+                "display_url": "linktr.ee/HiLSD"
+              }
+            ]
+          }
+        },
+        "id": "1669413308091498497",
+        "location": "Amsterdam",
+        "name": "HiLSD.com 中文",
+        "pinned_tweet_id": "1803408697114382810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1670333313163362304/4AyA3c5o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 676,
+          "following_count": 432,
+          "tweet_count": 577,
+          "listed_count": 3,
+          "like_count": 676
+        },
+        "url": "https://t.co/qOxM8xNSdS",
+        "username": "HiLSDcom",
+        "verified": false
+      },
+      {
+        "created_at": "2013-11-07T19:49:57.000Z",
+        "description": "https://t.co/RvuX5591DA",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/RvuX5591DA",
+                "expanded_url": "http://instagram.com/itsshehryarkhan",
+                "display_url": "instagram.com/itsshehryarkhan"
+              }
+            ]
+          }
+        },
+        "id": "2180748607",
+        "name": "Yaar🎙️📜",
+        "pinned_tweet_id": "1763203257139106073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1784116706991816705/LDo6s7AT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7108,
+          "following_count": 2335,
+          "tweet_count": 276006,
+          "listed_count": 31,
+          "like_count": 160946
+        },
+        "username": "bakwasnakarain",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1805583657706602849",
+        "created_at": "2024-06-25T13:20:32.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-25T14:20:32.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1805591912453390638"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "HiLSDcom",
+              "id": "1669413308091498497"
+            },
+            {
+              "start": 10,
+              "end": 25,
+              "username": "bakwasnakarain",
+              "id": "2180748607"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1805591912453390638",
+        "in_reply_to_user_id": "1669413308091498497",
+        "lang": "qam",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1805583657706602849"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HiLSDcom @bakwasnakarain"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "7_1805583595865882626"
+          ]
+        },
+        "author_id": "1669413308091498497",
+        "conversation_id": "1805583657706602849",
+        "created_at": "2024-06-25T12:47:44.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-06-25T13:47:44.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1805583657706602849"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 96,
+              "end": 119,
+              "url": "https://t.co/P6YyQLkKXm",
+              "expanded_url": "https://news.sky.com/video/stuttgart-lsd-variant-being-sold-in-german-vending-machine-due-to-legal-loophole-13152534",
+              "display_url": "news.sky.com/video/stuttgar…",
+              "status": 200,
+              "title": "Stuttgart: LSD variant being sold in German vending machine due to legal loophole",
+              "description": "A drug with potentially hallucinogenic properties is being sold in a vending machine in Stuttgart for around £21.",
+              "unwound_url": "https://news.sky.com/video/stuttgart-lsd-variant-being-sold-in-german-vending-machine-due-to-legal-loophole-13152534"
+            },
+            {
+              "start": 120,
+              "end": 143,
+              "url": "https://t.co/4v1Yu0gOcl",
+              "expanded_url": "https://twitter.com/HiLSDcom/status/1805583657706602849/video/1",
+              "display_url": "pic.twitter.com/4v1Yu0gOcl",
+              "media_key": "7_1805583595865882626"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1805583657706602849",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 52
+        },
+        "reply_settings": "everyone",
+        "text": "由于之前的法律漏洞，LSD的衍生物1D-LSD正在德国自动售货机上出售，价格约为25欧元每片。 \n但值得注意的是，1D-LSD已经在2024年6月14日受到NpSG法律的约束，在德国被禁止。\nhttps://t.co/P6YyQLkKXm https://t.co/4v1Yu0gOcl"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1805583657706602849": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:22:19Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1805583657706602849",
+          "message": "./.env: Could not find tweet with id: [1805583657706602849]. ./env.pale-fire: Could not find tweet with id: [1805583657706602849]."
+        }
+      }
+    }
+  }
+}

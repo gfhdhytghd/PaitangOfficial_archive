@@ -1,0 +1,698 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1819674385898410038",
+    "created_at": "2024-08-03T10:05:49.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-03T11:05:49.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1819676036340092952"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "dianziemo",
+          "id": "1568585483814567939"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1819676036340092952",
+    "in_reply_to_user_id": "1568585483814567939",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1819675906182373882"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dianziemo 我在下面动就行"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8006,
+          "following_count": 357,
+          "tweet_count": 8981,
+          "listed_count": 24,
+          "like_count": 5370
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-09-10T13:01:49.000Z",
+        "description": "平平无奇",
+        "id": "1568585483814567939",
+        "location": "ic443",
+        "name": "电子恶魔",
+        "pinned_tweet_id": "1813920700975165599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1797936709549871106/Tbq8jyQS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4499,
+          "following_count": 978,
+          "tweet_count": 20043,
+          "listed_count": 8,
+          "like_count": 13233
+        },
+        "username": "dianziemo",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1819674385898410038",
+        "created_at": "2024-08-03T10:05:49.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T11:05:49.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819676036340092952"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "dianziemo",
+              "id": "1568585483814567939"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819676036340092952",
+        "in_reply_to_user_id": "1568585483814567939",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819675906182373882"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dianziemo 我在下面动就行"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1568585483814567939",
+        "conversation_id": "1819674385898410038",
+        "created_at": "2024-08-03T10:05:18.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T11:05:18.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819675906182373882"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819675906182373882",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819675714452693430"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 哈哈哈哈哈哈我替你聊"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1819675714452693430": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:13:53Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1819675714452693430",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1819674385898410038",
+                "created_at": "2024-08-03T10:04:32.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-03T11:04:32.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1819675714452693430"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "dianziemo",
+                      "id": "1568585483814567939"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1819675714452693430",
+                "in_reply_to_user_id": "1568585483814567939",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1819675521929592856"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@dianziemo 呜呜呜 想和南宝聊天😭😭"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8006,
+                      "following_count": 357,
+                      "tweet_count": 8978,
+                      "listed_count": 24,
+                      "like_count": 5370
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-09-10T13:01:49.000Z",
+                    "description": "平平无奇",
+                    "id": "1568585483814567939",
+                    "location": "ic443",
+                    "name": "电子恶魔",
+                    "pinned_tweet_id": "1813920700975165599",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1797936709549871106/Tbq8jyQS_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4499,
+                      "following_count": 978,
+                      "tweet_count": 20042,
+                      "listed_count": 8,
+                      "like_count": 13233
+                    },
+                    "username": "dianziemo",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1819674385898410038",
+                    "created_at": "2024-08-03T10:04:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-03T11:04:32.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819675714452693430"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "dianziemo",
+                          "id": "1568585483814567939"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819675714452693430",
+                    "in_reply_to_user_id": "1568585483814567939",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1819675521929592856"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@dianziemo 呜呜呜 想和南宝聊天😭😭"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1568585483814567939",
+                    "conversation_id": "1819674385898410038",
+                    "created_at": "2024-08-03T10:03:47.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-03T11:03:47.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819675521929592856"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819675521929592856",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 3
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1819674385898410038"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 惨惨的"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1819675521929592856",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1819674385898410038",
+                "created_at": "2024-08-03T10:04:32.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-03T11:04:32.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1819675714452693430"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "dianziemo",
+                      "id": "1568585483814567939"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1819675714452693430",
+                "in_reply_to_user_id": "1568585483814567939",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1819675521929592856"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@dianziemo 呜呜呜 想和南宝聊天😭😭"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8006,
+                      "following_count": 357,
+                      "tweet_count": 8978,
+                      "listed_count": 24,
+                      "like_count": 5370
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-09-10T13:01:49.000Z",
+                    "description": "平平无奇",
+                    "id": "1568585483814567939",
+                    "location": "ic443",
+                    "name": "电子恶魔",
+                    "pinned_tweet_id": "1813920700975165599",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1797936709549871106/Tbq8jyQS_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4499,
+                      "following_count": 978,
+                      "tweet_count": 20042,
+                      "listed_count": 8,
+                      "like_count": 13233
+                    },
+                    "username": "dianziemo",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1819674385898410038",
+                    "created_at": "2024-08-03T10:04:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-03T11:04:32.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819675714452693430"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "dianziemo",
+                          "id": "1568585483814567939"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819675714452693430",
+                    "in_reply_to_user_id": "1568585483814567939",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1819675521929592856"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@dianziemo 呜呜呜 想和南宝聊天😭😭"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1568585483814567939",
+                    "conversation_id": "1819674385898410038",
+                    "created_at": "2024-08-03T10:03:47.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-03T11:03:47.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819675521929592856"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819675521929592856",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 3
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1819674385898410038"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 惨惨的"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1819674385898410038",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1819674379728322560"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1819674385898410038",
+                "created_at": "2024-08-03T09:59:16.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-03T10:59:16.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1819674385898410038"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 12,
+                      "end": 35,
+                      "url": "https://t.co/5JhjgcLQkY",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1819674385898410038/photo/1",
+                      "display_url": "pic.twitter.com/5JhjgcLQkY",
+                      "media_key": "3_1819674379728322560"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1819674385898410038",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "space被封禁怎么办 https://t.co/5JhjgcLQkY"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1819674379728322560",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GUDINRKWAAA2xIZ.jpg",
+                    "width": 946
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8006,
+                      "following_count": 357,
+                      "tweet_count": 8977,
+                      "listed_count": 24,
+                      "like_count": 5370
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1819674379728322560"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1819674385898410038",
+                    "created_at": "2024-08-03T09:59:16.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-03T10:59:16.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819674385898410038"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 12,
+                          "end": 35,
+                          "url": "https://t.co/5JhjgcLQkY",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1819674385898410038/photo/1",
+                          "display_url": "pic.twitter.com/5JhjgcLQkY",
+                          "media_key": "3_1819674379728322560"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819674385898410038",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "space被封禁怎么办 https://t.co/5JhjgcLQkY"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

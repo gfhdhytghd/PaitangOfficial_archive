@@ -1,0 +1,738 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1920395144102117445",
+    "created_at": "2025-05-08T09:10:53.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-08T10:10:53.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1920406038290800833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "sth_like_human",
+          "id": "1547097745797685249"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1920406038290800833",
+    "in_reply_to_user_id": "1547097745797685249",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1920405919927873787"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sth_like_human 👍👍👍"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 137,
+                "end": 151,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 Hanshirō Tsugumo",
+        "pinned_tweet_id": "1920395144102117445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9087,
+          "following_count": 362,
+          "tweet_count": 12230,
+          "listed_count": 26,
+          "like_count": 7236,
+          "media_count": 1488
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-07-13T05:57:38.000Z",
+        "description": "我也要bot",
+        "id": "1547097745797685249",
+        "name": "Flash flame",
+        "pinned_tweet_id": "1590122678585032705",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1547097904061419520/qYUwbyMT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1539,
+          "following_count": 4104,
+          "tweet_count": 35079,
+          "listed_count": 7,
+          "like_count": 168927,
+          "media_count": 1615
+        },
+        "username": "sth_like_human",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1920395144102117445",
+        "created_at": "2025-05-08T09:10:53.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-08T10:10:53.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1920406038290800833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "sth_like_human",
+              "id": "1547097745797685249"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1920406038290800833",
+        "in_reply_to_user_id": "1547097745797685249",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1920405919927873787"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sth_like_human 👍👍👍"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1547097745797685249",
+        "conversation_id": "1920395144102117445",
+        "created_at": "2025-05-08T09:10:25.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-08T10:10:25.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1920405919927873787"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1920405919927873787",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1920395144102117445"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 我连鲜榨果汁都不喝，满意没有"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1920395144102117445": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:56:14Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1920395144102117445",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "45",
+                      "name": "Brand Vertical",
+                      "description": "Top level entities that describe a Brands industry"
+                    },
+                    "entity": {
+                      "id": "781974596740190208",
+                      "name": "CPG"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "30",
+                      "name": "Entities [Entity Service]",
+                      "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                    },
+                    "entity": {
+                      "id": "781974596656304128",
+                      "name": "Beverage - CPG"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696888568045569",
+                      "name": "Food & Beverage Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "47",
+                      "name": "Brand",
+                      "description": "Brands and Companies"
+                    },
+                    "entity": {
+                      "id": "10026299835",
+                      "name": "Coca-Cola"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "47",
+                      "name": "Brand",
+                      "description": "Brands and Companies"
+                    },
+                    "entity": {
+                      "id": "10026383904",
+                      "name": "Coca Cola - Diet Coke"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "30",
+                      "name": "Entities [Entity Service]",
+                      "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                    },
+                    "entity": {
+                      "id": "825047692124442624",
+                      "name": "Food",
+                      "description": "Food"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "65",
+                      "name": "Interests and Hobbies Vertical",
+                      "description": "Top level interests and hobbies groupings, like Food or Travel"
+                    },
+                    "entity": {
+                      "id": "834828264786898945",
+                      "name": "Drinks",
+                      "description": "Drinks"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "66",
+                      "name": "Interests and Hobbies Category",
+                      "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+                    },
+                    "entity": {
+                      "id": "834828445238431744",
+                      "name": "Generic Drinks",
+                      "description": "Generic Drinks"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "67",
+                      "name": "Interests and Hobbies",
+                      "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks"
+                    },
+                    "entity": {
+                      "id": "850143755873140737",
+                      "name": "Soda",
+                      "description": "Soda"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "10026299835",
+                      "name": "Coca-Cola"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "45",
+                      "name": "Brand Vertical",
+                      "description": "Top level entities that describe a Brands industry"
+                    },
+                    "entity": {
+                      "id": "781974596740190208",
+                      "name": "CPG"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "30",
+                      "name": "Entities [Entity Service]",
+                      "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                    },
+                    "entity": {
+                      "id": "781974596656304128",
+                      "name": "Beverage - CPG"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "47",
+                      "name": "Brand",
+                      "description": "Brands and Companies"
+                    },
+                    "entity": {
+                      "id": "10026383904",
+                      "name": "Coca Cola - Diet Coke"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "10026383904",
+                      "name": "Coca Cola - Diet Coke"
+                    }
+                  }
+                ],
+                "conversation_id": "1920395144102117445",
+                "created_at": "2025-05-08T08:38:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-08T09:38:49.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1920397967405572489"
+                ],
+                "entities": {
+                  "annotations": [
+                    {
+                      "start": 11,
+                      "end": 19,
+                      "probability": 0.5157,
+                      "type": "Other",
+                      "normalized_text": "Diet Coke"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1920397967405572489",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "en",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1920395144102117445"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "Drink your Diet Coke you idiot! 🙄"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1920395144102117445",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9087,
+                      "following_count": 362,
+                      "tweet_count": 12229,
+                      "listed_count": 26,
+                      "like_count": 7236,
+                      "media_count": 1488
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "45",
+                          "name": "Brand Vertical",
+                          "description": "Top level entities that describe a Brands industry"
+                        },
+                        "entity": {
+                          "id": "781974596740190208",
+                          "name": "CPG"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "30",
+                          "name": "Entities [Entity Service]",
+                          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                        },
+                        "entity": {
+                          "id": "781974596656304128",
+                          "name": "Beverage - CPG"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696888568045569",
+                          "name": "Food & Beverage Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10026299835",
+                          "name": "Coca-Cola"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10026383904",
+                          "name": "Coca Cola - Diet Coke"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "30",
+                          "name": "Entities [Entity Service]",
+                          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                        },
+                        "entity": {
+                          "id": "825047692124442624",
+                          "name": "Food",
+                          "description": "Food"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "834828264786898945",
+                          "name": "Drinks",
+                          "description": "Drinks"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "66",
+                          "name": "Interests and Hobbies Category",
+                          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+                        },
+                        "entity": {
+                          "id": "834828445238431744",
+                          "name": "Generic Drinks",
+                          "description": "Generic Drinks"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "67",
+                          "name": "Interests and Hobbies",
+                          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks"
+                        },
+                        "entity": {
+                          "id": "850143755873140737",
+                          "name": "Soda",
+                          "description": "Soda"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10026299835",
+                          "name": "Coca-Cola"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "45",
+                          "name": "Brand Vertical",
+                          "description": "Top level entities that describe a Brands industry"
+                        },
+                        "entity": {
+                          "id": "781974596740190208",
+                          "name": "CPG"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "30",
+                          "name": "Entities [Entity Service]",
+                          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                        },
+                        "entity": {
+                          "id": "781974596656304128",
+                          "name": "Beverage - CPG"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10026383904",
+                          "name": "Coca Cola - Diet Coke"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10026383904",
+                          "name": "Coca Cola - Diet Coke"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1920395144102117445",
+                    "created_at": "2025-05-08T08:38:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-08T09:38:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1920397967405572489"
+                    ],
+                    "entities": {
+                      "annotations": [
+                        {
+                          "start": 11,
+                          "end": 19,
+                          "probability": 0.5157,
+                          "type": "Other",
+                          "normalized_text": "Diet Coke"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1920397967405572489",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "en",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1920395144102117445"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "Drink your Diet Coke you idiot! 🙄"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1920395144102117445",
+                    "created_at": "2025-05-08T08:27:36.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-08T09:27:36.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1920395144102117445"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1920395144102117445",
+                    "lang": "en",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 77
+                    },
+                    "reply_settings": "everyone",
+                    "text": "Ayo, cut that sugary drink shit, you mothe‘fucka 😡😡😡！"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

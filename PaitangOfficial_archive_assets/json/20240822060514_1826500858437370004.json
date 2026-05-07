@@ -1,0 +1,403 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1826392717632700744",
+    "created_at": "2024-08-22T06:05:14.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-22T07:05:14.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1826500858437370004"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "chan19890604t04",
+          "id": "1682912923851841536"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1826500858437370004",
+    "in_reply_to_user_id": "1682912923851841536",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1826392717632700744"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chan19890604t04 买了游戏吗"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "🚪114.51 可抵非绿 186/70 bady-fat 7-8.5%",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826467432690512265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824776780462587904/LDj8DvsQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8071,
+          "following_count": 388,
+          "tweet_count": 9327,
+          "listed_count": 24,
+          "like_count": 5443
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-23T00:38:40.000Z",
+        "description": "不跟粉蛆對話",
+        "id": "1682912923851841536",
+        "location": "台灣",
+        "name": "陳少4.0",
+        "pinned_tweet_id": "1723615413425275128",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766630988833226752/M2SgohBp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1080,
+          "following_count": 1121,
+          "tweet_count": 13026,
+          "listed_count": 9,
+          "like_count": 25130
+        },
+        "username": "chan19890604t04",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1826392717632700744",
+        "created_at": "2024-08-22T06:05:14.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-22T07:05:14.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1826500858437370004"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "chan19890604t04",
+              "id": "1682912923851841536"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1826500858437370004",
+        "in_reply_to_user_id": "1682912923851841536",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1826392717632700744"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chan19890604t04 买了游戏吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1826392709252481024"
+          ]
+        },
+        "author_id": "1682912923851841536",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696940178935808",
+              "name": "Gaming Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+            }
+          },
+          {
+            "domain": {
+              "id": "71",
+              "name": "Video Game",
+              "description": "A video game like Overwatch"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "847527650667094017",
+              "name": "Gaming",
+              "description": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "1826392717632700744",
+        "created_at": "2024-08-21T22:55:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-08-21T23:55:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1826392717632700744"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 6,
+              "end": 29,
+              "url": "https://t.co/cUXq7TnaDr",
+              "expanded_url": "https://twitter.com/chan19890604t04/status/1826392717632700744/photo/1",
+              "display_url": "pic.x.com/cuxq7tnadr",
+              "media_key": "3_1826392709252481024"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1826392717632700744",
+        "lang": "ja",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 50
+        },
+        "reply_settings": "everyone",
+        "text": "必須是原神 https://t.co/cUXq7TnaDr"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1826392717632700744": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:06:41Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1826392717632700744",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1826392717632700744",
+                "attachments": {
+                  "media_keys": [
+                    "3_1826392709252481024"
+                  ]
+                },
+                "conversation_id": "1826392717632700744",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 6,
+                      "end": 29,
+                      "url": "https://t.co/cUXq7TnaDr",
+                      "expanded_url": "https://x.com/chan19890604t04/status/1826392717632700744/photo/1",
+                      "display_url": "pic.x.com/cUXq7TnaDr",
+                      "media_key": "3_1826392709252481024"
+                    }
+                  ]
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-21T23:55:31.000Z"
+                },
+                "possibly_sensitive": true,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 98
+                },
+                "edit_history_tweet_ids": [
+                  "1826392717632700744"
+                ],
+                "created_at": "2024-08-21T22:55:31.000Z",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "71",
+                      "name": "Video Game",
+                      "description": "A video game like Overwatch"
+                    },
+                    "entity": {
+                      "id": "1310987643765678083",
+                      "name": "Genshin Impact"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "847527650667094017",
+                      "name": "Gaming",
+                      "description": "Gaming"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1070028159964262400",
+                      "name": "Video games"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1310987643765678083",
+                      "name": "Genshin Impact"
+                    }
+                  }
+                ],
+                "text": "必須是原神 https://t.co/cUXq7TnaDr",
+                "lang": "ja",
+                "author_id": "1682912923851841536",
+                "reply_settings": "everyone"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 656,
+                    "width": 1046,
+                    "url": "https://pbs.twimg.com/media/GVimfg9bgAAk0Eg.jpg",
+                    "type": "photo",
+                    "media_key": "3_1826392709252481024"
+                  }
+                ],
+                "users": [
+                  {
+                    "public_metrics": {
+                      "followers_count": 2971,
+                      "following_count": 1711,
+                      "tweet_count": 33198,
+                      "listed_count": 18,
+                      "like_count": 68119,
+                      "media_count": 13614
+                    },
+                    "name": "陳少4.0",
+                    "created_at": "2023-07-23T00:38:40.000Z",
+                    "description": "不跟粉蛆🕷️🐷🐰對話 圖和影片皆是轉載的 備用號@chan19890604to5",
+                    "verified": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1906652458711171072/LTlW2rI0_normal.jpg",
+                    "id": "1682912923851841536",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 40,
+                            "username": "chan19890604to5"
+                          }
+                        ]
+                      }
+                    },
+                    "location": "Taiwan",
+                    "username": "chan19890604t04",
+                    "protected": false
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

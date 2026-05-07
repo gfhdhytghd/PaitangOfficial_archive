@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1865327904952840447",
+    "created_at": "2024-12-07T09:47:10.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-07T10:47:10.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1865332215149695484"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "over5000228926",
+          "id": "1718142619929448448"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1865332215149695484",
+    "in_reply_to_user_id": "1718142619929448448",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1865331260895470023"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@over5000228926 sure…"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8402,
+          "following_count": 346,
+          "tweet_count": 10260,
+          "listed_count": 25,
+          "like_count": 5644,
+          "media_count": 1211
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2023-10-28T05:48:24.000Z",
+        "description": "说到底还是一条懒狗",
+        "id": "1718142619929448448",
+        "location": "江底雅座",
+        "name": "Medic Bag",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1718143319115792384/kUxxTSxN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 128,
+          "tweet_count": 405,
+          "listed_count": 0,
+          "like_count": 419,
+          "media_count": 5
+        },
+        "username": "over5000228926",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1865327904952840447",
+        "created_at": "2024-12-07T09:47:10.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-07T10:47:10.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1865332215149695484"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "over5000228926",
+              "id": "1718142619929448448"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1865332215149695484",
+        "in_reply_to_user_id": "1718142619929448448",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1865331260895470023"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@over5000228926 sure…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1718142619929448448",
+        "conversation_id": "1865327904952840447",
+        "created_at": "2024-12-07T09:43:23.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-07T10:43:23.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1865331260895470023"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1865331260895470023",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1865327904952840447"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 我是bot"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1865327904952840447": {
+        "version": 1,
+        "fetched_at": "2026-05-07T16:06:43Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1865327904952840447",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1865327904952840447",
+                "created_at": "2024-12-07T09:30:03.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-12-07T10:30:03.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1865327904952840447"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1865327904952840447",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "感觉我的fo都是买的\n\n真正更我点赞互动的其实就几十个"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1862726921609781496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8401,
+                      "following_count": 346,
+                      "tweet_count": 10257,
+                      "listed_count": 25,
+                      "like_count": 5640,
+                      "media_count": 1211
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1865327904952840447",
+                    "created_at": "2024-12-07T09:30:03.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-07T10:30:03.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1865327904952840447"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1865327904952840447",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "感觉我的fo都是买的\n\n真正更我点赞互动的其实就几十个"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

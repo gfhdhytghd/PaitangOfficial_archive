@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "46",
+          "name": "Business Taxonomy",
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+        },
+        "entity": {
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business",
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+        }
+      },
+      {
+        "domain": {
+          "id": "30",
+          "name": "Entities [Entity Service]",
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+        },
+        "entity": {
+          "id": "825047692124442624",
+          "name": "Food",
+          "description": "Food"
+        }
+      },
+      {
+        "domain": {
+          "id": "67",
+          "name": "Interests and Hobbies",
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks"
+        },
+        "entity": {
+          "id": "1006277774384828416",
+          "name": "Food experience",
+          "description": "Conversation about eating"
+        }
+      }
+    ],
+    "conversation_id": "1994146382282936632",
+    "created_at": "2025-11-28T13:56:00.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-11-28T14:56:00.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1994404916174156066"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "cookiessin1",
+          "id": "1313677891163414533"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1994404916174156066",
+    "in_reply_to_user_id": "1313677891163414533",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1994146382282936632"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cookiessin1 Hah!Keep eating your processed food!"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10059,
+          "following_count": 544,
+          "tweet_count": 13962,
+          "listed_count": 27,
+          "like_count": 8303,
+          "media_count": 1665
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2020-10-07T03:09:56.000Z",
+        "description": "@hannibals4PlZ_r的主人格 #VForVictory 世界和平派",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/XQjCT48EdL",
+                "expanded_url": "https://vitality.gg/en/",
+                "display_url": "vitality.gg/en/"
+              }
+            ]
+          },
+          "description": {
+            "hashtags": [
+              {
+                "start": 21,
+                "end": 33,
+                "tag": "VForVictory"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 0,
+                "end": 16,
+                "username": "hannibals4PlZ_r"
+              }
+            ]
+          }
+        },
+        "id": "1313677891163414533",
+        "location": "221B Baker Street",
+        "name": "R号机不是二号机_(。-∀-)",
+        "pinned_tweet_id": "1900442345835028942",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917227052584828928/rCib9d6w_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 270,
+          "tweet_count": 7987,
+          "listed_count": 1,
+          "like_count": 12926,
+          "media_count": 1325
+        },
+        "url": "https://t.co/XQjCT48EdL",
+        "username": "cookiessin1",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+            }
+          },
+          {
+            "domain": {
+              "id": "30",
+              "name": "Entities [Entity Service]",
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+            },
+            "entity": {
+              "id": "825047692124442624",
+              "name": "Food",
+              "description": "Food"
+            }
+          },
+          {
+            "domain": {
+              "id": "67",
+              "name": "Interests and Hobbies",
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks"
+            },
+            "entity": {
+              "id": "1006277774384828416",
+              "name": "Food experience",
+              "description": "Conversation about eating"
+            }
+          }
+        ],
+        "conversation_id": "1994146382282936632",
+        "created_at": "2025-11-28T13:56:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-28T14:56:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1994404916174156066"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "cookiessin1",
+              "id": "1313677891163414533"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1994404916174156066",
+        "in_reply_to_user_id": "1313677891163414533",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1994146382282936632"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cookiessin1 Hah!Keep eating your processed food!"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1994146382282936632",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1994146382282936632",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1994146382282936632].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1994146382282936632": {
+        "version": 1,
+        "fetched_at": "2026-05-07T16:57:58Z",
+        "max_depth": 64,
+        "posts": [],
+        "terminal_error": {
+          "id": "1994146382282936632",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1994146382282936632]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1994146382282936632]."
+        }
+      }
+    }
+  }
+}

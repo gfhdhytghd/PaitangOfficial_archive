@@ -1,0 +1,758 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "46",
+          "name": "Business Taxonomy",
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+        },
+        "entity": {
+          "id": "1557696940178935808",
+          "name": "Gaming Business",
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+        }
+      },
+      {
+        "domain": {
+          "id": "71",
+          "name": "Video Game",
+          "description": "A video game like Overwatch"
+        },
+        "entity": {
+          "id": "1407086410884993026",
+          "name": "Blue Archive"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "847527650667094017",
+          "name": "Gaming",
+          "description": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1197907410582532096",
+          "name": "Roleplaying games"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1407086410884993026",
+          "name": "Blue Archive"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1491900085583577097",
+          "name": "Idol games"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      }
+    ],
+    "conversation_id": "1808381957208002586",
+    "created_at": "2024-07-03T06:07:11.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": true,
+      "editable_until": "2024-07-03T07:07:11.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1808381957208002586"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        }
+      ],
+      "urls": [
+        {
+          "start": 13,
+          "end": 36,
+          "url": "https://t.co/NxkHWMr6g1",
+          "expanded_url": "https://twitter.com/je_o_mo/status/1808344916906635564",
+          "display_url": "x.com/je_o_mo/status…"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808381957208002586",
+    "in_reply_to_user_id": "1650760116918943744",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "quoted",
+        "id": "1808344916906635564"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yusanyyy8和我 https://t.co/NxkHWMr6g1"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "邋遢的中年大叔 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 11,
+                "end": 21,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1807749310538547655",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7355,
+          "following_count": 347,
+          "tweet_count": 8533,
+          "listed_count": 24,
+          "like_count": 5284
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "酷儿/仓鼠/精神分析/应激创伤/睡眠不好/碎碎念爱好者/有精神病可能会创到人",
+        "id": "1650760116918943744",
+        "name": "✟击穿紫罗兰🎨♪",
+        "pinned_tweet_id": "1805282336474337608",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1807826491444768768/eNHwUXIG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2257,
+          "following_count": 1014,
+          "tweet_count": 10574,
+          "listed_count": 3,
+          "like_count": 24151
+        },
+        "username": "yusanyyy8",
+        "verified": false
+      },
+      {
+        "created_at": "2023-02-18T17:33:04.000Z",
+        "description": "🎨 그림, 만화, 애니메이션🎨\n\npixiv: https://t.co/8hMZbGR5Hh\n\n💛금발 트리오💛 \n(@Suhwan0407)(@MIYAOO1224)\n\n7서코 맴버\n(@uni_lattes2)(@Tsurukieeeeeak)",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 25,
+                "end": 48,
+                "url": "https://t.co/8hMZbGR5Hh",
+                "expanded_url": "https://www.pixiv.net/users/34035974",
+                "display_url": "pixiv.net/users/34035974"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 61,
+                "end": 72,
+                "username": "Suhwan0407"
+              },
+              {
+                "start": 74,
+                "end": 85,
+                "username": "MIYAOO1224"
+              },
+              {
+                "start": 96,
+                "end": 108,
+                "username": "uni_lattes2"
+              },
+              {
+                "start": 110,
+                "end": 125,
+                "username": "Tsurukieeeeeak"
+              }
+            ]
+          }
+        },
+        "id": "1626998193593659392",
+        "name": "저모_JEO_MO/7서코",
+        "pinned_tweet_id": "1807364145651831239",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806296174674288641/s36Cqjdp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18192,
+          "following_count": 633,
+          "tweet_count": 6764,
+          "listed_count": 105,
+          "like_count": 15938
+        },
+        "username": "Je_o_mo",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696940178935808",
+              "name": "Gaming Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+            }
+          },
+          {
+            "domain": {
+              "id": "71",
+              "name": "Video Game",
+              "description": "A video game like Overwatch"
+            },
+            "entity": {
+              "id": "1407086410884993026",
+              "name": "Blue Archive"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "847527650667094017",
+              "name": "Gaming",
+              "description": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1407086410884993026",
+              "name": "Blue Archive"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "1808381957208002586",
+        "created_at": "2024-07-03T06:07:11.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-03T07:07:11.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808381957208002586"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ],
+          "urls": [
+            {
+              "start": 13,
+              "end": 36,
+              "url": "https://t.co/NxkHWMr6g1",
+              "expanded_url": "https://twitter.com/je_o_mo/status/1808344916906635564",
+              "display_url": "x.com/je_o_mo/status…"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808381957208002586",
+        "in_reply_to_user_id": "1650760116918943744",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1808344916906635564"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yusanyyy8和我 https://t.co/NxkHWMr6g1"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1808262316821209088"
+          ]
+        },
+        "author_id": "1626998193593659392",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696940178935808",
+              "name": "Gaming Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+            }
+          },
+          {
+            "domain": {
+              "id": "71",
+              "name": "Video Game",
+              "description": "A video game like Overwatch"
+            },
+            "entity": {
+              "id": "1407086410884993026",
+              "name": "Blue Archive"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "847527650667094017",
+              "name": "Gaming",
+              "description": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1407086410884993026",
+              "name": "Blue Archive"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "1808344916906635564",
+        "created_at": "2024-07-03T03:40:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-03T04:40:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808344916906635564"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "start": 0,
+              "end": 5,
+              "tag": "ブルアカ"
+            }
+          ],
+          "urls": [
+            {
+              "start": 9,
+              "end": 32,
+              "url": "https://t.co/vSznsya3ld",
+              "expanded_url": "https://twitter.com/Je_o_mo/status/1808344916906635564/photo/1",
+              "display_url": "pic.twitter.com/vSznsya3ld",
+              "media_key": "3_1808262316821209088"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808344916906635564",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 213,
+          "reply_count": 18,
+          "like_count": 1238,
+          "quote_count": 1,
+          "bookmark_count": 86,
+          "impression_count": 10001
+        },
+        "reply_settings": "everyone",
+        "text": "#ブルアカ \n🖤 https://t.co/vSznsya3ld"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1808344916906635564": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:21:01Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1808344916906635564",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_history_tweet_ids": [
+                  "1808344916906635564"
+                ],
+                "lang": "qme",
+                "reply_settings": "everyone",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 9,
+                      "end": 32,
+                      "url": "https://t.co/vSznsya3ld",
+                      "expanded_url": "https://x.com/Je_o_mo/status/1808344916906635564/photo/1",
+                      "display_url": "pic.x.com/vSznsya3ld",
+                      "media_key": "3_1808262316821209088"
+                    }
+                  ],
+                  "hashtags": [
+                    {
+                      "start": 0,
+                      "end": 5,
+                      "tag": "ブルアカ"
+                    }
+                  ]
+                },
+                "text": "#ブルアカ \n🖤 https://t.co/vSznsya3ld",
+                "public_metrics": {
+                  "retweet_count": 1047,
+                  "reply_count": 30,
+                  "like_count": 7879,
+                  "quote_count": 8,
+                  "bookmark_count": 520,
+                  "impression_count": 122737
+                },
+                "id": "1808344916906635564",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "71",
+                      "name": "Video Game",
+                      "description": "A video game like Overwatch"
+                    },
+                    "entity": {
+                      "id": "1407086410884993026",
+                      "name": "Blue Archive"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "847527650667094017",
+                      "name": "Gaming",
+                      "description": "Gaming"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1070028159964262400",
+                      "name": "Video games"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1197907410582532096",
+                      "name": "Roleplaying games"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1407086410884993026",
+                      "name": "Blue Archive"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1491900085583577097",
+                      "name": "Idol games"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1491900373098921986",
+                      "name": "Gacha games"
+                    }
+                  }
+                ],
+                "possibly_sensitive": false,
+                "conversation_id": "1808344916906635564",
+                "attachments": {
+                  "media_keys": [
+                    "3_1808262316821209088"
+                  ]
+                },
+                "created_at": "2024-07-03T03:40:00.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-03T04:40:00.000Z"
+                },
+                "author_id": "1626998193593659392"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "media_key": "3_1808262316821209088",
+                    "height": 1348,
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GRg8_x7aYAAQ_RU.jpg",
+                    "width": 1060
+                  }
+                ],
+                "users": [
+                  {
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/8hMZbGR5Hh",
+                            "expanded_url": "https://www.pixiv.net/users/34035974",
+                            "display_url": "pixiv.net/users/34035974"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 4,
+                            "end": 27,
+                            "url": "https://t.co/SXa5p0ouoG",
+                            "expanded_url": "https://shoulder.fan/@Je_o_mo",
+                            "display_url": "shoulder.fan/@Je_o_mo"
+                          }
+                        ]
+                      }
+                    },
+                    "username": "Je_o_mo",
+                    "verified": false,
+                    "url": "https://t.co/8hMZbGR5Hh",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2013146121099509760/Pxs0jjDG_normal.jpg",
+                    "name": "저모_JEO_MO/BK-04~07",
+                    "description": "숄더💚 https://t.co/SXa5p0ouoG",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 147972,
+                      "following_count": 957,
+                      "tweet_count": 10480,
+                      "listed_count": 463,
+                      "like_count": 39948,
+                      "media_count": 1096
+                    },
+                    "created_at": "2023-02-18T17:33:04.000Z",
+                    "id": "1626998193593659392"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

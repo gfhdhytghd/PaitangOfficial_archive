@@ -1,0 +1,504 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "2032453118953390505",
+    "created_at": "2026-03-14T07:19:01.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2026-03-14T08:19:01.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "2032718126039892368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "Cheese_Ghostfox",
+          "id": "1620506107306479617"
+        },
+        {
+          "start": 17,
+          "end": 29,
+          "username": "Ayanami_402",
+          "id": "1391784636112543753"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2032718126039892368",
+    "in_reply_to_user_id": "1620506107306479617",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "2032473218796453907"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cheese_Ghostfox @Ayanami_402 ？？🙀🙀🙀🙀"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” 客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 80,
+                "end": 94,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达🦞",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10004,
+          "following_count": 536,
+          "tweet_count": 14356,
+          "listed_count": 25,
+          "like_count": 8461,
+          "media_count": 1708
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨非二元 MtFutanari 无证药娘(?)🏳️‍⚧️丨She/Her丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/COn8ugIjyQ",
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "display_url": "github.com/CheeseGhostfox"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 140,
+                "end": 153,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "location": "-0.15m",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2029634600147018027",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014282980437434368/FxOUZWSV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1085,
+          "following_count": 1401,
+          "tweet_count": 4551,
+          "listed_count": 5,
+          "like_count": 14724,
+          "media_count": 499
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true
+      },
+      {
+        "created_at": "2021-05-10T15:58:19.000Z",
+        "description": "本以为阴暗只是一种特性，没想到会成为一辈子的不幸",
+        "id": "1391784636112543753",
+        "location": "にほん",
+        "name": "唯紀澪",
+        "pinned_tweet_id": "1861427009458708906",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1737701299033116672/gpWsv-3H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 593,
+          "following_count": 293,
+          "tweet_count": 2064,
+          "listed_count": 3,
+          "like_count": 5015,
+          "media_count": 97
+        },
+        "username": "Ayanami_402",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "2032453118953390505",
+        "created_at": "2026-03-14T07:19:01.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-14T08:19:01.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2032718126039892368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "Cheese_Ghostfox",
+              "id": "1620506107306479617"
+            },
+            {
+              "start": 17,
+              "end": 29,
+              "username": "Ayanami_402",
+              "id": "1391784636112543753"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2032718126039892368",
+        "in_reply_to_user_id": "1620506107306479617",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2032473218796453907"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cheese_Ghostfox @Ayanami_402 ？？🙀🙀🙀🙀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2032453118953390505",
+        "created_at": "2026-03-13T15:05:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-13T16:05:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2032473218796453907"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "Ayanami_402",
+              "id": "1391784636112543753"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2032473218796453907",
+        "in_reply_to_user_id": "1391784636112543753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 3,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2032472268673282426"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ayanami_402 突发原因不明反复性昏厥\n100%发配电解质血气血常规+心电图+脑CT\n为排除心梗/卒中等高危可能"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "2032472268673282426": {
+        "version": 1,
+        "fetched_at": "2026-05-07T06:45:01Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "2032472268673282426",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "lang": "zh",
+                "reply_settings": "everyone",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 48
+                },
+                "author_id": "1391784636112543753",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cheese_Ghostfox",
+                      "id": "1620506107306479617"
+                    }
+                  ]
+                },
+                "created_at": "2026-03-13T15:02:05.000Z",
+                "text": "@Cheese_Ghostfox 这么贵😱",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2026-03-13T16:02:05.000Z"
+                },
+                "id": "2032472268673282426",
+                "edit_history_tweet_ids": [
+                  "2032472268673282426"
+                ],
+                "in_reply_to_user_id": "1620506107306479617",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2032453118953390505"
+                  }
+                ],
+                "possibly_sensitive": false,
+                "conversation_id": "2032453118953390505"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "verified": false,
+                    "created_at": "2021-05-10T15:58:19.000Z",
+                    "location": "にほん",
+                    "protected": false,
+                    "id": "1391784636112543753",
+                    "public_metrics": {
+                      "followers_count": 594,
+                      "following_count": 293,
+                      "tweet_count": 2147,
+                      "listed_count": 3,
+                      "like_count": 4935,
+                      "media_count": 97
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1737701299033116672/gpWsv-3H_normal.jpg",
+                    "username": "Ayanami_402",
+                    "description": "本以为阴暗只是一种特性，没想到会成为一辈子的不幸",
+                    "name": "唯紀澪"
+                  },
+                  {
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/COn8ugIjyQ",
+                            "expanded_url": "https://github.com/CheeseGhostfox",
+                            "display_url": "github.com/CheeseGhostfox"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 136,
+                            "end": 149,
+                            "username": "HEX_Ghostfox"
+                          }
+                        ]
+                      }
+                    },
+                    "verified": false,
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "location": "-0.15m",
+                    "protected": false,
+                    "url": "https://t.co/COn8ugIjyQ",
+                    "id": "1620506107306479617",
+                    "public_metrics": {
+                      "followers_count": 1481,
+                      "following_count": 1517,
+                      "tweet_count": 5916,
+                      "listed_count": 7,
+                      "like_count": 18593,
+                      "media_count": 663
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2014282980437434368/FxOUZWSV_normal.jpg",
+                    "username": "Cheese_Ghostfox",
+                    "description": "狐狐「霧開川 望」与您同在~ 丨☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+                    "name": "☯️🧬霊狐製作所 公式ツイッター"
+                  }
+                ],
+                "tweets": [
+                  {
+                    "lang": "zh",
+                    "reply_settings": "everyone",
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 19,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 572
+                    },
+                    "author_id": "1620506107306479617",
+                    "created_at": "2026-03-13T13:45:59.000Z",
+                    "text": "狐被⏰斩杀线斩杀了...\n今天才发现急诊检查费花了500😵\n得吃土了",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2026-03-13T14:45:59.000Z"
+                    },
+                    "id": "2032453118953390505",
+                    "edit_history_tweet_ids": [
+                      "2032453118953390505"
+                    ],
+                    "possibly_sensitive": false,
+                    "conversation_id": "2032453118953390505"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "2032453118953390505",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2026-03-13T14:45:59.000Z"
+                },
+                "lang": "zh",
+                "reply_settings": "everyone",
+                "author_id": "1620506107306479617",
+                "edit_history_tweet_ids": [
+                  "2032453118953390505"
+                ],
+                "possibly_sensitive": false,
+                "created_at": "2026-03-13T13:45:59.000Z",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 2,
+                  "like_count": 19,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 572
+                },
+                "text": "狐被⏰斩杀线斩杀了...\n今天才发现急诊检查费花了500😵\n得吃土了",
+                "conversation_id": "2032453118953390505",
+                "id": "2032453118953390505"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "location": "-0.15m",
+                    "verified": false,
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "url": "https://t.co/COn8ugIjyQ",
+                    "public_metrics": {
+                      "followers_count": 1481,
+                      "following_count": 1517,
+                      "tweet_count": 5916,
+                      "listed_count": 7,
+                      "like_count": 18593,
+                      "media_count": 663
+                    },
+                    "name": "☯️🧬霊狐製作所 公式ツイッター",
+                    "protected": false,
+                    "description": "狐狐「霧開川 望」与您同在~ 丨☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2014282980437434368/FxOUZWSV_normal.jpg",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/COn8ugIjyQ",
+                            "expanded_url": "https://github.com/CheeseGhostfox",
+                            "display_url": "github.com/CheeseGhostfox"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 136,
+                            "end": 149,
+                            "username": "HEX_Ghostfox"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1620506107306479617",
+                    "username": "Cheese_Ghostfox"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

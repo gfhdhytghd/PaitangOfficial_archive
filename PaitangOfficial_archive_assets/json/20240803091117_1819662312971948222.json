@@ -1,0 +1,710 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1819637869637472302",
+    "created_at": "2024-08-03T09:11:17.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-03T10:11:17.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1819662312971948222"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "misakiyugan",
+          "id": "1557253790088466432"
+        },
+        {
+          "start": 13,
+          "end": 29,
+          "username": "iwanna2k1llpopo",
+          "id": "1664988013406089217"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1819662312971948222",
+    "in_reply_to_user_id": "1557253790088466432",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1819661867972960412"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@misakiyugan @iwanna2k1llpopo 会冰阳"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8007,
+          "following_count": 357,
+          "tweet_count": 8968,
+          "listed_count": 24,
+          "like_count": 5367
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-08-10T06:33:43.000Z",
+        "description": "三崎，可爱，单推 本是🐟\n日雌400一盒，白兔100一盒，梦想成为互联网小天使",
+        "id": "1557253790088466432",
+        "location": "银趴现场",
+        "name": "三崎（",
+        "pinned_tweet_id": "1819337651100733593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1577330082313797633/jf3sQU7g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6563,
+          "following_count": 1971,
+          "tweet_count": 17688,
+          "listed_count": 22,
+          "like_count": 129923
+        },
+        "username": "misakiyugan",
+        "verified": false
+      },
+      {
+        "created_at": "2023-06-03T13:31:13.000Z",
+        "description": "",
+        "id": "1664988013406089217",
+        "name": "哥的低调不是你们装b的资本",
+        "pinned_tweet_id": "1819635358461817025",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1815999989128089600/hETyPqNE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 916,
+          "following_count": 437,
+          "tweet_count": 3209,
+          "listed_count": 0,
+          "like_count": 12621
+        },
+        "username": "iwanna2k1llpopo",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1819637869637472302",
+        "created_at": "2024-08-03T09:11:17.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T10:11:17.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819662312971948222"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "misakiyugan",
+              "id": "1557253790088466432"
+            },
+            {
+              "start": 13,
+              "end": 29,
+              "username": "iwanna2k1llpopo",
+              "id": "1664988013406089217"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819662312971948222",
+        "in_reply_to_user_id": "1557253790088466432",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819661867972960412"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@misakiyugan @iwanna2k1llpopo 会冰阳"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1557253790088466432",
+        "conversation_id": "1819637869637472302",
+        "created_at": "2024-08-03T09:09:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T10:09:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819661867972960412"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "iwanna2k1llpopo",
+              "id": "1664988013406089217"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819661867972960412",
+        "in_reply_to_user_id": "1664988013406089217",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819637869637472302"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iwanna2k1llpopo ？想试了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1819637869637472302": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:13:57Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1819654677438583234",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1819637869637472302",
+                "created_at": "2024-08-03T08:40:57.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-03T09:40:57.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1819654677438583234"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    },
+                    {
+                      "start": 15,
+                      "end": 31,
+                      "username": "iwanna2k1llpopo",
+                      "id": "1664988013406089217"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1819654677438583234",
+                "in_reply_to_user_id": "1390652924481527810",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1819654202945405278"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@zqtlovekris99 @iwanna2k1llpopo 直接假阳"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8007,
+                      "following_count": 356,
+                      "tweet_count": 8965,
+                      "listed_count": 24,
+                      "like_count": 5366
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "猫蜻蜓/猫咪四叶草/🐱🍀 翻车顺女 | HRT 2023.05.29 | OD💊软件名是PsychonautWiki Journal | 里号 @RinkokoroQwQ 只通过认识人",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Svj1Xc1cJ0",
+                            "expanded_url": "http://t.me/RinNeKokoTonbo",
+                            "display_url": "t.me/RinNeKokoTonbo"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 72,
+                            "end": 85,
+                            "username": "RinkokoroQwQ"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4110,
+                      "following_count": 513,
+                      "tweet_count": 10040,
+                      "listed_count": 5,
+                      "like_count": 13420
+                    },
+                    "url": "https://t.co/Svj1Xc1cJ0",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-06-03T13:31:13.000Z",
+                    "description": "",
+                    "id": "1664988013406089217",
+                    "name": "哥的低调不是你们装b的资本",
+                    "pinned_tweet_id": "1819635358461817025",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1815999989128089600/hETyPqNE_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 915,
+                      "following_count": 437,
+                      "tweet_count": 3209,
+                      "listed_count": 0,
+                      "like_count": 12621
+                    },
+                    "username": "iwanna2k1llpopo",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1819637869637472302",
+                    "created_at": "2024-08-03T08:40:57.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-03T09:40:57.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819654677438583234"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        },
+                        {
+                          "start": 15,
+                          "end": 31,
+                          "username": "iwanna2k1llpopo",
+                          "id": "1664988013406089217"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819654677438583234",
+                    "in_reply_to_user_id": "1390652924481527810",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1819654202945405278"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@zqtlovekris99 @iwanna2k1llpopo 直接假阳"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1390652924481527810",
+                    "conversation_id": "1819637869637472302",
+                    "created_at": "2024-08-03T08:39:04.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-03T09:39:04.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819654202945405278"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "iwanna2k1llpopo",
+                          "id": "1664988013406089217"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819654202945405278",
+                    "in_reply_to_user_id": "1664988013406089217",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1819637869637472302"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@iwanna2k1llpopo 司来吉兰不敢吃一点，看这堆忌口列表就望而却步了"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1819654202945405278",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1819637869637472302",
+                "created_at": "2024-08-03T08:40:57.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-03T09:40:57.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1819654677438583234"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    },
+                    {
+                      "start": 15,
+                      "end": 31,
+                      "username": "iwanna2k1llpopo",
+                      "id": "1664988013406089217"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1819654677438583234",
+                "in_reply_to_user_id": "1390652924481527810",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1819654202945405278"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@zqtlovekris99 @iwanna2k1llpopo 直接假阳"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8007,
+                      "following_count": 356,
+                      "tweet_count": 8965,
+                      "listed_count": 24,
+                      "like_count": 5366
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "猫蜻蜓/猫咪四叶草/🐱🍀 翻车顺女 | HRT 2023.05.29 | OD💊软件名是PsychonautWiki Journal | 里号 @RinkokoroQwQ 只通过认识人",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Svj1Xc1cJ0",
+                            "expanded_url": "http://t.me/RinNeKokoTonbo",
+                            "display_url": "t.me/RinNeKokoTonbo"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 72,
+                            "end": 85,
+                            "username": "RinkokoroQwQ"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4110,
+                      "following_count": 513,
+                      "tweet_count": 10040,
+                      "listed_count": 5,
+                      "like_count": 13420
+                    },
+                    "url": "https://t.co/Svj1Xc1cJ0",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-06-03T13:31:13.000Z",
+                    "description": "",
+                    "id": "1664988013406089217",
+                    "name": "哥的低调不是你们装b的资本",
+                    "pinned_tweet_id": "1819635358461817025",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1815999989128089600/hETyPqNE_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 915,
+                      "following_count": 437,
+                      "tweet_count": 3209,
+                      "listed_count": 0,
+                      "like_count": 12621
+                    },
+                    "username": "iwanna2k1llpopo",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1819637869637472302",
+                    "created_at": "2024-08-03T08:40:57.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-03T09:40:57.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819654677438583234"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        },
+                        {
+                          "start": 15,
+                          "end": 31,
+                          "username": "iwanna2k1llpopo",
+                          "id": "1664988013406089217"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819654677438583234",
+                    "in_reply_to_user_id": "1390652924481527810",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1819654202945405278"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@zqtlovekris99 @iwanna2k1llpopo 直接假阳"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1390652924481527810",
+                    "conversation_id": "1819637869637472302",
+                    "created_at": "2024-08-03T08:39:04.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-03T09:39:04.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819654202945405278"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "iwanna2k1llpopo",
+                          "id": "1664988013406089217"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819654202945405278",
+                    "in_reply_to_user_id": "1664988013406089217",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1819637869637472302"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@iwanna2k1llpopo 司来吉兰不敢吃一点，看这堆忌口列表就望而却步了"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1819637869637472302",
+          "message": "./.env: Could not find tweet with id: [1819637869637472302]. ./env.pale-fire: Could not find tweet with id: [1819637869637472302]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1819637869637472302"
+        }
+      }
+    }
+  }
+}

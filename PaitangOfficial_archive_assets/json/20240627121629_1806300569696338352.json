@@ -1,0 +1,400 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "46",
+          "name": "Business Taxonomy",
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+        },
+        "entity": {
+          "id": "1557697333571112960",
+          "name": "Technology Business",
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+        }
+      },
+      {
+        "domain": {
+          "id": "47",
+          "name": "Brand",
+          "description": "Brands and Companies"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "848920371311001600",
+          "name": "Technology",
+          "description": "Technology and computing"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1303989823011606528",
+          "name": "Tech events"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      },
+      {
+        "domain": {
+          "id": "47",
+          "name": "Brand",
+          "description": "Brands and Companies"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "id": "48",
+          "name": "Product",
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone."
+        },
+        "entity": {
+          "id": "10044903039",
+          "name": "Apple - iOS"
+        }
+      }
+    ],
+    "conversation_id": "1806299807390273943",
+    "created_at": "2024-06-27T12:16:29.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-27T13:16:29.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1806300569696338352"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "IUSTITIA_CX",
+          "id": "1713013072632410112"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1806300569696338352",
+    "in_reply_to_user_id": "1713013072632410112",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1806299807390273943"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IUSTITIA_CX 不是安卓和ios的"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1805268628465647833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7328,
+          "following_count": 351,
+          "tweet_count": 8447,
+          "listed_count": 24,
+          "like_count": 5261
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-10-14T02:05:44.000Z",
+        "description": "IN GOD WE TRUST 防失联小号：@SLAVA_XT #仇恨是人权 #我仇视巴勒斯坦",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 32,
+                "end": 38,
+                "tag": "仇恨是人权"
+              },
+              {
+                "start": 39,
+                "end": 47,
+                "tag": "我仇视巴勒斯坦"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 22,
+                "end": 31,
+                "username": "SLAVA_XT"
+              }
+            ]
+          }
+        },
+        "id": "1713013072632410112",
+        "location": "人民自由与正义党",
+        "name": "✝LAURANTIUS🇺🇸🇮🇱🇵🇭🇰🇷🇯🇵☭⃠",
+        "pinned_tweet_id": "1803827695584768140",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1804312296484933632/L6iaLRxh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 511,
+          "tweet_count": 10945,
+          "listed_count": 6,
+          "like_count": 24874
+        },
+        "username": "IUSTITIA_CX",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557697333571112960",
+              "name": "Technology Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+            }
+          },
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "848920371311001600",
+              "name": "Technology",
+              "description": "Technology and computing"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "id": "48",
+              "name": "Product",
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone."
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          }
+        ],
+        "conversation_id": "1806299807390273943",
+        "created_at": "2024-06-27T12:16:29.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-27T13:16:29.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1806300569696338352"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "IUSTITIA_CX",
+              "id": "1713013072632410112"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1806300569696338352",
+        "in_reply_to_user_id": "1713013072632410112",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1806299807390273943"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IUSTITIA_CX 不是安卓和ios的"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1806299804957638656"
+          ]
+        },
+        "author_id": "1713013072632410112",
+        "conversation_id": "1806299807390273943",
+        "created_at": "2024-06-27T12:13:28.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-06-27T13:13:28.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1806299807390273943"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 20,
+              "end": 43,
+              "url": "https://t.co/bngvLXmNu2",
+              "expanded_url": "https://twitter.com/IUSTITIA_CX/status/1806299807390273943/photo/1",
+              "display_url": "pic.twitter.com/bngvLXmNu2",
+              "media_key": "3_1806299804957638656"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1806299807390273943",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "各位安卓用户你们的安卓版本是多少呢（） https://t.co/bngvLXmNu2"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1806299807390273943": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:21:27Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1806299807390273943",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1806299807390273943]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1806299807390273943]."
+        }
+      }
+    }
+  }
+}

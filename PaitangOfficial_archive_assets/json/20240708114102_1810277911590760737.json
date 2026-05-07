@@ -1,0 +1,407 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1810271500039327966",
+    "created_at": "2024-07-08T11:41:02.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-08T12:41:02.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1810277911590760737"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "xiaciyiding520",
+          "id": "1489332581615095810"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1810277911590760737",
+    "in_reply_to_user_id": "1489332581615095810",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1810277650784764079"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaciyiding520 为什么"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7376,
+          "following_count": 348,
+          "tweet_count": 8664,
+          "listed_count": 23,
+          "like_count": 5314
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-02-03T20:19:08.000Z",
+        "description": "",
+        "id": "1489332581615095810",
+        "name": "寄～",
+        "pinned_tweet_id": "1642830812096925698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803192275578826752/E9VdHMqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 76,
+          "tweet_count": 226,
+          "listed_count": 4,
+          "like_count": 39
+        },
+        "username": "xiaciyiding520",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1810271500039327966",
+        "created_at": "2024-07-08T11:41:02.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-08T12:41:02.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1810277911590760737"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "xiaciyiding520",
+              "id": "1489332581615095810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1810277911590760737",
+        "in_reply_to_user_id": "1489332581615095810",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1810277650784764079"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaciyiding520 为什么"
+      },
+      {
+        "attachments": {},
+        "author_id": "1489332581615095810",
+        "conversation_id": "1810271500039327966",
+        "created_at": "2024-07-08T11:39:59.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-08T12:39:59.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1810277650784764079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1810277650784764079",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1810271500039327966"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 满昏！"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1810271500039327966": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:19:58Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1810271500039327966",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1810271492573368320"
+                  ],
+                  "media_source_tweet_id": [
+                    "1810271500039327966"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1815034542220337390",
+                "created_at": "2024-07-21T14:42:11.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-21T15:42:11.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1815034542220337390"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 19,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 31,
+                      "end": 54,
+                      "url": "https://t.co/vIF6PAZbK5",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1810271500039327966/photo/1",
+                      "display_url": "pic.twitter.com/vIF6PAZbK5",
+                      "media_key": "3_1810271492573368320"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1815034542220337390",
+                "lang": "ja",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 1,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1810271500039327966"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @PaitangOfficial: 【人物评分】\n\n葉 https://t.co/vIF6PAZbK5"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1810271492573368320",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GR9gVM3aEAADkGa.jpg",
+                    "width": 946
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7976,
+                      "following_count": 354,
+                      "tweet_count": 8888,
+                      "listed_count": 25,
+                      "like_count": 5354
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1810271492573368320"
+                      ],
+                      "media_source_tweet_id": [
+                        "1810271500039327966"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1815034542220337390",
+                    "created_at": "2024-07-21T14:42:11.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-21T15:42:11.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1815034542220337390"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 19,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 31,
+                          "end": 54,
+                          "url": "https://t.co/vIF6PAZbK5",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1810271500039327966/photo/1",
+                          "display_url": "pic.twitter.com/vIF6PAZbK5",
+                          "media_key": "3_1810271492573368320"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1815034542220337390",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1810271500039327966"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @PaitangOfficial: 【人物评分】\n\n葉 https://t.co/vIF6PAZbK5"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1810271492573368320"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1810271500039327966",
+                    "created_at": "2024-07-08T11:15:33.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-08T12:15:33.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1810271500039327966"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 10,
+                          "end": 33,
+                          "url": "https://t.co/vIF6PAZbK5",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1810271500039327966/photo/1",
+                          "display_url": "pic.twitter.com/vIF6PAZbK5",
+                          "media_key": "3_1810271492573368320"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1810271500039327966",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 8,
+                      "like_count": 18,
+                      "quote_count": 1,
+                      "bookmark_count": 1,
+                      "impression_count": 10637
+                    },
+                    "reply_settings": "everyone",
+                    "text": "【人物评分】\n\n葉 https://t.co/vIF6PAZbK5"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

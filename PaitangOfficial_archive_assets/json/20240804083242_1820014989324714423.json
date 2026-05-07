@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1820014989324714423",
+    "created_at": "2024-08-04T08:32:42.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": true,
+      "editable_until": "2024-08-04T09:32:42.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1820014989324714423"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "start": 21,
+          "end": 44,
+          "url": "https://t.co/oRWloqSDym",
+          "expanded_url": "https://twitter.com/paitangofficial/status/1819718753149759729",
+          "display_url": "x.com/paitangofficia…"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1820014989324714423",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "quoted",
+        "id": "1819718753149759729"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "没有知道我是怎么走到这天的甚至是我的助理 https://t.co/oRWloqSDym"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1819718753149759729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8022,
+          "following_count": 357,
+          "tweet_count": 9014,
+          "listed_count": 24,
+          "like_count": 5379
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1820014989324714423",
+        "created_at": "2024-08-04T08:32:42.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-08-04T09:32:42.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1820014989324714423"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 21,
+              "end": 44,
+              "url": "https://t.co/oRWloqSDym",
+              "expanded_url": "https://twitter.com/paitangofficial/status/1819718753149759729",
+              "display_url": "x.com/paitangofficia…"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1820014989324714423",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1819718753149759729"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "没有知道我是怎么走到这天的甚至是我的助理 https://t.co/oRWloqSDym"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1819718641270829057"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1819718753149759729",
+        "created_at": "2024-08-03T12:55:34.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-08-03T13:55:34.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819718753149759729"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 17,
+              "end": 40,
+              "url": "https://t.co/4cAWle71kk",
+              "expanded_url": "https://twitter.com/PaitangOfficial/status/1819718753149759729/video/1",
+              "display_url": "pic.twitter.com/4cAWle71kk",
+              "media_key": "7_1819718641270829057"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819718753149759729",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 18,
+          "quote_count": 1,
+          "bookmark_count": 0,
+          "impression_count": 1076
+        },
+        "reply_settings": "everyone",
+        "text": "这\n\n是属于我和Efan的故事。 https://t.co/4cAWle71kk"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1819718753149759729": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:12:33Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1819718753149759729",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "7_1819718641270829057"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1819718753149759729",
+                "created_at": "2024-08-03T12:55:34.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-03T13:55:34.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1819718753149759729"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 17,
+                      "end": 40,
+                      "url": "https://t.co/4cAWle71kk",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1819718753149759729/video/1",
+                      "display_url": "pic.twitter.com/4cAWle71kk",
+                      "media_key": "7_1819718641270829057"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1819718753149759729",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "这\n\n是属于我和Efan的故事。 https://t.co/4cAWle71kk"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "duration_ms": 30123,
+                    "height": 720,
+                    "media_key": "7_1819718641270829057",
+                    "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1819718641270829057/pu/img/27hdCb_eimfsbdkp.jpg",
+                    "public_metrics": {
+                      "view_count": 0
+                    },
+                    "type": "video",
+                    "variants": [
+                      {
+                        "bit_rate": 432000,
+                        "content_type": "video/mp4",
+                        "url": "https://video.twimg.com/ext_tw_video/1819718641270829057/pu/vid/avc1/320x320/YrNNVDEDjvWkt0nr.mp4?tag=12"
+                      },
+                      {
+                        "bit_rate": 832000,
+                        "content_type": "video/mp4",
+                        "url": "https://video.twimg.com/ext_tw_video/1819718641270829057/pu/vid/avc1/540x540/UbHHd7v7eiLbe4Q_.mp4?tag=12"
+                      },
+                      {
+                        "bit_rate": 1280000,
+                        "content_type": "video/mp4",
+                        "url": "https://video.twimg.com/ext_tw_video/1819718641270829057/pu/vid/avc1/720x720/OOjFOOA78coKUy9x.mp4?tag=12"
+                      },
+                      {
+                        "content_type": "application/x-mpegURL",
+                        "url": "https://video.twimg.com/ext_tw_video/1819718641270829057/pu/pl/k_NEhhHGtWhTgSJg.m3u8?tag=12"
+                      }
+                    ],
+                    "width": 720
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8006,
+                      "following_count": 357,
+                      "tweet_count": 8992,
+                      "listed_count": 24,
+                      "like_count": 5374
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "7_1819718641270829057"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1819718753149759729",
+                    "created_at": "2024-08-03T12:55:34.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-03T13:55:34.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819718753149759729"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 17,
+                          "end": 40,
+                          "url": "https://t.co/4cAWle71kk",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1819718753149759729/video/1",
+                          "display_url": "pic.twitter.com/4cAWle71kk",
+                          "media_key": "7_1819718641270829057"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819718753149759729",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "这\n\n是属于我和Efan的故事。 https://t.co/4cAWle71kk"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

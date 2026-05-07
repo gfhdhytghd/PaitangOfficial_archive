@@ -1,0 +1,192 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1814690230177570945",
+    "created_at": "2024-07-21T13:21:50.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-21T14:21:50.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1815014324211187901"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 11,
+          "username": "Mikuma1936",
+          "id": "1222199363847327744"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1815014324211187901",
+    "in_reply_to_user_id": "1222199363847327744",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1814690230177570945"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mikuma1936 不如迈锐宝xl"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7976,
+          "following_count": 354,
+          "tweet_count": 8881,
+          "listed_count": 25,
+          "like_count": 5353
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2020-01-28T16:46:59.000Z",
+        "description": "别看了，就是卖易北凝胶的那个",
+        "id": "1222199363847327744",
+        "location": "木衛三·Ganymede",
+        "name": "🍥Mikuma⚓三隈-ELBEMETALL易北金属🏳️‍⚧️(破产重组中)",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1792915151596732416/gqkmbRRd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3389,
+          "following_count": 1012,
+          "tweet_count": 9293,
+          "listed_count": 7,
+          "like_count": 79136
+        },
+        "username": "Mikuma1936",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1814690230177570945",
+        "created_at": "2024-07-21T13:21:50.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-21T14:21:50.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1815014324211187901"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "Mikuma1936",
+              "id": "1222199363847327744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1815014324211187901",
+        "in_reply_to_user_id": "1222199363847327744",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1814690230177570945"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mikuma1936 不如迈锐宝xl"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "7_1814689819026726914"
+          ]
+        },
+        "author_id": "1222199363847327744",
+        "conversation_id": "1814690230177570945",
+        "created_at": "2024-07-20T15:54:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-20T16:54:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1814690230177570945"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 21,
+              "end": 44,
+              "url": "https://t.co/jyIve8hSy1",
+              "expanded_url": "https://twitter.com/Mikuma1936/status/1814690230177570945/video/1",
+              "display_url": "pic.twitter.com/jyIve8hSy1",
+              "media_key": "7_1814689819026726914"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1814690230177570945",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 3,
+          "like_count": 3,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 285
+        },
+        "reply_settings": "everyone",
+        "text": "小迈不发威真当我百公里那12升油白烧的？ https://t.co/jyIve8hSy1"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1814690230177570945": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:14:35Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1814690230177570945",
+          "message": "./.env: Could not find tweet with id: [1814690230177570945]. ./env.pale-fire: Could not find tweet with id: [1814690230177570945]."
+        }
+      }
+    }
+  }
+}

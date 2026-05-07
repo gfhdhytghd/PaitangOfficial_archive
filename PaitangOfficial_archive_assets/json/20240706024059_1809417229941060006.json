@@ -1,0 +1,368 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1809247248502735011",
+    "created_at": "2024-07-06T02:40:59.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-06T03:40:59.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1809417229941060006"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "LTorrie68205",
+          "id": "1753931776786067456"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1809417229941060006",
+    "in_reply_to_user_id": "1753931776786067456",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1809417086101327941"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LTorrie68205 🤔"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7357,
+          "following_count": 348,
+          "tweet_count": 8609,
+          "listed_count": 23,
+          "like_count": 5293
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-04T00:01:49.000Z",
+        "description": "友跨顺女/07年jk/坐标山东/欢迎贴贴/3.0绝赞转生中",
+        "id": "1753931776786067456",
+        "name": "不是，哥们",
+        "pinned_tweet_id": "1792074904474648669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1781732310687313920/T6nKeCJp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59,
+          "following_count": 385,
+          "tweet_count": 337,
+          "listed_count": 0,
+          "like_count": 631
+        },
+        "username": "LTorrie68205",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1809247248502735011",
+        "created_at": "2024-07-06T02:40:59.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-06T03:40:59.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809417229941060006"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "LTorrie68205",
+              "id": "1753931776786067456"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809417229941060006",
+        "in_reply_to_user_id": "1753931776786067456",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809417086101327941"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LTorrie68205 🤔"
+      },
+      {
+        "attachments": {},
+        "author_id": "1753931776786067456",
+        "conversation_id": "1809247248502735011",
+        "created_at": "2024-07-06T02:40:25.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-06T03:40:25.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809417086101327941"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809417086101327941",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809247248502735011"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 二次元建议414😋😋"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1809247248502735011": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:39Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1809247248502735011",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1809247238641840128"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  }
+                ],
+                "conversation_id": "1809247248502735011",
+                "created_at": "2024-07-05T15:25:32.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-05T16:25:32.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1809247248502735011"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 6,
+                      "end": 29,
+                      "url": "https://t.co/eGI1DfzmAM",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1809247248502735011/photo/1",
+                      "display_url": "pic.twitter.com/eGI1DfzmAM",
+                      "media_key": "3_1809247238641840128"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1809247248502735011",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "无政府道士 https://t.co/eGI1DfzmAM"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 986,
+                    "media_key": "3_1809247238641840128",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GRu8xxoacAALwso.jpg",
+                    "width": 834
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 8,
+                            "end": 18,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7353,
+                      "following_count": 347,
+                      "tweet_count": 8607,
+                      "listed_count": 23,
+                      "like_count": 5293
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1809247238641840128"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1809247248502735011",
+                    "created_at": "2024-07-05T15:25:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-05T16:25:32.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809247248502735011"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 6,
+                          "end": 29,
+                          "url": "https://t.co/eGI1DfzmAM",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1809247248502735011/photo/1",
+                          "display_url": "pic.twitter.com/eGI1DfzmAM",
+                          "media_key": "3_1809247238641840128"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809247248502735011",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "无政府道士 https://t.co/eGI1DfzmAM"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

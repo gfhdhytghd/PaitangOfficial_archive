@@ -1,0 +1,419 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1831265361930617120",
+    "created_at": "2024-09-04T10:18:26.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-04T11:18:26.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1831275622884397202"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "killer_0417",
+          "id": "1772799341142695936"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1831275622884397202",
+    "in_reply_to_user_id": "1772799341142695936",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1831268905165439038"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@killer_0417 疯了"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8117,
+          "following_count": 398,
+          "tweet_count": 9409,
+          "listed_count": 24,
+          "like_count": 5468
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-03-27T01:34:46.000Z",
+        "description": "",
+        "id": "1772799341142695936",
+        "name": "疯院杀人犯",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1772827416123371520/CJDMkjBP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 13,
+          "tweet_count": 1,
+          "listed_count": 0,
+          "like_count": 13
+        },
+        "username": "killer_0417",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1831265361930617120",
+        "created_at": "2024-09-04T10:18:26.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-04T11:18:26.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1831275622884397202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "killer_0417",
+              "id": "1772799341142695936"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1831275622884397202",
+        "in_reply_to_user_id": "1772799341142695936",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1831268905165439038"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@killer_0417 疯了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1772799341142695936",
+        "conversation_id": "1831265361930617120",
+        "created_at": "2024-09-04T09:51:44.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-04T10:51:44.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1831268905165439038"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1831268905165439038",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1831265361930617120"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 一天刷到3次了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1831265361930617120": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:05:58Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1831265361930617120",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "65",
+                      "name": "Interests and Hobbies Vertical",
+                      "description": "Top level interests and hobbies groupings, like Food or Travel"
+                    },
+                    "entity": {
+                      "id": "903303816698671104",
+                      "name": "Wellness and health",
+                      "description": "Wellness & Health"
+                    }
+                  }
+                ],
+                "conversation_id": "1831265361930617120",
+                "created_at": "2024-09-04T09:37:40.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-09-04T10:37:40.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1831265361930617120"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 17,
+                      "end": 40,
+                      "url": "https://t.co/VBWHUnnYth",
+                      "expanded_url": "https://twitter.com/xudao4212386843/status/1808800543663354015",
+                      "display_url": "x.com/xudao421238684…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1831265361930617120",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1808800543663354015"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "为什么我天天在tg上看到此推广？ https://t.co/VBWHUnnYth"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD和抑郁症患者的耶稣",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1826563567556121041",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8116,
+                      "following_count": 398,
+                      "tweet_count": 9404,
+                      "listed_count": 24,
+                      "like_count": 5466
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-08-20T01:04:22.000Z",
+                    "description": "世间众生皆是我，何来差别无不同 全真龙门 至字辈 道号徐至东 ｜算命｜擇日｜算卦｜占卜｜取名｜招桃花｜招財｜問事｜驅邪｜中醫｜ 添加微信好友：Ym35239 或者点击下方链接咨询，也可直接私信我。还有就是脑瘫滚远点，文化的不自信刻在骨子里的贱种，总觉得中华传承五千年的文化是迷信？",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/RcHby0f4y8",
+                            "expanded_url": "https://linktr.ee/xudao000714",
+                            "display_url": "linktr.ee/xudao000714"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1693066388162916352",
+                    "location": "Washington, DC",
+                    "name": "徐道 算命风水师",
+                    "pinned_tweet_id": "1816949330739343637",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1786285807856431104/wURtp7hM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4140,
+                      "following_count": 5,
+                      "tweet_count": 139,
+                      "listed_count": 16,
+                      "like_count": 87
+                    },
+                    "url": "https://t.co/RcHby0f4y8",
+                    "username": "xudao4212386843",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "903303816698671104",
+                          "name": "Wellness and health",
+                          "description": "Wellness & Health"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1831265361930617120",
+                    "created_at": "2024-09-04T09:37:40.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-09-04T10:37:40.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1831265361930617120"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 17,
+                          "end": 40,
+                          "url": "https://t.co/VBWHUnnYth",
+                          "expanded_url": "https://twitter.com/xudao4212386843/status/1808800543663354015",
+                          "display_url": "x.com/xudao421238684…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1831265361930617120",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1808800543663354015"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "为什么我天天在tg上看到此推广？ https://t.co/VBWHUnnYth"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1693066388162916352",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "903303816698671104",
+                          "name": "Wellness and health",
+                          "description": "Wellness & Health"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1808800543663354015",
+                    "created_at": "2024-07-04T09:50:30.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-04T10:50:30.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808800543663354015"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1808800543663354015",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 13,
+                      "reply_count": 0,
+                      "like_count": 389,
+                      "quote_count": 8,
+                      "bookmark_count": 146,
+                      "impression_count": 3635738
+                    },
+                    "reply_settings": "mentionedUsers",
+                    "text": "清风阁在中国大陆已经是名声久远，一共有一百多位算命师傅，各个都是行中翘楚。自立于风水，算命，算卦，以及改善缘主运势，桃花，财运，官运，健康等，是非常有效的，清风阁的一百多位师傅，在这个行业内做了有三五十年。\n保证无效退款，不准包退款。\n添加微信：YM35239,或者私信我发送我想算命。"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

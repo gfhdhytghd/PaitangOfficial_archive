@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1824670002554999024",
+    "created_at": "2024-08-17T05:19:31.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-17T06:19:31.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1824677417929367909"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "aydine_edward",
+          "id": "716085967292080130"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1824677417929367909",
+    "in_reply_to_user_id": "716085967292080130",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1824677261267849717"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aydine_edward 5mg的"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "［Tao-Anarchist］一个小政府主义者| 在中原生活、学习、斗争|自由意志左派|朋克、摇滚、法革、文艺复兴|为一切平等与进步呼喊！（普通话）他/（EN）he/they/（DE）er| 顺男但是激进跨权战士🏳️‍⚧️_|为了安那其与公社！我们在道德里探索",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉醫生vs利他林",
+        "pinned_tweet_id": "1821780348117905811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1823048023238144000/ADhWUyje_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8074,
+          "following_count": 376,
+          "tweet_count": 9189,
+          "listed_count": 24,
+          "like_count": 5410
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2016-04-02T02:12:53.000Z",
+        "description": "",
+        "id": "716085967292080130",
+        "name": "Aydine",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1651385695951376386/kmbL6wXd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 189,
+          "following_count": 412,
+          "tweet_count": 1649,
+          "listed_count": 3,
+          "like_count": 108633
+        },
+        "username": "aydine_edward",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1824670002554999024",
+        "created_at": "2024-08-17T05:19:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-17T06:19:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1824677417929367909"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "aydine_edward",
+              "id": "716085967292080130"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1824677417929367909",
+        "in_reply_to_user_id": "716085967292080130",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1824677261267849717"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aydine_edward 5mg的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "716085967292080130",
+        "conversation_id": "1824670002554999024",
+        "created_at": "2024-08-17T05:18:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-17T06:18:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1824677261267849717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1824677261267849717",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1824670002554999024"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 这么快就半价了😭"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1824670002554999024": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:11:01Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1824670002554999024",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1824670002554999024",
+                "created_at": "2024-08-17T04:50:03.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-17T05:50:03.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1824670002554999024"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1824670002554999024",
+                "lang": "ja",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "ipph 9.9 rmb 1粒"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "［Tao-Anarchist］一个小政府主义者| 在中原生活、学习、斗争|自由意志左派|朋克、摇滚、法革、文艺复兴|为一切平等与进步呼喊！（普通话）他/（EN）he/they/（DE）er| 顺男但是激进跨权战士🏳️‍⚧️_|为了安那其与公社！我们在道德里探索",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉醫生vs利他林",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1823048023238144000/ADhWUyje_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8074,
+                      "following_count": 376,
+                      "tweet_count": 9186,
+                      "listed_count": 24,
+                      "like_count": 5410
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1824670002554999024",
+                    "created_at": "2024-08-17T04:50:03.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-17T05:50:03.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1824670002554999024"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1824670002554999024",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "ipph 9.9 rmb 1粒"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

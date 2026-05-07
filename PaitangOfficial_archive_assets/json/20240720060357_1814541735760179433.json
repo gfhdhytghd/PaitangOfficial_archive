@@ -1,0 +1,381 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1814534199313125787",
+    "created_at": "2024-07-20T06:03:57.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-20T07:03:57.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1814541735760179433"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1814541735760179433",
+    "in_reply_to_user_id": "1650760116918943744",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1814536028113547725"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yusanyyy8 某些 注意审题"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 | 雅牧和Efan最喜欢的学生| 不一定要卖药 但是一定要解决你的问题 |是服务不是零售| 擅长认知神经科学 精神药理学 | 曾经的政治公众人物| 梦想是人类智力总和+5%|",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7939,
+          "following_count": 356,
+          "tweet_count": 8851,
+          "listed_count": 25,
+          "like_count": 5344
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "酷儿/仓鼠/精神分析/应激创伤/一只解离躁郁鼠/碎碎念爱好者/有精神病可能会创到人/发画小号@NANnan868",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/1aIiKMUHqD",
+                "expanded_url": "https://ngl.link/yusanyyy8",
+                "display_url": "ngl.link/yusanyyy8"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 46,
+                "end": 56,
+                "username": "NANnan868"
+              }
+            ]
+          }
+        },
+        "id": "1650760116918943744",
+        "location": "比宇宙更远的地方",
+        "name": "✟击穿紫罗兰🎨♪",
+        "pinned_tweet_id": "1805282336474337608",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1807826491444768768/eNHwUXIG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2348,
+          "following_count": 1071,
+          "tweet_count": 11630,
+          "listed_count": 3,
+          "like_count": 30588
+        },
+        "url": "https://t.co/1aIiKMUHqD",
+        "username": "yusanyyy8",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1814534199313125787",
+        "created_at": "2024-07-20T06:03:57.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-20T07:03:57.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1814541735760179433"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1814541735760179433",
+        "in_reply_to_user_id": "1650760116918943744",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1814536028113547725"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yusanyyy8 某些 注意审题"
+      },
+      {
+        "attachments": {},
+        "author_id": "1650760116918943744",
+        "conversation_id": "1814534199313125787",
+        "created_at": "2024-07-20T05:41:16.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-20T06:41:16.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1814536028113547725"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1814536028113547725",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 3,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1814534199313125787"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 很机械的想法"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1814534199313125787": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:14:52Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1814534199313125787",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1814534199313125787",
+                "created_at": "2024-07-20T05:34:00.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-20T06:34:00.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1814534199313125787"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 11,
+                      "end": 34,
+                      "url": "https://t.co/3F9MLlLmbR",
+                      "expanded_url": "https://twitter.com/wyydwlsh/status/1814205951123009809",
+                      "display_url": "x.com/wyydwlsh/statu…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1814534199313125787",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1814205951123009809"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "某些女性主义中者同理 https://t.co/3F9MLlLmbR"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 | 雅牧和Efan最喜欢的学生| 不一定要卖药 但是一定要解决你的问题 |是服务不是零售| 擅长认知神经科学 精神药理学 | 曾经的政治公众人物| 梦想是人类智力总和+5%|",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7939,
+                      "following_count": 356,
+                      "tweet_count": 8850,
+                      "listed_count": 25,
+                      "like_count": 5344
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2016-08-19T05:06:40.000Z",
+                    "description": "ASD/MTX/喜欢看书想成为社会学家/精神病//神经发育障碍vtb/intp",
+                    "id": "766501611514585088",
+                    "name": "玻璃酸钠iupac",
+                    "pinned_tweet_id": "1776088645415714956",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1772278018180042752/lJACH8hH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 397,
+                      "following_count": 341,
+                      "tweet_count": 4328,
+                      "listed_count": 2,
+                      "like_count": 32364
+                    },
+                    "username": "wyydwlsh",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1814534199313125787",
+                    "created_at": "2024-07-20T05:34:00.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-20T06:34:00.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1814534199313125787"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 11,
+                          "end": 34,
+                          "url": "https://t.co/3F9MLlLmbR",
+                          "expanded_url": "https://twitter.com/wyydwlsh/status/1814205951123009809",
+                          "display_url": "x.com/wyydwlsh/statu…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1814534199313125787",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1814205951123009809"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "某些女性主义中者同理 https://t.co/3F9MLlLmbR"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "766501611514585088",
+                    "conversation_id": "1814205951123009809",
+                    "created_at": "2024-07-19T07:49:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-19T08:49:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1814205951123009809"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1814205951123009809",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 18,
+                      "like_count": 82,
+                      "quote_count": 1,
+                      "bookmark_count": 3,
+                      "impression_count": 5809
+                    },
+                    "reply_settings": "everyone",
+                    "text": "既然LGBTQ不会生育后代，那LGBTQ的基因应给越来越少才对，和这些基因相关的基因可能且有优势。"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

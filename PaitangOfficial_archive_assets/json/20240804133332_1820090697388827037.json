@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1820079697721741534",
+    "created_at": "2024-08-04T13:33:32.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-04T14:33:32.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1820090697388827037"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 8,
+          "username": "funwinn",
+          "id": "1479811966503772160"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1820090697388827037",
+    "in_reply_to_user_id": "1479811966503772160",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1820087277483413710"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@funwinn 🤣🤣"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1819718753149759729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8011,
+          "following_count": 357,
+          "tweet_count": 9032,
+          "listed_count": 24,
+          "like_count": 5379
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-01-08T13:47:42.000Z",
+        "description": "我是一个巨型坦克牲口 Just Funny Winnie (Funwinn)",
+        "id": "1479811966503772160",
+        "location": "一个不为人知地方",
+        "name": "Funny Winnie",
+        "pinned_tweet_id": "1597634648246394880",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1567126036852408320/kR11QTEC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13880,
+          "following_count": 701,
+          "tweet_count": 51082,
+          "listed_count": 44,
+          "like_count": 106342
+        },
+        "username": "funwinn",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1820079697721741534",
+        "created_at": "2024-08-04T13:33:32.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-04T14:33:32.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1820090697388827037"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 8,
+              "username": "funwinn",
+              "id": "1479811966503772160"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1820090697388827037",
+        "in_reply_to_user_id": "1479811966503772160",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1820087277483413710"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@funwinn 🤣🤣"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479811966503772160",
+        "conversation_id": "1820079697721741534",
+        "created_at": "2024-08-04T13:19:57.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-04T14:19:57.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1820087277483413710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1820087277483413710",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 33
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1820079697721741534"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 这是一位被国家安全部门喝过劣质茶水的叶隐"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1820079697721741534": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:12:29Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1820079697721741534",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1820079688037060609"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1820079697721741534",
+                "created_at": "2024-08-04T12:49:50.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-04T13:49:50.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1820079697721741534"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 12,
+                      "end": 35,
+                      "url": "https://t.co/eyRcnJR0zu",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1820079697721741534/photo/1",
+                      "display_url": "pic.twitter.com/eyRcnJR0zu",
+                      "media_key": "3_1820079688037060609"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1820079697721741534",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "不懂就问？这哪位推u？ https://t.co/eyRcnJR0zu"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1000,
+                    "media_key": "3_1820079688037060609",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GUI41URaUAEwl8d.jpg",
+                    "width": 894
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1819718753149759729",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8011,
+                      "following_count": 357,
+                      "tweet_count": 9029,
+                      "listed_count": 24,
+                      "like_count": 5379
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1820079688037060609"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1820079697721741534",
+                    "created_at": "2024-08-04T12:49:50.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-04T13:49:50.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1820079697721741534"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 12,
+                          "end": 35,
+                          "url": "https://t.co/eyRcnJR0zu",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1820079697721741534/photo/1",
+                          "display_url": "pic.twitter.com/eyRcnJR0zu",
+                          "media_key": "3_1820079688037060609"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1820079697721741534",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "不懂就问？这哪位推u？ https://t.co/eyRcnJR0zu"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

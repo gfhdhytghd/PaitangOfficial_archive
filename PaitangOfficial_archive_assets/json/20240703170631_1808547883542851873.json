@@ -1,0 +1,688 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1808543428743213424",
+    "created_at": "2024-07-03T17:06:31.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-03T18:06:31.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1808547883542851873"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808547883542851873",
+    "in_reply_to_user_id": "1650760116918943744",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1808547676041961733"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yusanyyy8 类似劳斯莱斯星空顶 但是不一样的是黑孔"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "邋遢的中年大叔 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 11,
+                "end": 21,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7346,
+          "following_count": 345,
+          "tweet_count": 8570,
+          "listed_count": 24,
+          "like_count": 5287
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "酷儿/仓鼠/精神分析/应激创伤/睡眠不好/一只解离鼠/碎碎念爱好者/有精神病可能会创到人",
+        "id": "1650760116918943744",
+        "name": "✟击穿紫罗兰🎨♪",
+        "pinned_tweet_id": "1805282336474337608",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1807826491444768768/eNHwUXIG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2261,
+          "following_count": 1016,
+          "tweet_count": 10650,
+          "listed_count": 3,
+          "like_count": 24376
+        },
+        "username": "yusanyyy8",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808543428743213424",
+        "created_at": "2024-07-03T17:06:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T18:06:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808547883542851873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808547883542851873",
+        "in_reply_to_user_id": "1650760116918943744",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808547676041961733"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yusanyyy8 类似劳斯莱斯星空顶 但是不一样的是黑孔"
+      },
+      {
+        "attachments": {},
+        "author_id": "1650760116918943744",
+        "conversation_id": "1808543428743213424",
+        "created_at": "2024-07-03T17:05:41.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T18:05:41.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808547676041961733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808547676041961733",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808547269488333278"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 哦很棒很多色彩和透明 但是针孔是什么 身体上的吗"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1808547269488333278": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:52Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1808547269488333278",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808543428743213424",
+                "created_at": "2024-07-03T17:04:04.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-03T18:04:04.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808547269488333278"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1808547269488333278",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1808546129929515402"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 第二次是透明彩虹色小五角星 小三角形\n\n小针孔"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7346,
+                      "following_count": 345,
+                      "tweet_count": 8569,
+                      "listed_count": 24,
+                      "like_count": 5287
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "酷儿/仓鼠/精神分析/应激创伤/睡眠不好/一只解离鼠/碎碎念爱好者/有精神病可能会创到人",
+                    "id": "1650760116918943744",
+                    "name": "✟击穿紫罗兰🎨♪",
+                    "pinned_tweet_id": "1805282336474337608",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1807826491444768768/eNHwUXIG_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2261,
+                      "following_count": 1016,
+                      "tweet_count": 10649,
+                      "listed_count": 3,
+                      "like_count": 24375
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808543428743213424",
+                    "created_at": "2024-07-03T17:04:04.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T18:04:04.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808547269488333278"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808547269488333278",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808546129929515402"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 第二次是透明彩虹色小五角星 小三角形\n\n小针孔"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1808543428743213424",
+                    "created_at": "2024-07-03T16:59:33.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T17:59:33.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808546129929515402"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808546129929515402",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 8
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808543428743213424"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 我嘞个豆看见了啥"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1808546129929515402",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808543428743213424",
+                "created_at": "2024-07-03T17:04:04.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-03T18:04:04.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808547269488333278"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1808547269488333278",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1808546129929515402"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 第二次是透明彩虹色小五角星 小三角形\n\n小针孔"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7346,
+                      "following_count": 345,
+                      "tweet_count": 8569,
+                      "listed_count": 24,
+                      "like_count": 5287
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "酷儿/仓鼠/精神分析/应激创伤/睡眠不好/一只解离鼠/碎碎念爱好者/有精神病可能会创到人",
+                    "id": "1650760116918943744",
+                    "name": "✟击穿紫罗兰🎨♪",
+                    "pinned_tweet_id": "1805282336474337608",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1807826491444768768/eNHwUXIG_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2261,
+                      "following_count": 1016,
+                      "tweet_count": 10649,
+                      "listed_count": 3,
+                      "like_count": 24375
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808543428743213424",
+                    "created_at": "2024-07-03T17:04:04.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T18:04:04.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808547269488333278"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808547269488333278",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808546129929515402"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 第二次是透明彩虹色小五角星 小三角形\n\n小针孔"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1808543428743213424",
+                    "created_at": "2024-07-03T16:59:33.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T17:59:33.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808546129929515402"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808546129929515402",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 8
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808543428743213424"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 我嘞个豆看见了啥"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1808543428743213424",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808543428743213424",
+                "created_at": "2024-07-03T16:48:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-03T17:48:49.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808543428743213424"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1808543428743213424",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "吃了三次🍄\n\n三次看到的东西都不一样"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7346,
+                      "following_count": 345,
+                      "tweet_count": 8568,
+                      "listed_count": 24,
+                      "like_count": 5287
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808543428743213424",
+                    "created_at": "2024-07-03T16:48:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-03T17:48:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808543428743213424"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1808543428743213424",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "吃了三次🍄\n\n三次看到的东西都不一样"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

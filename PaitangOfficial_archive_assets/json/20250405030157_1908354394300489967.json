@@ -1,0 +1,3582 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1906933536806052038",
+    "created_at": "2025-04-05T03:01:57.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-04-05T04:01:57.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1908354394300489967"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "fnggnjn1",
+          "id": "1614594152062406656"
+        },
+        {
+          "start": 10,
+          "end": 23,
+          "username": "xx1012000456",
+          "id": "1386670401422434304"
+        },
+        {
+          "start": 24,
+          "end": 37,
+          "username": "xiaosong23_3",
+          "id": "1658222935717580800"
+        },
+        {
+          "start": 38,
+          "end": 51,
+          "username": "Alismatales_",
+          "id": "1796427186557100032"
+        },
+        {
+          "start": 52,
+          "end": 65,
+          "username": "overdosewiki",
+          "id": "1798724969695977472"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1908354394300489967",
+    "in_reply_to_user_id": "1614594152062406656",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1908348776856670329"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fnggnjn1 @xx1012000456 @xiaosong23_3 @Alismatales_ @overdosewiki 5开头的？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 24,
+                "end": 38,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+        "name": "☯️🧬無極生命科学剂及研究化合物实验室供应商",
+        "pinned_tweet_id": "1906999922081304813",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1906742959682494465/ytZsaUr-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8959,
+          "following_count": 397,
+          "tweet_count": 11910,
+          "listed_count": 28,
+          "like_count": 6956,
+          "media_count": 1478
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-01-15T12:04:03.000Z",
+        "description": "药理药化研究者 物种：蛆 可以叫我蛆老师 反超人主义 提供用药及药理咨询（不包括任何已列管毒品！） 不推荐任何人使用我提到的药品",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Nc6Ly3FTVF",
+                "expanded_url": "https://t.me/yiqunfeiwu",
+                "display_url": "t.me/yiqunfeiwu"
+              }
+            ]
+          }
+        },
+        "id": "1614594152062406656",
+        "location": "北京安定医院",
+        "name": "Delirium",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1884396929767071746/vz8FuozQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 41,
+          "tweet_count": 489,
+          "listed_count": 0,
+          "like_count": 233,
+          "media_count": 26
+        },
+        "url": "https://t.co/Nc6Ly3FTVF",
+        "username": "fnggnjn1",
+        "verified": false
+      },
+      {
+        "created_at": "2021-04-26T13:16:21.000Z",
+        "description": "x-square「公子」化学爱好者和业余药师",
+        "id": "1386670401422434304",
+        "name": "xx1012000456",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1842146606113845248/XID6YDcK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 768,
+          "following_count": 520,
+          "tweet_count": 1350,
+          "listed_count": 2,
+          "like_count": 16,
+          "media_count": 11
+        },
+        "username": "xx1012000456",
+        "verified": false
+      },
+      {
+        "created_at": "2023-05-15T21:29:02.000Z",
+        "description": "也许是xiaosong。 钢丝｜战争后霆｜充军 ｜日术｜前odw编辑，曾负责精神病学栏目｜接精神障碍咨询，详见置顶，有事找我的话   https://t.co/Astgqj3Uap",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/xv2wq7KSUy",
+                "expanded_url": "http://mizuame.chat",
+                "display_url": "mizuame.chat"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 67,
+                "end": 90,
+                "url": "https://t.co/Astgqj3Uap",
+                "expanded_url": "https://t.me/xiaosong2_33",
+                "display_url": "t.me/xiaosong2_33"
+              }
+            ]
+          }
+        },
+        "id": "1658222935717580800",
+        "name": "xiaosong",
+        "pinned_tweet_id": "1902633656725692581",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1704482710830620672/ET3tOMIZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1169,
+          "following_count": 347,
+          "tweet_count": 3008,
+          "listed_count": 2,
+          "like_count": 19995,
+          "media_count": 118
+        },
+        "url": "https://t.co/xv2wq7KSUy",
+        "username": "xiaosong23_3",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-31T06:23:36.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/E8tmKN4934",
+                "expanded_url": "https://pubmed.ncbi.nlm.nih.gov/",
+                "display_url": "pubmed.ncbi.nlm.nih.gov"
+              }
+            ]
+          }
+        },
+        "id": "1796427186557100032",
+        "location": "Province of Moscow, Russia",
+        "name": "Мотыльковые",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824575686595710976/PyyZ2Bra_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 170,
+          "tweet_count": 91,
+          "listed_count": 0,
+          "like_count": 242,
+          "media_count": 3
+        },
+        "url": "https://t.co/E8tmKN4934",
+        "username": "Alismatales_",
+        "verified": false
+      },
+      {
+        "created_at": "2024-06-06T14:33:54.000Z",
+        "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/4peUFQFPyC",
+                "expanded_url": "http://www.Overdose.wiki",
+                "display_url": "Overdose.wiki"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/YPBvo1PgeO",
+                "expanded_url": "http://www.overdose.wiki",
+                "display_url": "overdose.wiki"
+              }
+            ]
+          }
+        },
+        "id": "1798724969695977472",
+        "location": "受命于天 即寿永昌",
+        "name": "Overdosewiki重建",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2289,
+          "following_count": 10,
+          "tweet_count": 251,
+          "listed_count": 2,
+          "like_count": 345,
+          "media_count": 28
+        },
+        "url": "https://t.co/4peUFQFPyC",
+        "username": "overdosewiki",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1906933536806052038",
+        "created_at": "2025-04-05T03:01:57.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-05T04:01:57.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1908354394300489967"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "fnggnjn1",
+              "id": "1614594152062406656"
+            },
+            {
+              "start": 10,
+              "end": 23,
+              "username": "xx1012000456",
+              "id": "1386670401422434304"
+            },
+            {
+              "start": 24,
+              "end": 37,
+              "username": "xiaosong23_3",
+              "id": "1658222935717580800"
+            },
+            {
+              "start": 38,
+              "end": 51,
+              "username": "Alismatales_",
+              "id": "1796427186557100032"
+            },
+            {
+              "start": 52,
+              "end": 65,
+              "username": "overdosewiki",
+              "id": "1798724969695977472"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1908354394300489967",
+        "in_reply_to_user_id": "1614594152062406656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1908348776856670329"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fnggnjn1 @xx1012000456 @xiaosong23_3 @Alismatales_ @overdosewiki 5开头的？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1614594152062406656",
+        "conversation_id": "1906933536806052038",
+        "created_at": "2025-04-05T02:39:38.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-05T03:39:38.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1908348776856670329"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "xx1012000456",
+              "id": "1386670401422434304"
+            },
+            {
+              "start": 14,
+              "end": 27,
+              "username": "xiaosong23_3",
+              "id": "1658222935717580800"
+            },
+            {
+              "start": 28,
+              "end": 41,
+              "username": "Alismatales_",
+              "id": "1796427186557100032"
+            },
+            {
+              "start": 42,
+              "end": 55,
+              "username": "overdosewiki",
+              "id": "1798724969695977472"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1908348776856670329",
+        "in_reply_to_user_id": "1386670401422434304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1908164852985766119"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xx1012000456 @xiaosong23_3 @Alismatales_ @overdosewiki 那个算是个垃圾……别当真"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1908164852985766119": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:20:45Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1908164852985766119",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_history_tweet_ids": [
+                  "1908164852985766119"
+                ],
+                "text": "@xiaosong23_3 @Alismatales_ @overdosewiki 鸡哥已经测上MDMA衍生物了，该说不说人家找便宜货的水平真挺高的，我看好的东西都贼他妈贵😅",
+                "created_at": "2025-04-04T14:28:47.000Z",
+                "lang": "zh",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 28,
+                      "end": 41,
+                      "username": "overdosewiki",
+                      "id": "1798724969695977472"
+                    }
+                  ]
+                },
+                "reply_settings": "everyone",
+                "conversation_id": "1906933536806052038",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1908161478844424426"
+                  }
+                ],
+                "in_reply_to_user_id": "1658222935717580800",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 2,
+                  "like_count": 5,
+                  "quote_count": 0,
+                  "bookmark_count": 1,
+                  "impression_count": 673
+                },
+                "possibly_sensitive": false,
+                "id": "1908164852985766119",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-04-04T15:28:47.000Z"
+                },
+                "author_id": "1386670401422434304"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "name": "xx1012000456",
+                    "protected": false,
+                    "created_at": "2021-04-26T13:16:21.000Z",
+                    "public_metrics": {
+                      "followers_count": 963,
+                      "following_count": 469,
+                      "tweet_count": 1676,
+                      "listed_count": 2,
+                      "like_count": 21,
+                      "media_count": 13
+                    },
+                    "description": "x-square「公子」化学爱好者和业余药师",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1842146606113845248/XID6YDcK_normal.jpg",
+                    "username": "xx1012000456",
+                    "verified": false,
+                    "id": "1386670401422434304"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "value": "1658222935717580800",
+                  "detail": "Could not find user with in_reply_to_user_id: [1658222935717580800].",
+                  "title": "Not Found Error",
+                  "resource_type": "user",
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1658222935717580800",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "value": "1908161478844424426",
+                  "detail": "Could not find tweet with referenced_tweets.id: [1908161478844424426].",
+                  "title": "Not Found Error",
+                  "resource_type": "tweet",
+                  "parameter": "referenced_tweets.id",
+                  "resource_id": "1908161478844424426",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1907340983739490308",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1906933536806052038",
+                "created_at": "2025-04-02T07:55:01.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-04-02T08:55:01.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1907340983739490308"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 11,
+                      "username": "_mucha_000",
+                      "id": "1617685747116675073"
+                    },
+                    {
+                      "start": 12,
+                      "end": 25,
+                      "username": "overdosewiki",
+                      "id": "1798724969695977472"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1907340983739490308",
+                "in_reply_to_user_id": "1617685747116675073",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1907340880723251257"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@_mucha_000 @overdosewiki 更温暖了🥰"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 38,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生命科学剂及研究化合物实验室供应商",
+                    "pinned_tweet_id": "1906999922081304813",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1906742959682494465/ytZsaUr-_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8929,
+                      "following_count": 394,
+                      "tweet_count": 11893,
+                      "listed_count": 28,
+                      "like_count": 6940,
+                      "media_count": 1475
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-01-24T00:49:06.000Z",
+                    "description": "四下无人  请抱紧我丨OverdoseWiki编辑",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/mAHZjU9O62",
+                            "expanded_url": "http://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1617685747116675073",
+                    "name": "牧雨",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1877249171063029760/baLAT9nr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1255,
+                      "following_count": 607,
+                      "tweet_count": 6803,
+                      "listed_count": 1,
+                      "like_count": 49285,
+                      "media_count": 313
+                    },
+                    "url": "https://t.co/mAHZjU9O62",
+                    "username": "_mucha_000",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-06-06T14:33:54.000Z",
+                    "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YPBvo1PgeO",
+                            "expanded_url": "http://www.overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YPBvo1PgeO",
+                            "expanded_url": "http://www.overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1798724969695977472",
+                    "location": "玉！砕！",
+                    "name": "Overdosewiki重建",
+                    "pinned_tweet_id": "1905936467492556945",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2265,
+                      "following_count": 9,
+                      "tweet_count": 249,
+                      "listed_count": 2,
+                      "like_count": 344,
+                      "media_count": 26
+                    },
+                    "url": "https://t.co/YPBvo1PgeO",
+                    "username": "overdosewiki",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1906933536806052038",
+                    "created_at": "2025-04-02T07:55:01.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-02T08:55:01.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1907340983739490308"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 11,
+                          "username": "_mucha_000",
+                          "id": "1617685747116675073"
+                        },
+                        {
+                          "start": 12,
+                          "end": 25,
+                          "username": "overdosewiki",
+                          "id": "1798724969695977472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1907340983739490308",
+                    "in_reply_to_user_id": "1617685747116675073",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1907340880723251257"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@_mucha_000 @overdosewiki 更温暖了🥰"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1617685747116675073",
+                    "conversation_id": "1906933536806052038",
+                    "created_at": "2025-04-02T07:54:37.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-02T08:54:37.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1907340880723251257"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        },
+                        {
+                          "start": 17,
+                          "end": 30,
+                          "username": "overdosewiki",
+                          "id": "1798724969695977472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1907340880723251257",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 3
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1907340429751632371"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial @overdosewiki 我感觉我现在烧得都有点精神了，玉米症都烧好了"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1907340429751632371": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T11:20:22Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1907340429751632371",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1906933536806052038",
+                            "created_at": "2025-04-02T07:52:49.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-04-02T08:52:49.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1907340429751632371"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 11,
+                                  "username": "_mucha_000",
+                                  "id": "1617685747116675073"
+                                },
+                                {
+                                  "start": 12,
+                                  "end": 25,
+                                  "username": "overdosewiki",
+                                  "id": "1798724969695977472"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1907340429751632371",
+                            "in_reply_to_user_id": "1617685747116675073",
+                            "lang": "qme",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1907339478471258143"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 24,
+                                        "end": 38,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                                "name": "☯️🧬無極生命科学剂及研究化合物实验室供应商",
+                                "pinned_tweet_id": "1906999922081304813",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1906742959682494465/ytZsaUr-_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8929,
+                                  "following_count": 394,
+                                  "tweet_count": 11892,
+                                  "listed_count": 28,
+                                  "like_count": 6940,
+                                  "media_count": 1475
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2023-01-24T00:49:06.000Z",
+                                "description": "四下无人  请抱紧我丨OverdoseWiki编辑",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/mAHZjU9O62",
+                                        "expanded_url": "http://overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1617685747116675073",
+                                "name": "牧雨",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1877249171063029760/baLAT9nr_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1255,
+                                  "following_count": 607,
+                                  "tweet_count": 6802,
+                                  "listed_count": 1,
+                                  "like_count": 49283,
+                                  "media_count": 313
+                                },
+                                "url": "https://t.co/mAHZjU9O62",
+                                "username": "_mucha_000",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2024-06-06T14:33:54.000Z",
+                                "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1798724969695977472",
+                                "location": "玉！砕！",
+                                "name": "Overdosewiki重建",
+                                "pinned_tweet_id": "1905936467492556945",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 2265,
+                                  "following_count": 9,
+                                  "tweet_count": 249,
+                                  "listed_count": 2,
+                                  "like_count": 344,
+                                  "media_count": 26
+                                },
+                                "url": "https://t.co/YPBvo1PgeO",
+                                "username": "overdosewiki",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-02T07:52:49.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-04-02T08:52:49.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1907340429751632371"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 11,
+                                      "username": "_mucha_000",
+                                      "id": "1617685747116675073"
+                                    },
+                                    {
+                                      "start": 12,
+                                      "end": 25,
+                                      "username": "overdosewiki",
+                                      "id": "1798724969695977472"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1907340429751632371",
+                                "in_reply_to_user_id": "1617685747116675073",
+                                "lang": "qme",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1907339478471258143"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1617685747116675073",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-02T07:49:02.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-04-02T08:49:02.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1907339478471258143"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 13,
+                                      "username": "overdosewiki",
+                                      "id": "1798724969695977472"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1907339478471258143",
+                                "in_reply_to_user_id": "1798724969695977472",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 1,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 3
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1906933536806052038"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@overdosewiki 其实是因为编辑牧雨发生意外，连续发烧38摄氏度，七天未退。我们正在为她筹备非甾体抗炎药——洛索洛芬。因为她是皇帝，所以所有资金全部用于为她筹备，因而解散了wiki重建组。很抱歉。"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1907339478471258143",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1906933536806052038",
+                            "created_at": "2025-04-02T07:52:49.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-04-02T08:52:49.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1907340429751632371"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 11,
+                                  "username": "_mucha_000",
+                                  "id": "1617685747116675073"
+                                },
+                                {
+                                  "start": 12,
+                                  "end": 25,
+                                  "username": "overdosewiki",
+                                  "id": "1798724969695977472"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1907340429751632371",
+                            "in_reply_to_user_id": "1617685747116675073",
+                            "lang": "qme",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1907339478471258143"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 24,
+                                        "end": 38,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                                "name": "☯️🧬無極生命科学剂及研究化合物实验室供应商",
+                                "pinned_tweet_id": "1906999922081304813",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1906742959682494465/ytZsaUr-_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8929,
+                                  "following_count": 394,
+                                  "tweet_count": 11892,
+                                  "listed_count": 28,
+                                  "like_count": 6940,
+                                  "media_count": 1475
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2023-01-24T00:49:06.000Z",
+                                "description": "四下无人  请抱紧我丨OverdoseWiki编辑",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/mAHZjU9O62",
+                                        "expanded_url": "http://overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1617685747116675073",
+                                "name": "牧雨",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1877249171063029760/baLAT9nr_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1255,
+                                  "following_count": 607,
+                                  "tweet_count": 6802,
+                                  "listed_count": 1,
+                                  "like_count": 49283,
+                                  "media_count": 313
+                                },
+                                "url": "https://t.co/mAHZjU9O62",
+                                "username": "_mucha_000",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2024-06-06T14:33:54.000Z",
+                                "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1798724969695977472",
+                                "location": "玉！砕！",
+                                "name": "Overdosewiki重建",
+                                "pinned_tweet_id": "1905936467492556945",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 2265,
+                                  "following_count": 9,
+                                  "tweet_count": 249,
+                                  "listed_count": 2,
+                                  "like_count": 344,
+                                  "media_count": 26
+                                },
+                                "url": "https://t.co/YPBvo1PgeO",
+                                "username": "overdosewiki",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-02T07:52:49.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-04-02T08:52:49.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1907340429751632371"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 11,
+                                      "username": "_mucha_000",
+                                      "id": "1617685747116675073"
+                                    },
+                                    {
+                                      "start": 12,
+                                      "end": 25,
+                                      "username": "overdosewiki",
+                                      "id": "1798724969695977472"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1907340429751632371",
+                                "in_reply_to_user_id": "1617685747116675073",
+                                "lang": "qme",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1907339478471258143"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1617685747116675073",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-02T07:49:02.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-04-02T08:49:02.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1907339478471258143"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 13,
+                                      "username": "overdosewiki",
+                                      "id": "1798724969695977472"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1907339478471258143",
+                                "in_reply_to_user_id": "1798724969695977472",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 1,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 3
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1906933536806052038"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@overdosewiki 其实是因为编辑牧雨发生意外，连续发烧38摄氏度，七天未退。我们正在为她筹备非甾体抗炎药——洛索洛芬。因为她是皇帝，所以所有资金全部用于为她筹备，因而解散了wiki重建组。很抱歉。"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1906933536806052038",
+                        "source": "wayback:20250401045558:https://twitter.com/overdosewiki/status/1906933536806052038",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {
+                              "media_keys": [
+                                "3_1906933534499246080"
+                              ]
+                            },
+                            "author_id": "1798724969695977472",
+                            "conversation_id": "1906933536806052038",
+                            "created_at": "2025-04-01T04:55:58.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-04-01T05:55:58.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1906933536806052038"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 59,
+                                  "end": 82,
+                                  "url": "https://t.co/xQiG6s0RCD",
+                                  "expanded_url": "https://x.com/overdosewiki/status/1906933536806052038/photo/1",
+                                  "display_url": "pic.x.com/xQiG6s0RCD",
+                                  "media_key": "3_1906933534499246080"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1906933536806052038",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "reply_settings": "everyone",
+                            "text": "［通  告］\n不幸地，Overdosewiki重建已经解散，因此无法答复您的提问，让我们永远缅怀它\n2025.4.1 https://t.co/xQiG6s0RCD"
+                          },
+                          "includes": {
+                            "media": [
+                              {
+                                "height": 433,
+                                "media_key": "3_1906933534499246080",
+                                "public_metrics": {},
+                                "type": "photo",
+                                "url": "https://pbs.twimg.com/media/GnbJ8j4bkAAgn9F.jpg",
+                                "width": 433
+                              }
+                            ],
+                            "users": [
+                              {
+                                "created_at": "2024-06-06T14:33:54.000Z",
+                                "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1798724969695977472",
+                                "location": "玉！砕！",
+                                "name": "Overdosewiki重建",
+                                "pinned_tweet_id": "1905936467492556945",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 2240,
+                                  "following_count": 9,
+                                  "tweet_count": 246,
+                                  "listed_count": 2,
+                                  "like_count": 344,
+                                  "media_count": 26
+                                },
+                                "url": "https://t.co/YPBvo1PgeO",
+                                "username": "overdosewiki",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1906933534499246080"
+                                  ]
+                                },
+                                "author_id": "1798724969695977472",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-01T04:55:58.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-04-01T05:55:58.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1906933536806052038"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 59,
+                                      "end": 82,
+                                      "url": "https://t.co/xQiG6s0RCD",
+                                      "expanded_url": "https://x.com/overdosewiki/status/1906933536806052038/photo/1",
+                                      "display_url": "pic.x.com/xQiG6s0RCD",
+                                      "media_key": "3_1906933534499246080"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1906933536806052038",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "reply_settings": "everyone",
+                                "text": "［通  告］\n不幸地，Overdosewiki重建已经解散，因此无法答复您的提问，让我们永远缅怀它\n2025.4.1 https://t.co/xQiG6s0RCD"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1907340880723251257",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1906933536806052038",
+                "created_at": "2025-04-02T07:55:01.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-04-02T08:55:01.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1907340983739490308"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 11,
+                      "username": "_mucha_000",
+                      "id": "1617685747116675073"
+                    },
+                    {
+                      "start": 12,
+                      "end": 25,
+                      "username": "overdosewiki",
+                      "id": "1798724969695977472"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1907340983739490308",
+                "in_reply_to_user_id": "1617685747116675073",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1907340880723251257"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@_mucha_000 @overdosewiki 更温暖了🥰"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 38,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生命科学剂及研究化合物实验室供应商",
+                    "pinned_tweet_id": "1906999922081304813",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1906742959682494465/ytZsaUr-_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8929,
+                      "following_count": 394,
+                      "tweet_count": 11893,
+                      "listed_count": 28,
+                      "like_count": 6940,
+                      "media_count": 1475
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-01-24T00:49:06.000Z",
+                    "description": "四下无人  请抱紧我丨OverdoseWiki编辑",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/mAHZjU9O62",
+                            "expanded_url": "http://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1617685747116675073",
+                    "name": "牧雨",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1877249171063029760/baLAT9nr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1255,
+                      "following_count": 607,
+                      "tweet_count": 6803,
+                      "listed_count": 1,
+                      "like_count": 49285,
+                      "media_count": 313
+                    },
+                    "url": "https://t.co/mAHZjU9O62",
+                    "username": "_mucha_000",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-06-06T14:33:54.000Z",
+                    "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YPBvo1PgeO",
+                            "expanded_url": "http://www.overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YPBvo1PgeO",
+                            "expanded_url": "http://www.overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1798724969695977472",
+                    "location": "玉！砕！",
+                    "name": "Overdosewiki重建",
+                    "pinned_tweet_id": "1905936467492556945",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2265,
+                      "following_count": 9,
+                      "tweet_count": 249,
+                      "listed_count": 2,
+                      "like_count": 344,
+                      "media_count": 26
+                    },
+                    "url": "https://t.co/YPBvo1PgeO",
+                    "username": "overdosewiki",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1906933536806052038",
+                    "created_at": "2025-04-02T07:55:01.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-02T08:55:01.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1907340983739490308"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 11,
+                          "username": "_mucha_000",
+                          "id": "1617685747116675073"
+                        },
+                        {
+                          "start": 12,
+                          "end": 25,
+                          "username": "overdosewiki",
+                          "id": "1798724969695977472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1907340983739490308",
+                    "in_reply_to_user_id": "1617685747116675073",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1907340880723251257"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@_mucha_000 @overdosewiki 更温暖了🥰"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1617685747116675073",
+                    "conversation_id": "1906933536806052038",
+                    "created_at": "2025-04-02T07:54:37.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-02T08:54:37.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1907340880723251257"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        },
+                        {
+                          "start": 17,
+                          "end": 30,
+                          "username": "overdosewiki",
+                          "id": "1798724969695977472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1907340880723251257",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 3
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1907340429751632371"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial @overdosewiki 我感觉我现在烧得都有点精神了，玉米症都烧好了"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1907340429751632371": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T11:20:22Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1907340429751632371",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1906933536806052038",
+                            "created_at": "2025-04-02T07:52:49.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-04-02T08:52:49.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1907340429751632371"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 11,
+                                  "username": "_mucha_000",
+                                  "id": "1617685747116675073"
+                                },
+                                {
+                                  "start": 12,
+                                  "end": 25,
+                                  "username": "overdosewiki",
+                                  "id": "1798724969695977472"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1907340429751632371",
+                            "in_reply_to_user_id": "1617685747116675073",
+                            "lang": "qme",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1907339478471258143"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 24,
+                                        "end": 38,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                                "name": "☯️🧬無極生命科学剂及研究化合物实验室供应商",
+                                "pinned_tweet_id": "1906999922081304813",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1906742959682494465/ytZsaUr-_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8929,
+                                  "following_count": 394,
+                                  "tweet_count": 11892,
+                                  "listed_count": 28,
+                                  "like_count": 6940,
+                                  "media_count": 1475
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2023-01-24T00:49:06.000Z",
+                                "description": "四下无人  请抱紧我丨OverdoseWiki编辑",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/mAHZjU9O62",
+                                        "expanded_url": "http://overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1617685747116675073",
+                                "name": "牧雨",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1877249171063029760/baLAT9nr_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1255,
+                                  "following_count": 607,
+                                  "tweet_count": 6802,
+                                  "listed_count": 1,
+                                  "like_count": 49283,
+                                  "media_count": 313
+                                },
+                                "url": "https://t.co/mAHZjU9O62",
+                                "username": "_mucha_000",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2024-06-06T14:33:54.000Z",
+                                "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1798724969695977472",
+                                "location": "玉！砕！",
+                                "name": "Overdosewiki重建",
+                                "pinned_tweet_id": "1905936467492556945",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 2265,
+                                  "following_count": 9,
+                                  "tweet_count": 249,
+                                  "listed_count": 2,
+                                  "like_count": 344,
+                                  "media_count": 26
+                                },
+                                "url": "https://t.co/YPBvo1PgeO",
+                                "username": "overdosewiki",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-02T07:52:49.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-04-02T08:52:49.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1907340429751632371"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 11,
+                                      "username": "_mucha_000",
+                                      "id": "1617685747116675073"
+                                    },
+                                    {
+                                      "start": 12,
+                                      "end": 25,
+                                      "username": "overdosewiki",
+                                      "id": "1798724969695977472"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1907340429751632371",
+                                "in_reply_to_user_id": "1617685747116675073",
+                                "lang": "qme",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1907339478471258143"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1617685747116675073",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-02T07:49:02.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-04-02T08:49:02.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1907339478471258143"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 13,
+                                      "username": "overdosewiki",
+                                      "id": "1798724969695977472"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1907339478471258143",
+                                "in_reply_to_user_id": "1798724969695977472",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 1,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 3
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1906933536806052038"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@overdosewiki 其实是因为编辑牧雨发生意外，连续发烧38摄氏度，七天未退。我们正在为她筹备非甾体抗炎药——洛索洛芬。因为她是皇帝，所以所有资金全部用于为她筹备，因而解散了wiki重建组。很抱歉。"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1907339478471258143",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1906933536806052038",
+                            "created_at": "2025-04-02T07:52:49.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-04-02T08:52:49.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1907340429751632371"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 11,
+                                  "username": "_mucha_000",
+                                  "id": "1617685747116675073"
+                                },
+                                {
+                                  "start": 12,
+                                  "end": 25,
+                                  "username": "overdosewiki",
+                                  "id": "1798724969695977472"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1907340429751632371",
+                            "in_reply_to_user_id": "1617685747116675073",
+                            "lang": "qme",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1907339478471258143"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 24,
+                                        "end": 38,
+                                        "username": "paipaipaitang"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                                "name": "☯️🧬無極生命科学剂及研究化合物实验室供应商",
+                                "pinned_tweet_id": "1906999922081304813",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1906742959682494465/ytZsaUr-_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8929,
+                                  "following_count": 394,
+                                  "tweet_count": 11892,
+                                  "listed_count": 28,
+                                  "like_count": 6940,
+                                  "media_count": 1475
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2023-01-24T00:49:06.000Z",
+                                "description": "四下无人  请抱紧我丨OverdoseWiki编辑",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/mAHZjU9O62",
+                                        "expanded_url": "http://overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1617685747116675073",
+                                "name": "牧雨",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1877249171063029760/baLAT9nr_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 1255,
+                                  "following_count": 607,
+                                  "tweet_count": 6802,
+                                  "listed_count": 1,
+                                  "like_count": 49283,
+                                  "media_count": 313
+                                },
+                                "url": "https://t.co/mAHZjU9O62",
+                                "username": "_mucha_000",
+                                "verified": false
+                              },
+                              {
+                                "created_at": "2024-06-06T14:33:54.000Z",
+                                "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1798724969695977472",
+                                "location": "玉！砕！",
+                                "name": "Overdosewiki重建",
+                                "pinned_tweet_id": "1905936467492556945",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 2265,
+                                  "following_count": 9,
+                                  "tweet_count": 249,
+                                  "listed_count": 2,
+                                  "like_count": 344,
+                                  "media_count": 26
+                                },
+                                "url": "https://t.co/YPBvo1PgeO",
+                                "username": "overdosewiki",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-02T07:52:49.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-04-02T08:52:49.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1907340429751632371"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 11,
+                                      "username": "_mucha_000",
+                                      "id": "1617685747116675073"
+                                    },
+                                    {
+                                      "start": 12,
+                                      "end": 25,
+                                      "username": "overdosewiki",
+                                      "id": "1798724969695977472"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1907340429751632371",
+                                "in_reply_to_user_id": "1617685747116675073",
+                                "lang": "qme",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1907339478471258143"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1617685747116675073",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-02T07:49:02.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-04-02T08:49:02.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1907339478471258143"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 13,
+                                      "username": "overdosewiki",
+                                      "id": "1798724969695977472"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1907339478471258143",
+                                "in_reply_to_user_id": "1798724969695977472",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 1,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 3
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1906933536806052038"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@overdosewiki 其实是因为编辑牧雨发生意外，连续发烧38摄氏度，七天未退。我们正在为她筹备非甾体抗炎药——洛索洛芬。因为她是皇帝，所以所有资金全部用于为她筹备，因而解散了wiki重建组。很抱歉。"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "1906933536806052038",
+                        "source": "wayback:20250401045558:https://twitter.com/overdosewiki/status/1906933536806052038",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {
+                              "media_keys": [
+                                "3_1906933534499246080"
+                              ]
+                            },
+                            "author_id": "1798724969695977472",
+                            "conversation_id": "1906933536806052038",
+                            "created_at": "2025-04-01T04:55:58.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-04-01T05:55:58.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1906933536806052038"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 59,
+                                  "end": 82,
+                                  "url": "https://t.co/xQiG6s0RCD",
+                                  "expanded_url": "https://x.com/overdosewiki/status/1906933536806052038/photo/1",
+                                  "display_url": "pic.x.com/xQiG6s0RCD",
+                                  "media_key": "3_1906933534499246080"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1906933536806052038",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "reply_settings": "everyone",
+                            "text": "［通  告］\n不幸地，Overdosewiki重建已经解散，因此无法答复您的提问，让我们永远缅怀它\n2025.4.1 https://t.co/xQiG6s0RCD"
+                          },
+                          "includes": {
+                            "media": [
+                              {
+                                "height": 433,
+                                "media_key": "3_1906933534499246080",
+                                "public_metrics": {},
+                                "type": "photo",
+                                "url": "https://pbs.twimg.com/media/GnbJ8j4bkAAgn9F.jpg",
+                                "width": 433
+                              }
+                            ],
+                            "users": [
+                              {
+                                "created_at": "2024-06-06T14:33:54.000Z",
+                                "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1798724969695977472",
+                                "location": "玉！砕！",
+                                "name": "Overdosewiki重建",
+                                "pinned_tweet_id": "1905936467492556945",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 2240,
+                                  "following_count": 9,
+                                  "tweet_count": 246,
+                                  "listed_count": 2,
+                                  "like_count": 344,
+                                  "media_count": 26
+                                },
+                                "url": "https://t.co/YPBvo1PgeO",
+                                "username": "overdosewiki",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1906933534499246080"
+                                  ]
+                                },
+                                "author_id": "1798724969695977472",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-01T04:55:58.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-04-01T05:55:58.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1906933536806052038"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 59,
+                                      "end": 82,
+                                      "url": "https://t.co/xQiG6s0RCD",
+                                      "expanded_url": "https://x.com/overdosewiki/status/1906933536806052038/photo/1",
+                                      "display_url": "pic.x.com/xQiG6s0RCD",
+                                      "media_key": "3_1906933534499246080"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1906933536806052038",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "reply_settings": "everyone",
+                                "text": "［通  告］\n不幸地，Overdosewiki重建已经解散，因此无法答复您的提问，让我们永远缅怀它\n2025.4.1 https://t.co/xQiG6s0RCD"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1907340429751632371",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1906933536806052038",
+                "created_at": "2025-04-02T07:52:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-04-02T08:52:49.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1907340429751632371"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 11,
+                      "username": "_mucha_000",
+                      "id": "1617685747116675073"
+                    },
+                    {
+                      "start": 12,
+                      "end": 25,
+                      "username": "overdosewiki",
+                      "id": "1798724969695977472"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1907340429751632371",
+                "in_reply_to_user_id": "1617685747116675073",
+                "lang": "qme",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1907339478471258143"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 38,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生命科学剂及研究化合物实验室供应商",
+                    "pinned_tweet_id": "1906999922081304813",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1906742959682494465/ytZsaUr-_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8929,
+                      "following_count": 394,
+                      "tweet_count": 11892,
+                      "listed_count": 28,
+                      "like_count": 6940,
+                      "media_count": 1475
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-01-24T00:49:06.000Z",
+                    "description": "四下无人  请抱紧我丨OverdoseWiki编辑",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/mAHZjU9O62",
+                            "expanded_url": "http://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1617685747116675073",
+                    "name": "牧雨",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1877249171063029760/baLAT9nr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1255,
+                      "following_count": 607,
+                      "tweet_count": 6802,
+                      "listed_count": 1,
+                      "like_count": 49283,
+                      "media_count": 313
+                    },
+                    "url": "https://t.co/mAHZjU9O62",
+                    "username": "_mucha_000",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-06-06T14:33:54.000Z",
+                    "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YPBvo1PgeO",
+                            "expanded_url": "http://www.overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YPBvo1PgeO",
+                            "expanded_url": "http://www.overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1798724969695977472",
+                    "location": "玉！砕！",
+                    "name": "Overdosewiki重建",
+                    "pinned_tweet_id": "1905936467492556945",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2265,
+                      "following_count": 9,
+                      "tweet_count": 249,
+                      "listed_count": 2,
+                      "like_count": 344,
+                      "media_count": 26
+                    },
+                    "url": "https://t.co/YPBvo1PgeO",
+                    "username": "overdosewiki",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1906933536806052038",
+                    "created_at": "2025-04-02T07:52:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-02T08:52:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1907340429751632371"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 11,
+                          "username": "_mucha_000",
+                          "id": "1617685747116675073"
+                        },
+                        {
+                          "start": 12,
+                          "end": 25,
+                          "username": "overdosewiki",
+                          "id": "1798724969695977472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1907340429751632371",
+                    "in_reply_to_user_id": "1617685747116675073",
+                    "lang": "qme",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1907339478471258143"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1617685747116675073",
+                    "conversation_id": "1906933536806052038",
+                    "created_at": "2025-04-02T07:49:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-02T08:49:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1907339478471258143"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "overdosewiki",
+                          "id": "1798724969695977472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1907339478471258143",
+                    "in_reply_to_user_id": "1798724969695977472",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 3
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1906933536806052038"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@overdosewiki 其实是因为编辑牧雨发生意外，连续发烧38摄氏度，七天未退。我们正在为她筹备非甾体抗炎药——洛索洛芬。因为她是皇帝，所以所有资金全部用于为她筹备，因而解散了wiki重建组。很抱歉。"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1906933536806052038": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T11:19:45Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1906933536806052038",
+                        "source": "wayback:20250401045558:https://twitter.com/overdosewiki/status/1906933536806052038",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {
+                              "media_keys": [
+                                "3_1906933534499246080"
+                              ]
+                            },
+                            "author_id": "1798724969695977472",
+                            "conversation_id": "1906933536806052038",
+                            "created_at": "2025-04-01T04:55:58.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-04-01T05:55:58.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1906933536806052038"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 59,
+                                  "end": 82,
+                                  "url": "https://t.co/xQiG6s0RCD",
+                                  "expanded_url": "https://x.com/overdosewiki/status/1906933536806052038/photo/1",
+                                  "display_url": "pic.x.com/xQiG6s0RCD",
+                                  "media_key": "3_1906933534499246080"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1906933536806052038",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "reply_settings": "everyone",
+                            "text": "［通  告］\n不幸地，Overdosewiki重建已经解散，因此无法答复您的提问，让我们永远缅怀它\n2025.4.1 https://t.co/xQiG6s0RCD"
+                          },
+                          "includes": {
+                            "media": [
+                              {
+                                "height": 433,
+                                "media_key": "3_1906933534499246080",
+                                "public_metrics": {},
+                                "type": "photo",
+                                "url": "https://pbs.twimg.com/media/GnbJ8j4bkAAgn9F.jpg",
+                                "width": 433
+                              }
+                            ],
+                            "users": [
+                              {
+                                "created_at": "2024-06-06T14:33:54.000Z",
+                                "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1798724969695977472",
+                                "location": "玉！砕！",
+                                "name": "Overdosewiki重建",
+                                "pinned_tweet_id": "1905936467492556945",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 2240,
+                                  "following_count": 9,
+                                  "tweet_count": 246,
+                                  "listed_count": 2,
+                                  "like_count": 344,
+                                  "media_count": 26
+                                },
+                                "url": "https://t.co/YPBvo1PgeO",
+                                "username": "overdosewiki",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1906933534499246080"
+                                  ]
+                                },
+                                "author_id": "1798724969695977472",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-01T04:55:58.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-04-01T05:55:58.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1906933536806052038"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 59,
+                                      "end": 82,
+                                      "url": "https://t.co/xQiG6s0RCD",
+                                      "expanded_url": "https://x.com/overdosewiki/status/1906933536806052038/photo/1",
+                                      "display_url": "pic.x.com/xQiG6s0RCD",
+                                      "media_key": "3_1906933534499246080"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1906933536806052038",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "reply_settings": "everyone",
+                                "text": "［通  告］\n不幸地，Overdosewiki重建已经解散，因此无法答复您的提问，让我们永远缅怀它\n2025.4.1 https://t.co/xQiG6s0RCD"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1907339478471258143",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1906933536806052038",
+                "created_at": "2025-04-02T07:52:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-04-02T08:52:49.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1907340429751632371"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 11,
+                      "username": "_mucha_000",
+                      "id": "1617685747116675073"
+                    },
+                    {
+                      "start": 12,
+                      "end": 25,
+                      "username": "overdosewiki",
+                      "id": "1798724969695977472"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1907340429751632371",
+                "in_reply_to_user_id": "1617685747116675073",
+                "lang": "qme",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1907339478471258143"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 38,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生命科学剂及研究化合物实验室供应商",
+                    "pinned_tweet_id": "1906999922081304813",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1906742959682494465/ytZsaUr-_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8929,
+                      "following_count": 394,
+                      "tweet_count": 11892,
+                      "listed_count": 28,
+                      "like_count": 6940,
+                      "media_count": 1475
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-01-24T00:49:06.000Z",
+                    "description": "四下无人  请抱紧我丨OverdoseWiki编辑",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/mAHZjU9O62",
+                            "expanded_url": "http://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1617685747116675073",
+                    "name": "牧雨",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1877249171063029760/baLAT9nr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1255,
+                      "following_count": 607,
+                      "tweet_count": 6802,
+                      "listed_count": 1,
+                      "like_count": 49283,
+                      "media_count": 313
+                    },
+                    "url": "https://t.co/mAHZjU9O62",
+                    "username": "_mucha_000",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-06-06T14:33:54.000Z",
+                    "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YPBvo1PgeO",
+                            "expanded_url": "http://www.overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/YPBvo1PgeO",
+                            "expanded_url": "http://www.overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1798724969695977472",
+                    "location": "玉！砕！",
+                    "name": "Overdosewiki重建",
+                    "pinned_tweet_id": "1905936467492556945",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2265,
+                      "following_count": 9,
+                      "tweet_count": 249,
+                      "listed_count": 2,
+                      "like_count": 344,
+                      "media_count": 26
+                    },
+                    "url": "https://t.co/YPBvo1PgeO",
+                    "username": "overdosewiki",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1906933536806052038",
+                    "created_at": "2025-04-02T07:52:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-02T08:52:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1907340429751632371"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 11,
+                          "username": "_mucha_000",
+                          "id": "1617685747116675073"
+                        },
+                        {
+                          "start": 12,
+                          "end": 25,
+                          "username": "overdosewiki",
+                          "id": "1798724969695977472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1907340429751632371",
+                    "in_reply_to_user_id": "1617685747116675073",
+                    "lang": "qme",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1907339478471258143"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@_mucha_000 @overdosewiki 🥵🥵🥵"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1617685747116675073",
+                    "conversation_id": "1906933536806052038",
+                    "created_at": "2025-04-02T07:49:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-02T08:49:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1907339478471258143"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "overdosewiki",
+                          "id": "1798724969695977472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1907339478471258143",
+                    "in_reply_to_user_id": "1798724969695977472",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 3
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1906933536806052038"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@overdosewiki 其实是因为编辑牧雨发生意外，连续发烧38摄氏度，七天未退。我们正在为她筹备非甾体抗炎药——洛索洛芬。因为她是皇帝，所以所有资金全部用于为她筹备，因而解散了wiki重建组。很抱歉。"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1906933536806052038": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T11:19:45Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1906933536806052038",
+                        "source": "wayback:20250401045558:https://twitter.com/overdosewiki/status/1906933536806052038",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {
+                              "media_keys": [
+                                "3_1906933534499246080"
+                              ]
+                            },
+                            "author_id": "1798724969695977472",
+                            "conversation_id": "1906933536806052038",
+                            "created_at": "2025-04-01T04:55:58.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-04-01T05:55:58.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1906933536806052038"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 59,
+                                  "end": 82,
+                                  "url": "https://t.co/xQiG6s0RCD",
+                                  "expanded_url": "https://x.com/overdosewiki/status/1906933536806052038/photo/1",
+                                  "display_url": "pic.x.com/xQiG6s0RCD",
+                                  "media_key": "3_1906933534499246080"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1906933536806052038",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "reply_settings": "everyone",
+                            "text": "［通  告］\n不幸地，Overdosewiki重建已经解散，因此无法答复您的提问，让我们永远缅怀它\n2025.4.1 https://t.co/xQiG6s0RCD"
+                          },
+                          "includes": {
+                            "media": [
+                              {
+                                "height": 433,
+                                "media_key": "3_1906933534499246080",
+                                "public_metrics": {},
+                                "type": "photo",
+                                "url": "https://pbs.twimg.com/media/GnbJ8j4bkAAgn9F.jpg",
+                                "width": 433
+                              }
+                            ],
+                            "users": [
+                              {
+                                "created_at": "2024-06-06T14:33:54.000Z",
+                                "description": "https://t.co/YPBvo1PgeO官方站点\n有关问题可以联系我",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/YPBvo1PgeO",
+                                        "expanded_url": "http://www.overdose.wiki",
+                                        "display_url": "overdose.wiki"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1798724969695977472",
+                                "location": "玉！砕！",
+                                "name": "Overdosewiki重建",
+                                "pinned_tweet_id": "1905936467492556945",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1899860345377665024/_7eudjIf_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 2240,
+                                  "following_count": 9,
+                                  "tweet_count": 246,
+                                  "listed_count": 2,
+                                  "like_count": 344,
+                                  "media_count": 26
+                                },
+                                "url": "https://t.co/YPBvo1PgeO",
+                                "username": "overdosewiki",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1906933534499246080"
+                                  ]
+                                },
+                                "author_id": "1798724969695977472",
+                                "conversation_id": "1906933536806052038",
+                                "created_at": "2025-04-01T04:55:58.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-04-01T05:55:58.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1906933536806052038"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 59,
+                                      "end": 82,
+                                      "url": "https://t.co/xQiG6s0RCD",
+                                      "expanded_url": "https://x.com/overdosewiki/status/1906933536806052038/photo/1",
+                                      "display_url": "pic.x.com/xQiG6s0RCD",
+                                      "media_key": "3_1906933534499246080"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1906933536806052038",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "reply_settings": "everyone",
+                                "text": "［通  告］\n不幸地，Overdosewiki重建已经解散，因此无法答复您的提问，让我们永远缅怀它\n2025.4.1 https://t.co/xQiG6s0RCD"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1908161478844424426",
+          "message": "./.env: Could not find tweet with id: [1908161478844424426]. ./env.pale-fire: Could not find tweet with id: [1908161478844424426]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1908161478844424426"
+        }
+      }
+    }
+  }
+}

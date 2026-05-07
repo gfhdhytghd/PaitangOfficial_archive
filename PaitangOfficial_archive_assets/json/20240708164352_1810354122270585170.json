@@ -1,0 +1,335 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "3_1810354077899071488"
+      ]
+    },
+    "author_id": "1272405078683430913",
+    "conversation_id": "1810323333919227912",
+    "created_at": "2024-07-08T16:43:52.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-08T17:43:52.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1810354122270585170"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 11,
+          "username": "AlyssaNeko",
+          "id": "1539448307985944576"
+        }
+      ],
+      "urls": [
+        {
+          "start": 12,
+          "end": 35,
+          "url": "https://t.co/73lRlURuVj",
+          "expanded_url": "https://twitter.com/PaitangOfficial/status/1810354122270585170/photo/1",
+          "display_url": "pic.twitter.com/73lRlURuVj",
+          "media_key": "3_1810354077899071488"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1810354122270585170",
+    "in_reply_to_user_id": "1539448307985944576",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1810323333919227912"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AlyssaNeko https://t.co/73lRlURuVj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_1810354077899071488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GR-rcTLaoAAvaM5.jpg",
+        "width": 2048
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7389,
+          "following_count": 349,
+          "tweet_count": 8675,
+          "listed_count": 23,
+          "like_count": 5316
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-06-22T03:21:11.000Z",
+        "description": "艾蕾莎(莎莎），22年7月🍥持证含糖MTF，167/55，年龄隐藏。\n出柜了，家PUA党，内向性格摆烂中。\n努力社交，正常情况没有攻击性\n分裂情感障碍，OD，NSSI，随机重开，主人格自暴自弃，多人格呈对抗性关系。\n曾经喜欢玩游戏，现在提不起劲，喜欢美食，随便吃，会胖体质×（都怪喹硫平）\n想要贴贴抱抱，抗压能力负数。",
+        "id": "1539448307985944576",
+        "location": "New Zealand",
+        "name": "艾蕾莎Alyssa🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745836025891721216/R1PQNBUf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3763,
+          "following_count": 1402,
+          "tweet_count": 11257,
+          "listed_count": 11,
+          "like_count": 14493
+        },
+        "username": "AlyssaNeko",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1810354077899071488"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1810323333919227912",
+        "created_at": "2024-07-08T16:43:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-08T17:43:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1810354122270585170"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "AlyssaNeko",
+              "id": "1539448307985944576"
+            }
+          ],
+          "urls": [
+            {
+              "start": 12,
+              "end": 35,
+              "url": "https://t.co/73lRlURuVj",
+              "expanded_url": "https://twitter.com/PaitangOfficial/status/1810354122270585170/photo/1",
+              "display_url": "pic.twitter.com/73lRlURuVj",
+              "media_key": "3_1810354077899071488"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1810354122270585170",
+        "in_reply_to_user_id": "1539448307985944576",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1810323333919227912"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AlyssaNeko https://t.co/73lRlURuVj"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1810323329989201920"
+          ]
+        },
+        "author_id": "1539448307985944576",
+        "conversation_id": "1810323333919227912",
+        "created_at": "2024-07-08T14:41:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-08T15:41:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1810323333919227912"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 15,
+              "end": 38,
+              "url": "https://t.co/qJF5QcJvbS",
+              "expanded_url": "https://twitter.com/AlyssaNeko/status/1810323333919227912/photo/1",
+              "display_url": "pic.twitter.com/qJF5QcJvbS",
+              "media_key": "3_1810323329989201920"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1810323333919227912",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 6,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 158
+        },
+        "reply_settings": "everyone",
+        "text": "有熟悉的朋友车上也是这个标志 https://t.co/qJF5QcJvbS"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1810323333919227912": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:18:33Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1810323333919227912",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "possibly_sensitive": false,
+                "id": "1810323333919227912",
+                "lang": "zh",
+                "created_at": "2024-07-08T14:41:31.000Z",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 15,
+                      "end": 38,
+                      "url": "https://t.co/qJF5QcJvbS",
+                      "expanded_url": "https://x.com/AlyssaNeko/status/1810323333919227912/photo/1",
+                      "display_url": "pic.x.com/qJF5QcJvbS",
+                      "media_key": "3_1810323329989201920"
+                    }
+                  ]
+                },
+                "edit_history_tweet_ids": [
+                  "1810323333919227912"
+                ],
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-08T15:41:31.000Z"
+                },
+                "text": "有熟悉的朋友车上也是这个标志 https://t.co/qJF5QcJvbS",
+                "conversation_id": "1810323333919227912",
+                "author_id": "1539448307985944576",
+                "attachments": {
+                  "media_keys": [
+                    "3_1810323329989201920"
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 7,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 1155
+                },
+                "reply_settings": "everyone"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "url": "https://pbs.twimg.com/media/GR-PeiSb0AAtdbp.jpg",
+                    "height": 2048,
+                    "type": "photo",
+                    "width": 1538,
+                    "media_key": "3_1810323329989201920"
+                  }
+                ],
+                "users": [
+                  {
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 119,
+                            "end": 127,
+                            "username": "xiwuaya"
+                          },
+                          {
+                            "start": 130,
+                            "end": 141,
+                            "username": "Eveleth_LL"
+                          }
+                        ]
+                      }
+                    },
+                    "protected": false,
+                    "name": "艾蕾莎Alyssa🍥",
+                    "description": "🪻艾蕾莎(莎莎） 💮樱羽艾玛（桜羽工マ）善良/纯洁/乖 bushi，22年7月🍥持证含糖MTF，167/55，出柜了，努力社交，没有攻击性~🌈，学习奇怪诱导暗示知识中，药理💊，乐高🪅，绘画☄️，手工💐，美食🥞，💮对象/梅露露 汐雾aya🍥@xiwuaya 伊丝@Eveleth_LL",
+                    "id": "1539448307985944576",
+                    "public_metrics": {
+                      "followers_count": 4920,
+                      "following_count": 1436,
+                      "tweet_count": 14817,
+                      "listed_count": 15,
+                      "like_count": 17930,
+                      "media_count": 2465
+                    },
+                    "verified": false,
+                    "username": "AlyssaNeko",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1745836025891721216/R1PQNBUf_normal.jpg",
+                    "created_at": "2022-06-22T03:21:11.000Z",
+                    "location": "New Zealand"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

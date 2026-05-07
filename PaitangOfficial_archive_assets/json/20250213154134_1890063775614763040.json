@@ -1,0 +1,587 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1890063744325107712",
+        "3_1890063744358666242"
+      ]
+    },
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "46",
+          "name": "Business Taxonomy",
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+        },
+        "entity": {
+          "id": "1557696940178935808",
+          "name": "Gaming Business",
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+        }
+      }
+    ],
+    "conversation_id": "1890060682164674820",
+    "created_at": "2025-02-13T15:41:34.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-02-13T16:41:34.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1890063775614763040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "NankyuSeiichi",
+          "id": "1815649539057201152"
+        }
+      ],
+      "urls": [
+        {
+          "start": 15,
+          "end": 38,
+          "url": "https://t.co/UbPZWfsucp",
+          "expanded_url": "https://x.com/PaitangOfficial/status/1890063775614763040/photo/1",
+          "display_url": "pic.x.com/UbPZWfsucp",
+          "media_key": "3_1890063744325107712"
+        },
+        {
+          "start": 15,
+          "end": 38,
+          "url": "https://t.co/UbPZWfsucp",
+          "expanded_url": "https://x.com/PaitangOfficial/status/1890063775614763040/photo/1",
+          "display_url": "pic.x.com/UbPZWfsucp",
+          "media_key": "3_1890063744358666242"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1890063775614763040",
+    "in_reply_to_user_id": "1815649539057201152",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1890061613681844510"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NankyuSeiichi https://t.co/UbPZWfsucp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_1890063744325107712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Gjra9iNXwAAyEZh.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_1890063744358666242",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Gjra9iVX0AI0HTB.jpg",
+        "width": 946
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 84,
+                "end": 98,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "Nootropic/向知性藥",
+        "name": "☯️🧬無極生物科技 棉米",
+        "pinned_tweet_id": "1886031541177835701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8716,
+          "following_count": 366,
+          "tweet_count": 11355,
+          "listed_count": 26,
+          "like_count": 6546,
+          "media_count": 1379
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-07-23T07:26:43.000Z",
+        "description": "加速南墙、历史进程、自然边界、为时不晚",
+        "id": "1815649539057201152",
+        "name": "南宫清一",
+        "pinned_tweet_id": "1863574456205213709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1815652365674160128/rokkTcsc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 943,
+          "following_count": 929,
+          "tweet_count": 5057,
+          "listed_count": 2,
+          "like_count": 11040,
+          "media_count": 431
+        },
+        "username": "NankyuSeiichi",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1890063744325107712",
+            "3_1890063744358666242"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696940178935808",
+              "name": "Gaming Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+            }
+          }
+        ],
+        "conversation_id": "1890060682164674820",
+        "created_at": "2025-02-13T15:41:34.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-13T16:41:34.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1890063775614763040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "NankyuSeiichi",
+              "id": "1815649539057201152"
+            }
+          ],
+          "urls": [
+            {
+              "start": 15,
+              "end": 38,
+              "url": "https://t.co/UbPZWfsucp",
+              "expanded_url": "https://x.com/PaitangOfficial/status/1890063775614763040/photo/1",
+              "display_url": "pic.x.com/UbPZWfsucp",
+              "media_key": "3_1890063744325107712"
+            },
+            {
+              "start": 15,
+              "end": 38,
+              "url": "https://t.co/UbPZWfsucp",
+              "expanded_url": "https://x.com/PaitangOfficial/status/1890063775614763040/photo/1",
+              "display_url": "pic.x.com/UbPZWfsucp",
+              "media_key": "3_1890063744358666242"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1890063775614763040",
+        "in_reply_to_user_id": "1815649539057201152",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1890061613681844510"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NankyuSeiichi https://t.co/UbPZWfsucp"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1815649539057201152",
+        "conversation_id": "1890060682164674820",
+        "created_at": "2025-02-13T15:32:59.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-13T16:32:59.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1890061613681844510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1890061613681844510",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1890060682164674820"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 食欲素抑制，意思是可以减肥吗？"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1890060682164674820": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:52:00Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1890060682164674820",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1890060586865602560",
+                    "3_1890060586899177472",
+                    "3_1890060586907529216",
+                    "3_1890060586899079169"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  }
+                ],
+                "conversation_id": "1890060682164674820",
+                "created_at": "2025-02-13T15:29:16.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-02-13T16:29:16.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1890060682164674820"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 18,
+                      "end": 41,
+                      "url": "https://t.co/ZGqu92UsF9",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1890060682164674820/photo/1",
+                      "display_url": "pic.x.com/ZGqu92UsF9",
+                      "media_key": "3_1890060586865602560"
+                    },
+                    {
+                      "start": 18,
+                      "end": 41,
+                      "url": "https://t.co/ZGqu92UsF9",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1890060682164674820/photo/1",
+                      "display_url": "pic.x.com/ZGqu92UsF9",
+                      "media_key": "3_1890060586899177472"
+                    },
+                    {
+                      "start": 18,
+                      "end": 41,
+                      "url": "https://t.co/ZGqu92UsF9",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1890060682164674820/photo/1",
+                      "display_url": "pic.x.com/ZGqu92UsF9",
+                      "media_key": "3_1890060586907529216"
+                    },
+                    {
+                      "start": 18,
+                      "end": 41,
+                      "url": "https://t.co/ZGqu92UsF9",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1890060682164674820/photo/1",
+                      "display_url": "pic.x.com/ZGqu92UsF9",
+                      "media_key": "3_1890060586899079169"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1890060682164674820",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "睡不着！\n\n睡不着？\n\n睡不着！？ https://t.co/ZGqu92UsF9"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1890060586865602560",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GjrYFvwXMAAsey0.jpg",
+                    "width": 1093
+                  },
+                  {
+                    "height": 1920,
+                    "media_key": "3_1890060586899177472",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GjrYFv4XgAAYsju.jpg",
+                    "width": 1080
+                  },
+                  {
+                    "height": 2048,
+                    "media_key": "3_1890060586907529216",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GjrYFv6W8AAmw2p.jpg",
+                    "width": 1440
+                  },
+                  {
+                    "height": 2048,
+                    "media_key": "3_1890060586899079169",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GjrYFv4WAAEjx25.jpg",
+                    "width": 1446
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技 棉米",
+                    "pinned_tweet_id": "1886031541177835701",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1887520471966416896/FSrG7jf7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8716,
+                      "following_count": 366,
+                      "tweet_count": 11354,
+                      "listed_count": 26,
+                      "like_count": 6545,
+                      "media_count": 1378
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1890060586865602560",
+                        "3_1890060586899177472",
+                        "3_1890060586907529216",
+                        "3_1890060586899079169"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1890060682164674820",
+                    "created_at": "2025-02-13T15:29:16.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-02-13T16:29:16.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1890060682164674820"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 18,
+                          "end": 41,
+                          "url": "https://t.co/ZGqu92UsF9",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1890060682164674820/photo/1",
+                          "display_url": "pic.x.com/ZGqu92UsF9",
+                          "media_key": "3_1890060586865602560"
+                        },
+                        {
+                          "start": 18,
+                          "end": 41,
+                          "url": "https://t.co/ZGqu92UsF9",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1890060682164674820/photo/1",
+                          "display_url": "pic.x.com/ZGqu92UsF9",
+                          "media_key": "3_1890060586899177472"
+                        },
+                        {
+                          "start": 18,
+                          "end": 41,
+                          "url": "https://t.co/ZGqu92UsF9",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1890060682164674820/photo/1",
+                          "display_url": "pic.x.com/ZGqu92UsF9",
+                          "media_key": "3_1890060586907529216"
+                        },
+                        {
+                          "start": 18,
+                          "end": 41,
+                          "url": "https://t.co/ZGqu92UsF9",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1890060682164674820/photo/1",
+                          "display_url": "pic.x.com/ZGqu92UsF9",
+                          "media_key": "3_1890060586899079169"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1890060682164674820",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "睡不着！\n\n睡不着？\n\n睡不着！？ https://t.co/ZGqu92UsF9"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

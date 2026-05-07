@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1918859794602926107",
+    "created_at": "2025-05-07T07:03:30.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-07T08:03:30.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1920011594970316982"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "start": 9,
+          "end": 13,
+          "probability": 0.939,
+          "type": "Other",
+          "normalized_text": "Covid"
+        }
+      ],
+      "mentions": [
+        {
+          "start": 0,
+          "end": 8,
+          "username": "mgxy921",
+          "id": "1194986701753446401"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1920011594970316982",
+    "in_reply_to_user_id": "1194986701753446401",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1920002368747245585"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mgxy921 Covid"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 137,
+                "end": 151,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9095,
+          "following_count": 363,
+          "tweet_count": 12210,
+          "listed_count": 26,
+          "like_count": 7211,
+          "media_count": 1487
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2019-11-14T14:33:34.000Z",
+        "description": "",
+        "id": "1194986701753446401",
+        "name": "玫瑰星云",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1479480544404467713/ulBt5u2g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 201,
+          "tweet_count": 870,
+          "listed_count": 2,
+          "like_count": 3371,
+          "media_count": 8
+        },
+        "username": "mgxy921",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1918859794602926107",
+        "created_at": "2025-05-07T07:03:30.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-07T08:03:30.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1920011594970316982"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "start": 9,
+              "end": 13,
+              "probability": 0.939,
+              "type": "Other",
+              "normalized_text": "Covid"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 0,
+              "end": 8,
+              "username": "mgxy921",
+              "id": "1194986701753446401"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1920011594970316982",
+        "in_reply_to_user_id": "1194986701753446401",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1920002368747245585"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mgxy921 Covid"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1194986701753446401",
+        "conversation_id": "1918859794602926107",
+        "created_at": "2025-05-07T06:26:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-07T07:26:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1920002368747245585"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1920002368747245585",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1918859794602926107"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 吃药导致的?"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1918859794602926107": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:56:37Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1918859794602926107",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1918859794602926107",
+                "created_at": "2025-05-06T04:53:53.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-06T05:53:53.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1919616587436589154"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1919616587436589154",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1918859794602926107"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "5月6日更新 今天去了医院做了胸部CT 显示有是Long－SARS-Cov-2可能 胸部CT显示 双肺多发磨玻璃影、纤维条索影及支气管扩张"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9089,
+                      "following_count": 362,
+                      "tweet_count": 12207,
+                      "listed_count": 26,
+                      "like_count": 7211,
+                      "media_count": 1490
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1918859794602926107",
+                    "created_at": "2025-05-06T04:53:53.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-06T05:53:53.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1919616587436589154"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1919616587436589154",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1918859794602926107"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "5月6日更新 今天去了医院做了胸部CT 显示有是Long－SARS-Cov-2可能 胸部CT显示 双肺多发磨玻璃影、纤维条索影及支气管扩张"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "903303816698671104",
+                          "name": "Wellness and health",
+                          "description": "Wellness & Health"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1918859794602926107",
+                    "created_at": "2025-05-04T02:46:40.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-04T03:46:40.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1918859794602926107"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1918859794602926107",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 10,
+                      "reply_count": 18,
+                      "like_count": 65,
+                      "quote_count": 4,
+                      "bookmark_count": 2,
+                      "impression_count": 9668
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我遇到严重的健康问题\n\n我需要医疗援助"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

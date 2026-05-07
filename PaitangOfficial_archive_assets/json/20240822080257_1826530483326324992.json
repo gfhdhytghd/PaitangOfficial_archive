@@ -1,0 +1,652 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1826467774920900904",
+    "created_at": "2024-08-22T08:02:57.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-22T09:02:57.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1826530483326324992"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "blmanga_panda",
+          "id": "1742443066508951552"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1826530483326324992",
+    "in_reply_to_user_id": "1742443066508951552",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1826489313577840727"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@blmanga_panda 日本人老实点吧"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "🚪114.51 可抵非绿 186/70 bady-fat 7-8.5%",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826467432690512265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826502622733623296/tJ8GLkdz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8071,
+          "following_count": 388,
+          "tweet_count": 9324,
+          "listed_count": 24,
+          "like_count": 5443
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-03T07:09:42.000Z",
+        "description": "Panda〈熊猫〉もしくは ううう と呼んでください。#infp 精神病患者疑惑。在日(満州)中華系外人(ハーフ)1世?、東京在住、腐った男子自称進こーせい的な。Antifa.ショタ最高 Shota is the best.",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 27,
+                "end": 32,
+                "tag": "infp"
+              }
+            ]
+          }
+        },
+        "id": "1742443066508951552",
+        "location": "私には祖国はなく、故郷のみがある。",
+        "name": "ううう/美術＆書道部員@外国語混在垢",
+        "pinned_tweet_id": "1825400847242809518",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1825874662192197639/E6JNyIZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 406,
+          "following_count": 455,
+          "tweet_count": 4892,
+          "listed_count": 2,
+          "like_count": 19590
+        },
+        "username": "blmanga_panda",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1826467774920900904",
+        "created_at": "2024-08-22T08:02:57.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-22T09:02:57.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1826530483326324992"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "blmanga_panda",
+              "id": "1742443066508951552"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1826530483326324992",
+        "in_reply_to_user_id": "1742443066508951552",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1826489313577840727"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@blmanga_panda 日本人老实点吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1742443066508951552",
+        "conversation_id": "1826467774920900904",
+        "created_at": "2024-08-22T05:19:21.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-22T06:19:21.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1826489313577840727"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1826489313577840727",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 92
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1826467774920900904"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 这玩意好玩么？"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1826467774920900904": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:06:38Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1826467774920900904",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "79",
+                      "name": "Video Game Hardware",
+                      "description": "Video Game Hardware"
+                    },
+                    "entity": {
+                      "id": "1201630019065274369",
+                      "name": "PlayStation 5"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "10027048853",
+                      "name": "PlayStation"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "847527650667094017",
+                      "name": "Gaming",
+                      "description": "Gaming"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1070028376662888448",
+                      "name": "Console gaming",
+                      "description": "Video Game Hardware"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1201630019065274369",
+                      "name": "PlayStation 5"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "45",
+                      "name": "Brand Vertical",
+                      "description": "Top level entities that describe a Brands industry"
+                    },
+                    "entity": {
+                      "id": "781974597310615553",
+                      "name": "Entertainment"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "30",
+                      "name": "Entities [Entity Service]",
+                      "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                    },
+                    "entity": {
+                      "id": "781974597218340864",
+                      "name": "Video Games - Entertainment"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "47",
+                      "name": "Brand",
+                      "description": "Brands and Companies"
+                    },
+                    "entity": {
+                      "id": "10027048853",
+                      "name": "PlayStation"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "79",
+                      "name": "Video Game Hardware",
+                      "description": "Video Game Hardware"
+                    },
+                    "entity": {
+                      "id": "10027048853",
+                      "name": "PlayStation"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "10027048853",
+                      "name": "PlayStation"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "847527650667094017",
+                      "name": "Gaming",
+                      "description": "Gaming"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1070028159964262400",
+                      "name": "Video games"
+                    }
+                  }
+                ],
+                "conversation_id": "1826467774920900904",
+                "created_at": "2024-08-22T03:55:41.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-22T04:55:41.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1826468259782426839"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1826468259782426839",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1826467774920900904"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "就10份啊 先说明\n\n送多了我送不起🥺🥺🥺\n\n当然不包括ps5版"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "🚪114.51 可抵非绿 186/70 bady-fat 7-8.5%",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1824776780462587904/LDj8DvsQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8072,
+                      "following_count": 388,
+                      "tweet_count": 9320,
+                      "listed_count": 24,
+                      "like_count": 5441
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "79",
+                          "name": "Video Game Hardware",
+                          "description": "Video Game Hardware"
+                        },
+                        "entity": {
+                          "id": "1201630019065274369",
+                          "name": "PlayStation 5"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10027048853",
+                          "name": "PlayStation"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "847527650667094017",
+                          "name": "Gaming",
+                          "description": "Gaming"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "1070028376662888448",
+                          "name": "Console gaming",
+                          "description": "Video Game Hardware"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "1201630019065274369",
+                          "name": "PlayStation 5"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "45",
+                          "name": "Brand Vertical",
+                          "description": "Top level entities that describe a Brands industry"
+                        },
+                        "entity": {
+                          "id": "781974597310615553",
+                          "name": "Entertainment"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "30",
+                          "name": "Entities [Entity Service]",
+                          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                        },
+                        "entity": {
+                          "id": "781974597218340864",
+                          "name": "Video Games - Entertainment"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10027048853",
+                          "name": "PlayStation"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "79",
+                          "name": "Video Game Hardware",
+                          "description": "Video Game Hardware"
+                        },
+                        "entity": {
+                          "id": "10027048853",
+                          "name": "PlayStation"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10027048853",
+                          "name": "PlayStation"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "847527650667094017",
+                          "name": "Gaming",
+                          "description": "Gaming"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "1070028159964262400",
+                          "name": "Video games"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1826467774920900904",
+                    "created_at": "2024-08-22T03:55:41.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-22T04:55:41.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1826468259782426839"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1826468259782426839",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1826467774920900904"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "就10份啊 先说明\n\n送多了我送不起🥺🥺🥺\n\n当然不包括ps5版"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1826467769002696704"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1826467774920900904",
+                    "created_at": "2024-08-22T03:53:46.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-22T04:53:46.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1826467774920900904"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 44,
+                          "end": 67,
+                          "url": "https://t.co/prkS45R84Q",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1826467774920900904/photo/1",
+                          "display_url": "pic.x.com/prks45r84q",
+                          "media_key": "3_1826467769002696704"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1826467774920900904",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 16
+                    },
+                    "reply_settings": "everyone",
+                    "text": "本周购买仙人掌（X斯卡林、类似抗抑郁药 赛洛西滨）\n\n送黑神话 悟空 豪华版一份！！！ https://t.co/prkS45R84Q"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

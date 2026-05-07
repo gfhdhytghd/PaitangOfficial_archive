@@ -1,0 +1,411 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1808449354614906926",
+    "created_at": "2024-07-03T10:53:06.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-03T11:53:06.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1808453910493028770"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "Chunliang2nd",
+          "id": "1678117449508753408"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808453910493028770",
+    "in_reply_to_user_id": "1678117449508753408",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1808452795915534694"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chunliang2nd 没有！"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "邋遢的中年大叔 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 11,
+                "end": 21,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7346,
+          "following_count": 346,
+          "tweet_count": 8551,
+          "listed_count": 24,
+          "like_count": 5285
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-09T19:02:54.000Z",
+        "description": "没有道德  🆓🇭🇰 联系 : https://t.co/ZTQXQRKQY5",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/wpEdl7ukHh",
+                "expanded_url": "http://ouka.ro",
+                "display_url": "ouka.ro"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 15,
+                "end": 38,
+                "url": "https://t.co/ZTQXQRKQY5",
+                "expanded_url": "http://t.me/FreeMaj7bot",
+                "display_url": "t.me/FreeMaj7bot"
+              }
+            ]
+          }
+        },
+        "id": "1678117449508753408",
+        "location": "localhost",
+        "name": "KL_mjqiqi_",
+        "pinned_tweet_id": "1805097837983858808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1804652156097863680/DwObv0VK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 564,
+          "following_count": 649,
+          "tweet_count": 7690,
+          "listed_count": 3,
+          "like_count": 5246
+        },
+        "url": "https://t.co/wpEdl7ukHh",
+        "username": "Chunliang2nd",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808449354614906926",
+        "created_at": "2024-07-03T10:53:06.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T11:53:06.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808453910493028770"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "Chunliang2nd",
+              "id": "1678117449508753408"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808453910493028770",
+        "in_reply_to_user_id": "1678117449508753408",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808452795915534694"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chunliang2nd 没有！"
+      },
+      {
+        "attachments": {},
+        "author_id": "1678117449508753408",
+        "conversation_id": "1808449354614906926",
+        "created_at": "2024-07-03T10:48:40.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T11:48:40.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808452795915534694"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808452795915534694",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808449354614906926"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 哪里有苯丙胺"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1808449354614906926": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:57Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1808449354614906926",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808449354614906926",
+                "created_at": "2024-07-03T10:35:01.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-03T11:35:01.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808449359627075727"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1808449359627075727",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1808449354614906926"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "鉴于有部分反馈20mg ipph会睡不着 \n\n故拖出10mg版\n\nps：试用装不含抗抑郁药"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1807749310538547655",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7346,
+                      "following_count": 346,
+                      "tweet_count": 8550,
+                      "listed_count": 24,
+                      "like_count": 5285
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808449354614906926",
+                    "created_at": "2024-07-03T10:35:01.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T11:35:01.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808449359627075727"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1808449359627075727",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808449354614906926"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "鉴于有部分反馈20mg ipph会睡不着 \n\n故拖出10mg版\n\nps：试用装不含抗抑郁药"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1808449338961707009"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808449354614906926",
+                    "created_at": "2024-07-03T10:35:00.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T11:35:00.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808449354614906926"
+                    ],
+                    "entities": {
+                      "hashtags": [
+                        {
+                          "start": 16,
+                          "end": 20,
+                          "tag": "专注达"
+                        },
+                        {
+                          "start": 21,
+                          "end": 25,
+                          "tag": "哌甲酯"
+                        },
+                        {
+                          "start": 26,
+                          "end": 30,
+                          "tag": "利他林"
+                        },
+                        {
+                          "start": 31,
+                          "end": 35,
+                          "tag": "阿德拉"
+                        },
+                        {
+                          "start": 37,
+                          "end": 41,
+                          "tag": "促智药"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 42,
+                          "end": 65,
+                          "url": "https://t.co/rxN5HnmUUk",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1808449354614906926/photo/1",
+                          "display_url": "pic.twitter.com/rxN5HnmUUk",
+                          "media_key": "3_1808449338961707009"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808449354614906926",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "哌糖 促智7月价目表\n\n⬇️\n\n#专注达 #哌甲酯 #利他林 #阿德拉\n\n#促智药 https://t.co/rxN5HnmUUk"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1856018579617132573",
+    "created_at": "2024-11-11T17:40:37.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-11T18:40:37.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1856029275565994174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "doctorli999",
+          "id": "1511393448066453508"
+        },
+        {
+          "start": 13,
+          "end": 24,
+          "username": "LiangCha__",
+          "id": "1495536897032171527"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1856029275565994174",
+    "in_reply_to_user_id": "1511393448066453508",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1856026849102704844"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@doctorli999 @LiangCha__ 你上大学吗"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5% #本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 107,
+                "end": 117,
+                "tag": "本店只销售合法物品"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 128,
+                "end": 137,
+                "username": "Hagakuru"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1856010679003828470",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8334,
+          "following_count": 328,
+          "tweet_count": 9926,
+          "listed_count": 25,
+          "like_count": 5517
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-04-05T17:21:16.000Z",
+        "description": "焖身发大财\n\n我是男的，看黄勿关",
+        "id": "1511393448066453508",
+        "location": "南柯国",
+        "name": "篱老师不是李老师😗",
+        "pinned_tweet_id": "1582193056576851969",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1853704081531154432/jahlT3Y9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2507,
+          "following_count": 1530,
+          "tweet_count": 13996,
+          "listed_count": 11,
+          "like_count": 69951
+        },
+        "username": "doctorli999",
+        "verified": false
+      },
+      {
+        "created_at": "2022-02-20T23:12:46.000Z",
+        "description": "",
+        "id": "1495536897032171527",
+        "location": "People's Republic of China",
+        "name": "老广",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1692979209805991936/tw4ft0Jl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 324,
+          "tweet_count": 6305,
+          "listed_count": 1,
+          "like_count": 2866
+        },
+        "username": "LiangCha__",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1856018579617132573",
+        "created_at": "2024-11-11T17:40:37.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-11T18:40:37.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1856029275565994174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "doctorli999",
+              "id": "1511393448066453508"
+            },
+            {
+              "start": 13,
+              "end": 24,
+              "username": "LiangCha__",
+              "id": "1495536897032171527"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1856029275565994174",
+        "in_reply_to_user_id": "1511393448066453508",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1856026849102704844"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@doctorli999 @LiangCha__ 你上大学吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511393448066453508",
+        "conversation_id": "1856018579617132573",
+        "created_at": "2024-11-11T17:30:58.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-11T18:30:58.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1856026849102704844"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "LiangCha__",
+              "id": "1495536897032171527"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1856026849102704844",
+        "in_reply_to_user_id": "1495536897032171527",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1856025274154135711"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LiangCha__ 是的()"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1856025274154135711": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:57:40Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1856025274154135711",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "doctorli999",
+                      "id": "1511393448066453508"
+                    }
+                  ]
+                },
+                "possibly_sensitive": false,
+                "id": "1856025274154135711",
+                "edit_history_tweet_ids": [
+                  "1856025274154135711"
+                ],
+                "created_at": "2024-11-11T17:24:43.000Z",
+                "conversation_id": "1856018579617132573",
+                "text": "@doctorli999 等等，高一",
+                "reply_settings": "everyone",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-11T18:24:43.000Z"
+                },
+                "lang": "ja",
+                "in_reply_to_user_id": "1511393448066453508",
+                "author_id": "1495536897032171527",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 4,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 1746
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1856018579617132573"
+                  }
+                ]
+              },
+              "includes": {
+                "users": [
+                  {
+                    "location": "中国🇨🇳",
+                    "description": "求是",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1866102118043770880/Jl3Gwiow_normal.jpg",
+                    "name": "凉茶_",
+                    "id": "1495536897032171527",
+                    "created_at": "2022-02-20T23:12:46.000Z",
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 237,
+                      "following_count": 387,
+                      "tweet_count": 8710,
+                      "listed_count": 4,
+                      "like_count": 3745,
+                      "media_count": 204
+                    },
+                    "protected": false,
+                    "username": "LiangCha__"
+                  },
+                  {
+                    "location": "南柯国",
+                    "description": "焖身发大财\n互fo bot勿扰",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1983108158672535552/_rknLbcw_normal.jpg",
+                    "name": "篱秋～🥳",
+                    "id": "1511393448066453508",
+                    "created_at": "2022-04-05T17:21:16.000Z",
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 3033,
+                      "following_count": 1529,
+                      "tweet_count": 15869,
+                      "listed_count": 10,
+                      "like_count": 77818,
+                      "media_count": 3660
+                    },
+                    "protected": false,
+                    "username": "doctorli999"
+                  }
+                ],
+                "tweets": [
+                  {
+                    "possibly_sensitive": false,
+                    "id": "1856018579617132573",
+                    "edit_history_tweet_ids": [
+                      "1856018579617132573"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 45,
+                          "end": 68,
+                          "url": "https://t.co/8rLy9KRe27",
+                          "expanded_url": "https://x.com/doctorli999/status/1856018579617132573/photo/1",
+                          "display_url": "pic.x.com/8rLy9KRe27",
+                          "media_key": "3_1856018576098111490"
+                        }
+                      ]
+                    },
+                    "created_at": "2024-11-11T16:58:07.000Z",
+                    "conversation_id": "1856018579617132573",
+                    "text": "被父母好友家的高一小姑娘表白了，我答应了\n现在完全不知道后续应该怎么发展，怎么给我爹妈说 https://t.co/8rLy9KRe27",
+                    "reply_settings": "everyone",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-11T17:58:07.000Z"
+                    },
+                    "lang": "zh",
+                    "author_id": "1511393448066453508",
+                    "public_metrics": {
+                      "retweet_count": 14,
+                      "reply_count": 70,
+                      "like_count": 636,
+                      "quote_count": 0,
+                      "bookmark_count": 34,
+                      "impression_count": 102416
+                    },
+                    "attachments": {
+                      "media_keys": [
+                        "3_1856018576098111490"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1856018579617132573",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_history_tweet_ids": [
+                  "1856018579617132573"
+                ],
+                "possibly_sensitive": false,
+                "created_at": "2024-11-11T16:58:07.000Z",
+                "author_id": "1511393448066453508",
+                "public_metrics": {
+                  "retweet_count": 14,
+                  "reply_count": 70,
+                  "like_count": 636,
+                  "quote_count": 0,
+                  "bookmark_count": 34,
+                  "impression_count": 102416
+                },
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 45,
+                      "end": 68,
+                      "url": "https://t.co/8rLy9KRe27",
+                      "expanded_url": "https://x.com/doctorli999/status/1856018579617132573/photo/1",
+                      "display_url": "pic.x.com/8rLy9KRe27",
+                      "media_key": "3_1856018576098111490"
+                    }
+                  ]
+                },
+                "reply_settings": "everyone",
+                "conversation_id": "1856018579617132573",
+                "lang": "zh",
+                "attachments": {
+                  "media_keys": [
+                    "3_1856018576098111490"
+                  ]
+                },
+                "id": "1856018579617132573",
+                "text": "被父母好友家的高一小姑娘表白了，我答应了\n现在完全不知道后续应该怎么发展，怎么给我爹妈说 https://t.co/8rLy9KRe27",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-11T17:58:07.000Z"
+                }
+              },
+              "includes": {
+                "media": [
+                  {
+                    "type": "photo",
+                    "width": 204,
+                    "url": "https://pbs.twimg.com/media/GcHnD7TasAI02GZ.jpg",
+                    "height": 192,
+                    "media_key": "3_1856018576098111490"
+                  }
+                ],
+                "users": [
+                  {
+                    "id": "1511393448066453508",
+                    "username": "doctorli999",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3033,
+                      "following_count": 1529,
+                      "tweet_count": 15869,
+                      "listed_count": 10,
+                      "like_count": 77818,
+                      "media_count": 3660
+                    },
+                    "description": "焖身发大财\n互fo bot勿扰",
+                    "verified": false,
+                    "location": "南柯国",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1983108158672535552/_rknLbcw_normal.jpg",
+                    "created_at": "2022-04-05T17:21:16.000Z",
+                    "name": "篱秋～🥳"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

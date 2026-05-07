@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1805313105146298724",
+    "created_at": "2024-08-17T11:38:47.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-17T12:38:47.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1824772862601019455"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "awwwdoggy",
+          "id": "1805303067375812608"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1824772862601019455",
+    "in_reply_to_user_id": "1805303067375812608",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1805313105146298724"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@awwwdoggy 板凳被坐掉漆了"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "［Tao-Anarchist］一个小政府主义者| 在中原生活、学习、斗争|自由意志左派|朋克、摇滚、法革、文艺复兴|为一切平等与进步呼喊！（普通话）他/（EN）he/they/（DE）er| 顺男但是激进跨权战士🏳️‍⚧️_|为了安那其与公社！我们在道德里探索",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉醫生vs利他林",
+        "pinned_tweet_id": "1821780348117905811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1823048023238144000/ADhWUyje_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8077,
+          "following_count": 377,
+          "tweet_count": 9211,
+          "listed_count": 24,
+          "like_count": 5413
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-06-24T18:12:57.000Z",
+        "description": "",
+        "id": "1805303067375812608",
+        "name": "dghfdyuhn",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805313750217687040/L7OOqliO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 8,
+          "tweet_count": 29,
+          "listed_count": 0,
+          "like_count": 17
+        },
+        "username": "awwwdoggy",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1805313105146298724",
+        "created_at": "2024-08-17T11:38:47.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-17T12:38:47.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1824772862601019455"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "awwwdoggy",
+              "id": "1805303067375812608"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1824772862601019455",
+        "in_reply_to_user_id": "1805303067375812608",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1805313105146298724"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@awwwdoggy 板凳被坐掉漆了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1805313101631569921"
+          ]
+        },
+        "author_id": "1805303067375812608",
+        "conversation_id": "1805313105146298724",
+        "created_at": "2024-06-24T18:52:40.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-06-24T19:52:40.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1805313105146298724"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "start": 2,
+              "end": 5,
+              "tag": "原味"
+            },
+            {
+              "start": 6,
+              "end": 9,
+              "tag": "恋足"
+            },
+            {
+              "start": 10,
+              "end": 13,
+              "tag": "足控"
+            }
+          ],
+          "urls": [
+            {
+              "start": 14,
+              "end": 37,
+              "url": "https://t.co/McU1upTIOi",
+              "expanded_url": "https://twitter.com/awwwdoggy/status/1805313105146298724/photo/1",
+              "display_url": "pic.x.com/mcu1uptioi",
+              "media_key": "3_1805313101631569921"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1805313105146298724",
+        "lang": "und",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 341
+        },
+        "reply_settings": "everyone",
+        "text": "～\n#原味 #恋足 #足控 https://t.co/McU1upTIOi"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1805313105146298724": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:10:55Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1805313105146298724",
+          "message": "./.env: Could not find tweet with id: [1805313105146298724]. ./env.pale-fire: Could not find tweet with id: [1805313105146298724]."
+        }
+      }
+    }
+  }
+}

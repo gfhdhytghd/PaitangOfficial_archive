@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1836666474678882753",
+    "created_at": "2024-09-19T07:22:12.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-19T08:22:12.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1836667088288780623"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "wflbbqiufangguo",
+          "id": "766170278"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836667088288780623",
+    "in_reply_to_user_id": "766170278",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1836666474678882753"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wflbbqiufangguo 牛逼"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1834852021033144421",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8159,
+          "following_count": 403,
+          "tweet_count": 9529,
+          "listed_count": 24,
+          "like_count": 5508
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2012-08-18T18:28:33.000Z",
+        "description": "唉 总是被殉情都过不了正常的生活咯",
+        "id": "766170278",
+        "name": "DecmissU-",
+        "pinned_tweet_id": "1804251717887984016",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787878383093006336/K2Uhtn-4_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 49,
+          "tweet_count": 44,
+          "listed_count": 0,
+          "like_count": 167
+        },
+        "username": "wflbbqiufangguo",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1836666474678882753",
+        "created_at": "2024-09-19T07:22:12.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-19T08:22:12.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1836667088288780623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "wflbbqiufangguo",
+              "id": "766170278"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1836667088288780623",
+        "in_reply_to_user_id": "766170278",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1836666474678882753"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wflbbqiufangguo 牛逼"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1836666474678882753",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1836666474678882753",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1836666474678882753].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1836666474678882753": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:02:32Z",
+        "max_depth": 64,
+        "posts": [],
+        "terminal_error": {
+          "id": "1836666474678882753",
+          "message": "./.env: Could not find tweet with id: [1836666474678882753]. ./env.pale-fire: Could not find tweet with id: [1836666474678882753]."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1808390919672258890",
+    "created_at": "2024-07-03T06:55:18.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-03T07:55:18.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1808394066843128097"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "kusunoki_riko",
+          "id": "1442362841193795593"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808394066843128097",
+    "in_reply_to_user_id": "1442362841193795593",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1808392383995994405"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kusunoki_riko 不如烤全羊！"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "邋遢的中年大叔 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 11,
+                "end": 21,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1807749310538547655",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7355,
+          "following_count": 347,
+          "tweet_count": 8539,
+          "listed_count": 24,
+          "like_count": 5284
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-09-27T05:38:10.000Z",
+        "description": "为你明灯三千，为你花开满城： @Suzushirochika\n || \n旧墨已为陈迹，新章展卷待书\n || \n在这里，你可能看到不限于以下内容：①暴论  ②情绪宣泄  ③意义不明  ④日常  ⑤凡尔赛",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/n7zJdOnlgI",
+                "expanded_url": "https://t.me/kusunoki_riko",
+                "display_url": "t.me/kusunoki_riko"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 15,
+                "end": 30,
+                "username": "Suzushirochika"
+              }
+            ]
+          }
+        },
+        "id": "1442362841193795593",
+        "location": "此心安处是吾乡",
+        "name": "楠•理子",
+        "pinned_tweet_id": "1669604468877565952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1791833882444353536/SRl_9Z3V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8067,
+          "following_count": 1543,
+          "tweet_count": 54551,
+          "listed_count": 31,
+          "like_count": 112869
+        },
+        "url": "https://t.co/n7zJdOnlgI",
+        "username": "kusunoki_riko",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808390919672258890",
+        "created_at": "2024-07-03T06:55:18.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T07:55:18.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808394066843128097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "kusunoki_riko",
+              "id": "1442362841193795593"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808394066843128097",
+        "in_reply_to_user_id": "1442362841193795593",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808392383995994405"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kusunoki_riko 不如烤全羊！"
+      },
+      {
+        "attachments": {},
+        "author_id": "1442362841193795593",
+        "conversation_id": "1808390919672258890",
+        "created_at": "2024-07-03T06:48:37.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T07:48:37.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808392383995994405"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808392383995994405",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808391667092787381"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 这东西挺好吃的，，我之前在泰国吃过"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1808391667092787381": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:59Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1808391667092787381",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808390919672258890",
+                "created_at": "2024-07-03T06:45:46.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-03T07:45:46.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808391667092787381"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "kusunoki_riko",
+                      "id": "1442362841193795593"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1808391667092787381",
+                "in_reply_to_user_id": "1442362841193795593",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1808390919672258890"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@kusunoki_riko 食肉动物都不好吃吧"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1807749310538547655",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7355,
+                      "following_count": 347,
+                      "tweet_count": 8538,
+                      "listed_count": 24,
+                      "like_count": 5284
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-09-27T05:38:10.000Z",
+                    "description": "为你明灯三千，为你花开满城： @Suzushirochika\n || \n旧墨已为陈迹，新章展卷待书\n || \n在这里，你可能看到不限于以下内容：①暴论  ②情绪宣泄  ③意义不明  ④日常  ⑤凡尔赛",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/n7zJdOnlgI",
+                            "expanded_url": "https://t.me/kusunoki_riko",
+                            "display_url": "t.me/kusunoki_riko"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 15,
+                            "end": 30,
+                            "username": "Suzushirochika"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1442362841193795593",
+                    "location": "此心安处是吾乡",
+                    "name": "楠•理子",
+                    "pinned_tweet_id": "1669604468877565952",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1791833882444353536/SRl_9Z3V_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8067,
+                      "following_count": 1543,
+                      "tweet_count": 54547,
+                      "listed_count": 31,
+                      "like_count": 112860
+                    },
+                    "url": "https://t.co/n7zJdOnlgI",
+                    "username": "kusunoki_riko",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808390919672258890",
+                    "created_at": "2024-07-03T06:45:46.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T07:45:46.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808391667092787381"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "kusunoki_riko",
+                          "id": "1442362841193795593"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808391667092787381",
+                    "in_reply_to_user_id": "1442362841193795593",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808390919672258890"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@kusunoki_riko 食肉动物都不好吃吧"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1808390912361521152"
+                      ]
+                    },
+                    "author_id": "1442362841193795593",
+                    "conversation_id": "1808390919672258890",
+                    "created_at": "2024-07-03T06:42:48.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-03T07:42:48.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808390919672258890"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 22,
+                          "end": 45,
+                          "url": "https://t.co/CF67JSJI26",
+                          "expanded_url": "https://twitter.com/kusunoki_riko/status/1808390919672258890/photo/1",
+                          "display_url": "pic.twitter.com/CF67JSJI26",
+                          "media_key": "3_1808390912361521152"
+                        },
+                        {
+                          "start": 46,
+                          "end": 69,
+                          "url": "https://t.co/Tu29DJ9XPX",
+                          "expanded_url": "https://twitter.com/kusunoki_riko/status/1806637540017144015",
+                          "display_url": "x.com/kusunoki_riko/…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808390919672258890",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 12
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1806637540017144015"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "北京有人组团来吃嘛qwq\n一两个人人家不卖 https://t.co/CF67JSJI26 https://t.co/Tu29DJ9XPX"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1808390919672258890",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808390919672258890",
+                "created_at": "2024-07-03T06:45:46.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-03T07:45:46.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808391667092787381"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "kusunoki_riko",
+                      "id": "1442362841193795593"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1808391667092787381",
+                "in_reply_to_user_id": "1442362841193795593",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1808390919672258890"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@kusunoki_riko 食肉动物都不好吃吧"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1807749310538547655",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7355,
+                      "following_count": 347,
+                      "tweet_count": 8538,
+                      "listed_count": 24,
+                      "like_count": 5284
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-09-27T05:38:10.000Z",
+                    "description": "为你明灯三千，为你花开满城： @Suzushirochika\n || \n旧墨已为陈迹，新章展卷待书\n || \n在这里，你可能看到不限于以下内容：①暴论  ②情绪宣泄  ③意义不明  ④日常  ⑤凡尔赛",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/n7zJdOnlgI",
+                            "expanded_url": "https://t.me/kusunoki_riko",
+                            "display_url": "t.me/kusunoki_riko"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 15,
+                            "end": 30,
+                            "username": "Suzushirochika"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1442362841193795593",
+                    "location": "此心安处是吾乡",
+                    "name": "楠•理子",
+                    "pinned_tweet_id": "1669604468877565952",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1791833882444353536/SRl_9Z3V_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8067,
+                      "following_count": 1543,
+                      "tweet_count": 54547,
+                      "listed_count": 31,
+                      "like_count": 112860
+                    },
+                    "url": "https://t.co/n7zJdOnlgI",
+                    "username": "kusunoki_riko",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808390919672258890",
+                    "created_at": "2024-07-03T06:45:46.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T07:45:46.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808391667092787381"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "kusunoki_riko",
+                          "id": "1442362841193795593"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808391667092787381",
+                    "in_reply_to_user_id": "1442362841193795593",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808390919672258890"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@kusunoki_riko 食肉动物都不好吃吧"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1808390912361521152"
+                      ]
+                    },
+                    "author_id": "1442362841193795593",
+                    "conversation_id": "1808390919672258890",
+                    "created_at": "2024-07-03T06:42:48.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-03T07:42:48.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808390919672258890"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 22,
+                          "end": 45,
+                          "url": "https://t.co/CF67JSJI26",
+                          "expanded_url": "https://twitter.com/kusunoki_riko/status/1808390919672258890/photo/1",
+                          "display_url": "pic.twitter.com/CF67JSJI26",
+                          "media_key": "3_1808390912361521152"
+                        },
+                        {
+                          "start": 46,
+                          "end": 69,
+                          "url": "https://t.co/Tu29DJ9XPX",
+                          "expanded_url": "https://twitter.com/kusunoki_riko/status/1806637540017144015",
+                          "display_url": "x.com/kusunoki_riko/…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808390919672258890",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 12
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1806637540017144015"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "北京有人组团来吃嘛qwq\n一两个人人家不卖 https://t.co/CF67JSJI26 https://t.co/Tu29DJ9XPX"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

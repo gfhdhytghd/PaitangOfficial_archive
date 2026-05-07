@@ -1,0 +1,838 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1921988160407457916",
+    "created_at": "2025-05-13T14:53:21.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-13T15:53:21.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1922304159899890136"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "000_akiko",
+          "id": "1164086738261700610"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1922304159899890136",
+    "in_reply_to_user_id": "1164086738261700610",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1922303863081549911"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@000_akiko 混合"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 137,
+                "end": 151,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 Hanshirō Tsugumo",
+        "pinned_tweet_id": "1921606596347494759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9095,
+          "following_count": 362,
+          "tweet_count": 12291,
+          "listed_count": 25,
+          "like_count": 7276,
+          "media_count": 1491
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2019-08-21T08:08:11.000Z",
+        "description": "INTP/ADHD已确诊/可爱的女孩子欢迎互fo/不键政的mtf也OK 键政杠精勿扰 看黄男拉黑",
+        "id": "1164086738261700610",
+        "location": "Hubei",
+        "name": "あきこ🔪",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811451238179045376/fmAT5wYp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 232,
+          "tweet_count": 1113,
+          "listed_count": 2,
+          "like_count": 9935,
+          "media_count": 46
+        },
+        "username": "000_akiko",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1921988160407457916",
+        "created_at": "2025-05-13T14:53:21.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-13T15:53:21.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1922304159899890136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "000_akiko",
+              "id": "1164086738261700610"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1922304159899890136",
+        "in_reply_to_user_id": "1164086738261700610",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1922303863081549911"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@000_akiko 混合"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1164086738261700610",
+        "conversation_id": "1921988160407457916",
+        "created_at": "2025-05-13T14:52:10.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-13T15:52:10.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1922303863081549911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1922303863081549911",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1922288252087648700"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 等等也就是说1.0和2.0都是游离碱？我赶紧去把剩的2.0冻起来"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1922288252087648700": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:51:39Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1922288252087648700",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1921988160407457916",
+                "created_at": "2025-05-13T13:50:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-13T14:50:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1922288252087648700"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "000_akiko",
+                      "id": "1164086738261700610"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1922288252087648700",
+                "in_reply_to_user_id": "1164086738261700610",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1922283024806232138"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@000_akiko 那要到暑假以后了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9095,
+                      "following_count": 362,
+                      "tweet_count": 12290,
+                      "listed_count": 25,
+                      "like_count": 7275,
+                      "media_count": 1491
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2019-08-21T08:08:11.000Z",
+                    "description": "INTP/ADHD已确诊/可爱的女孩子欢迎互fo/不键政的mtf也OK 键政杠精勿扰 看黄男拉黑",
+                    "id": "1164086738261700610",
+                    "location": "Hubei",
+                    "name": "あきこ🔪",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1811451238179045376/fmAT5wYp_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 97,
+                      "following_count": 232,
+                      "tweet_count": 1111,
+                      "listed_count": 2,
+                      "like_count": 9934,
+                      "media_count": 46
+                    },
+                    "username": "000_akiko",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1921988160407457916",
+                    "created_at": "2025-05-13T13:50:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T14:50:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922288252087648700"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "000_akiko",
+                          "id": "1164086738261700610"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922288252087648700",
+                    "in_reply_to_user_id": "1164086738261700610",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1922283024806232138"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@000_akiko 那要到暑假以后了"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1164086738261700610",
+                    "conversation_id": "1921988160407457916",
+                    "created_at": "2025-05-13T13:29:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T14:29:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922283024806232138"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922283024806232138",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1921988160407457916"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 那我等片剂出来再买啦"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1922283024806232138",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1921988160407457916",
+                "created_at": "2025-05-13T13:50:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-13T14:50:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1922288252087648700"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "000_akiko",
+                      "id": "1164086738261700610"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1922288252087648700",
+                "in_reply_to_user_id": "1164086738261700610",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1922283024806232138"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@000_akiko 那要到暑假以后了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9095,
+                      "following_count": 362,
+                      "tweet_count": 12290,
+                      "listed_count": 25,
+                      "like_count": 7275,
+                      "media_count": 1491
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2019-08-21T08:08:11.000Z",
+                    "description": "INTP/ADHD已确诊/可爱的女孩子欢迎互fo/不键政的mtf也OK 键政杠精勿扰 看黄男拉黑",
+                    "id": "1164086738261700610",
+                    "location": "Hubei",
+                    "name": "あきこ🔪",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1811451238179045376/fmAT5wYp_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 97,
+                      "following_count": 232,
+                      "tweet_count": 1111,
+                      "listed_count": 2,
+                      "like_count": 9934,
+                      "media_count": 46
+                    },
+                    "username": "000_akiko",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1921988160407457916",
+                    "created_at": "2025-05-13T13:50:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T14:50:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922288252087648700"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "000_akiko",
+                          "id": "1164086738261700610"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922288252087648700",
+                    "in_reply_to_user_id": "1164086738261700610",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1922283024806232138"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@000_akiko 那要到暑假以后了"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1164086738261700610",
+                    "conversation_id": "1921988160407457916",
+                    "created_at": "2025-05-13T13:29:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T14:29:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922283024806232138"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922283024806232138",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1921988160407457916"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 那我等片剂出来再买啦"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1921988160407457916",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1921988160407457916",
+                "created_at": "2025-05-12T18:06:59.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-12T19:06:59.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1921990503538569620"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1921990503538569620",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1921988160407457916"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "我要把ipph生产工艺迭代1000次！"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9096,
+                      "following_count": 362,
+                      "tweet_count": 12265,
+                      "listed_count": 25,
+                      "like_count": 7261,
+                      "media_count": 1490
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1921988160407457916",
+                    "created_at": "2025-05-12T18:06:59.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-12T19:06:59.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1921990503538569620"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1921990503538569620",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1921988160407457916"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "我要把ipph生产工艺迭代1000次！"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1921988160407457916",
+                    "created_at": "2025-05-12T17:57:40.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-12T18:57:40.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1921988160407457916"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1921988160407457916",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 4,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 42
+                    },
+                    "reply_settings": "everyone",
+                    "text": "無極3.0 IPPH3.0將发布，推倒重来的全新工艺，并且将全部为盐酸盐形式的，无需苛刻的保存条件\n\n但是同时会保留IPPH2.0（游离碱）避免过度刺激鼻腔\n\nIPPH3.0将可能是片剂形式的 这极大延长了保存时间和避免失活\n\n另外两种其他剂型 敬请期待周末Space的发布会"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

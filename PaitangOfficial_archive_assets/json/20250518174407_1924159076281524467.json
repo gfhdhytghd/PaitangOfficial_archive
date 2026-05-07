@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1924057610762039568",
+    "created_at": "2025-05-18T17:44:07.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-18T18:44:07.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1924159076281524467"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "_Camano_Diana_",
+          "id": "1470943033365438470"
+        },
+        {
+          "start": 16,
+          "end": 25,
+          "username": "yuu00401",
+          "id": "1554424317483655175"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1924159076281524467",
+    "in_reply_to_user_id": "1470943033365438470",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1924092624123871402"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_Camano_Diana_ @yuu00401 我是其中之一吗"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 137,
+                "end": 151,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 Hanshirō Tsugumo",
+        "pinned_tweet_id": "1921606596347494759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9096,
+          "following_count": 364,
+          "tweet_count": 12332,
+          "listed_count": 25,
+          "like_count": 7325,
+          "media_count": 1494
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-12-15T02:25:55.000Z",
+        "description": "酷儿🏳️‍⚧️ 禅学家 反孔精英 嘉心糖专政 生态主义❄️",
+        "id": "1470943033365438470",
+        "location": "Pacific Temperate Rainforest",
+        "name": "枫糖小然",
+        "pinned_tweet_id": "1663076707853541376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1901482275491180544/Z1RmW6Kb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2801,
+          "following_count": 897,
+          "tweet_count": 16563,
+          "listed_count": 11,
+          "like_count": 24500,
+          "media_count": 1254
+        },
+        "username": "_Camano_Diana_",
+        "verified": false
+      },
+      {
+        "created_at": "2022-08-02T11:10:23.000Z",
+        "description": "碎碎念晚期",
+        "id": "1554424317483655175",
+        "location": "拉尼亚凯亚超星系",
+        "name": "yuu🎀",
+        "pinned_tweet_id": "1924135688553070741",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1848599077329756160/QtNPMZSe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3065,
+          "following_count": 683,
+          "tweet_count": 28670,
+          "listed_count": 5,
+          "like_count": 64315,
+          "media_count": 1987
+        },
+        "username": "yuu00401",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1924057610762039568",
+        "created_at": "2025-05-18T17:44:07.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-18T18:44:07.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1924159076281524467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "_Camano_Diana_",
+              "id": "1470943033365438470"
+            },
+            {
+              "start": 16,
+              "end": 25,
+              "username": "yuu00401",
+              "id": "1554424317483655175"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1924159076281524467",
+        "in_reply_to_user_id": "1470943033365438470",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1924092624123871402"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_Camano_Diana_ @yuu00401 我是其中之一吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1470943033365438470",
+        "conversation_id": "1924057610762039568",
+        "created_at": "2025-05-18T13:20:04.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-18T14:20:04.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1924092624123871402"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "yuu00401",
+              "id": "1554424317483655175"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1924092624123871402",
+        "in_reply_to_user_id": "1554424317483655175",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 9,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 212
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1924057610762039568"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuu00401 这两年据我观察，大多数X友，上岸了就当日子人，没上岸就当键政人👀"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1924057610762039568": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:49:49Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1924057610762039568",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1924057610762039568",
+                "created_at": "2025-05-18T11:00:56.000Z",
+                "reply_settings": "everyone",
+                "lang": "zh",
+                "author_id": "1554424317483655175",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-18T12:00:56.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1924057610762039568"
+                ],
+                "public_metrics": {
+                  "retweet_count": 1,
+                  "reply_count": 20,
+                  "like_count": 119,
+                  "quote_count": 0,
+                  "bookmark_count": 1,
+                  "impression_count": 5883
+                },
+                "possibly_sensitive": false,
+                "conversation_id": "1924057610762039568",
+                "text": "我将脱离键政人，加入日子人这个更权威的圈子（"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "description": "原来我走了那么远，远到那些无话不谈，渐渐听不清了",
+                    "name": "yuu🎀",
+                    "location": "拉尼亚凯亚超星系",
+                    "id": "1554424317483655175",
+                    "public_metrics": {
+                      "followers_count": 4014,
+                      "following_count": 767,
+                      "tweet_count": 34635,
+                      "listed_count": 6,
+                      "like_count": 73424,
+                      "media_count": 2347
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1931386075710365696/hZ7z3fLj_normal.jpg",
+                    "verified": false,
+                    "created_at": "2022-08-02T11:10:23.000Z",
+                    "username": "yuu00401",
+                    "protected": false
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,645 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1873747075864932456",
+    "created_at": "2024-12-30T15:09:42.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-30T16:09:42.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1873748302912733653"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1873748302912733653",
+    "in_reply_to_user_id": "1650760116918943744",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1873748199086895475"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yusanyyy8 🤢🤢🤮🤮🤮🤮🤑"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "有利他林合法替代品，有大量高性价比促智药、抗抑郁药（抗抑郁促智双效）、不销售任何非法产品想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️Ye經理不是利他林",
+        "pinned_tweet_id": "1871958384796418049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8444,
+          "following_count": 329,
+          "tweet_count": 10582,
+          "listed_count": 24,
+          "like_count": 5889,
+          "media_count": 1259
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "@minamiovo233\n我事南酱",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/OXuM4vbTaK",
+                "expanded_url": "http://xnmoe.com",
+                "display_url": "xnmoe.com"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 0,
+                "end": 13,
+                "username": "minamiovo233"
+              }
+            ]
+          }
+        },
+        "id": "1650760116918943744",
+        "location": "   ",
+        "name": "TFEI终端机",
+        "pinned_tweet_id": "1861045420178472963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 3519,
+          "following_count": 961,
+          "tweet_count": 8937,
+          "listed_count": 5,
+          "like_count": 44543,
+          "media_count": 318
+        },
+        "url": "https://t.co/OXuM4vbTaK",
+        "username": "yusanyyy8",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1873747075864932456",
+        "created_at": "2024-12-30T15:09:42.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-30T16:09:42.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1873748302912733653"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1873748302912733653",
+        "in_reply_to_user_id": "1650760116918943744",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1873748199086895475"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yusanyyy8 🤢🤢🤮🤮🤮🤮🤑"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1873748199086895475",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1873748199086895475",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1873748199086895475].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1873748199086895475": {
+        "version": 1,
+        "fetched_at": "2026-05-07T13:32:43Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1873747891476648073",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1873747075864932456",
+                "created_at": "2024-12-30T15:08:04.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-30T16:08:04.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1873747891476648073"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1873747891476648073",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1873747075864932456"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 哪个傻逼给你提的建议\n\n这个傻逼一定是上过高中的"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "有利他林合法替代品，有大量高性价比促智药、抗抑郁药（抗抑郁促智双效）、不销售任何非法产品想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️Ye經理不是利他林",
+                    "pinned_tweet_id": "1871958384796418049",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8444,
+                      "following_count": 329,
+                      "tweet_count": 10581,
+                      "listed_count": 24,
+                      "like_count": 5889,
+                      "media_count": 1259
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "@minamiovo233\n我事南酱",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/OXuM4vbTaK",
+                            "expanded_url": "http://xnmoe.com",
+                            "display_url": "xnmoe.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 0,
+                            "end": 13,
+                            "username": "minamiovo233"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1650760116918943744",
+                    "location": "   ",
+                    "name": "TFEI终端机",
+                    "pinned_tweet_id": "1861045420178472963",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3520,
+                      "following_count": 961,
+                      "tweet_count": 8937,
+                      "listed_count": 5,
+                      "like_count": 44541,
+                      "media_count": 318
+                    },
+                    "url": "https://t.co/OXuM4vbTaK",
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1873747075864932456",
+                    "created_at": "2024-12-30T15:08:04.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-30T16:08:04.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1873747891476648073"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1873747891476648073",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1873747075864932456"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 哪个傻逼给你提的建议\n\n这个傻逼一定是上过高中的"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1873747075864932456",
+                    "created_at": "2024-12-30T15:04:50.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-30T16:04:50.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1873747075864932456"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1873747075864932456",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 16
+                    },
+                    "reply_settings": "everyone",
+                    "text": "复盘了一下我觉得我真的不适合社交 虽然OO建议我多和同学来往 但是我苯人和人说话真的累 我要耗费超出普通人的精力想我该做什么 二是我身体不好玩不动 通宵直接感冒了 并且我很想休息但是这些人没有丝毫想停下来的想法😢我觉得和同学出去玩也没有提高我苯人的社交能力和存在感 🤓"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1873747075864932456",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1873747075864932456",
+                "created_at": "2024-12-30T15:08:04.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-30T16:08:04.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1873747891476648073"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1873747891476648073",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1873747075864932456"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 哪个傻逼给你提的建议\n\n这个傻逼一定是上过高中的"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "有利他林合法替代品，有大量高性价比促智药、抗抑郁药（抗抑郁促智双效）、不销售任何非法产品想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️Ye經理不是利他林",
+                    "pinned_tweet_id": "1871958384796418049",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8444,
+                      "following_count": 329,
+                      "tweet_count": 10581,
+                      "listed_count": 24,
+                      "like_count": 5889,
+                      "media_count": 1259
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "@minamiovo233\n我事南酱",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/OXuM4vbTaK",
+                            "expanded_url": "http://xnmoe.com",
+                            "display_url": "xnmoe.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 0,
+                            "end": 13,
+                            "username": "minamiovo233"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1650760116918943744",
+                    "location": "   ",
+                    "name": "TFEI终端机",
+                    "pinned_tweet_id": "1861045420178472963",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3520,
+                      "following_count": 961,
+                      "tweet_count": 8937,
+                      "listed_count": 5,
+                      "like_count": 44541,
+                      "media_count": 318
+                    },
+                    "url": "https://t.co/OXuM4vbTaK",
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1873747075864932456",
+                    "created_at": "2024-12-30T15:08:04.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-30T16:08:04.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1873747891476648073"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1873747891476648073",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1873747075864932456"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 哪个傻逼给你提的建议\n\n这个傻逼一定是上过高中的"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1873747075864932456",
+                    "created_at": "2024-12-30T15:04:50.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-30T16:04:50.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1873747075864932456"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1873747075864932456",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 16
+                    },
+                    "reply_settings": "everyone",
+                    "text": "复盘了一下我觉得我真的不适合社交 虽然OO建议我多和同学来往 但是我苯人和人说话真的累 我要耗费超出普通人的精力想我该做什么 二是我身体不好玩不动 通宵直接感冒了 并且我很想休息但是这些人没有丝毫想停下来的想法😢我觉得和同学出去玩也没有提高我苯人的社交能力和存在感 🤓"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1873748199086895475",
+          "message": "./.env: Could not find tweet with id: [1873748199086895475]. ./env.pale-fire: Could not find tweet with id: [1873748199086895475]. Wayback fallback: Wayback fallback did not find archived JSON for tweet id 1873748199086895475."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1873748199086895475"
+        }
+      }
+    }
+  }
+}

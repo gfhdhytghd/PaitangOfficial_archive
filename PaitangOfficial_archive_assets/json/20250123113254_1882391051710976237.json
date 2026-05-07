@@ -1,0 +1,731 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1882276356039557401",
+    "created_at": "2025-01-23T11:32:54.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-01-23T12:32:54.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1882391051710976237"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "yuu00401",
+          "id": "1554424317483655175"
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1882391051710976237",
+    "in_reply_to_user_id": "1554424317483655175",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1882298908518547760"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuu00401 @yusanyyy8 你要想想，人家美国工人一天工资也是1-2千这样\n\n就人家一天工资买一个月的BluePrint，这不合理吗😋\n\n而且人家美国人在美国买不用进口税 长途邮费什么的 也就160USD一个月"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 84,
+                "end": 98,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "Nootropic/向知性藥",
+        "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+        "pinned_tweet_id": "1880185003746943468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8533,
+          "following_count": 362,
+          "tweet_count": 11099,
+          "listed_count": 25,
+          "like_count": 6220,
+          "media_count": 1344
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2022-08-02T11:10:23.000Z",
+        "description": "时光啊就像潮水，带来一切，又送走一切",
+        "id": "1554424317483655175",
+        "location": "拉尼亚凯亚超星系",
+        "name": "yuu🎀",
+        "pinned_tweet_id": "1882366157057065417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1848599077329756160/QtNPMZSe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2680,
+          "following_count": 623,
+          "tweet_count": 25388,
+          "listed_count": 3,
+          "like_count": 57411,
+          "media_count": 1843
+        },
+        "username": "yuu00401",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "我是仓鼠，你是谁啊@minamiovo233",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/ZnwIMvwZVc",
+                "expanded_url": "http://xnmoe.com",
+                "display_url": "xnmoe.com"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 9,
+                "end": 22,
+                "username": "minamiovo233"
+              }
+            ]
+          }
+        },
+        "id": "1650760116918943744",
+        "location": "   ",
+        "name": "TFEI终端机",
+        "pinned_tweet_id": "1861045420178472963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3582,
+          "following_count": 986,
+          "tweet_count": 9337,
+          "listed_count": 5,
+          "like_count": 46241,
+          "media_count": 354
+        },
+        "url": "https://t.co/ZnwIMvwZVc",
+        "username": "yusanyyy8",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1882276356039557401",
+        "created_at": "2025-01-23T11:32:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-01-23T12:32:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1882391051710976237"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "yuu00401",
+              "id": "1554424317483655175"
+            },
+            {
+              "start": 10,
+              "end": 20,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1882391051710976237",
+        "in_reply_to_user_id": "1554424317483655175",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1882298908518547760"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuu00401 @yusanyyy8 你要想想，人家美国工人一天工资也是1-2千这样\n\n就人家一天工资买一个月的BluePrint，这不合理吗😋\n\n而且人家美国人在美国买不用进口税 长途邮费什么的 也就160USD一个月"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554424317483655175",
+        "conversation_id": "1882276356039557401",
+        "created_at": "2025-01-23T05:26:45.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-01-23T06:26:45.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1882298908518547760"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1882298908518547760",
+        "in_reply_to_user_id": "1650760116918943744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1882295527100092754"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yusanyyy8 买不起哈哈哈哈"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1882295527100092754": {
+        "version": 1,
+        "fetched_at": "2026-05-07T12:27:57Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1882295527100092754",
+            "source": "wayback:20250123051319:https://twitter.com/yusanyyy8/status/1882295527100092754",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1650760116918943744",
+                "conversation_id": "1882276356039557401",
+                "created_at": "2025-01-23T05:13:19.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-01-23T06:13:19.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1882295527100092754"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 9,
+                      "username": "yuu00401",
+                      "id": "1554424317483655175"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1882295527100092754",
+                "in_reply_to_user_id": "1554424317483655175",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1882276356039557401"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yuu00401 来中国开网店来了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "我是仓鼠，你是谁啊@minamiovo233",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/ZnwIMvwZVc",
+                            "expanded_url": "http://xnmoe.com",
+                            "display_url": "xnmoe.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 9,
+                            "end": 22,
+                            "username": "minamiovo233"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1650760116918943744",
+                    "location": "   ",
+                    "name": "TFEI终端机",
+                    "pinned_tweet_id": "1861045420178472963",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3581,
+                      "following_count": 986,
+                      "tweet_count": 9330,
+                      "listed_count": 5,
+                      "like_count": 46210,
+                      "media_count": 354
+                    },
+                    "url": "https://t.co/ZnwIMvwZVc",
+                    "username": "yusanyyy8",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-08-02T11:10:23.000Z",
+                    "description": "时光啊就像潮水，带来一切，又送走一切",
+                    "id": "1554424317483655175",
+                    "location": "拉尼亚凯亚超星系",
+                    "name": "yuu🎀",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1848599077329756160/QtNPMZSe_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2680,
+                      "following_count": 622,
+                      "tweet_count": 25364,
+                      "listed_count": 3,
+                      "like_count": 57365,
+                      "media_count": 1843
+                    },
+                    "username": "yuu00401",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1882276356039557401",
+                    "created_at": "2025-01-23T05:13:19.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-01-23T06:13:19.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1882295527100092754"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 9,
+                          "username": "yuu00401",
+                          "id": "1554424317483655175"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1882295527100092754",
+                    "in_reply_to_user_id": "1554424317483655175",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1882276356039557401"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yuu00401 来中国开网店来了"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1554424317483655175",
+                    "conversation_id": "1882276356039557401",
+                    "created_at": "2025-01-23T03:57:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-01-23T04:57:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1882276356039557401"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 20,
+                          "end": 43,
+                          "url": "https://t.co/BaiaVRVhw6",
+                          "expanded_url": "https://twitter.com/bryan_johnson/status/1866832888605598099",
+                          "display_url": "x.com/bryan_johnson/…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1882276356039557401",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 7,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 169
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1866832888605598099"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "以后应该会有项运动，生物标志极限运动。 https://t.co/BaiaVRVhw6"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1882276356039557401",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1882276356039557401",
+                "possibly_sensitive": false,
+                "text": "以后应该会有项运动，生物标志极限运动。 https://t.co/BaiaVRVhw6",
+                "lang": "zh",
+                "conversation_id": "1882276356039557401",
+                "edit_history_tweet_ids": [
+                  "1882276356039557401"
+                ],
+                "created_at": "2025-01-23T03:57:08.000Z",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 20,
+                      "end": 43,
+                      "url": "https://t.co/BaiaVRVhw6",
+                      "expanded_url": "https://twitter.com/bryan_johnson/status/1866832888605598099",
+                      "display_url": "x.com/bryan_johnson/…"
+                    }
+                  ]
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-01-23T04:57:08.000Z"
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 3,
+                  "like_count": 8,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 838
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1866832888605598099"
+                  }
+                ],
+                "author_id": "1554424317483655175",
+                "reply_settings": "everyone"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "username": "yuu00401",
+                    "location": "拉尼亚凯亚超星系",
+                    "description": "原来我走了那么远，远到那些无话不谈，渐渐听不清了",
+                    "public_metrics": {
+                      "followers_count": 4013,
+                      "following_count": 767,
+                      "tweet_count": 34637,
+                      "listed_count": 6,
+                      "like_count": 73427,
+                      "media_count": 2347
+                    },
+                    "protected": false,
+                    "verified": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1931386075710365696/hZ7z3fLj_normal.jpg",
+                    "id": "1554424317483655175",
+                    "created_at": "2022-08-02T11:10:23.000Z",
+                    "name": "yuu🎀"
+                  },
+                  {
+                    "username": "bryan_johnson",
+                    "location": "LA",
+                    "description": "Conquering death will be humanity’s greatest achievement.",
+                    "public_metrics": {
+                      "followers_count": 1106947,
+                      "following_count": 707,
+                      "tweet_count": 15357,
+                      "listed_count": 4130,
+                      "like_count": 5941,
+                      "media_count": 2931
+                    },
+                    "protected": false,
+                    "verified": false,
+                    "url": "https://t.co/yxKZrDmkY9",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1888004001872101378/jVNJQ-iu_normal.jpg",
+                    "id": "17468569",
+                    "created_at": "2008-11-18T19:15:16.000Z",
+                    "name": "Bryan Johnson",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/yxKZrDmkY9",
+                            "expanded_url": "https://bryanjohnson.komi.io/",
+                            "display_url": "bryanjohnson.komi.io"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "tweets": [
+                  {
+                    "id": "1866832888605598099",
+                    "possibly_sensitive": false,
+                    "attachments": {
+                      "media_keys": [
+                        "3_1866832878727991296"
+                      ]
+                    },
+                    "text": "On @netflix Jan 1\n\n2025 is the year of don’t die https://t.co/RJosMclnJb",
+                    "lang": "en",
+                    "conversation_id": "1866832888605598099",
+                    "edit_history_tweet_ids": [
+                      "1866832888605598099"
+                    ],
+                    "created_at": "2024-12-11T13:10:19.000Z",
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 49,
+                          "end": 72,
+                          "url": "https://t.co/RJosMclnJb",
+                          "expanded_url": "https://x.com/bryan_johnson/status/1866832888605598099/photo/1",
+                          "display_url": "pic.x.com/RJosMclnJb",
+                          "media_key": "3_1866832878727991296"
+                        }
+                      ],
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 11,
+                          "username": "netflix",
+                          "id": "16573941"
+                        }
+                      ]
+                    },
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-11T14:10:19.000Z"
+                    },
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "45",
+                          "name": "Brand Vertical",
+                          "description": "Top level entities that describe a Brands industry"
+                        },
+                        "entity": {
+                          "id": "781974597310615553",
+                          "name": "Entertainment"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "30",
+                          "name": "Entities [Entity Service]",
+                          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                        },
+                        "entity": {
+                          "id": "781974597105094656",
+                          "name": "TV/Movies Related - Entertainment"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10026367762",
+                          "name": "Netflix"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10026367762",
+                          "name": "Netflix"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "1196447585004736512",
+                          "name": "Entertainment industry"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "1397573214239289349",
+                          "name": "TV streaming services"
+                        }
+                      }
+                    ],
+                    "public_metrics": {
+                      "retweet_count": 1507,
+                      "reply_count": 2026,
+                      "like_count": 29981,
+                      "quote_count": 738,
+                      "bookmark_count": 5633,
+                      "impression_count": 10924724
+                    },
+                    "author_id": "17468569",
+                    "reply_settings": "everyone"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

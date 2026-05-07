@@ -1,0 +1,667 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1833741951256133775",
+    "created_at": "2024-09-11T10:21:25.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-11T11:21:25.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1833813087419568419"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "Noce_I_Aeon",
+          "id": "1812056324567691264"
+        },
+        {
+          "start": 13,
+          "end": 27,
+          "username": "zqtlovekris99",
+          "id": "1390652924481527810"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1833813087419568419",
+    "in_reply_to_user_id": "1812056324567691264",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1833811772203294901"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Noce_I_Aeon @zqtlovekris99 👈🤣"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8141,
+          "following_count": 399,
+          "tweet_count": 9500,
+          "listed_count": 24,
+          "like_count": 5494
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-07-13T09:27:57.000Z",
+        "description": "帝国正太小老鼠～🐭",
+        "id": "1812056324567691264",
+        "name": "王靖尧🗽💎🪬",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1812056505325068288/Cd3EsGzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 136,
+          "tweet_count": 776,
+          "listed_count": 0,
+          "like_count": 11774
+        },
+        "username": "Noce_I_Aeon",
+        "verified": false
+      },
+      {
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "猫蜻蜓/猫咪四叶草/🐱🍀 翻车顺女 | HRT 2023.05.29 | OD💊软件名是PsychonautWiki Journal | 里号 @RinkokoroQwQ 只通过认识人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Svj1Xc1cJ0",
+                "expanded_url": "http://t.me/RinNeKokoTonbo",
+                "display_url": "t.me/RinNeKokoTonbo"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 72,
+                "end": 85,
+                "username": "RinkokoroQwQ"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "location": "They/them",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4364,
+          "following_count": 517,
+          "tweet_count": 10594,
+          "listed_count": 5,
+          "like_count": 13779
+        },
+        "url": "https://t.co/Svj1Xc1cJ0",
+        "username": "zqtlovekris99",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1833741951256133775",
+        "created_at": "2024-09-11T10:21:25.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-11T11:21:25.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1833813087419568419"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "Noce_I_Aeon",
+              "id": "1812056324567691264"
+            },
+            {
+              "start": 13,
+              "end": 27,
+              "username": "zqtlovekris99",
+              "id": "1390652924481527810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1833813087419568419",
+        "in_reply_to_user_id": "1812056324567691264",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1833811772203294901"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Noce_I_Aeon @zqtlovekris99 👈🤣"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1812056324567691264",
+        "conversation_id": "1833741951256133775",
+        "created_at": "2024-09-11T10:16:11.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-11T11:16:11.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1833811772203294901"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 31,
+              "username": "zqtlovekris99",
+              "id": "1390652924481527810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1833811772203294901",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1833744525791293819"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @zqtlovekris99 我好想知道我大号咋没得啦。。🥹🌚"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1833744525791293819": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:04:18Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1833744525791293819",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1833741951256133775",
+                "created_at": "2024-09-11T05:48:58.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-09-11T06:48:58.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1833744525791293819"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1833744525791293819",
+                "in_reply_to_user_id": "1390652924481527810",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1833741951256133775"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@zqtlovekris99 牢马：讨厌侉子😡"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD和抑郁症患者的耶稣",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1826563567556121041",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8140,
+                      "following_count": 400,
+                      "tweet_count": 9496,
+                      "listed_count": 24,
+                      "like_count": 5488
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "猫蜻蜓/猫咪四叶草/🐱🍀 翻车顺女 | HRT 2023.05.29 | OD💊软件名是PsychonautWiki Journal | 里号 @RinkokoroQwQ 只通过认识人",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Svj1Xc1cJ0",
+                            "expanded_url": "http://t.me/RinNeKokoTonbo",
+                            "display_url": "t.me/RinNeKokoTonbo"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 72,
+                            "end": 85,
+                            "username": "RinkokoroQwQ"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4363,
+                      "following_count": 516,
+                      "tweet_count": 10584,
+                      "listed_count": 5,
+                      "like_count": 13774
+                    },
+                    "url": "https://t.co/Svj1Xc1cJ0",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1833741951256133775",
+                    "created_at": "2024-09-11T05:48:58.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-09-11T06:48:58.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1833744525791293819"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1833744525791293819",
+                    "in_reply_to_user_id": "1390652924481527810",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1833741951256133775"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@zqtlovekris99 牢马：讨厌侉子😡"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1833741941525397504"
+                      ]
+                    },
+                    "author_id": "1390652924481527810",
+                    "conversation_id": "1833741951256133775",
+                    "created_at": "2024-09-11T05:38:45.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-09-11T06:38:45.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1833741951256133775"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 12,
+                          "end": 35,
+                          "url": "https://t.co/ZhtrFOdimS",
+                          "expanded_url": "https://twitter.com/zqtlovekris99/status/1833741951256133775/photo/1",
+                          "display_url": "pic.x.com/zhtrfodims",
+                          "media_key": "3_1833741941525397504"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1833741951256133775",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 12
+                    },
+                    "reply_settings": "everyone",
+                    "text": "马斯克：我告诉你为什么 https://t.co/ZhtrFOdimS"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1833741951256133775",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1833741951256133775",
+                "created_at": "2024-09-11T05:48:58.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-09-11T06:48:58.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1833744525791293819"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1833744525791293819",
+                "in_reply_to_user_id": "1390652924481527810",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1833741951256133775"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@zqtlovekris99 牢马：讨厌侉子😡"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD和抑郁症患者的耶稣",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1826563567556121041",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8140,
+                      "following_count": 400,
+                      "tweet_count": 9496,
+                      "listed_count": 24,
+                      "like_count": 5488
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "猫蜻蜓/猫咪四叶草/🐱🍀 翻车顺女 | HRT 2023.05.29 | OD💊软件名是PsychonautWiki Journal | 里号 @RinkokoroQwQ 只通过认识人",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/Svj1Xc1cJ0",
+                            "expanded_url": "http://t.me/RinNeKokoTonbo",
+                            "display_url": "t.me/RinNeKokoTonbo"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 72,
+                            "end": 85,
+                            "username": "RinkokoroQwQ"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4363,
+                      "following_count": 516,
+                      "tweet_count": 10584,
+                      "listed_count": 5,
+                      "like_count": 13774
+                    },
+                    "url": "https://t.co/Svj1Xc1cJ0",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1833741951256133775",
+                    "created_at": "2024-09-11T05:48:58.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-09-11T06:48:58.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1833744525791293819"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1833744525791293819",
+                    "in_reply_to_user_id": "1390652924481527810",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1833741951256133775"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@zqtlovekris99 牢马：讨厌侉子😡"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1833741941525397504"
+                      ]
+                    },
+                    "author_id": "1390652924481527810",
+                    "conversation_id": "1833741951256133775",
+                    "created_at": "2024-09-11T05:38:45.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-09-11T06:38:45.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1833741951256133775"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 12,
+                          "end": 35,
+                          "url": "https://t.co/ZhtrFOdimS",
+                          "expanded_url": "https://twitter.com/zqtlovekris99/status/1833741951256133775/photo/1",
+                          "display_url": "pic.x.com/zhtrfodims",
+                          "media_key": "3_1833741941525397504"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1833741951256133775",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 12
+                    },
+                    "reply_settings": "everyone",
+                    "text": "马斯克：我告诉你为什么 https://t.co/ZhtrFOdimS"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

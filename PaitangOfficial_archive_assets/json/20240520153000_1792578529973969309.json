@@ -1,0 +1,193 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1777165457029783690",
+    "created_at": "2024-05-20T15:30:00.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-20T16:30:00.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1792578529973969309"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "HanyuYu7012",
+          "id": "1600158279367561217"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1792578529973969309",
+    "in_reply_to_user_id": "1600158279367561217",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1792524621486629192"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HanyuYu7012 处理了 稍等"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7005,
+          "following_count": 393,
+          "tweet_count": 7780,
+          "listed_count": 23,
+          "like_count": 5088
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-12-06T16:00:48.000Z",
+        "description": "おひさしぶりだね",
+        "id": "1600158279367561217",
+        "location": "Japan",
+        "name": "修罗雪姬",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1708430408982093824/MY_99en7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 104,
+          "tweet_count": 270,
+          "listed_count": 0,
+          "like_count": 1375
+        },
+        "username": "HanyuYu7012",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1777165457029783690",
+        "created_at": "2024-05-20T15:30:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-20T16:30:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1792578529973969309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "HanyuYu7012",
+              "id": "1600158279367561217"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1792578529973969309",
+        "in_reply_to_user_id": "1600158279367561217",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1792524621486629192"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HanyuYu7012 处理了 稍等"
+      },
+      {
+        "attachments": {},
+        "author_id": "1600158279367561217",
+        "conversation_id": "1777165457029783690",
+        "created_at": "2024-05-20T11:55:47.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-20T12:55:47.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1792524621486629192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1792524621486629192",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1777165457029783690"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 你既然发货了为什么快递官方查不到物流？还是把钱给退了！"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1777165457029783690": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:37:45Z",
+        "max_depth": 63,
+        "posts": [],
+        "terminal_error": {
+          "id": "1777165457029783690",
+          "message": "./.env: Could not find tweet with id: [1777165457029783690]. ./env.pale-fire: Could not find tweet with id: [1777165457029783690]."
+        }
+      }
+    }
+  }
+}

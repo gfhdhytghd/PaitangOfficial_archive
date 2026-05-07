@@ -1,0 +1,778 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1861409990072058236",
+    "created_at": "2024-11-26T14:05:57.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-26T15:05:57.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1861411073586545074"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "han_zi53015",
+          "id": "1756228033558843392"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1861411073586545074",
+    "in_reply_to_user_id": "1756228033558843392",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1861411002065264745"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@han_zi53015 导多了恶名"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 29,
+                "username": "Hagakuru"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8382,
+          "following_count": 332,
+          "tweet_count": 10063,
+          "listed_count": 25,
+          "like_count": 5554
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-10T08:06:25.000Z",
+        "description": "阴暗b罢了（）",
+        "id": "1756228033558843392",
+        "name": "星语",
+        "pinned_tweet_id": "1857289377023774871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 366,
+          "following_count": 411,
+          "tweet_count": 5238,
+          "listed_count": 1,
+          "like_count": 23451
+        },
+        "username": "han_zi53015",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1861409990072058236",
+        "created_at": "2024-11-26T14:05:57.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-26T15:05:57.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1861411073586545074"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "han_zi53015",
+              "id": "1756228033558843392"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1861411073586545074",
+        "in_reply_to_user_id": "1756228033558843392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1861411002065264745"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@han_zi53015 导多了恶名"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1861411002065264745",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1861411002065264745",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1861411002065264745].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1861411002065264745": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:50:12Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1861411002065264745",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "possibly_sensitive": false,
+                "id": "1861411002065264745",
+                "lang": "zh",
+                "created_at": "2024-11-26T14:05:40.000Z",
+                "edit_history_tweet_ids": [
+                  "1861411002065264745"
+                ],
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1861410891591492027"
+                  }
+                ],
+                "in_reply_to_user_id": "1272405078683430913",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-26T15:05:40.000Z"
+                },
+                "text": "@PaitangOfficial 没声音啊",
+                "conversation_id": "1861409990072058236",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "author_id": "1756228033558843392",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 9
+                },
+                "reply_settings": "everyone"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "protected": false,
+                    "name": "星语",
+                    "description": "我将成为我自身唯一的信仰",
+                    "id": "1756228033558843392",
+                    "public_metrics": {
+                      "followers_count": 394,
+                      "following_count": 537,
+                      "tweet_count": 7056,
+                      "listed_count": 1,
+                      "like_count": 29108,
+                      "media_count": 423
+                    },
+                    "verified": false,
+                    "username": "han_zi53015",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+                    "created_at": "2024-02-10T08:06:25.000Z"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1861410891591492027",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1861410891591492027",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1861410891591492027].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1861410891591492027",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1861409990072058236",
+                "created_at": "2024-11-26T14:05:14.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-26T15:05:14.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1861410891591492027"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "han_zi53015",
+                      "id": "1756228033558843392"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1861410891591492027",
+                "in_reply_to_user_id": "1756228033558843392",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1861410827087266014"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@han_zi53015 有啊"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 29,
+                            "username": "Hagakuru"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1848717596360904886",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8382,
+                      "following_count": 332,
+                      "tweet_count": 10062,
+                      "listed_count": 25,
+                      "like_count": 5554
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-02-10T08:06:25.000Z",
+                    "description": "阴暗b罢了（）",
+                    "id": "1756228033558843392",
+                    "name": "星语",
+                    "pinned_tweet_id": "1857289377023774871",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 366,
+                      "following_count": 411,
+                      "tweet_count": 5237,
+                      "listed_count": 1,
+                      "like_count": 23451
+                    },
+                    "username": "han_zi53015",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1861409990072058236",
+                    "created_at": "2024-11-26T14:05:14.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-26T15:05:14.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1861410891591492027"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "han_zi53015",
+                          "id": "1756228033558843392"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1861410891591492027",
+                    "in_reply_to_user_id": "1756228033558843392",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1861410827087266014"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@han_zi53015 有啊"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1861410827087266014",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1861410827087266014",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1861410827087266014].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1861410827087266014",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "lang": "zh",
+                "conversation_id": "1861409990072058236",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-26T15:04:59.000Z"
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 34
+                },
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "id": "1861410827087266014",
+                "author_id": "1756228033558843392",
+                "text": "@PaitangOfficial 怎么没人说话啊（恼）",
+                "created_at": "2024-11-26T14:04:59.000Z",
+                "edit_history_tweet_ids": [
+                  "1861410827087266014"
+                ],
+                "in_reply_to_user_id": "1272405078683430913",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1861409990072058236"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "possibly_sensitive": false
+              },
+              "includes": {
+                "users": [
+                  {
+                    "public_metrics": {
+                      "followers_count": 394,
+                      "following_count": 537,
+                      "tweet_count": 7056,
+                      "listed_count": 1,
+                      "like_count": 29108,
+                      "media_count": 423
+                    },
+                    "username": "han_zi53015",
+                    "id": "1756228033558843392",
+                    "created_at": "2024-02-10T08:06:25.000Z",
+                    "protected": false,
+                    "verified": false,
+                    "description": "我将成为我自身唯一的信仰",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+                    "name": "星语"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1861409990072058236",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1861409990072058236",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1861409990072058236].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1861409990072058236",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1861411348904862136",
+                "created_at": "2024-11-26T14:07:03.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-26T15:07:03.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1861411348904862136"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 19,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 21,
+                      "end": 44,
+                      "url": "https://t.co/J0OMckvxjI",
+                      "expanded_url": "https://x.com/i/spaces/1djGXrOyRBdxZ",
+                      "display_url": "x.com/i/spaces/1djGX…",
+                      "images": [
+                        {
+                          "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=orig",
+                          "width": 1200,
+                          "height": 630
+                        },
+                        {
+                          "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=150x150",
+                          "width": 150,
+                          "height": 150
+                        }
+                      ],
+                      "status": 200,
+                      "title": "Happening now: 叶洪文批斗会",
+                      "description": "🏴☯️葉經理不是利他林’s Space · 0 listening · Where live audio conversations happen",
+                      "unwound_url": "https://twitter.com/i/spaces/1djGXrOyRBdxZ/peek"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1861411348904862136",
+                "lang": "zxx",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 1,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1861409990072058236"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @PaitangOfficial: https://t.co/J0OMckvxjI"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 29,
+                            "username": "Hagakuru"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1848717596360904886",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8382,
+                      "following_count": 332,
+                      "tweet_count": 10065,
+                      "listed_count": 25,
+                      "like_count": 5554
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1861411348904862136",
+                    "created_at": "2024-11-26T14:07:03.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-26T15:07:03.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1861411348904862136"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 19,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 21,
+                          "end": 44,
+                          "url": "https://t.co/J0OMckvxjI",
+                          "expanded_url": "https://x.com/i/spaces/1djGXrOyRBdxZ",
+                          "display_url": "x.com/i/spaces/1djGX…",
+                          "images": [
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=orig",
+                              "width": 1200,
+                              "height": 630
+                            },
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=150x150",
+                              "width": 150,
+                              "height": 150
+                            }
+                          ],
+                          "status": 200,
+                          "title": "Happening now: 叶洪文批斗会",
+                          "description": "🏴☯️葉經理不是利他林’s Space · 0 listening · Where live audio conversations happen",
+                          "unwound_url": "https://twitter.com/i/spaces/1djGXrOyRBdxZ/peek"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1861411348904862136",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1861409990072058236"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @PaitangOfficial: https://t.co/J0OMckvxjI"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1861409990072058236",
+                    "created_at": "2024-11-26T14:01:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-26T15:01:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1861409990072058236"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/J0OMckvxjI",
+                          "expanded_url": "https://x.com/i/spaces/1djGXrOyRBdxZ",
+                          "display_url": "x.com/i/spaces/1djGX…",
+                          "images": [
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=orig",
+                              "width": 1200,
+                              "height": 630
+                            },
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=150x150",
+                              "width": 150,
+                              "height": 150
+                            }
+                          ],
+                          "status": 200,
+                          "title": "Happening now: 叶洪文批斗会",
+                          "description": "🏴☯️葉經理不是利他林’s Space · 0 listening · Where live audio conversations happen",
+                          "unwound_url": "https://twitter.com/i/spaces/1djGXrOyRBdxZ/peek"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1861409990072058236",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 5,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 31
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/J0OMckvxjI"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1808125185759105300",
+    "created_at": "2024-07-02T13:06:52.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": true,
+      "editable_until": "2024-07-02T14:06:52.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1808125185759105300"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "start": 2,
+          "end": 25,
+          "url": "https://t.co/EdV58lTpZL",
+          "expanded_url": "https://twitter.com/jason27873170/status/1807633197447995665",
+          "display_url": "x.com/jason27873170/…"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808125185759105300",
+    "lang": "qst",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "quoted",
+        "id": "1807633197447995665"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "？ https://t.co/EdV58lTpZL"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "邋遢的中年大叔  想和@yusanyyy8过小日子",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 11,
+                "end": 21,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1807749310538547655",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7347,
+          "following_count": 347,
+          "tweet_count": 8530,
+          "listed_count": 24,
+          "like_count": 5286
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2020-07-26T18:18:47.000Z",
+        "description": "我的网站：https://t.co/6xmsUyleEa",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/6xmsUyleEa",
+                "expanded_url": "http://www.petzgarden.com/home/",
+                "display_url": "petzgarden.com/home/"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 5,
+                "end": 28,
+                "url": "https://t.co/6xmsUyleEa",
+                "expanded_url": "http://www.petzgarden.com/home/",
+                "display_url": "petzgarden.com/home/"
+              }
+            ]
+          }
+        },
+        "id": "1287452162038136833",
+        "location": "旧金山，CA",
+        "name": "jason wang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1463769223344398337/Z82gyYVA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101959,
+          "following_count": 77017,
+          "tweet_count": 48971,
+          "listed_count": 221,
+          "like_count": 9641
+        },
+        "url": "https://t.co/6xmsUyleEa",
+        "username": "jason27873170",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808125185759105300",
+        "created_at": "2024-07-02T13:06:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-02T14:06:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808125185759105300"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 2,
+              "end": 25,
+              "url": "https://t.co/EdV58lTpZL",
+              "expanded_url": "https://twitter.com/jason27873170/status/1807633197447995665",
+              "display_url": "x.com/jason27873170/…"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808125185759105300",
+        "lang": "qst",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1807633197447995665"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？ https://t.co/EdV58lTpZL"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "7_1807633122626084865"
+          ]
+        },
+        "author_id": "1287452162038136833",
+        "conversation_id": "1807633197447995665",
+        "created_at": "2024-07-01T04:31:53.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-01T05:31:53.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1807633197447995665"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 0,
+              "end": 23,
+              "url": "https://t.co/2LVMadjypa",
+              "expanded_url": "https://twitter.com/jason27873170/status/1807633197447995665/video/1",
+              "display_url": "pic.twitter.com/2LVMadjypa",
+              "media_key": "7_1807633122626084865"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1807633197447995665",
+        "lang": "zxx",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 556,
+          "reply_count": 224,
+          "like_count": 5201,
+          "quote_count": 32,
+          "bookmark_count": 1281,
+          "impression_count": 1428967
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/2LVMadjypa"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1807633197447995665": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:21:05Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1807633197447995665",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1807633197447995665",
+                "possibly_sensitive": false,
+                "attachments": {
+                  "media_keys": [
+                    "7_1807633122626084865"
+                  ]
+                },
+                "text": "https://t.co/2LVMadjypa",
+                "lang": "zxx",
+                "conversation_id": "1807633197447995665",
+                "edit_history_tweet_ids": [
+                  "1807633197447995665"
+                ],
+                "created_at": "2024-07-01T04:31:53.000Z",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/2LVMadjypa",
+                      "expanded_url": "https://x.com/jason27873170/status/1807633197447995665/video/1",
+                      "display_url": "pic.x.com/2LVMadjypa",
+                      "media_key": "7_1807633122626084865"
+                    }
+                  ]
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-01T05:31:53.000Z"
+                },
+                "public_metrics": {
+                  "retweet_count": 406,
+                  "reply_count": 240,
+                  "like_count": 4832,
+                  "quote_count": 34,
+                  "bookmark_count": 1143,
+                  "impression_count": 1996849
+                },
+                "author_id": "1287452162038136833",
+                "reply_settings": "everyone"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1280,
+                    "type": "video",
+                    "public_metrics": {
+                      "view_count": 1022298
+                    },
+                    "width": 592,
+                    "media_key": "7_1807633122626084865",
+                    "variants": [
+                      {
+                        "bit_rate": 632000,
+                        "content_type": "video/mp4",
+                        "url": "https://video.twimg.com/ext_tw_video/1807633122626084865/pu/vid/avc1/320x690/K27sZn7bkNionFFR.mp4?tag=12"
+                      },
+                      {
+                        "bit_rate": 950000,
+                        "content_type": "video/mp4",
+                        "url": "https://video.twimg.com/ext_tw_video/1807633122626084865/pu/vid/avc1/480x1036/0l19JVG7LQo6HoAL.mp4?tag=12"
+                      },
+                      {
+                        "bit_rate": 2176000,
+                        "content_type": "video/mp4",
+                        "url": "https://video.twimg.com/ext_tw_video/1807633122626084865/pu/vid/avc1/592x1280/_1WLUSlWhthZEbmn.mp4?tag=12"
+                      },
+                      {
+                        "content_type": "application/x-mpegURL",
+                        "url": "https://video.twimg.com/ext_tw_video/1807633122626084865/pu/pl/UOq3yDIz_CGqiQp3.m3u8?tag=12&v=955"
+                      }
+                    ],
+                    "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1807633122626084865/pu/img/yPXTo8BwMiE7Y7eI.jpg"
+                  }
+                ],
+                "users": [
+                  {
+                    "username": "jason27873170",
+                    "location": "旧金山，CA",
+                    "description": "我的网站：https://t.co/6xmsUyleEa",
+                    "public_metrics": {
+                      "followers_count": 137928,
+                      "following_count": 71920,
+                      "tweet_count": 63459,
+                      "listed_count": 298,
+                      "like_count": 9979,
+                      "media_count": 51072
+                    },
+                    "protected": false,
+                    "verified": false,
+                    "url": "https://t.co/6xmsUyleEa",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1967557972986368000/_ANB6rQM_normal.jpg",
+                    "id": "1287452162038136833",
+                    "created_at": "2020-07-26T18:18:47.000Z",
+                    "name": "jason wang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/6xmsUyleEa",
+                            "expanded_url": "http://www.petzgarden.com/home/",
+                            "display_url": "petzgarden.com/home/"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 5,
+                            "end": 28,
+                            "url": "https://t.co/6xmsUyleEa",
+                            "expanded_url": "http://www.petzgarden.com/home/",
+                            "display_url": "petzgarden.com/home/"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

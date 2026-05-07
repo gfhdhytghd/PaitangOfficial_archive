@@ -1,0 +1,518 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1802823269307015201",
+    "created_at": "2024-06-19T13:22:29.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-19T14:22:29.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1803418075670127034"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "BaiChuan_MTX",
+          "id": "1412787007940481030"
+        },
+        {
+          "start": 14,
+          "end": 27,
+          "username": "Overdose_DBD",
+          "id": "1700948552078467072"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1803418075670127034",
+    "in_reply_to_user_id": "1412787007940481030",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1802905663108010399"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BaiChuan_MTX @Overdose_DBD 🫡"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1795821275992269003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7289,
+          "following_count": 333,
+          "tweet_count": 8225,
+          "listed_count": 24,
+          "like_count": 5206
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-07-07T14:54:12.000Z",
+        "description": "精神分析及药理学习中\n白船是在某些场合用的化名?\nhttps://t.co/McQbTUdBH2编辑人员之一，目前主要研究方向是精神疾病的研究（药理学勉强学习ing）\n以及为Oder们减害的研究＆危险环境群体援救\n愿世上再无过量致死\n以及请不要称我为男娘",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/zR4ioASjKT",
+                "expanded_url": "http://overdose.wiki",
+                "display_url": "overdose.wiki"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 25,
+                "end": 48,
+                "url": "https://t.co/McQbTUdBH2",
+                "expanded_url": "http://Overdose.wiki",
+                "display_url": "Overdose.wiki"
+              }
+            ]
+          }
+        },
+        "id": "1412787007940481030",
+        "location": "最后的高原",
+        "name": "百川🏳️‍⚧️＆白船☂️",
+        "pinned_tweet_id": "1803021487412236507",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1693183858253107200/ysqyfF90_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 100,
+          "tweet_count": 3698,
+          "listed_count": 1,
+          "like_count": 5564
+        },
+        "url": "https://t.co/zR4ioASjKT",
+        "username": "BaiChuan_MTX",
+        "verified": false
+      },
+      {
+        "created_at": "2023-09-10T19:05:21.000Z",
+        "description": "精神药理学？精神分析学？\n这是这是药师波奇，研究恢复术——比如反制药物副作用\n@BY801333 的附庸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/5ftoKDMGdw",
+                "expanded_url": "http://overdose.wiki",
+                "display_url": "overdose.wiki"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 39,
+                "end": 48,
+                "username": "BY801333"
+              }
+            ]
+          }
+        },
+        "id": "1700948552078467072",
+        "location": "卡莫纳电视台二楼控电室",
+        "name": "超级后后后藤",
+        "pinned_tweet_id": "1777999878117097536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1782801215476432896/G1iJf3DW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3069,
+          "following_count": 48,
+          "tweet_count": 4833,
+          "listed_count": 6,
+          "like_count": 1
+        },
+        "url": "https://t.co/5ftoKDMGdw",
+        "username": "Overdose_DBD",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1802823269307015201",
+        "created_at": "2024-06-19T13:22:29.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-19T14:22:29.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1803418075670127034"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "BaiChuan_MTX",
+              "id": "1412787007940481030"
+            },
+            {
+              "start": 14,
+              "end": 27,
+              "username": "Overdose_DBD",
+              "id": "1700948552078467072"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1803418075670127034",
+        "in_reply_to_user_id": "1412787007940481030",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1802905663108010399"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BaiChuan_MTX @Overdose_DBD 🫡"
+      },
+      {
+        "attachments": {},
+        "author_id": "1412787007940481030",
+        "conversation_id": "1802823269307015201",
+        "created_at": "2024-06-18T03:26:21.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-18T04:26:21.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1802905663108010399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "Overdose_DBD",
+              "id": "1700948552078467072"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1802905663108010399",
+        "in_reply_to_user_id": "1700948552078467072",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 220
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1802823269307015201"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Overdose_DBD 我试试.."
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1802823269307015201": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:26:28Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1802823269307015201",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1802822725020594176"
+                  ],
+                  "media_source_tweet_id": [
+                    "1802823269307015201"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1802940570761081152",
+                "created_at": "2024-06-18T05:45:03.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-18T06:45:03.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1802940570761081152"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 16,
+                      "username": "Overdose_DBD",
+                      "id": "1700948552078467072"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 73,
+                      "end": 96,
+                      "url": "https://t.co/jyElDMoUdP",
+                      "expanded_url": "https://twitter.com/Overdose_DBD/status/1802823269307015201/photo/1",
+                      "display_url": "pic.twitter.com/jyElDMoUdP",
+                      "media_key": "3_1802822725020594176"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1802940570761081152",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 5,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1802823269307015201"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @Overdose_DBD: 叶洪文的药物们——后藤的描述\n补充：ISRIB有些像抗过敏药，稳定神经，得以让患者正常恢复，适合心境不稳定者 https://t.co/jyElDMoUdP"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 842,
+                    "media_key": "3_1802822725020594176",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GQTpt3XasAAniKB.jpg",
+                    "width": 596
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1795821275992269003",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7289,
+                      "following_count": 333,
+                      "tweet_count": 8214,
+                      "listed_count": 24,
+                      "like_count": 5206
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-09-10T19:05:21.000Z",
+                    "description": "精神药理学？精神分析学？\n这是这是药师波奇，研究恢复术——比如反制药物副作用\n@BY801333 的附庸",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/5ftoKDMGdw",
+                            "expanded_url": "http://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 39,
+                            "end": 48,
+                            "username": "BY801333"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1700948552078467072",
+                    "location": "卡莫纳电视台二楼控电室",
+                    "name": "超级后后后藤",
+                    "pinned_tweet_id": "1777999878117097536",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1782801215476432896/G1iJf3DW_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3057,
+                      "following_count": 47,
+                      "tweet_count": 4808,
+                      "listed_count": 6,
+                      "like_count": 1
+                    },
+                    "url": "https://t.co/5ftoKDMGdw",
+                    "username": "Overdose_DBD",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1802822725020594176"
+                      ],
+                      "media_source_tweet_id": [
+                        "1802823269307015201"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1802940570761081152",
+                    "created_at": "2024-06-18T05:45:03.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-18T06:45:03.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1802940570761081152"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 16,
+                          "username": "Overdose_DBD",
+                          "id": "1700948552078467072"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 73,
+                          "end": 96,
+                          "url": "https://t.co/jyElDMoUdP",
+                          "expanded_url": "https://twitter.com/Overdose_DBD/status/1802823269307015201/photo/1",
+                          "display_url": "pic.twitter.com/jyElDMoUdP",
+                          "media_key": "3_1802822725020594176"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1802940570761081152",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 5,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1802823269307015201"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @Overdose_DBD: 叶洪文的药物们——后藤的描述\n补充：ISRIB有些像抗过敏药，稳定神经，得以让患者正常恢复，适合心境不稳定者 https://t.co/jyElDMoUdP"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1802822725020594176"
+                      ]
+                    },
+                    "author_id": "1700948552078467072",
+                    "conversation_id": "1802823269307015201",
+                    "created_at": "2024-06-17T21:58:56.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-06-17T22:58:56.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1802823269307015201"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 55,
+                          "end": 78,
+                          "url": "https://t.co/jyElDMoUdP",
+                          "expanded_url": "https://twitter.com/Overdose_DBD/status/1802823269307015201/photo/1",
+                          "display_url": "pic.twitter.com/jyElDMoUdP",
+                          "media_key": "3_1802822725020594176"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1802823269307015201",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 5,
+                      "reply_count": 2,
+                      "like_count": 26,
+                      "quote_count": 0,
+                      "bookmark_count": 4,
+                      "impression_count": 1120
+                    },
+                    "reply_settings": "everyone",
+                    "text": "叶洪文的药物们——后藤的描述\n补充：ISRIB有些像抗过敏药，稳定神经，得以让患者正常恢复，适合心境不稳定者 https://t.co/jyElDMoUdP"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

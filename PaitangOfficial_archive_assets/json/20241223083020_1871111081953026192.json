@@ -1,0 +1,570 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1871053868328694011",
+    "created_at": "2024-12-23T08:30:20.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-23T09:30:20.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1871111081953026192"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "whitething03",
+          "id": "1733183818960633856"
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "username": "kyockcho",
+          "id": "1482780949"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1871111081953026192",
+    "in_reply_to_user_id": "1733183818960633856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1871110811084820691"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whitething03 @kyockcho 怎么可能"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "有利他林合法替代品，有大量高性价比促智药、抗抑郁药（抗抑郁促智双效）、不销售任何非法产品想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8413,
+          "following_count": 356,
+          "tweet_count": 10425,
+          "listed_count": 24,
+          "like_count": 5758,
+          "media_count": 1239
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2023-12-08T17:56:55.000Z",
+        "description": "不构成任何用药指导，请自行承担风险。",
+        "id": "1733183818960633856",
+        "location": "夜的另一端",
+        "name": "4.48 Psychosis",
+        "pinned_tweet_id": "1869488893827207516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861474547872210945/aqttihVs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 197,
+          "tweet_count": 303,
+          "listed_count": 0,
+          "like_count": 6477,
+          "media_count": 9
+        },
+        "username": "whitething03",
+        "verified": false
+      },
+      {
+        "created_at": "2013-06-04T17:04:31.000Z",
+        "description": "🔞単行本『楓と鈴』https://t.co/DwdFbiSLX6\n💓電子版『楓と鈴』https://t.co/OukVFyL6T2\nきょくちょOnly SHOP https://t.co/UZhPcwym80\nアニメ『楓と鈴③』https://t.co/Rvc41Yijxf\nVtuber配信用@kyockchoV",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/liwdnjc6UZ",
+                "expanded_url": "http://youtube.com/@kyockcho",
+                "display_url": "youtube.com/@kyockcho"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 9,
+                "end": 32,
+                "url": "https://t.co/DwdFbiSLX6",
+                "expanded_url": "https://is.gd/YnGIqg",
+                "display_url": "is.gd/YnGIqg"
+              },
+              {
+                "start": 42,
+                "end": 65,
+                "url": "https://t.co/OukVFyL6T2",
+                "expanded_url": "https://is.gd/IPisD6",
+                "display_url": "is.gd/IPisD6"
+              },
+              {
+                "start": 81,
+                "end": 104,
+                "url": "https://t.co/UZhPcwym80",
+                "expanded_url": "https://is.gd/zyzWRp",
+                "display_url": "is.gd/zyzWRp"
+              },
+              {
+                "start": 114,
+                "end": 137,
+                "url": "https://t.co/Rvc41Yijxf",
+                "expanded_url": "https://is.gd/ttgLft",
+                "display_url": "is.gd/ttgLft"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 147,
+                "end": 157,
+                "username": "kyockchoV"
+              }
+            ]
+          }
+        },
+        "id": "1482780949",
+        "location": "pixiv.net/users/22782",
+        "name": "きょくちょ@月\"東\"A-28ab『楓と鈴』発売中",
+        "pinned_tweet_id": "1870043779274813847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1829399024627290112/OUU87k1f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 477354,
+          "following_count": 1518,
+          "tweet_count": 8721,
+          "listed_count": 3570,
+          "like_count": 26184,
+          "media_count": 1830
+        },
+        "url": "https://t.co/liwdnjc6UZ",
+        "username": "kyockcho",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1871053868328694011",
+        "created_at": "2024-12-23T08:30:20.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-23T09:30:20.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1871111081953026192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "whitething03",
+              "id": "1733183818960633856"
+            },
+            {
+              "start": 14,
+              "end": 23,
+              "username": "kyockcho",
+              "id": "1482780949"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1871111081953026192",
+        "in_reply_to_user_id": "1733183818960633856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1871110811084820691"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whitething03 @kyockcho 怎么可能"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1733183818960633856",
+        "conversation_id": "1871053868328694011",
+        "created_at": "2024-12-23T08:29:15.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-23T09:29:15.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1871110811084820691"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 26,
+              "username": "kyockcho",
+              "id": "1482780949"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1871110811084820691",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1871053868328694011"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @kyockcho 我第一反应是你出周边了😂"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1871053868328694011": {
+        "version": 1,
+        "fetched_at": "2026-05-07T15:27:45Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1871053868328694011",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1871053860158210048"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1871053868328694011",
+                "created_at": "2024-12-23T04:42:59.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-12-23T05:42:59.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1871053868328694011"
+                ],
+                "entities": {
+                  "hashtags": [
+                    {
+                      "start": 20,
+                      "end": 24,
+                      "tag": "枫与铃"
+                    },
+                    {
+                      "start": 26,
+                      "end": 30,
+                      "tag": "楓と鈴"
+                    }
+                  ],
+                  "mentions": [
+                    {
+                      "start": 8,
+                      "end": 17,
+                      "username": "kyockcho",
+                      "id": "1482780949"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 31,
+                      "end": 54,
+                      "url": "https://t.co/C7PJUAWpwx",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1871053868328694011/photo/1",
+                      "display_url": "pic.x.com/C7PJUAWpwx",
+                      "media_key": "3_1871053860158210048"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1871053868328694011",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "我第一次买谷子！@kyockcho \n\n#枫与铃  #楓と鈴 https://t.co/C7PJUAWpwx"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1871053860158210048",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GfdRkpJagAA1qJB.jpg",
+                    "width": 1536
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "有利他林合法替代品，有大量高性价比促智药、抗抑郁药（抗抑郁促智双效）、不销售任何非法产品想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1862726921609781496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8417,
+                      "following_count": 356,
+                      "tweet_count": 10425,
+                      "listed_count": 24,
+                      "like_count": 5755,
+                      "media_count": 1239
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2013-06-04T17:04:31.000Z",
+                    "description": "🔞単行本『楓と鈴』https://t.co/DwdFbiSLX6\n💓電子版『楓と鈴』https://t.co/OukVFyL6T2\nきょくちょOnly SHOP https://t.co/UZhPcwym80\nアニメ『楓と鈴③』https://t.co/Rvc41Yijxf\nVtuber配信用@kyockchoV",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/liwdnjc6UZ",
+                            "expanded_url": "http://youtube.com/@kyockcho",
+                            "display_url": "youtube.com/@kyockcho"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 9,
+                            "end": 32,
+                            "url": "https://t.co/DwdFbiSLX6",
+                            "expanded_url": "https://is.gd/YnGIqg",
+                            "display_url": "is.gd/YnGIqg"
+                          },
+                          {
+                            "start": 42,
+                            "end": 65,
+                            "url": "https://t.co/OukVFyL6T2",
+                            "expanded_url": "https://is.gd/IPisD6",
+                            "display_url": "is.gd/IPisD6"
+                          },
+                          {
+                            "start": 81,
+                            "end": 104,
+                            "url": "https://t.co/UZhPcwym80",
+                            "expanded_url": "https://is.gd/zyzWRp",
+                            "display_url": "is.gd/zyzWRp"
+                          },
+                          {
+                            "start": 114,
+                            "end": 137,
+                            "url": "https://t.co/Rvc41Yijxf",
+                            "expanded_url": "https://is.gd/ttgLft",
+                            "display_url": "is.gd/ttgLft"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 147,
+                            "end": 157,
+                            "username": "kyockchoV"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1482780949",
+                    "location": "pixiv.net/users/22782",
+                    "name": "きょくちょ@月\"東\"A-28ab『楓と鈴』発売中",
+                    "pinned_tweet_id": "1870334158150799770",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1829399024627290112/OUU87k1f_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 477324,
+                      "following_count": 1518,
+                      "tweet_count": 8720,
+                      "listed_count": 3570,
+                      "like_count": 26182,
+                      "media_count": 1830
+                    },
+                    "url": "https://t.co/liwdnjc6UZ",
+                    "username": "kyockcho",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1871053860158210048"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1871053868328694011",
+                    "created_at": "2024-12-23T04:42:59.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-23T05:42:59.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1871053868328694011"
+                    ],
+                    "entities": {
+                      "hashtags": [
+                        {
+                          "start": 20,
+                          "end": 24,
+                          "tag": "枫与铃"
+                        },
+                        {
+                          "start": 26,
+                          "end": 30,
+                          "tag": "楓と鈴"
+                        }
+                      ],
+                      "mentions": [
+                        {
+                          "start": 8,
+                          "end": 17,
+                          "username": "kyockcho",
+                          "id": "1482780949"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 31,
+                          "end": 54,
+                          "url": "https://t.co/C7PJUAWpwx",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1871053868328694011/photo/1",
+                          "display_url": "pic.x.com/C7PJUAWpwx",
+                          "media_key": "3_1871053860158210048"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1871053868328694011",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我第一次买谷子！@kyockcho \n\n#枫与铃  #楓と鈴 https://t.co/C7PJUAWpwx"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

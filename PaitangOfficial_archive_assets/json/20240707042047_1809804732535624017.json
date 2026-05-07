@@ -1,0 +1,602 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1809627446716821671",
+    "created_at": "2024-07-07T04:20:47.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-07T05:20:47.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1809804732535624017"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "phenovuoido",
+          "id": "1779154402588172288"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1809804732535624017",
+    "in_reply_to_user_id": "1779154402588172288",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1809800331536265623"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@phenovuoido 对的 可以谷歌一下"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7363,
+          "following_count": 349,
+          "tweet_count": 8641,
+          "listed_count": 23,
+          "like_count": 5303
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-04-13T14:35:04.000Z",
+        "description": "Liberté, Egalité, Fraternité | 怎么好像我们爱着的人都死掉了 | DX RATING 13678 🍥",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/PCMUG1NLu6",
+                "expanded_url": "http://just-a-wip.lamia.fm",
+                "display_url": "just-a-wip.lamia.fm"
+              }
+            ]
+          }
+        },
+        "id": "1779154402588172288",
+        "location": "/ Amoy, FJ / Kingston, ON /",
+        "name": "小虚空，风铃海的游鱼。",
+        "pinned_tweet_id": "1787384727248454085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800037469272092672/UDs1HlRG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 500,
+          "following_count": 220,
+          "tweet_count": 6150,
+          "listed_count": 0,
+          "like_count": 34923
+        },
+        "url": "https://t.co/PCMUG1NLu6",
+        "username": "phenovuoido",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1809627446716821671",
+        "created_at": "2024-07-07T04:20:47.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-07T05:20:47.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809804732535624017"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "phenovuoido",
+              "id": "1779154402588172288"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809804732535624017",
+        "in_reply_to_user_id": "1779154402588172288",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809800331536265623"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@phenovuoido 对的 可以谷歌一下"
+      },
+      {
+        "attachments": {},
+        "author_id": "1779154402588172288",
+        "conversation_id": "1809627446716821671",
+        "created_at": "2024-07-07T04:03:18.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-07T05:03:18.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809800331536265623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809800331536265623",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809799729196449978"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 裸盖菇素和脱磷酸裸盖菇素也能治抑郁吗。"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1809799729196449978": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:37Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1809799729196449978",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1809627446716821671",
+                "created_at": "2024-07-07T04:00:54.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-07T05:00:54.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1809799729196449978"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "phenovuoido",
+                      "id": "1779154402588172288"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1809799729196449978",
+                "in_reply_to_user_id": "1779154402588172288",
+                "lang": "und",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1809627446716821671"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@phenovuoido 🍄：？"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 8,
+                            "end": 18,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7365,
+                      "following_count": 349,
+                      "tweet_count": 8639,
+                      "listed_count": 23,
+                      "like_count": 5303
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-04-13T14:35:04.000Z",
+                    "description": "Liberté, Egalité, Fraternité | 怎么好像我们爱着的人都死掉了 | DX RATING 13678 🍥",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/PCMUG1NLu6",
+                            "expanded_url": "http://just-a-wip.lamia.fm",
+                            "display_url": "just-a-wip.lamia.fm"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1779154402588172288",
+                    "location": "/ Amoy, FJ / Kingston, ON /",
+                    "name": "小虚空，风铃海的游鱼。",
+                    "pinned_tweet_id": "1787384727248454085",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1800037469272092672/UDs1HlRG_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 500,
+                      "following_count": 220,
+                      "tweet_count": 6147,
+                      "listed_count": 0,
+                      "like_count": 34891
+                    },
+                    "url": "https://t.co/PCMUG1NLu6",
+                    "username": "phenovuoido",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1809627446716821671",
+                    "created_at": "2024-07-07T04:00:54.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-07T05:00:54.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809799729196449978"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "phenovuoido",
+                          "id": "1779154402588172288"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809799729196449978",
+                    "in_reply_to_user_id": "1779154402588172288",
+                    "lang": "und",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1809627446716821671"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@phenovuoido 🍄：？"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1779154402588172288",
+                    "conversation_id": "1809627446716821671",
+                    "created_at": "2024-07-06T16:36:19.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-06T17:36:19.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809627446716821671"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1809627446716821671",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 16,
+                      "like_count": 30,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 5063
+                    },
+                    "reply_settings": "everyone",
+                    "text": "抑郁症是永远也不会好只会不断恶化或保持的吗"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1809627446716821671",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1809627446716821671",
+                "created_at": "2024-07-07T04:00:54.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-07T05:00:54.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1809799729196449978"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "phenovuoido",
+                      "id": "1779154402588172288"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1809799729196449978",
+                "in_reply_to_user_id": "1779154402588172288",
+                "lang": "und",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1809627446716821671"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@phenovuoido 🍄：？"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 8,
+                            "end": 18,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7365,
+                      "following_count": 349,
+                      "tweet_count": 8639,
+                      "listed_count": 23,
+                      "like_count": 5303
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-04-13T14:35:04.000Z",
+                    "description": "Liberté, Egalité, Fraternité | 怎么好像我们爱着的人都死掉了 | DX RATING 13678 🍥",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/PCMUG1NLu6",
+                            "expanded_url": "http://just-a-wip.lamia.fm",
+                            "display_url": "just-a-wip.lamia.fm"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1779154402588172288",
+                    "location": "/ Amoy, FJ / Kingston, ON /",
+                    "name": "小虚空，风铃海的游鱼。",
+                    "pinned_tweet_id": "1787384727248454085",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1800037469272092672/UDs1HlRG_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 500,
+                      "following_count": 220,
+                      "tweet_count": 6147,
+                      "listed_count": 0,
+                      "like_count": 34891
+                    },
+                    "url": "https://t.co/PCMUG1NLu6",
+                    "username": "phenovuoido",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1809627446716821671",
+                    "created_at": "2024-07-07T04:00:54.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-07T05:00:54.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809799729196449978"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "phenovuoido",
+                          "id": "1779154402588172288"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809799729196449978",
+                    "in_reply_to_user_id": "1779154402588172288",
+                    "lang": "und",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1809627446716821671"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@phenovuoido 🍄：？"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1779154402588172288",
+                    "conversation_id": "1809627446716821671",
+                    "created_at": "2024-07-06T16:36:19.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-06T17:36:19.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809627446716821671"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1809627446716821671",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 16,
+                      "like_count": 30,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 5063
+                    },
+                    "reply_settings": "everyone",
+                    "text": "抑郁症是永远也不会好只会不断恶化或保持的吗"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1807046275403047131",
+    "created_at": "2024-06-29T13:45:35.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-29T14:45:35.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1807047768319627767"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "KawawaDiana8964",
+          "id": "1712071013637427200"
+        },
+        {
+          "start": 17,
+          "end": 30,
+          "username": "fcbinttifosi",
+          "id": "1647863076417425410"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1807047768319627767",
+    "in_reply_to_user_id": "1712071013637427200",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1807047378874273852"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KawawaDiana8964 @fcbinttifosi 🫡🫡"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%  小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 150,
+                "end": 160,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1805268628465647833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7336,
+          "following_count": 348,
+          "tweet_count": 8494,
+          "listed_count": 24,
+          "like_count": 5266
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-10-11T11:42:03.000Z",
+        "description": "简中/English/嘉心糖🍓au/左下/在🇬🇧枝江魂/友所有政见，理性交流/🏳️‍⚧️🏳️‍🌈/FORZA INTER💙🖤/欢迎互fo/拒绝任何形式的对线和汴京/#中推名人评分 官方打分bot/#中推大选限定 枝江国际主席/@CamanoDiana444 @Cuindog57460 世界上的另外两个我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Mb191i5zIe",
+                "expanded_url": "http://space.bilibili.com/672328094/",
+                "display_url": "space.bilibili.com/672328094/"
+              }
+            ]
+          },
+          "description": {
+            "hashtags": [
+              {
+                "start": 82,
+                "end": 89,
+                "tag": "中推名人评分"
+              },
+              {
+                "start": 98,
+                "end": 105,
+                "tag": "中推大选限定"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 113,
+                "end": 128,
+                "username": "CamanoDiana444"
+              },
+              {
+                "start": 129,
+                "end": 142,
+                "username": "Cuindog57460"
+              }
+            ]
+          }
+        },
+        "id": "1712071013637427200",
+        "location": "枝江国际ASI",
+        "name": "坂下蒂娜🇫🇮圣嘉然🍓",
+        "pinned_tweet_id": "1805824187564802091",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1802006749857345536/M3wZPNVV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3497,
+          "following_count": 1531,
+          "tweet_count": 7015,
+          "listed_count": 12,
+          "like_count": 20394
+        },
+        "url": "https://t.co/Mb191i5zIe",
+        "username": "KawawaDiana8964",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-17T07:22:42.000Z",
+        "description": "安联菜地的农民/小国际肠胃/F1🏁铁佛寺/@Charles_Leclerc @lewy_official @Eminem的粉丝/#中推球星大评分",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 64,
+                "end": 72,
+                "tag": "中推球星大评分"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 21,
+                "end": 37,
+                "username": "Charles_Leclerc"
+              },
+              {
+                "start": 38,
+                "end": 52,
+                "username": "lewy_official"
+              },
+              {
+                "start": 53,
+                "end": 60,
+                "username": "Eminem"
+              }
+            ]
+          }
+        },
+        "id": "1647863076417425410",
+        "location": "安联菜地",
+        "name": "穞堵臸猭畍",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1797925803738726400/1qkx95ZT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 282,
+          "tweet_count": 8126,
+          "listed_count": 2,
+          "like_count": 7678
+        },
+        "username": "fcbinttifosi",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1807046275403047131",
+        "created_at": "2024-06-29T13:45:35.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-29T14:45:35.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1807047768319627767"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "KawawaDiana8964",
+              "id": "1712071013637427200"
+            },
+            {
+              "start": 17,
+              "end": 30,
+              "username": "fcbinttifosi",
+              "id": "1647863076417425410"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1807047768319627767",
+        "in_reply_to_user_id": "1712071013637427200",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1807047378874273852"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KawawaDiana8964 @fcbinttifosi 🫡🫡"
+      },
+      {
+        "attachments": {},
+        "author_id": "1712071013637427200",
+        "conversation_id": "1807046275403047131",
+        "created_at": "2024-06-29T13:44:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-29T14:44:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1807047378874273852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "fcbinttifosi",
+              "id": "1647863076417425410"
+            },
+            {
+              "start": 14,
+              "end": 30,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1807047378874273852",
+        "in_reply_to_user_id": "1647863076417425410",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1807046275403047131"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcbinttifosi @PaitangOfficial 叶老师来点💊"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1807046275403047131": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:21:07Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1807046275403047131",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "reply_settings": "everyone",
+                "conversation_id": "1807046275403047131",
+                "text": "今天才真正反应过来自己已经被adhd困扰多年了。\n以前高中的时候根本不知道这玩意，只觉得是没睡好，就一直学不下去。偶尔考个高分单纯是自己状态相对正常。 https://t.co/ZHi7z4zHVx",
+                "author_id": "1647863076417425410",
+                "possibly_sensitive": false,
+                "lang": "zh",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 76,
+                      "end": 99,
+                      "url": "https://t.co/ZHi7z4zHVx",
+                      "expanded_url": "https://twitter.com/PowerPointTao/status/1807028922430951662",
+                      "display_url": "x.com/PowerPointTao/…"
+                    }
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 5,
+                  "quote_count": 0,
+                  "bookmark_count": 1,
+                  "impression_count": 434
+                },
+                "edit_history_tweet_ids": [
+                  "1807046275403047131"
+                ],
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1807028922430951662"
+                  }
+                ],
+                "id": "1807046275403047131",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-06-29T14:39:40.000Z"
+                },
+                "created_at": "2024-06-29T13:39:40.000Z"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "protected": false,
+                    "location": "朱塞佩•梅阿查球场",
+                    "public_metrics": {
+                      "followers_count": 140,
+                      "following_count": 328,
+                      "tweet_count": 10535,
+                      "listed_count": 4,
+                      "like_count": 9153,
+                      "media_count": 1792
+                    },
+                    "created_at": "2023-04-17T07:22:42.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2014667731099172864/4wVAgHGY_normal.jpg",
+                    "verified": false,
+                    "name": "PPT之神孔帕尼",
+                    "id": "1647863076417425410",
+                    "username": "PowerPointTao",
+                    "description": "Inter/Bayern München/全网最尊重野甲农甲维尔茨的人"
+                  }
+                ],
+                "tweets": [
+                  {
+                    "reply_settings": "everyone",
+                    "conversation_id": "1807028922430951662",
+                    "text": "ADHD吃什么药会好一些？\n最近想看公司的技术资料学习一下，无奈注意力根本无法集中，总是发呆了十几分钟资料一点没看。\n怎么感觉比高中的时候还严重了呢",
+                    "author_id": "1647863076417425410",
+                    "possibly_sensitive": false,
+                    "lang": "zh",
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 3,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 659
+                    },
+                    "edit_history_tweet_ids": [
+                      "1807028922430951662"
+                    ],
+                    "id": "1807028922430951662",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-06-29T13:30:42.000Z"
+                    },
+                    "created_at": "2024-06-29T12:30:42.000Z"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

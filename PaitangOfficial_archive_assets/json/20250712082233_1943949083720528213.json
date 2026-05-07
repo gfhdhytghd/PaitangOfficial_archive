@@ -1,0 +1,481 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1943770342511841605",
+    "created_at": "2025-07-12T08:22:33.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-07-12T09:22:33.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1943949083720528213"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "suk1202xwast3d",
+          "id": "1909859675530797056"
+        },
+        {
+          "start": 16,
+          "end": 28,
+          "username": "NashiMoe233",
+          "id": "1726969617850286080"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1943949083720528213",
+    "in_reply_to_user_id": "1909859675530797056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1943919010510516370"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@suk1202xwast3d @NashiMoe233 广东人"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1943745368799257059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9103,
+          "following_count": 408,
+          "tweet_count": 12441,
+          "listed_count": 24,
+          "like_count": 7350,
+          "media_count": 1512
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2025-04-09T06:43:41.000Z",
+        "description": "",
+        "id": "1909859675530797056",
+        "name": ".",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1943051164918124544/4Pr-Zx2E_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 552,
+          "following_count": 284,
+          "tweet_count": 902,
+          "listed_count": 0,
+          "like_count": 3800,
+          "media_count": 56
+        },
+        "username": "suk1202xwast3d",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-21T14:23:48.000Z",
+        "description": "晴铃系统 可以统一叫梨子丨any pronouns 丨intp-t丨精分 osdd丨谜语人碎碎念推丨情绪垃圾桶丨看点自己喜欢的丨不做药物滥用咨询丨大概是永久锁推当推推空间发了",
+        "id": "1726969617850286080",
+        "location": "玻璃蝴蝶的破碎 也会将我一并带走吧",
+        "name": "涙の販売機",
+        "pinned_tweet_id": "1942953404315394445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1942966233961578496/nABfm9yy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1735,
+          "following_count": 168,
+          "tweet_count": 10071,
+          "listed_count": 2,
+          "like_count": 17920,
+          "media_count": 549
+        },
+        "username": "NashiMoe233",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1943770342511841605",
+        "created_at": "2025-07-12T08:22:33.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-07-12T09:22:33.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1943949083720528213"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "suk1202xwast3d",
+              "id": "1909859675530797056"
+            },
+            {
+              "start": 16,
+              "end": 28,
+              "username": "NashiMoe233",
+              "id": "1726969617850286080"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1943949083720528213",
+        "in_reply_to_user_id": "1909859675530797056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1943919010510516370"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@suk1202xwast3d @NashiMoe233 广东人"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1943919010510516370",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1943919010510516370",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1943919010510516370].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1943919010510516370": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:43:02Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1943919010510516370",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "lang": "zh",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1943770342511841605"
+                  }
+                ],
+                "possibly_sensitive": false,
+                "text": "@NashiMoe233 笑，昨天刚打30瓶，洒洒水啦（",
+                "edit_history_tweet_ids": [
+                  "1943919010510516370"
+                ],
+                "in_reply_to_user_id": "1726969617850286080",
+                "created_at": "2025-07-12T06:23:03.000Z",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 2,
+                  "like_count": 3,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 189
+                },
+                "id": "1943919010510516370",
+                "conversation_id": "1943770342511841605",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-12T07:23:03.000Z"
+                },
+                "reply_settings": "everyone",
+                "author_id": "1909859675530797056"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2025-04-09T06:43:41.000Z",
+                    "name": ".",
+                    "description": "",
+                    "protected": false,
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 582,
+                      "following_count": 310,
+                      "tweet_count": 1213,
+                      "listed_count": 2,
+                      "like_count": 4643,
+                      "media_count": 64
+                    },
+                    "username": "suk1202xwast3d",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1945843375824883712/T2PFrMVv_normal.jpg",
+                    "id": "1909859675530797056"
+                  },
+                  {
+                    "url": "https://t.co/5udd6ZTiV6",
+                    "created_at": "2023-11-21T14:23:48.000Z",
+                    "name": "涙の販売機",
+                    "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨osdd-1a丨碎碎念推\n关注@Yesmynamehaer1 @MukugeOvO @Nijika_Dark @winterfruit_1 @tianxiao0502 @Akinoyo_desu谢谢喵！",
+                    "protected": false,
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 1865,
+                      "following_count": 218,
+                      "tweet_count": 13816,
+                      "listed_count": 3,
+                      "like_count": 25040,
+                      "media_count": 689
+                    },
+                    "username": "Kikunashi30712",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2042151256266043392/ZqvxTlaY_normal.jpg",
+                    "location": "天目山路305号",
+                    "id": "1726969617850286080",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/5udd6ZTiV6",
+                            "expanded_url": "http://t.me/Kikunashi",
+                            "display_url": "t.me/Kikunashi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 69,
+                            "username": "Yesmynamehaer1"
+                          },
+                          {
+                            "start": 70,
+                            "end": 80,
+                            "username": "MukugeOvO"
+                          },
+                          {
+                            "start": 81,
+                            "end": 93,
+                            "username": "Nijika_Dark"
+                          },
+                          {
+                            "start": 94,
+                            "end": 108,
+                            "username": "winterfruit_1"
+                          },
+                          {
+                            "start": 109,
+                            "end": 122,
+                            "username": "tianxiao0502"
+                          },
+                          {
+                            "start": 123,
+                            "end": 136,
+                            "username": "Akinoyo_desu"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "tweets": [
+                  {
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "text": "如果想尝试呼吸暂停的濒死感你可以打20瓶笑气\n我真的再也不碰这个东西了",
+                    "edit_history_tweet_ids": [
+                      "1943770342511841605"
+                    ],
+                    "created_at": "2025-07-11T20:32:17.000Z",
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 9,
+                      "like_count": 20,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 1226
+                    },
+                    "id": "1943770342511841605",
+                    "conversation_id": "1943770342511841605",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-11T21:32:17.000Z"
+                    },
+                    "reply_settings": "everyone",
+                    "author_id": "1726969617850286080"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1943770342511841605",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "reply_settings": "everyone",
+                "id": "1943770342511841605",
+                "lang": "zh",
+                "text": "如果想尝试呼吸暂停的濒死感你可以打20瓶笑气\n我真的再也不碰这个东西了",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 9,
+                  "like_count": 20,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 1226
+                },
+                "author_id": "1726969617850286080",
+                "possibly_sensitive": false,
+                "created_at": "2025-07-11T20:32:17.000Z",
+                "conversation_id": "1943770342511841605",
+                "edit_history_tweet_ids": [
+                  "1943770342511841605"
+                ],
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-11T21:32:17.000Z"
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2023-11-21T14:23:48.000Z",
+                    "public_metrics": {
+                      "followers_count": 1865,
+                      "following_count": 218,
+                      "tweet_count": 13816,
+                      "listed_count": 3,
+                      "like_count": 25040,
+                      "media_count": 689
+                    },
+                    "username": "Kikunashi30712",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2042151256266043392/ZqvxTlaY_normal.jpg",
+                    "verified": false,
+                    "protected": false,
+                    "url": "https://t.co/5udd6ZTiV6",
+                    "id": "1726969617850286080",
+                    "location": "天目山路305号",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/5udd6ZTiV6",
+                            "expanded_url": "http://t.me/Kikunashi",
+                            "display_url": "t.me/Kikunashi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 69,
+                            "username": "Yesmynamehaer1"
+                          },
+                          {
+                            "start": 70,
+                            "end": 80,
+                            "username": "MukugeOvO"
+                          },
+                          {
+                            "start": 81,
+                            "end": 93,
+                            "username": "Nijika_Dark"
+                          },
+                          {
+                            "start": 94,
+                            "end": 108,
+                            "username": "winterfruit_1"
+                          },
+                          {
+                            "start": 109,
+                            "end": 122,
+                            "username": "tianxiao0502"
+                          },
+                          {
+                            "start": 123,
+                            "end": 136,
+                            "username": "Akinoyo_desu"
+                          }
+                        ]
+                      }
+                    },
+                    "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨osdd-1a丨碎碎念推\n关注@Yesmynamehaer1 @MukugeOvO @Nijika_Dark @winterfruit_1 @tianxiao0502 @Akinoyo_desu谢谢喵！",
+                    "name": "涙の販売機"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

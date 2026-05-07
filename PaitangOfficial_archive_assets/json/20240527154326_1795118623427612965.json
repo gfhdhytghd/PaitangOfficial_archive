@@ -1,0 +1,410 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1795012603019743489",
+    "created_at": "2024-05-27T15:43:26.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-27T16:43:26.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1795118623427612965"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "yun_twilight",
+          "id": "1450731584676458496"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1795118623427612965",
+    "in_reply_to_user_id": "1450731584676458496",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1795118514929361065"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yun_twilight 给我看看"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7087,
+          "following_count": 326,
+          "tweet_count": 7842,
+          "listed_count": 24,
+          "like_count": 5102
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-10-20T07:52:49.000Z",
+        "description": "长期清粉丝 互动度不高会双取\n暂时没有精力认识新的人",
+        "id": "1450731584676458496",
+        "location": "幻想乡",
+        "name": "红尘寄雪🏳️‍🌈",
+        "pinned_tweet_id": "1768634466510205394",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1789003469711671296/augAkif6_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 376,
+          "following_count": 1356,
+          "tweet_count": 4014,
+          "listed_count": 0,
+          "like_count": 79385
+        },
+        "username": "yun_twilight",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1795012603019743489",
+        "created_at": "2024-05-27T15:43:26.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-27T16:43:26.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1795118623427612965"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "yun_twilight",
+              "id": "1450731584676458496"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1795118623427612965",
+        "in_reply_to_user_id": "1450731584676458496",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1795118514929361065"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yun_twilight 给我看看"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1795118514929361065",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1795118514929361065",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1795118514929361065].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1795118514929361065": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:34:02Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1795118514929361065",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-05-27T16:43:00.000Z"
+                },
+                "author_id": "1450731584676458496",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 49
+                },
+                "text": "@PaitangOfficial 妈的我还真有这套ray的cos服给我当常服穿着玩了",
+                "possibly_sensitive": false,
+                "in_reply_to_user_id": "1272405078683430913",
+                "reply_settings": "everyone",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1795012603019743489"
+                  }
+                ],
+                "created_at": "2024-05-27T15:43:00.000Z",
+                "edit_history_tweet_ids": [
+                  "1795118514929361065"
+                ],
+                "id": "1795118514929361065",
+                "conversation_id": "1795012603019743489",
+                "lang": "zh",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "name": "红尘寄雪( 死人微活版）",
+                    "protected": false,
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 34,
+                            "end": 45,
+                            "username": "aka_yun123"
+                          },
+                          {
+                            "start": 70,
+                            "end": 85,
+                            "username": "twilightmisty2"
+                          },
+                          {
+                            "start": 90,
+                            "end": 103,
+                            "username": "Lily38931983"
+                          },
+                          {
+                            "start": 121,
+                            "end": 134,
+                            "username": "nayuki_leung"
+                          },
+                          {
+                            "start": 139,
+                            "end": 154,
+                            "username": "RyousangataRei"
+                          }
+                        ]
+                      }
+                    },
+                    "verified": false,
+                    "created_at": "2021-10-20T07:52:49.000Z",
+                    "id": "1450731584676458496",
+                    "location": "白玉楼",
+                    "public_metrics": {
+                      "followers_count": 535,
+                      "following_count": 2255,
+                      "tweet_count": 11120,
+                      "listed_count": 0,
+                      "like_count": 196252,
+                      "media_count": 326
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2027395927905058818/QvwBsff1_normal.jpg",
+                    "description": "🌸🦋黄泉の国の亡霊姫🦋🌸/🌸绽放吧西行妖/反出生主义/ftx/小号：@aka_yun123/术力口/百合/bi-les /poly/好亲友：@twilightmisty2 /奴莉：@Lily38931983/多边恋中：大老婆不喜欢上推 二老婆@nayuki_leung 三老婆 @RyousangataRei",
+                    "username": "twilight8964"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1795012603019743489",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1795012603019743489",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1795012603019743489].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1795012603019743489",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1795012592957583360"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1795012603019743489",
+                "created_at": "2024-05-27T08:42:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-05-27T09:42:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1795012603019743489"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 21,
+                      "end": 44,
+                      "url": "https://t.co/hdkc54GPPN",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1795012603019743489/photo/1",
+                      "display_url": "pic.twitter.com/hdkc54GPPN",
+                      "media_key": "3_1795012592957583360"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1795012603019743489",
+                "lang": "ja",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "缺个瑞吉尔CP\n\nBW2024一起逛展🥺 https://t.co/hdkc54GPPN"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 972,
+                    "media_key": "3_1795012592957583360",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GOkqcWKW8AAK4ne.jpg",
+                    "width": 848
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7064,
+                      "following_count": 326,
+                      "tweet_count": 7834,
+                      "listed_count": 24,
+                      "like_count": 5100
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1795012592957583360"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1795012603019743489",
+                    "created_at": "2024-05-27T08:42:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-27T09:42:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1795012603019743489"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 21,
+                          "end": 44,
+                          "url": "https://t.co/hdkc54GPPN",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1795012603019743489/photo/1",
+                          "display_url": "pic.twitter.com/hdkc54GPPN",
+                          "media_key": "3_1795012592957583360"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1795012603019743489",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "缺个瑞吉尔CP\n\nBW2024一起逛展🥺 https://t.co/hdkc54GPPN"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

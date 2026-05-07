@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1961011389562269705",
+    "created_at": "2025-08-29T15:31:05.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-08-29T16:31:05.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1961451545209241939"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "AnIncandescence",
+          "id": "1741993395910811648"
+        },
+        {
+          "start": 17,
+          "end": 33,
+          "username": "caomeiweimaomao",
+          "id": "1499709348616241155"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1961451545209241939",
+    "in_reply_to_user_id": "1741993395910811648",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1961451249758580967"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AnIncandescence @caomeiweimaomao 糖糖兄弟"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1956732306548576664",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9447,
+          "following_count": 507,
+          "tweet_count": 13055,
+          "listed_count": 26,
+          "like_count": 7574,
+          "media_count": 1566
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2024-01-02T01:22:57.000Z",
+        "description": "猫，诗歌，精神动力学。艺术，朝闻道，波粒二象性。不断寻找着广播塔的星际候鸟。 | “我们彻夜飞旋，直至没入火焰。” | 匿名提问箱⬇️ | 🚪88/158",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/MuEKSg4tIS",
+                "expanded_url": "https://ngl.link/anincandescence",
+                "display_url": "ngl.link/anincandescence"
+              }
+            ]
+          }
+        },
+        "id": "1741993395910811648",
+        "location": "天鹅座X-1",
+        "name": "炽烈已极",
+        "pinned_tweet_id": "1944465960406245490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947176726292725760/VAZ0WSeY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1149,
+          "following_count": 204,
+          "tweet_count": 3735,
+          "listed_count": 3,
+          "like_count": 10206,
+          "media_count": 746
+        },
+        "url": "https://t.co/MuEKSg4tIS",
+        "username": "AnIncandescence",
+        "verified": false
+      },
+      {
+        "created_at": "2022-03-04T11:32:32.000Z",
+        "description": "是碎碎念推和猫猫推丨游戏目前ff14猫区/碧蓝航线丨门槛🚪55r 丨嘤鹉：@SENDOH214丨梯子https://t.co/ual3P7s30o",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 50,
+                "end": 73,
+                "url": "https://t.co/ual3P7s30o",
+                "expanded_url": "https://dash.lineasia.top/#/register?code=U8x8snvo",
+                "display_url": "dash.lineasia.top/#/register?cod…"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 37,
+                "end": 47,
+                "username": "SENDOH214"
+              }
+            ]
+          }
+        },
+        "id": "1499709348616241155",
+        "location": "天空",
+        "name": "爱礼",
+        "pinned_tweet_id": "1959869152065421546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1834467993809813506/5lNrn_hG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41151,
+          "following_count": 1079,
+          "tweet_count": 29919,
+          "listed_count": 49,
+          "like_count": 23680,
+          "media_count": 2605
+        },
+        "username": "caomeiweimaomao",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1961011389562269705",
+        "created_at": "2025-08-29T15:31:05.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-29T16:31:05.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1961451545209241939"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "AnIncandescence",
+              "id": "1741993395910811648"
+            },
+            {
+              "start": 17,
+              "end": 33,
+              "username": "caomeiweimaomao",
+              "id": "1499709348616241155"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1961451545209241939",
+        "in_reply_to_user_id": "1741993395910811648",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1961451249758580967"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AnIncandescence @caomeiweimaomao 糖糖兄弟"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741993395910811648",
+        "conversation_id": "1961011389562269705",
+        "created_at": "2025-08-29T15:29:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-29T16:29:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1961451249758580967"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "caomeiweimaomao",
+              "id": "1499709348616241155"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1961451249758580967",
+        "in_reply_to_user_id": "1499709348616241155",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1961011389562269705"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@caomeiweimaomao 猫咪的尖尖牙都好可爱"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1961011389562269705": {
+        "version": 1,
+        "fetched_at": "2026-05-07T09:55:24Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1961011389562269705",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 3,
+                  "like_count": 25,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 1953
+                },
+                "reply_settings": "everyone",
+                "author_id": "1499709348616241155",
+                "id": "1961011389562269705",
+                "text": "喵呜 https://t.co/0r9PhTivEp",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 3,
+                      "end": 26,
+                      "url": "https://t.co/0r9PhTivEp",
+                      "expanded_url": "https://x.com/caomeiweimaomao/status/1961011389562269705/photo/1",
+                      "display_url": "pic.x.com/0r9PhTivEp",
+                      "media_key": "3_1961011382733996032"
+                    }
+                  ]
+                },
+                "possibly_sensitive": false,
+                "conversation_id": "1961011389562269705",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-08-28T11:22:03.000Z"
+                },
+                "created_at": "2025-08-28T10:22:03.000Z",
+                "lang": "zh",
+                "attachments": {
+                  "media_keys": [
+                    "3_1961011382733996032"
+                  ]
+                },
+                "edit_history_tweet_ids": [
+                  "1961011389562269705"
+                ]
+              },
+              "includes": {
+                "media": [
+                  {
+                    "media_key": "3_1961011382733996032",
+                    "width": 1496,
+                    "url": "https://pbs.twimg.com/media/GzbpdnRbgAAi04R.jpg",
+                    "height": 2048,
+                    "type": "photo"
+                  }
+                ],
+                "users": [
+                  {
+                    "verified": false,
+                    "protected": false,
+                    "location": "天国",
+                    "username": "caomeiweimaomao",
+                    "created_at": "2022-03-04T11:32:32.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1834467993809813506/5lNrn_hG_normal.jpg",
+                    "description": "🎀写故事的人丨🦜嘤鹉：@SENDOH214丨🚪55",
+                    "id": "1499709348616241155",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "SENDOH214"
+                          }
+                        ]
+                      }
+                    },
+                    "name": "爱礼",
+                    "public_metrics": {
+                      "followers_count": 39336,
+                      "following_count": 1031,
+                      "tweet_count": 31992,
+                      "listed_count": 58,
+                      "like_count": 23509,
+                      "media_count": 2922
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

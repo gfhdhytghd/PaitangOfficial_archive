@@ -1,0 +1,785 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1922118860418724242",
+    "created_at": "2025-05-13T05:45:04.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-13T06:45:04.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1922166179864412199"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "EffieLindraDom",
+          "id": "1429405137198452736"
+        },
+        {
+          "start": 16,
+          "end": 30,
+          "username": "zqtlovekris99",
+          "id": "1390652924481527810"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1922166179864412199",
+    "in_reply_to_user_id": "1429405137198452736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1922165110107172894"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EffieLindraDom @zqtlovekris99 除了普瑞巴林其他都是对于我陌生的名字.."
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 137,
+                "end": 151,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 Hanshirō Tsugumo",
+        "pinned_tweet_id": "1921606596347494759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9094,
+          "following_count": 362,
+          "tweet_count": 12275,
+          "listed_count": 25,
+          "like_count": 7263,
+          "media_count": 1491
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-08-22T11:28:44.000Z",
+        "description": "I can drink nitric acid cause, it won't hurt me./Biohacker💉/Computer-Aided Drug Design…/Psychonaut/Cryptoanarchist/Konstruante potencon kun simboloj/Oder/🧬",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Rnqnch2leD",
+                "expanded_url": "http://systemspaces.top",
+                "display_url": "systemspaces.top"
+              }
+            ]
+          }
+        },
+        "id": "1429405137198452736",
+        "location": "OtokonokoNeko Pharma (ØNPH)",
+        "name": "Effie Lingley Dorme🧬🔬",
+        "pinned_tweet_id": "1918368455381926271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909109028254621696/ozLT6GKe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9030,
+          "following_count": 839,
+          "tweet_count": 19598,
+          "listed_count": 35,
+          "like_count": 123553,
+          "media_count": 3345
+        },
+        "url": "https://t.co/Rnqnch2leD",
+        "username": "EffieLindraDom",
+        "verified": true
+      },
+      {
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "翻车顺女 HRT 2023.05.29 | 求求你们关注竹蜻蜓吧，关注竹蜻蜓谢谢喵🐱 | 墙内好友位🚪68搞黄128",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/fYYZhHGMBx",
+                "expanded_url": "https://ngl.link/nekotonbo",
+                "display_url": "ngl.link/nekotonbo"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "location": "They/them",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "pinned_tweet_id": "1917790974404878767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7333,
+          "following_count": 561,
+          "tweet_count": 17870,
+          "listed_count": 10,
+          "like_count": 18327,
+          "media_count": 2502
+        },
+        "url": "https://t.co/fYYZhHGMBx",
+        "username": "zqtlovekris99",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1922118860418724242",
+        "created_at": "2025-05-13T05:45:04.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-13T06:45:04.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1922166179864412199"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "EffieLindraDom",
+              "id": "1429405137198452736"
+            },
+            {
+              "start": 16,
+              "end": 30,
+              "username": "zqtlovekris99",
+              "id": "1390652924481527810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1922166179864412199",
+        "in_reply_to_user_id": "1429405137198452736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1922165110107172894"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EffieLindraDom @zqtlovekris99 除了普瑞巴林其他都是对于我陌生的名字.."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429405137198452736",
+        "conversation_id": "1922118860418724242",
+        "created_at": "2025-05-13T05:40:49.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-13T06:40:49.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1922165110107172894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 31,
+              "username": "zqtlovekris99",
+              "id": "1390652924481527810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1922165110107172894",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1922164460275302469"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @zqtlovekris99 震惊吗"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1922164460275302469": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:51:44Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1922164460275302469",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1922118860418724242",
+                "created_at": "2025-05-13T05:38:14.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-13T06:38:14.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1922164460275302469"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1922164460275302469",
+                "in_reply_to_user_id": "1390652924481527810",
+                "lang": "und",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1922118860418724242"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@zqtlovekris99 omg"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1922118857763995648",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/Gqy86tUaQAAIQVs.jpg",
+                    "width": 920
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9095,
+                      "following_count": 362,
+                      "tweet_count": 12274,
+                      "listed_count": 25,
+                      "like_count": 7263,
+                      "media_count": 1491
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "翻车顺女 HRT 2023.05.29 | 求求你们关注竹蜻蜓吧，关注竹蜻蜓谢谢喵🐱 | 墙内好友位🚪68搞黄128",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/fYYZhHGMBx",
+                            "expanded_url": "https://ngl.link/nekotonbo",
+                            "display_url": "ngl.link/nekotonbo"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀",
+                    "pinned_tweet_id": "1917790974404878767",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7333,
+                      "following_count": 561,
+                      "tweet_count": 17868,
+                      "listed_count": 10,
+                      "like_count": 18326,
+                      "media_count": 2501
+                    },
+                    "url": "https://t.co/fYYZhHGMBx",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1922118860418724242",
+                    "created_at": "2025-05-13T05:38:14.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T06:38:14.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922164460275302469"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922164460275302469",
+                    "in_reply_to_user_id": "1390652924481527810",
+                    "lang": "und",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1922118860418724242"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@zqtlovekris99 omg"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1922118857763995648"
+                      ]
+                    },
+                    "author_id": "1390652924481527810",
+                    "conversation_id": "1922118860418724242",
+                    "created_at": "2025-05-13T02:37:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T03:37:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922118860418724242"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 5,
+                          "end": 28,
+                          "url": "https://t.co/BwSUy2yqZ6",
+                          "expanded_url": "https://x.com/zqtlovekris99/status/1922118860418724242/photo/1",
+                          "display_url": "pic.x.com/BwSUy2yqZ6",
+                          "media_key": "3_1922118857763995648"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922118860418724242",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 7,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 338
+                    },
+                    "reply_settings": "everyone",
+                    "text": "绝命药师 https://t.co/BwSUy2yqZ6"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1922118860418724242",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1922118860418724242",
+                "created_at": "2025-05-13T05:38:14.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-13T06:38:14.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1922164460275302469"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "zqtlovekris99",
+                      "id": "1390652924481527810"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1922164460275302469",
+                "in_reply_to_user_id": "1390652924481527810",
+                "lang": "und",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1922118860418724242"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@zqtlovekris99 omg"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1922118857763995648",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/Gqy86tUaQAAIQVs.jpg",
+                    "width": 920
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 Hanshirō Tsugumo",
+                    "pinned_tweet_id": "1921606596347494759",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9095,
+                      "following_count": 362,
+                      "tweet_count": 12274,
+                      "listed_count": 25,
+                      "like_count": 7263,
+                      "media_count": 1491
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "description": "翻车顺女 HRT 2023.05.29 | 求求你们关注竹蜻蜓吧，关注竹蜻蜓谢谢喵🐱 | 墙内好友位🚪68搞黄128",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/fYYZhHGMBx",
+                            "expanded_url": "https://ngl.link/nekotonbo",
+                            "display_url": "ngl.link/nekotonbo"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1390652924481527810",
+                    "location": "They/them",
+                    "name": "🍀🍥竹蜻蜓🍥🍀",
+                    "pinned_tweet_id": "1917790974404878767",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7333,
+                      "following_count": 561,
+                      "tweet_count": 17868,
+                      "listed_count": 10,
+                      "like_count": 18326,
+                      "media_count": 2501
+                    },
+                    "url": "https://t.co/fYYZhHGMBx",
+                    "username": "zqtlovekris99",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1922118860418724242",
+                    "created_at": "2025-05-13T05:38:14.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T06:38:14.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922164460275302469"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "zqtlovekris99",
+                          "id": "1390652924481527810"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922164460275302469",
+                    "in_reply_to_user_id": "1390652924481527810",
+                    "lang": "und",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1922118860418724242"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@zqtlovekris99 omg"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1922118857763995648"
+                      ]
+                    },
+                    "author_id": "1390652924481527810",
+                    "conversation_id": "1922118860418724242",
+                    "created_at": "2025-05-13T02:37:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-13T03:37:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1922118860418724242"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 5,
+                          "end": 28,
+                          "url": "https://t.co/BwSUy2yqZ6",
+                          "expanded_url": "https://x.com/zqtlovekris99/status/1922118860418724242/photo/1",
+                          "display_url": "pic.x.com/BwSUy2yqZ6",
+                          "media_key": "3_1922118857763995648"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1922118860418724242",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 7,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 338
+                    },
+                    "reply_settings": "everyone",
+                    "text": "绝命药师 https://t.co/BwSUy2yqZ6"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

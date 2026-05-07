@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1862526672660222135",
+    "created_at": "2024-11-29T16:37:19.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-29T17:37:19.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1862536328417878388"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "lika84339583",
+          "id": "1529819181687853058"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1862536328417878388",
+    "in_reply_to_user_id": "1529819181687853058",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1862534369522614530"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lika84339583 不懂（）"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1861692574358196534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8391,
+          "following_count": 343,
+          "tweet_count": 10127,
+          "listed_count": 25,
+          "like_count": 5557,
+          "media_count": 1193
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-05-26T13:38:18.000Z",
+        "description": "笑死，我根本死不掉",
+        "id": "1529819181687853058",
+        "name": "/栓",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1644007475505684480/WVHYggim_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 85,
+          "tweet_count": 19,
+          "listed_count": 0,
+          "like_count": 166,
+          "media_count": 1
+        },
+        "username": "lika84339583",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1862526672660222135",
+        "created_at": "2024-11-29T16:37:19.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-29T17:37:19.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1862536328417878388"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "lika84339583",
+              "id": "1529819181687853058"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1862536328417878388",
+        "in_reply_to_user_id": "1529819181687853058",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1862534369522614530"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lika84339583 不懂（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1529819181687853058",
+        "conversation_id": "1862526672660222135",
+        "created_at": "2024-11-29T16:29:32.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-29T17:29:32.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1862534369522614530"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1862534369522614530",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1862526672660222135"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 现场打电话也减两元吗"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1862526672660222135": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:49:58Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1862526672660222135",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1862526660609810432"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1862526672660222135",
+                "created_at": "2024-11-29T15:58:57.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-11-29T16:58:57.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1862526672660222135"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 5,
+                      "end": 28,
+                      "url": "https://t.co/2nyhhVr6na",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1862526672660222135/photo/1",
+                      "display_url": "pic.x.com/2nyhhVr6na",
+                      "media_key": "3_1862526660609810432"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1862526672660222135",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "剪个头发 https://t.co/2nyhhVr6na"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1024,
+                    "media_key": "3_1862526660609810432",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GdkGITZXoAA2HNc.jpg",
+                    "width": 768
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1861692574358196534",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8391,
+                      "following_count": 343,
+                      "tweet_count": 10125,
+                      "listed_count": 25,
+                      "like_count": 5557,
+                      "media_count": 1193
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1862526660609810432"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1862526672660222135",
+                    "created_at": "2024-11-29T15:58:57.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-29T16:58:57.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1862526672660222135"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 5,
+                          "end": 28,
+                          "url": "https://t.co/2nyhhVr6na",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1862526672660222135/photo/1",
+                          "display_url": "pic.x.com/2nyhhVr6na",
+                          "media_key": "3_1862526660609810432"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1862526672660222135",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "剪个头发 https://t.co/2nyhhVr6na"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

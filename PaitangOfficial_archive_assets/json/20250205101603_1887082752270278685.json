@@ -1,0 +1,545 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1887013237817745634",
+    "created_at": "2025-02-05T10:16:03.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-02-05T11:16:03.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1887082752270278685"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "ChemistryCatBio",
+          "id": "1846595959394033664"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1887082752270278685",
+    "in_reply_to_user_id": "1846595959394033664",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1887082630899720334"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChemistryCatBio funny"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 84,
+                "end": 98,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "Nootropic/向知性藥",
+        "name": "☯️🧬無極生物科技 棉米",
+        "pinned_tweet_id": "1886031541177835701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1885283131114004480/Ja7jrR3S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8685,
+          "following_count": 369,
+          "tweet_count": 11288,
+          "listed_count": 27,
+          "like_count": 6433,
+          "media_count": 1391
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-10-16T16:56:18.000Z",
+        "description": "07年，高中生，同时准备🧬生物竞赛，🧪化学竞赛。最爱神经科学和有机化学！希望可以从事科研工作…",
+        "id": "1846595959394033664",
+        "name": "Lin Franklin (Chemistry の cat)",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1887074501239922688/TpmJWIOV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 10,
+          "tweet_count": 2,
+          "listed_count": 0,
+          "like_count": 3,
+          "media_count": 1
+        },
+        "username": "ChemistryCatBio",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1887013237817745634",
+        "created_at": "2025-02-05T10:16:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-05T11:16:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1887082752270278685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "ChemistryCatBio",
+              "id": "1846595959394033664"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1887082752270278685",
+        "in_reply_to_user_id": "1846595959394033664",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1887082630899720334"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChemistryCatBio funny"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1887082624738598912"
+          ]
+        },
+        "author_id": "1846595959394033664",
+        "conversation_id": "1887013237817745634",
+        "created_at": "2025-02-05T10:15:34.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-05T11:15:34.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1887082630899720334"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ],
+          "urls": [
+            {
+              "start": 45,
+              "end": 68,
+              "url": "https://t.co/PGGmvv596w",
+              "expanded_url": "https://x.com/ChemistryCatBio/status/1887082630899720334/photo/1",
+              "display_url": "pic.x.com/PGGmvv596w",
+              "media_key": "3_1887082624738598912"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1887082630899720334",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1887013237817745634"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 唉，香港好像上市了，24年1月申请大陆上市致今没有动静 https://t.co/PGGmvv596w"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1887082630899720334": {
+        "version": 1,
+        "fetched_at": "2026-05-07T12:07:43Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1887082630899720334",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 45,
+                      "end": 68,
+                      "url": "https://t.co/PGGmvv596w",
+                      "expanded_url": "https://x.com/ChemistryCatBio/status/1887082630899720334/photo/1",
+                      "display_url": "pic.x.com/PGGmvv596w",
+                      "media_key": "3_1887082624738598912"
+                    }
+                  ],
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "attachments": {
+                  "media_keys": [
+                    "3_1887082624738598912"
+                  ]
+                },
+                "conversation_id": "1887013237817745634",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1887013237817745634"
+                  }
+                ],
+                "created_at": "2025-02-05T10:15:34.000Z",
+                "in_reply_to_user_id": "1272405078683430913",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 116
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-02-05T11:15:34.000Z"
+                },
+                "author_id": "1846595959394033664",
+                "text": "@PaitangOfficial 唉，香港好像上市了，24年1月申请大陆上市致今没有动静 https://t.co/PGGmvv596w",
+                "reply_settings": "everyone",
+                "edit_history_tweet_ids": [
+                  "1887082630899720334"
+                ],
+                "id": "1887082630899720334",
+                "possibly_sensitive": false,
+                "lang": "zh"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "media_key": "3_1887082624738598912",
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GjBDpiVbIAAaKCS.jpg",
+                    "width": 1384,
+                    "height": 147
+                  }
+                ],
+                "users": [
+                  {
+                    "description": "07年，高中生，同时准备🧬生物竞赛，🧪化学竞赛。最爱神经科学和有机化学！希望可以从事科研工作…",
+                    "name": "Chemistry の cat",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1887074501239922688/TpmJWIOV_normal.jpg",
+                    "username": "ChemistryCatBio",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2,
+                      "following_count": 11,
+                      "tweet_count": 1,
+                      "listed_count": 0,
+                      "like_count": 19,
+                      "media_count": 1
+                    },
+                    "id": "1846595959394033664",
+                    "verified": false,
+                    "created_at": "2024-10-16T16:56:18.000Z"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1887013237817745634",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1887013237817745634",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1887013237817745634].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "1887013237817745634": {
+        "version": 1,
+        "fetched_at": "2026-05-07T12:07:43Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1887013237817745634",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1887013237817745634",
+                "created_at": "2025-02-05T05:41:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-02-05T06:41:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1887013569125908991"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1887013569125908991",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1887013237817745634"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "Marketing 好难😔"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技 棉米",
+                    "pinned_tweet_id": "1886031541177835701",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1885283131114004480/Ja7jrR3S_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8686,
+                      "following_count": 369,
+                      "tweet_count": 11284,
+                      "listed_count": 26,
+                      "like_count": 6431,
+                      "media_count": 1391
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1887013237817745634",
+                    "created_at": "2025-02-05T05:41:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-05T06:41:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1887013569125908991"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1887013569125908991",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1887013237817745634"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "Marketing 好难😔"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1887013237817745634",
+                    "created_at": "2025-02-05T05:39:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-05T06:39:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1887013237817745634"
+                    ],
+                    "entities": {
+                      "hashtags": [
+                        {
+                          "start": 5,
+                          "end": 10,
+                          "tag": "达利雷生"
+                        },
+                        {
+                          "start": 13,
+                          "end": 18,
+                          "tag": "莱博雷生"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1887013237817745634",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 5
+                    },
+                    "reply_settings": "everyone",
+                    "text": "如何推广 #达利雷生 和 #莱博雷生 怎么推广啊\n\n虽然第四代安眠药无成瘾性副作用远小于第二三代安眠药\n\n但是中国大陆根本没有上市😔知道的人太少，科普和宣传难度好大"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

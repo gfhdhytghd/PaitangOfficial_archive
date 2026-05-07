@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1828980093852758304",
+    "created_at": "2024-08-29T11:29:01.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-29T12:29:01.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1829119058299511291"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "TatiyaShire",
+          "id": "1423850596994588675"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1829119058299511291",
+    "in_reply_to_user_id": "1423850596994588675",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1828980093852758304"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TatiyaShire 黑神话？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "🚪98 可抵非绿 186/70 bady-fat 7-8.5%",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8096,
+          "following_count": 394,
+          "tweet_count": 9361,
+          "listed_count": 24,
+          "like_count": 5456
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-08-07T03:37:15.000Z",
+        "description": "接流麻定制",
+        "id": "1423850596994588675",
+        "location": "卢布朗咖啡馆",
+        "name": "掌管鹦鹉的神",
+        "pinned_tweet_id": "1726896231698637262",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1712614437356793856/KkAK1Lj5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 362,
+          "following_count": 603,
+          "tweet_count": 21126,
+          "listed_count": 0,
+          "like_count": 61871
+        },
+        "username": "TatiyaShire",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1828980093852758304",
+        "created_at": "2024-08-29T11:29:01.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-29T12:29:01.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1829119058299511291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "TatiyaShire",
+              "id": "1423850596994588675"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1829119058299511291",
+        "in_reply_to_user_id": "1423850596994588675",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1828980093852758304"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TatiyaShire 黑神话？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1828980079118168067"
+          ]
+        },
+        "author_id": "1423850596994588675",
+        "conversation_id": "1828980093852758304",
+        "created_at": "2024-08-29T02:16:49.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-08-29T03:16:49.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1828980093852758304"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 10,
+              "end": 33,
+              "url": "https://t.co/eR2FYJIgDy",
+              "expanded_url": "https://twitter.com/TatiyaShire/status/1828980093852758304/photo/1",
+              "display_url": "pic.x.com/er2fyjigdy",
+              "media_key": "3_1828980079118168067"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1828980093852758304",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "老实的农民不敢吱声 https://t.co/eR2FYJIgDy"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1828980093852758304": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:06:19Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1828980093852758304",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "conversation_id": "1828980093852758304",
+                "edit_history_tweet_ids": [
+                  "1828980093852758304"
+                ],
+                "text": "老实的农民不敢吱声 https://t.co/eR2FYJIgDy",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-29T03:16:49.000Z"
+                },
+                "created_at": "2024-08-29T02:16:49.000Z",
+                "possibly_sensitive": false,
+                "lang": "zh",
+                "reply_settings": "everyone",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 10,
+                      "end": 33,
+                      "url": "https://t.co/eR2FYJIgDy",
+                      "expanded_url": "https://x.com/TatiyaShire/status/1828980093852758304/photo/1",
+                      "display_url": "pic.x.com/eR2FYJIgDy",
+                      "media_key": "3_1828980079118168067"
+                    }
+                  ]
+                },
+                "attachments": {
+                  "media_keys": [
+                    "3_1828980079118168067"
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 2,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 564
+                },
+                "id": "1828980093852758304",
+                "author_id": "1423850596994588675"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "url": "https://pbs.twimg.com/media/GWHXsQ0asAMAJSZ.jpg",
+                    "type": "photo",
+                    "media_key": "3_1828980079118168067",
+                    "height": 2048,
+                    "width": 945
+                  }
+                ],
+                "users": [
+                  {
+                    "public_metrics": {
+                      "followers_count": 311,
+                      "following_count": 572,
+                      "tweet_count": 21306,
+                      "listed_count": 0,
+                      "like_count": 60417,
+                      "media_count": 2751
+                    },
+                    "protected": false,
+                    "description": "接流麻定制",
+                    "location": "卢布朗咖啡馆",
+                    "name": "掌管鹦鹉的神",
+                    "created_at": "2021-08-07T03:37:15.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1868176167599316992/DK_J0pm9_normal.jpg",
+                    "id": "1423850596994588675",
+                    "username": "TarshaAndriana",
+                    "verified": false
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

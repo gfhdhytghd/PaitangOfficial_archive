@@ -1,0 +1,279 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1813179242823491703",
+    "created_at": "2024-07-16T13:08:18.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-16T14:08:18.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1813198978500162024"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "uslO6TIZesf19C2",
+          "id": "1115068672098226176"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1813198978500162024",
+    "in_reply_to_user_id": "1115068672098226176",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1813198177090121972"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@uslO6TIZesf19C2 😋"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 | 雅牧和Efan最喜欢的学生| 不一定要卖药 但是一定要解决你的问题 |是服务不是零售| 擅长认知神经科学 精神药理学 | 曾经的政治公众人物| 梦想是人类智力总和+5%|",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7868,
+          "following_count": 353,
+          "tweet_count": 8778,
+          "listed_count": 25,
+          "like_count": 5336
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2019-04-08T01:47:43.000Z",
+        "description": "讨厌宿醉",
+        "id": "1115068672098226176",
+        "location": "Shinjuku-ku, Tokyo",
+        "name": "星野",
+        "pinned_tweet_id": "1668666606732595200",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1690936930668834816/tDAsep4q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 973,
+          "tweet_count": 6065,
+          "listed_count": 0,
+          "like_count": 10767
+        },
+        "username": "uslO6TIZesf19C2",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1813179242823491703",
+        "created_at": "2024-07-16T13:08:18.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-16T14:08:18.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1813198978500162024"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "uslO6TIZesf19C2",
+              "id": "1115068672098226176"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1813198978500162024",
+        "in_reply_to_user_id": "1115068672098226176",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1813198177090121972"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uslO6TIZesf19C2 😋"
+      },
+      {
+        "attachments": {},
+        "author_id": "1115068672098226176",
+        "conversation_id": "1813179242823491703",
+        "created_at": "2024-07-16T13:05:07.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-16T14:05:07.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1813198177090121972"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1813198177090121972",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1813179242823491703"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 战绩可查（在搞抽象"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1813179242823491703": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:17:49Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1813179242823491703",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1813179242823491703",
+                "created_at": "2024-07-16T11:49:53.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-16T12:49:53.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1813179242823491703"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1813179242823491703",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "如果我出去能看到每个人头上显示和几个人做过就好了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 | 雅牧和Efan最喜欢的学生| 不一定要卖药 但是一定要解决你的问题 |是服务不是零售| 擅长认知神经科学 精神药理学 | 曾经的政治公众人物| 梦想是人类智力总和+5%|",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7864,
+                      "following_count": 353,
+                      "tweet_count": 8775,
+                      "listed_count": 25,
+                      "like_count": 5335
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1813179242823491703",
+                    "created_at": "2024-07-16T11:49:53.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-16T12:49:53.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1813179242823491703"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1813179242823491703",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "如果我出去能看到每个人头上显示和几个人做过就好了"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1838784726389395748",
+    "created_at": "2024-09-25T12:18:28.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-25T13:18:28.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1838915974432702767"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "IUSTITIA_SA",
+          "id": "1713013072632410112"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1838915974432702767",
+    "in_reply_to_user_id": "1713013072632410112",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1838784726389395748"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IUSTITIA_SA 买一个！！"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1836740883733254217",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838190843288530945/HD2Hpy3X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8163,
+          "following_count": 413,
+          "tweet_count": 9578,
+          "listed_count": 24,
+          "like_count": 5514
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-10-14T02:05:44.000Z",
+        "description": "你们必须晓得真理，而真理必然让你们获得自由！#FUCKPALESTINE 以色列支持者。反对纳粹主义和对犹太种族主义。#自由秩序 #NEVERAGAIN 虔诚的基督徒，保守派女权主义，右翼社会主义，亲美建制派。",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 22,
+                "end": 36,
+                "tag": "FUCKPALESTINE"
+              },
+              {
+                "start": 59,
+                "end": 64,
+                "tag": "自由秩序"
+              },
+              {
+                "start": 65,
+                "end": 76,
+                "tag": "NEVERAGAIN"
+              }
+            ]
+          }
+        },
+        "id": "1713013072632410112",
+        "location": "全国紧急作战委员会",
+        "name": "✝ ルミネ・シェパード 🇺🇸🇮🇱🇯🇵🎗️",
+        "pinned_tweet_id": "1838782193096888329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832357296585789440/dL-i01tY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1377,
+          "following_count": 703,
+          "tweet_count": 18611,
+          "listed_count": 8,
+          "like_count": 39342
+        },
+        "username": "IUSTITIA_SA",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1838784726389395748",
+        "created_at": "2024-09-25T12:18:28.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-25T13:18:28.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1838915974432702767"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "IUSTITIA_SA",
+              "id": "1713013072632410112"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1838915974432702767",
+        "in_reply_to_user_id": "1713013072632410112",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1838784726389395748"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IUSTITIA_SA 买一个！！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1838784715781992448"
+          ]
+        },
+        "author_id": "1713013072632410112",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "45",
+              "name": "Brand Vertical",
+              "description": "Top level entities that describe a Brands industry"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "id": "30",
+              "name": "Entities [Entity Service]",
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "1838784726389395748",
+        "created_at": "2024-09-25T03:36:56.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-09-25T04:36:56.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1838784726389395748"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 88,
+              "end": 111,
+              "url": "https://t.co/FdBCyPW54R",
+              "expanded_url": "https://twitter.com/IUSTITIA_SA/status/1838784726389395748/photo/1",
+              "display_url": "pic.x.com/fdbcypw54r",
+              "media_key": "3_1838784715781992448"
+            },
+            {
+              "start": 112,
+              "end": 135,
+              "url": "https://t.co/jLm8RzEE5Q",
+              "expanded_url": "https://twitter.com/IUSTITIA_SA/status/1838777973866119271",
+              "display_url": "x.com/IUSTITIA_SA/st…"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1838784726389395748",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 3,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 148
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1838777973866119271"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不过其实有一说一，Pixel 9 Pro Fold也是他妈的有够贵……折叠机卖这个价格也是情有可原，但是直板机（非凡大师系列）卖12999纯属华为傻逼。\n素皮他妈就是塑料…… https://t.co/FdBCyPW54R https://t.co/jLm8RzEE5Q"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1838784726389395748": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:02:12Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1838784726389395748",
+          "message": "./.env: Could not find tweet with id: [1838784726389395748]. ./env.pale-fire: Could not find tweet with id: [1838784726389395748]."
+        }
+      }
+    }
+  }
+}

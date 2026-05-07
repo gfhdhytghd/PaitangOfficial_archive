@@ -1,0 +1,767 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1856205927696810293",
+    "created_at": "2024-11-12T05:45:03.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-12T06:45:03.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1856211586051879303"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 8,
+          "username": "wu_jen_",
+          "id": "1818474394936918020"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1856211586051879303",
+    "in_reply_to_user_id": "1818474394936918020",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1856211260800692734"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wu_jen_ 我没说是谁"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5% #本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 107,
+                "end": 117,
+                "tag": "本店只销售合法物品"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 128,
+                "end": 137,
+                "username": "Hagakuru"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1856010679003828470",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8330,
+          "following_count": 327,
+          "tweet_count": 9936,
+          "listed_count": 25,
+          "like_count": 5523
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-07-31T02:31:02.000Z",
+        "description": "关于我在想什么 \n满洲人属 \n政治观点大约是坐标系平面卷成圆筒，原点与对点连线上的任意点 \n功德箱开放，快给我钱\n阿米娜唯一指定真身\ntelegram开放，与私信一起随机回复，看心情加我steam好友：1055344426\n招梦2记：collective unconscious搭子 \n吉祥动物：🦉",
+        "id": "1818474394936918020",
+        "location": "凤摆尾",
+        "name": "无人",
+        "pinned_tweet_id": "1819236872981561611",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1842476823554506752/JiqBO5br_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1367,
+          "following_count": 413,
+          "tweet_count": 3583,
+          "listed_count": 4,
+          "like_count": 2233
+        },
+        "username": "wu_jen_",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1856205927696810293",
+        "created_at": "2024-11-12T05:45:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-12T06:45:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1856211586051879303"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 8,
+              "username": "wu_jen_",
+              "id": "1818474394936918020"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1856211586051879303",
+        "in_reply_to_user_id": "1818474394936918020",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1856211260800692734"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wu_jen_ 我没说是谁"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1818474394936918020",
+        "conversation_id": "1856205927696810293",
+        "created_at": "2024-11-12T05:43:45.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-12T06:43:45.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1856211260800692734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1856211260800692734",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1856206548067844394"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 你们线下都玩这么大是吧"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1856206548067844394": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:57:34Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1856206548067844394",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1856205927696810293",
+                "created_at": "2024-11-12T05:25:02.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-12T06:25:02.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1856206548067844394"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 8,
+                      "username": "wu_jen_",
+                      "id": "1818474394936918020"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1856206548067844394",
+                "in_reply_to_user_id": "1818474394936918020",
+                "lang": "qam",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1856206244627062897"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@wu_jen_ （）"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5% #本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+                    "entities": {
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 107,
+                            "end": 117,
+                            "tag": "本店只销售合法物品"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 128,
+                            "end": 137,
+                            "username": "Hagakuru"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理是普羅米修斯嗎？",
+                    "pinned_tweet_id": "1856010679003828470",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8330,
+                      "following_count": 327,
+                      "tweet_count": 9935,
+                      "listed_count": 25,
+                      "like_count": 5523
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-07-31T02:31:02.000Z",
+                    "description": "关于我在想什么 \n满洲人属 \n政治观点大约是坐标系平面卷成圆筒，原点与对点连线上的任意点 \n功德箱开放，快给我钱\n阿米娜唯一指定真身\ntelegram开放，与私信一起随机回复，看心情加我steam好友：1055344426\n招梦2记：collective unconscious搭子 \n吉祥动物：🦉",
+                    "id": "1818474394936918020",
+                    "location": "凤摆尾",
+                    "name": "无人",
+                    "pinned_tweet_id": "1819236872981561611",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1842476823554506752/JiqBO5br_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1367,
+                      "following_count": 413,
+                      "tweet_count": 3581,
+                      "listed_count": 4,
+                      "like_count": 2233
+                    },
+                    "username": "wu_jen_",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1856205927696810293",
+                    "created_at": "2024-11-12T05:25:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-12T06:25:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1856206548067844394"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "wu_jen_",
+                          "id": "1818474394936918020"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1856206548067844394",
+                    "in_reply_to_user_id": "1818474394936918020",
+                    "lang": "qam",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1856206244627062897"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@wu_jen_ （）"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1818474394936918020",
+                    "conversation_id": "1856205927696810293",
+                    "created_at": "2024-11-12T05:23:50.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-12T06:23:50.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1856206244627062897"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1856206244627062897",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 4
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1856205927696810293"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 哈人喵哈人喵"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1856206244627062897",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1856205927696810293",
+                "created_at": "2024-11-12T05:25:02.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-12T06:25:02.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1856206548067844394"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 8,
+                      "username": "wu_jen_",
+                      "id": "1818474394936918020"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1856206548067844394",
+                "in_reply_to_user_id": "1818474394936918020",
+                "lang": "qam",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1856206244627062897"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@wu_jen_ （）"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5% #本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+                    "entities": {
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 107,
+                            "end": 117,
+                            "tag": "本店只销售合法物品"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 128,
+                            "end": 137,
+                            "username": "Hagakuru"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理是普羅米修斯嗎？",
+                    "pinned_tweet_id": "1856010679003828470",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8330,
+                      "following_count": 327,
+                      "tweet_count": 9935,
+                      "listed_count": 25,
+                      "like_count": 5523
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-07-31T02:31:02.000Z",
+                    "description": "关于我在想什么 \n满洲人属 \n政治观点大约是坐标系平面卷成圆筒，原点与对点连线上的任意点 \n功德箱开放，快给我钱\n阿米娜唯一指定真身\ntelegram开放，与私信一起随机回复，看心情加我steam好友：1055344426\n招梦2记：collective unconscious搭子 \n吉祥动物：🦉",
+                    "id": "1818474394936918020",
+                    "location": "凤摆尾",
+                    "name": "无人",
+                    "pinned_tweet_id": "1819236872981561611",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1842476823554506752/JiqBO5br_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1367,
+                      "following_count": 413,
+                      "tweet_count": 3581,
+                      "listed_count": 4,
+                      "like_count": 2233
+                    },
+                    "username": "wu_jen_",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1856205927696810293",
+                    "created_at": "2024-11-12T05:25:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-12T06:25:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1856206548067844394"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "wu_jen_",
+                          "id": "1818474394936918020"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1856206548067844394",
+                    "in_reply_to_user_id": "1818474394936918020",
+                    "lang": "qam",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1856206244627062897"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@wu_jen_ （）"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1818474394936918020",
+                    "conversation_id": "1856205927696810293",
+                    "created_at": "2024-11-12T05:23:50.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-12T06:23:50.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1856206244627062897"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1856206244627062897",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 4
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1856205927696810293"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 哈人喵哈人喵"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1856205927696810293",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1856205927696810293",
+                "created_at": "2024-11-12T05:22:34.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-11-12T06:22:34.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1856205927696810293"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1856205927696810293",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "被黑皮萝莉榨干了🫣"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5% #本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+                    "entities": {
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 107,
+                            "end": 117,
+                            "tag": "本店只销售合法物品"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 128,
+                            "end": 137,
+                            "username": "Hagakuru"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理是普羅米修斯嗎？",
+                    "pinned_tweet_id": "1856010679003828470",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8330,
+                      "following_count": 327,
+                      "tweet_count": 9933,
+                      "listed_count": 25,
+                      "like_count": 5523
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1856205927696810293",
+                    "created_at": "2024-11-12T05:22:34.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-12T06:22:34.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1856205927696810293"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1856205927696810293",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "被黑皮萝莉榨干了🫣"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1838910043527548938",
+    "created_at": "2024-09-25T12:16:17.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-25T13:16:17.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1838915424659911131"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "whitechannnnn1",
+          "id": "1545364878017581056"
+        },
+        {
+          "start": 16,
+          "end": 24,
+          "username": "od_wiki",
+          "id": "1747138924450029568"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1838915424659911131",
+    "in_reply_to_user_id": "1545364878017581056",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1838914871834067174"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whitechannnnn1 @od_wiki 小女孩看看你的"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1836740883733254217",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838190843288530945/HD2Hpy3X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8163,
+          "following_count": 413,
+          "tweet_count": 9577,
+          "listed_count": 24,
+          "like_count": 5514
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-07-08T11:11:28.000Z",
+        "description": "会死吗\n会的",
+        "id": "1545364878017581056",
+        "name": "whitechannnnn",
+        "pinned_tweet_id": "1767062950257549472",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1789608626979741696/lpngpws0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 159,
+          "tweet_count": 225,
+          "listed_count": 0,
+          "like_count": 731
+        },
+        "username": "whitechannnnn1",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-16T06:09:23.000Z",
+        "description": "个人Galgame站：https://t.co/OXiOIO9QLM\n个人博客：https://t.co/jzBbyyNnJF\n赌狗俱乐部：https://t.co/VGq4FK04Cv",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/YHP0zrJSxF",
+                "expanded_url": "https://www.od-wiki.com/",
+                "display_url": "od-wiki.com"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 11,
+                "end": 34,
+                "url": "https://t.co/OXiOIO9QLM",
+                "expanded_url": "https://58game.xyz/",
+                "display_url": "58game.xyz"
+              },
+              {
+                "start": 40,
+                "end": 63,
+                "url": "https://t.co/jzBbyyNnJF",
+                "expanded_url": "https://hiv.icu/",
+                "display_url": "hiv.icu"
+              },
+              {
+                "start": 70,
+                "end": 93,
+                "url": "https://t.co/VGq4FK04Cv",
+                "expanded_url": "https://t.me/dugoujulebu",
+                "display_url": "t.me/dugoujulebu"
+              }
+            ]
+          }
+        },
+        "id": "1747138924450029568",
+        "location": "東京 港区",
+        "name": "胖猫🏳️‍⚧️🍥",
+        "pinned_tweet_id": "1836034369275773338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821511007279206400/sD9YYCcq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12627,
+          "following_count": 5808,
+          "tweet_count": 4020,
+          "listed_count": 13,
+          "like_count": 5445
+        },
+        "url": "https://t.co/YHP0zrJSxF",
+        "username": "od_wiki",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1838910043527548938",
+        "created_at": "2024-09-25T12:16:17.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-25T13:16:17.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1838915424659911131"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "whitechannnnn1",
+              "id": "1545364878017581056"
+            },
+            {
+              "start": 16,
+              "end": 24,
+              "username": "od_wiki",
+              "id": "1747138924450029568"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1838915424659911131",
+        "in_reply_to_user_id": "1545364878017581056",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1838914871834067174"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whitechannnnn1 @od_wiki 小女孩看看你的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545364878017581056",
+        "conversation_id": "1838910043527548938",
+        "created_at": "2024-09-25T12:14:05.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-25T13:14:05.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1838914871834067174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 8,
+              "username": "od_wiki",
+              "id": "1747138924450029568"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1838914871834067174",
+        "in_reply_to_user_id": "1747138924450029568",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1838910043527548938"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@od_wiki 冲多了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1838910043527548938": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:02:14Z",
+        "max_depth": 63,
+        "posts": [],
+        "terminal_error": {
+          "id": "1838910043527548938",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1838910043527548938]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1838910043527548938]."
+        }
+      }
+    }
+  }
+}

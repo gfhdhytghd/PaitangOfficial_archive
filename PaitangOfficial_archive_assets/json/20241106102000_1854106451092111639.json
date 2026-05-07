@@ -1,0 +1,492 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1854079309444739468",
+    "created_at": "2024-11-06T10:20:00.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-06T11:20:00.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1854106451092111639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 11,
+          "username": "_mucha_000",
+          "id": "1617685747116675073"
+        },
+        {
+          "start": 12,
+          "end": 25,
+          "username": "Viviana_0919",
+          "id": "1512401066981146629"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1854106451092111639",
+    "in_reply_to_user_id": "1617685747116675073",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1854106312340300187"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_mucha_000 @Viviana_0919 哈哈哈哈哈哈哈哈😂"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8248,
+          "following_count": 323,
+          "tweet_count": 9833,
+          "listed_count": 25,
+          "like_count": 5492
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-01-24T00:49:06.000Z",
+        "description": "心虚的人  应该信仰  一根避雷针为神",
+        "id": "1617685747116675073",
+        "location": "IP属地：土星",
+        "name": "牧雨",
+        "pinned_tweet_id": "1816846415689400450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1848788934719115266/VPh7XtIq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 922,
+          "following_count": 510,
+          "tweet_count": 4830,
+          "listed_count": 1,
+          "like_count": 38153
+        },
+        "username": "_mucha_000",
+        "verified": false
+      },
+      {
+        "created_at": "2022-04-08T12:05:01.000Z",
+        "description": "一具男尸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/4cqWvzsCNU",
+                "expanded_url": "http://miku-overdose.bsky.social",
+                "display_url": "miku-overdose.bsky.social"
+              }
+            ]
+          }
+        },
+        "id": "1512401066981146629",
+        "location": "東京都 渋谷区",
+        "name": "金牌厨师长",
+        "pinned_tweet_id": "1848410196793819594",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1512401943804592129/s9klZktm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 96,
+          "tweet_count": 642,
+          "listed_count": 1,
+          "like_count": 223
+        },
+        "url": "https://t.co/4cqWvzsCNU",
+        "username": "Viviana_0919",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1854079309444739468",
+        "created_at": "2024-11-06T10:20:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-06T11:20:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1854106451092111639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "_mucha_000",
+              "id": "1617685747116675073"
+            },
+            {
+              "start": 12,
+              "end": 25,
+              "username": "Viviana_0919",
+              "id": "1512401066981146629"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1854106451092111639",
+        "in_reply_to_user_id": "1617685747116675073",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1854106312340300187"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_mucha_000 @Viviana_0919 哈哈哈哈哈哈哈哈😂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1617685747116675073",
+        "conversation_id": "1854079309444739468",
+        "created_at": "2024-11-06T10:19:27.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-06T11:19:27.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1854106312340300187"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "Viviana_0919",
+              "id": "1512401066981146629"
+            },
+            {
+              "start": 14,
+              "end": 30,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1854106312340300187",
+        "in_reply_to_user_id": "1512401066981146629",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1854095844091506997"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Viviana_0919 @PaitangOfficial 你猜苯丙胺和冰是不是苯乙胺衍生物"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1854095844091506997": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:58:26Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1854095844091506997",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "reply_settings": "everyone",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "possibly_sensitive": false,
+                "edit_history_tweet_ids": [
+                  "1854095844091506997"
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 479
+                },
+                "author_id": "1512401066981146629",
+                "id": "1854095844091506997",
+                "text": "@PaitangOfficial 看成苯丙胺衍生物了，刚想评论“我草，冰！♿️”🌚",
+                "lang": "zh",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1854079309444739468"
+                  }
+                ],
+                "created_at": "2024-11-06T09:37:51.000Z",
+                "in_reply_to_user_id": "1272405078683430913",
+                "conversation_id": "1854079309444739468",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-06T10:37:51.000Z"
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "verified": false,
+                    "id": "1512401066981146629",
+                    "public_metrics": {
+                      "followers_count": 248,
+                      "following_count": 356,
+                      "tweet_count": 3194,
+                      "listed_count": 2,
+                      "like_count": 3098,
+                      "media_count": 280
+                    },
+                    "description": "一具男尸｜🏳️‍🌈 无性别｜自介在隔壁（目移）｜江東区｜镜中的我@GABA_ga_suki",
+                    "url": "https://t.co/LhhLTxA2kl",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1961513268922781696/WOi1NOc2_normal.jpg",
+                    "created_at": "2022-04-08T12:05:01.000Z",
+                    "location": "少女ノ夢",
+                    "protected": false,
+                    "username": "Tsukishima_hane",
+                    "name": "金牌厨师长",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/LhhLTxA2kl",
+                            "expanded_url": "http://marshmallow-qa.com/6lwi0xpga3tc1ev",
+                            "display_url": "marshmallow-qa.com/6lwi0xpga3tc1ev"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 32,
+                            "end": 45,
+                            "username": "GABA_ga_suki"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "value": "1854079309444739468",
+                  "detail": "Could not find tweet with referenced_tweets.id: [1854079309444739468].",
+                  "title": "Not Found Error",
+                  "resource_type": "tweet",
+                  "parameter": "referenced_tweets.id",
+                  "resource_id": "1854079309444739468",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1854079309444739468",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1854079298484994048"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1854079309444739468",
+                "created_at": "2024-11-06T08:32:09.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-11-06T09:32:09.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1854079309444739468"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 32,
+                      "end": 55,
+                      "url": "https://t.co/Ajzr6tbxER",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1854079309444739468/photo/1",
+                      "display_url": "pic.x.com/Ajzr6tbxER",
+                      "media_key": "3_1854079298484994048"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1854079309444739468",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "特朗普当选👀\n\n转发的话 评论区抽100粒麦斯卡林模拟物（🌵） https://t.co/Ajzr6tbxER"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1854079298484994048",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GbsDTHOagAAaDBt.jpg",
+                    "width": 946
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理是普羅米修斯嗎？",
+                    "pinned_tweet_id": "1848717596360904886",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8252,
+                      "following_count": 323,
+                      "tweet_count": 9827,
+                      "listed_count": 25,
+                      "like_count": 5485
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1854079298484994048"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1854079309444739468",
+                    "created_at": "2024-11-06T08:32:09.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-06T09:32:09.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1854079309444739468"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 32,
+                          "end": 55,
+                          "url": "https://t.co/Ajzr6tbxER",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1854079309444739468/photo/1",
+                          "display_url": "pic.x.com/Ajzr6tbxER",
+                          "media_key": "3_1854079298484994048"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1854079309444739468",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "特朗普当选👀\n\n转发的话 评论区抽100粒麦斯卡林模拟物（🌵） https://t.co/Ajzr6tbxER"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

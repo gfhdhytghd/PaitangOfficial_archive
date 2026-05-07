@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1865327904952840447",
+    "created_at": "2024-12-07T09:39:28.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-07T10:39:28.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1865330273941897482"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "han_zi53015",
+          "id": "1756228033558843392"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1865330273941897482",
+    "in_reply_to_user_id": "1756228033558843392",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1865330181591924846"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@han_zi53015 111"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8402,
+          "following_count": 346,
+          "tweet_count": 10259,
+          "listed_count": 25,
+          "like_count": 5642,
+          "media_count": 1211
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2024-02-10T08:06:25.000Z",
+        "description": "阴暗b罢了（）",
+        "id": "1756228033558843392",
+        "name": "星语",
+        "pinned_tweet_id": "1857289377023774871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 366,
+          "following_count": 433,
+          "tweet_count": 5418,
+          "listed_count": 1,
+          "like_count": 24168,
+          "media_count": 312
+        },
+        "username": "han_zi53015",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1865327904952840447",
+        "created_at": "2024-12-07T09:39:28.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-07T10:39:28.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1865330273941897482"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "han_zi53015",
+              "id": "1756228033558843392"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1865330273941897482",
+        "in_reply_to_user_id": "1756228033558843392",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1865330181591924846"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@han_zi53015 111"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1865330181591924846",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1865330181591924846",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1865330181591924846].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1865330181591924846": {
+        "version": 1,
+        "fetched_at": "2026-05-07T16:06:43Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1865330181591924846",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "possibly_sensitive": false,
+                "created_at": "2024-12-07T09:39:06.000Z",
+                "id": "1865330181591924846",
+                "reply_settings": "everyone",
+                "in_reply_to_user_id": "1272405078683430913",
+                "edit_history_tweet_ids": [
+                  "1865330181591924846"
+                ],
+                "text": "@PaitangOfficial 111",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "lang": "und",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1865327904952840447"
+                  }
+                ],
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-07T10:39:06.000Z"
+                },
+                "conversation_id": "1865327904952840447",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 35
+                },
+                "author_id": "1756228033558843392"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "public_metrics": {
+                      "followers_count": 394,
+                      "following_count": 537,
+                      "tweet_count": 7056,
+                      "listed_count": 1,
+                      "like_count": 29107,
+                      "media_count": 423
+                    },
+                    "username": "han_zi53015",
+                    "verified": false,
+                    "id": "1756228033558843392",
+                    "name": "星语",
+                    "protected": false,
+                    "description": "我将成为我自身唯一的信仰",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+                    "created_at": "2024-02-10T08:06:25.000Z"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1865327904952840447",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1865327904952840447",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1865327904952840447].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1865327904952840447",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1865327904952840447",
+                "created_at": "2024-12-07T09:30:03.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-12-07T10:30:03.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1865327904952840447"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1865327904952840447",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "感觉我的fo都是买的\n\n真正更我点赞互动的其实就几十个"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1862726921609781496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8401,
+                      "following_count": 346,
+                      "tweet_count": 10257,
+                      "listed_count": 25,
+                      "like_count": 5640,
+                      "media_count": 1211
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1865327904952840447",
+                    "created_at": "2024-12-07T09:30:03.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-07T10:30:03.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1865327904952840447"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1865327904952840447",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "感觉我的fo都是买的\n\n真正更我点赞互动的其实就几十个"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

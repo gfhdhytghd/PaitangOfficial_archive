@@ -1,0 +1,278 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1790371038184038801",
+    "created_at": "2024-05-14T14:50:12.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-14T15:50:12.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1790394184194474271"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "Usagiblueberry",
+          "id": "1506154024252448770"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1790394184194474271",
+    "in_reply_to_user_id": "1506154024252448770",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1790388695930953888"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Usagiblueberry 可能可能"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6946,
+          "following_count": 393,
+          "tweet_count": 7706,
+          "listed_count": 23,
+          "like_count": 5069
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-03-22T06:21:54.000Z",
+        "description": "I stand with Iranians not Khamenei",
+        "id": "1506154024252448770",
+        "location": "Rabbit Hill",
+        "name": "ᕱᕱ",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1744245582183768065/fbPsnqHp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1519,
+          "following_count": 446,
+          "tweet_count": 2403,
+          "listed_count": 5,
+          "like_count": 47613
+        },
+        "username": "Usagiblueberry",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1790371038184038801",
+        "created_at": "2024-05-14T14:50:12.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-14T15:50:12.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1790394184194474271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "Usagiblueberry",
+              "id": "1506154024252448770"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1790394184194474271",
+        "in_reply_to_user_id": "1506154024252448770",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1790388695930953888"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Usagiblueberry 可能可能"
+      },
+      {
+        "attachments": {},
+        "author_id": "1506154024252448770",
+        "conversation_id": "1790371038184038801",
+        "created_at": "2024-05-14T14:28:23.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-14T15:28:23.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1790388695930953888"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1790388695930953888",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 48
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1790371038184038801"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 该不会是因为我那条转推吧"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1790371038184038801": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:43:04Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1790371038184038801",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1790371038184038801",
+                "created_at": "2024-05-14T13:18:13.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-05-14T14:18:13.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1790371038184038801"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1790371038184038801",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "最近莫名其妙 \n\n多了一堆女客户"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 6946,
+                      "following_count": 393,
+                      "tweet_count": 7709,
+                      "listed_count": 23,
+                      "like_count": 5069
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1790371038184038801",
+                    "created_at": "2024-05-14T13:18:13.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-14T14:18:13.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1790371038184038801"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1790371038184038801",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "最近莫名其妙 \n\n多了一堆女客户"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

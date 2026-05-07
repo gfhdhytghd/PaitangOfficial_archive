@@ -1,0 +1,439 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1792112495034814739",
+    "created_at": "2024-05-19T09:06:02.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-19T10:06:02.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1792119512403488894"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1792119512403488894",
+    "in_reply_to_user_id": "1650760116918943744",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1792119214725124542"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yusanyyy8 别考试的时候手伸裤子里就好（）\n\n（揉揉"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7008,
+          "following_count": 394,
+          "tweet_count": 7762,
+          "listed_count": 23,
+          "like_count": 5086
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "我是仓鼠 你是谁啊\n🐹🐹🐹🐹 👀❓🐹🐹🐹🐹\n                                                        \n酷儿/仓鼠🐹/精神分析\n                                           \n发画的小号@NANnan868",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 140,
+                "end": 150,
+                "username": "NANnan868"
+              }
+            ]
+          }
+        },
+        "id": "1650760116918943744",
+        "location": "紫罗兰的美 在于它的细小",
+        "name": "献给阿尔吉侬的一束紫罗兰💉",
+        "pinned_tweet_id": "1768907734731145524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1768862505885974528/xzZHstNr_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1903,
+          "following_count": 910,
+          "tweet_count": 8026,
+          "listed_count": 2,
+          "like_count": 16846
+        },
+        "username": "yusanyyy8",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1792112495034814739",
+        "created_at": "2024-05-19T09:06:02.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-19T10:06:02.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1792119512403488894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1792119512403488894",
+        "in_reply_to_user_id": "1650760116918943744",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1792119214725124542"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yusanyyy8 别考试的时候手伸裤子里就好（）\n\n（揉揉"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1792119214725124542",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1792119214725124542",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1792119214725124542].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1792119214725124542": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:41:17Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1792119149998866517",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1792112495034814739",
+                "created_at": "2024-05-19T09:04:35.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-05-19T10:04:35.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1792119149998866517"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1792119149998866517",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "ja",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1792112495034814739"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 芜湖"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7008,
+                      "following_count": 394,
+                      "tweet_count": 7761,
+                      "listed_count": 23,
+                      "like_count": 5086
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "我是仓鼠 你是谁啊\n🐹🐹🐹🐹 👀❓🐹🐹🐹🐹\n                                                        \n酷儿/仓鼠🐹/精神分析\n                                           \n发画的小号@NANnan868",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 140,
+                            "end": 150,
+                            "username": "NANnan868"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1650760116918943744",
+                    "location": "紫罗兰的美 在于它的细小",
+                    "name": "献给阿尔吉侬的一束紫罗兰💉",
+                    "pinned_tweet_id": "1768907734731145524",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1768862505885974528/xzZHstNr_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 1903,
+                      "following_count": 910,
+                      "tweet_count": 8025,
+                      "listed_count": 2,
+                      "like_count": 16845
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1792112495034814739",
+                    "created_at": "2024-05-19T09:04:35.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-05-19T10:04:35.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1792119149998866517"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1792119149998866517",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1792112495034814739"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 芜湖"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1792112495034814739",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1792112495034814739",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1792112495034814739].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1792112495034814739",
+            "source": "conversation_recovery:wayback:20240519083809:https://twitter.com/yusanyyy8/status/1792112495034814739",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1650760116918943744",
+                "conversation_id": "1792112495034814739",
+                "created_at": "2024-05-19T08:38:09.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-05-19T09:38:09.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1792112495034814739"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1792112495034814739",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "唉我已经超出一般的变态了 我这周干了两件非常变态的事情"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "我是仓鼠 你是谁啊\n🐹🐹🐹🐹 👀❓🐹🐹🐹🐹\n                                                        \n酷儿/仓鼠🐹/精神分析\n                                           \n发画的小号@NANnan868",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 140,
+                            "end": 150,
+                            "username": "NANnan868"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1650760116918943744",
+                    "location": "紫罗兰的美 在于它的细小",
+                    "name": "献给阿尔吉侬的一束紫罗兰💉",
+                    "pinned_tweet_id": "1768907734731145524",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1768862505885974528/xzZHstNr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1903,
+                      "following_count": 908,
+                      "tweet_count": 8018,
+                      "listed_count": 2,
+                      "like_count": 16838
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1792112495034814739",
+                    "created_at": "2024-05-19T08:38:09.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-19T09:38:09.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1792112495034814739"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1792112495034814739",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "唉我已经超出一般的变态了 我这周干了两件非常变态的事情"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1792119214725124542",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1792119214725124542]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1792119214725124542]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1792119214725124542"
+        }
+      }
+    }
+  }
+}

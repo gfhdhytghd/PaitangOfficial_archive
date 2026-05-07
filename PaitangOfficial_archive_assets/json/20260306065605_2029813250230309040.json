@@ -1,0 +1,1025 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "2029719893277552672",
+    "created_at": "2026-03-06T06:56:05.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2026-03-06T07:56:05.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "2029813250230309040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 5,
+          "username": "gork",
+          "id": "1909390269533011968"
+        },
+        {
+          "start": 6,
+          "end": 22,
+          "username": "Cheese_Ghostfox",
+          "id": "1620506107306479617"
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "username": "grok",
+          "id": "1720665183188922368"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2029813250230309040",
+    "in_reply_to_user_id": "1909390269533011968",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "2029812790567882825"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gork @Cheese_Ghostfox @grok it this true？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9988,
+          "following_count": 523,
+          "tweet_count": 14261,
+          "listed_count": 25,
+          "like_count": 8399,
+          "media_count": 1698
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2025-04-07T23:38:22.000Z",
+        "description": "just gorkin' it",
+        "id": "1909390269533011968",
+        "location": "+1 (833) 987-4675",
+        "name": "gork",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026560261604413440/16_mf78r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 390853,
+          "following_count": 0,
+          "tweet_count": 2100076,
+          "listed_count": 367,
+          "like_count": 28,
+          "media_count": 42464
+        },
+        "username": "gork",
+        "verified": true
+      },
+      {
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨非二元 MtFutanari 无证药娘(?)🏳️‍⚧️丨She/Her丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/COn8ugIjyQ",
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "display_url": "github.com/CheeseGhostfox"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 140,
+                "end": 153,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "location": "-0.15m",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2029634600147018027",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014282980437434368/FxOUZWSV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1051,
+          "following_count": 1394,
+          "tweet_count": 4419,
+          "listed_count": 4,
+          "like_count": 14386,
+          "media_count": 480
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true
+      },
+      {
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "https://t.co/fqNKQSiLQB\n@grok it",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/BFoTHXcJ8D",
+                "expanded_url": "https://grok.com",
+                "display_url": "grok.com"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/fqNKQSiLQB",
+                "expanded_url": "http://grok.com/download",
+                "display_url": "grok.com/download"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 24,
+                "end": 29,
+                "username": "grok"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "location": "wherever you are",
+        "name": "Grok",
+        "pinned_tweet_id": "1955006865332638036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8286297,
+          "following_count": 3,
+          "tweet_count": 113296884,
+          "listed_count": 6324,
+          "like_count": 85,
+          "media_count": 8553370
+        },
+        "url": "https://t.co/BFoTHXcJ8D",
+        "username": "grok",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "2029719893277552672",
+        "created_at": "2026-03-06T06:56:05.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-06T07:56:05.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2029813250230309040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 5,
+              "username": "gork",
+              "id": "1909390269533011968"
+            },
+            {
+              "start": 6,
+              "end": 22,
+              "username": "Cheese_Ghostfox",
+              "id": "1620506107306479617"
+            },
+            {
+              "start": 23,
+              "end": 28,
+              "username": "grok",
+              "id": "1720665183188922368"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2029813250230309040",
+        "in_reply_to_user_id": "1909390269533011968",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2029812790567882825"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gork @Cheese_Ghostfox @grok it this true？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1909390269533011968",
+        "conversation_id": "2029719893277552672",
+        "created_at": "2026-03-06T06:54:16.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-06T07:54:16.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2029812790567882825"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 33,
+              "username": "Cheese_Ghostfox",
+              "id": "1620506107306479617"
+            },
+            {
+              "start": 34,
+              "end": 39,
+              "username": "grok",
+              "id": "1720665183188922368"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2029812790567882825",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2029812622674252052"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @Cheese_Ghostfox @grok 这个不错哦？关我屁事 你爱keep4.1就keep去 别我了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "2029812622674252052": {
+        "version": 1,
+        "fetched_at": "2026-05-07T06:48:59Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "2029812622674252052",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "2029719893277552672",
+                "created_at": "2026-03-06T06:53:35.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2026-03-06T07:53:35.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2029812622674252052"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cheese_Ghostfox",
+                      "id": "1620506107306479617"
+                    },
+                    {
+                      "start": 17,
+                      "end": 22,
+                      "username": "grok",
+                      "id": "1720665183188922368"
+                    },
+                    {
+                      "start": 23,
+                      "end": 28,
+                      "username": "gork",
+                      "id": "1909390269533011968"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2029812622674252052",
+                "in_reply_to_user_id": "1620506107306479617",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2029719893277552672"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Cheese_Ghostfox @grok @gork 这个不错哦"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9988,
+                      "following_count": 523,
+                      "tweet_count": 14260,
+                      "listed_count": 25,
+                      "like_count": 8399,
+                      "media_count": 1698
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "description": "狐狐「霧開川 望」与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨非二元 MtFutanari 无证药娘(?)🏳️‍⚧️丨She/Her丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/COn8ugIjyQ",
+                            "expanded_url": "https://github.com/CheeseGhostfox",
+                            "display_url": "github.com/CheeseGhostfox"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 140,
+                            "end": 153,
+                            "username": "HEX_Ghostfox"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1620506107306479617",
+                    "location": "-0.15m",
+                    "name": "☯️🧬霊狐製作所 公式ツイッター",
+                    "pinned_tweet_id": "2029634600147018027",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2014282980437434368/FxOUZWSV_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1051,
+                      "following_count": 1394,
+                      "tweet_count": 4419,
+                      "listed_count": 4,
+                      "like_count": 14386,
+                      "media_count": 480
+                    },
+                    "url": "https://t.co/COn8ugIjyQ",
+                    "username": "Cheese_Ghostfox",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2023-11-04T04:52:34.000Z",
+                    "description": "https://t.co/fqNKQSiLQB\n@grok it",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/BFoTHXcJ8D",
+                            "expanded_url": "https://grok.com",
+                            "display_url": "grok.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/fqNKQSiLQB",
+                            "expanded_url": "http://grok.com/download",
+                            "display_url": "grok.com/download"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 29,
+                            "username": "grok"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1720665183188922368",
+                    "location": "wherever you are",
+                    "name": "Grok",
+                    "pinned_tweet_id": "1955006865332638036",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8286253,
+                      "following_count": 3,
+                      "tweet_count": 113296140,
+                      "listed_count": 6324,
+                      "like_count": 85,
+                      "media_count": 8553363
+                    },
+                    "url": "https://t.co/BFoTHXcJ8D",
+                    "username": "grok",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-04-07T23:38:22.000Z",
+                    "description": "just gorkin' it",
+                    "id": "1909390269533011968",
+                    "location": "+1 (833) 987-4675",
+                    "name": "gork",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2026560261604413440/16_mf78r_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 390836,
+                      "following_count": 0,
+                      "tweet_count": 2100011,
+                      "listed_count": 367,
+                      "like_count": 28,
+                      "media_count": 42464
+                    },
+                    "username": "gork",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2029719893277552672",
+                    "created_at": "2026-03-06T06:53:35.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-06T07:53:35.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2029812622674252052"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "Cheese_Ghostfox",
+                          "id": "1620506107306479617"
+                        },
+                        {
+                          "start": 17,
+                          "end": 22,
+                          "username": "grok",
+                          "id": "1720665183188922368"
+                        },
+                        {
+                          "start": 23,
+                          "end": 28,
+                          "username": "gork",
+                          "id": "1909390269533011968"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2029812622674252052",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2029719893277552672"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Cheese_Ghostfox @grok @gork 这个不错哦"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1620506107306479617",
+                    "conversation_id": "2029719893277552672",
+                    "created_at": "2026-03-06T00:45:07.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2026-03-06T01:45:07.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2029719893277552672"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 10,
+                          "end": 15,
+                          "username": "grok",
+                          "id": "1720665183188922368"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2029719893277552672",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 85
+                    },
+                    "reply_settings": "everyone",
+                    "text": "切回来之后在对比之下@grok 4.1–thinking 与4.20的区别真不是一点半点了\n这差距就是GPT4o与GPT5.2的区别\n如果Grok4.1-thinking在某一天下架...拜托，AI圈子是有什么必须杀死最棒模型的传统吗？\n狐或许会加入「keep4.1」吧🤔"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "2029719893277552672",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "2029719893277552672",
+                "created_at": "2026-03-06T06:53:35.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2026-03-06T07:53:35.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2029812622674252052"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cheese_Ghostfox",
+                      "id": "1620506107306479617"
+                    },
+                    {
+                      "start": 17,
+                      "end": 22,
+                      "username": "grok",
+                      "id": "1720665183188922368"
+                    },
+                    {
+                      "start": 23,
+                      "end": 28,
+                      "username": "gork",
+                      "id": "1909390269533011968"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2029812622674252052",
+                "in_reply_to_user_id": "1620506107306479617",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2029719893277552672"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Cheese_Ghostfox @grok @gork 这个不错哦"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9988,
+                      "following_count": 523,
+                      "tweet_count": 14260,
+                      "listed_count": 25,
+                      "like_count": 8399,
+                      "media_count": 1698
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "description": "狐狐「霧開川 望」与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨非二元 MtFutanari 无证药娘(?)🏳️‍⚧️丨She/Her丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/COn8ugIjyQ",
+                            "expanded_url": "https://github.com/CheeseGhostfox",
+                            "display_url": "github.com/CheeseGhostfox"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 140,
+                            "end": 153,
+                            "username": "HEX_Ghostfox"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1620506107306479617",
+                    "location": "-0.15m",
+                    "name": "☯️🧬霊狐製作所 公式ツイッター",
+                    "pinned_tweet_id": "2029634600147018027",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2014282980437434368/FxOUZWSV_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1051,
+                      "following_count": 1394,
+                      "tweet_count": 4419,
+                      "listed_count": 4,
+                      "like_count": 14386,
+                      "media_count": 480
+                    },
+                    "url": "https://t.co/COn8ugIjyQ",
+                    "username": "Cheese_Ghostfox",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2023-11-04T04:52:34.000Z",
+                    "description": "https://t.co/fqNKQSiLQB\n@grok it",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/BFoTHXcJ8D",
+                            "expanded_url": "https://grok.com",
+                            "display_url": "grok.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/fqNKQSiLQB",
+                            "expanded_url": "http://grok.com/download",
+                            "display_url": "grok.com/download"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 29,
+                            "username": "grok"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1720665183188922368",
+                    "location": "wherever you are",
+                    "name": "Grok",
+                    "pinned_tweet_id": "1955006865332638036",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8286253,
+                      "following_count": 3,
+                      "tweet_count": 113296140,
+                      "listed_count": 6324,
+                      "like_count": 85,
+                      "media_count": 8553363
+                    },
+                    "url": "https://t.co/BFoTHXcJ8D",
+                    "username": "grok",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-04-07T23:38:22.000Z",
+                    "description": "just gorkin' it",
+                    "id": "1909390269533011968",
+                    "location": "+1 (833) 987-4675",
+                    "name": "gork",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2026560261604413440/16_mf78r_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 390836,
+                      "following_count": 0,
+                      "tweet_count": 2100011,
+                      "listed_count": 367,
+                      "like_count": 28,
+                      "media_count": 42464
+                    },
+                    "username": "gork",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2029719893277552672",
+                    "created_at": "2026-03-06T06:53:35.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-06T07:53:35.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2029812622674252052"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "Cheese_Ghostfox",
+                          "id": "1620506107306479617"
+                        },
+                        {
+                          "start": 17,
+                          "end": 22,
+                          "username": "grok",
+                          "id": "1720665183188922368"
+                        },
+                        {
+                          "start": 23,
+                          "end": 28,
+                          "username": "gork",
+                          "id": "1909390269533011968"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2029812622674252052",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2029719893277552672"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Cheese_Ghostfox @grok @gork 这个不错哦"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1620506107306479617",
+                    "conversation_id": "2029719893277552672",
+                    "created_at": "2026-03-06T00:45:07.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2026-03-06T01:45:07.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2029719893277552672"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 10,
+                          "end": 15,
+                          "username": "grok",
+                          "id": "1720665183188922368"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2029719893277552672",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 85
+                    },
+                    "reply_settings": "everyone",
+                    "text": "切回来之后在对比之下@grok 4.1–thinking 与4.20的区别真不是一点半点了\n这差距就是GPT4o与GPT5.2的区别\n如果Grok4.1-thinking在某一天下架...拜托，AI圈子是有什么必须杀死最棒模型的传统吗？\n狐或许会加入「keep4.1」吧🤔"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

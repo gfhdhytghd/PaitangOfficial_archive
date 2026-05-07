@@ -1,0 +1,464 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1809951816182050961",
+    "created_at": "2024-07-08T11:42:09.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-08T12:42:09.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1810278193888423971"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "Overdose_DBD",
+          "id": "1700948552078467072"
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "username": "FusongNo",
+          "id": "1605771236067250178"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1810278193888423971",
+    "in_reply_to_user_id": "1700948552078467072",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1809961309884362947"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Overdose_DBD @FusongNo 选错合作的人后果自己承担"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7376,
+          "following_count": 348,
+          "tweet_count": 8665,
+          "listed_count": 23,
+          "like_count": 5314
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-09-10T19:05:21.000Z",
+        "description": "@BY801333 的附庸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Cg7MmwkvxA",
+                "expanded_url": "https://www.bilibili.com/video/BV1ur4y1374o",
+                "display_url": "bilibili.com/video/BV1ur4y1…"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 0,
+                "end": 9,
+                "username": "BY801333"
+              }
+            ]
+          }
+        },
+        "id": "1700948552078467072",
+        "name": ".suomynonA",
+        "pinned_tweet_id": "1777999878117097536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806974791645356032/BVO70Bqj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3469,
+          "following_count": 50,
+          "tweet_count": 5090,
+          "listed_count": 7,
+          "like_count": 2
+        },
+        "url": "https://t.co/Cg7MmwkvxA",
+        "username": "Overdose_DBD",
+        "verified": false
+      },
+      {
+        "created_at": "2022-12-22T03:44:46.000Z",
+        "description": "这里有一个私人捏👉👈",
+        "id": "1605771236067250178",
+        "name": "粒粒橙",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1809289692560683008/ZnQOVbZs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 42,
+          "following_count": 270,
+          "tweet_count": 16,
+          "listed_count": 1,
+          "like_count": 692
+        },
+        "username": "FusongNo",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1809951816182050961",
+        "created_at": "2024-07-08T11:42:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-08T12:42:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1810278193888423971"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "Overdose_DBD",
+              "id": "1700948552078467072"
+            },
+            {
+              "start": 14,
+              "end": 23,
+              "username": "FusongNo",
+              "id": "1605771236067250178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1810278193888423971",
+        "in_reply_to_user_id": "1700948552078467072",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809961309884362947"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Overdose_DBD @FusongNo 选错合作的人后果自己承担"
+      },
+      {
+        "attachments": {},
+        "author_id": "1700948552078467072",
+        "conversation_id": "1809951816182050961",
+        "created_at": "2024-07-07T14:42:58.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-07T15:42:58.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809961309884362947"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "FusongNo",
+              "id": "1605771236067250178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809961309884362947",
+        "in_reply_to_user_id": "1605771236067250178",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 3,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 290
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809959770499199432"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FusongNo 金刚烷胺是这样的"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1809959770499199432": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:19:58Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1809959770499199432",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "in_reply_to_user_id": "1700948552078467072",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 6,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 764
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-07T15:36:51.000Z"
+                },
+                "id": "1809959770499199432",
+                "reply_settings": "everyone",
+                "lang": "ja",
+                "created_at": "2024-07-07T14:36:51.000Z",
+                "possibly_sensitive": false,
+                "conversation_id": "1809951816182050961",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1809951816182050961"
+                  }
+                ],
+                "edit_history_tweet_ids": [
+                  "1809959770499199432"
+                ],
+                "author_id": "1605771236067250178",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "Overdose_DBD",
+                      "id": "1700948552078467072"
+                    }
+                  ]
+                },
+                "text": "@Overdose_DBD 他到底吃了多少药，，好可怕。"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "username": "FusongNo",
+                    "verified": false,
+                    "protected": false,
+                    "id": "1605771236067250178",
+                    "description": "这里有一个私人捏👉👈",
+                    "created_at": "2022-12-22T03:44:46.000Z",
+                    "public_metrics": {
+                      "followers_count": 14,
+                      "following_count": 599,
+                      "tweet_count": 106,
+                      "listed_count": 1,
+                      "like_count": 2934,
+                      "media_count": 4
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1809289692560683008/ZnQOVbZs_normal.jpg",
+                    "name": "粒粒橙"
+                  },
+                  {
+                    "username": "Overdose_DBD",
+                    "verified": false,
+                    "protected": true,
+                    "id": "1700948552078467072",
+                    "description": "谁的附庸？\n高原整活观景台 https://t.co/ALu7jA3QLL\n有事请点击https://t.co/VRpZNWpEVl",
+                    "created_at": "2023-09-10T19:05:21.000Z",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 14,
+                            "end": 37,
+                            "url": "https://t.co/ALu7jA3QLL",
+                            "expanded_url": "https://t.me/HWA_FK1",
+                            "display_url": "t.me/HWA_FK1"
+                          },
+                          {
+                            "start": 43,
+                            "end": 66,
+                            "url": "https://t.co/VRpZNWpEVl",
+                            "expanded_url": "https://t.me/SuperGogogotou",
+                            "display_url": "t.me/SuperGogogotou"
+                          }
+                        ]
+                      }
+                    },
+                    "public_metrics": {
+                      "followers_count": 4407,
+                      "following_count": 69,
+                      "tweet_count": 7148,
+                      "listed_count": 11,
+                      "like_count": 2,
+                      "media_count": 728
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2018362784418091009/P1EuyheT_normal.jpg",
+                    "name": "超级后后后藤"
+                  }
+                ],
+                "tweets": [
+                  {
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 8,
+                      "like_count": 66,
+                      "quote_count": 0,
+                      "bookmark_count": 2,
+                      "impression_count": 8709
+                    },
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-07T15:05:14.000Z"
+                    },
+                    "id": "1809951816182050961",
+                    "reply_settings": "everyone",
+                    "lang": "zh",
+                    "created_at": "2024-07-07T14:05:14.000Z",
+                    "possibly_sensitive": false,
+                    "conversation_id": "1809951816182050961",
+                    "edit_history_tweet_ids": [
+                      "1809951816182050961"
+                    ],
+                    "author_id": "1700948552078467072",
+                    "text": "1. 那也包括你自己\n2. 我没说过“著作权”，只是你们不得拿我糊出来的东西标榜是自己做的（CC-3.0）\n3. 他妈的先挨抓的是你自己，你怎么想的\n4. 我可从不会被抓\n5. \n6. 你还抱怨上了，自己乱鸡巴搞事还不让人骂\n7. 无所谓，功利主义\n8. 我不想骂你。自始至终我们都想和你解决问题，只有你会那么觉得"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1809951816182050961",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "reply_settings": "everyone",
+                "id": "1809951816182050961",
+                "lang": "zh",
+                "text": "1. 那也包括你自己\n2. 我没说过“著作权”，只是你们不得拿我糊出来的东西标榜是自己做的（CC-3.0）\n3. 他妈的先挨抓的是你自己，你怎么想的\n4. 我可从不会被抓\n5. \n6. 你还抱怨上了，自己乱鸡巴搞事还不让人骂\n7. 无所谓，功利主义\n8. 我不想骂你。自始至终我们都想和你解决问题，只有你会那么觉得",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 8,
+                  "like_count": 66,
+                  "quote_count": 0,
+                  "bookmark_count": 2,
+                  "impression_count": 8709
+                },
+                "author_id": "1700948552078467072",
+                "possibly_sensitive": false,
+                "created_at": "2024-07-07T14:05:14.000Z",
+                "conversation_id": "1809951816182050961",
+                "edit_history_tweet_ids": [
+                  "1809951816182050961"
+                ],
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-07T15:05:14.000Z"
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2023-09-10T19:05:21.000Z",
+                    "public_metrics": {
+                      "followers_count": 4407,
+                      "following_count": 69,
+                      "tweet_count": 7148,
+                      "listed_count": 11,
+                      "like_count": 2,
+                      "media_count": 728
+                    },
+                    "username": "Overdose_DBD",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2018362784418091009/P1EuyheT_normal.jpg",
+                    "verified": false,
+                    "protected": true,
+                    "id": "1700948552078467072",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 14,
+                            "end": 37,
+                            "url": "https://t.co/ALu7jA3QLL",
+                            "expanded_url": "https://t.me/HWA_FK1",
+                            "display_url": "t.me/HWA_FK1"
+                          },
+                          {
+                            "start": 43,
+                            "end": 66,
+                            "url": "https://t.co/VRpZNWpEVl",
+                            "expanded_url": "https://t.me/SuperGogogotou",
+                            "display_url": "t.me/SuperGogogotou"
+                          }
+                        ]
+                      }
+                    },
+                    "description": "谁的附庸？\n高原整活观景台 https://t.co/ALu7jA3QLL\n有事请点击https://t.co/VRpZNWpEVl",
+                    "name": "超级后后后藤"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

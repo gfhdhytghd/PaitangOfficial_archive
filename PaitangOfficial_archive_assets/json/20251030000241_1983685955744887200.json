@@ -1,0 +1,579 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1979531757528764666",
+    "created_at": "2025-10-30T00:02:41.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-10-30T01:02:41.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1983685955744887200"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1983685955744887200",
+    "in_reply_to_user_id": "1456231777224347651",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1983685314456813676"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dDguwkiRkZcCSrt 可以帮助我去查看一下你的浏览记录吗 😭😭"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1969373866742202735",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1967686157631987712/DUjlsOQP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9738,
+          "following_count": 536,
+          "tweet_count": 13521,
+          "listed_count": 27,
+          "like_count": 7805,
+          "media_count": 1619
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "江湖有缘再见",
+        "id": "1456231777224347651",
+        "name": "无名",
+        "pinned_tweet_id": "1971865828070248539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 314,
+          "following_count": 68,
+          "tweet_count": 8733,
+          "listed_count": 0,
+          "like_count": 3223,
+          "media_count": 643
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1979531757528764666",
+        "created_at": "2025-10-30T00:02:41.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-10-30T01:02:41.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1983685955744887200"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1983685955744887200",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1983685314456813676"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt 可以帮助我去查看一下你的浏览记录吗 😭😭"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1983685314456813676",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1983685314456813676",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1983685314456813676].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1983685314456813676": {
+        "version": 1,
+        "fetched_at": "2026-05-07T08:54:40Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1983685314456813676",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-10-30T01:00:08.000Z"
+                },
+                "author_id": "1456231777224347651",
+                "id": "1983685314456813676",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1983684511868297531"
+                  }
+                ],
+                "conversation_id": "1979531757528764666",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 20
+                },
+                "possibly_sensitive": false,
+                "reply_settings": "everyone",
+                "lang": "ja",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "created_at": "2025-10-30T00:00:08.000Z",
+                "text": "@PaitangOfficial 隔太久了，忘了",
+                "edit_history_tweet_ids": [
+                  "1983685314456813676"
+                ],
+                "in_reply_to_user_id": "1272405078683430913"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 326,
+                      "following_count": 78,
+                      "tweet_count": 11138,
+                      "listed_count": 0,
+                      "like_count": 4164,
+                      "media_count": 797
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+                    "id": "1456231777224347651",
+                    "protected": false,
+                    "username": "dDguwkiRkZcCSrt",
+                    "name": "无名",
+                    "description": "江湖有缘再见",
+                    "created_at": "2021-11-04T12:08:26.000Z"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1983684511868297531",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1983684511868297531",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1983684511868297531].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1983684511868297531",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1979531757528764666",
+                "created_at": "2025-10-29T23:56:57.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-10-30T00:56:57.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1983684511868297531"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "dDguwkiRkZcCSrt",
+                      "id": "1456231777224347651"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1983684511868297531",
+                "in_reply_to_user_id": "1456231777224347651",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1979531757528764666"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@dDguwkiRkZcCSrt 有没有原文链接 我特别需要这个🙏"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1969373866742202735",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1967686157631987712/DUjlsOQP_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9738,
+                      "following_count": 536,
+                      "tweet_count": 13520,
+                      "listed_count": 27,
+                      "like_count": 7805,
+                      "media_count": 1619
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2021-11-04T12:08:26.000Z",
+                    "description": "江湖有缘再见",
+                    "id": "1456231777224347651",
+                    "name": "无名",
+                    "pinned_tweet_id": "1971865828070248539",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 314,
+                      "following_count": 68,
+                      "tweet_count": 8731,
+                      "listed_count": 0,
+                      "like_count": 3223,
+                      "media_count": 643
+                    },
+                    "username": "dDguwkiRkZcCSrt",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1979531757528764666",
+                    "created_at": "2025-10-29T23:56:57.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-10-30T00:56:57.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1983684511868297531"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "dDguwkiRkZcCSrt",
+                          "id": "1456231777224347651"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1983684511868297531",
+                    "in_reply_to_user_id": "1456231777224347651",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1979531757528764666"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@dDguwkiRkZcCSrt 有没有原文链接 我特别需要这个🙏"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1979531757528764666",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1979531757528764666",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1979531757528764666].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1979531757528764666",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1979531757528764666",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-10-18T13:55:23.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1979531757528764666"
+                ],
+                "text": "https://t.co/bgBLhXnd7J",
+                "created_at": "2025-10-18T12:55:23.000Z",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/bgBLhXnd7J",
+                      "expanded_url": "https://x.com/dDguwkiRkZcCSrt/status/1979531757528764666/photo/1",
+                      "display_url": "pic.x.com/bgBLhXnd7J",
+                      "media_key": "3_1979530834030829568"
+                    },
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/bgBLhXnd7J",
+                      "expanded_url": "https://x.com/dDguwkiRkZcCSrt/status/1979531757528764666/photo/1",
+                      "display_url": "pic.x.com/bgBLhXnd7J",
+                      "media_key": "3_1979530902859362304"
+                    },
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/bgBLhXnd7J",
+                      "expanded_url": "https://x.com/dDguwkiRkZcCSrt/status/1979531757528764666/photo/1",
+                      "display_url": "pic.x.com/bgBLhXnd7J",
+                      "media_key": "3_1979530925483438080"
+                    }
+                  ]
+                },
+                "author_id": "1456231777224347651",
+                "possibly_sensitive": false,
+                "lang": "zxx",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 3,
+                  "like_count": 7,
+                  "quote_count": 0,
+                  "bookmark_count": 2,
+                  "impression_count": 322
+                },
+                "conversation_id": "1979531757528764666",
+                "reply_settings": "everyone",
+                "attachments": {
+                  "media_keys": [
+                    "3_1979530834030829568",
+                    "3_1979530902859362304",
+                    "3_1979530925483438080"
+                  ]
+                }
+              },
+              "includes": {
+                "media": [
+                  {
+                    "type": "photo",
+                    "width": 1080,
+                    "media_key": "3_1979530834030829568",
+                    "url": "https://pbs.twimg.com/media/G3i0zjhXIAAGZNw.jpg",
+                    "height": 2400
+                  },
+                  {
+                    "type": "photo",
+                    "width": 1080,
+                    "media_key": "3_1979530902859362304",
+                    "url": "https://pbs.twimg.com/media/G3i03j7XMAAZVLM.jpg",
+                    "height": 2400
+                  },
+                  {
+                    "type": "photo",
+                    "width": 1080,
+                    "media_key": "3_1979530925483438080",
+                    "url": "https://pbs.twimg.com/media/G3i044NXMAAv8YQ.jpg",
+                    "height": 2400
+                  }
+                ],
+                "users": [
+                  {
+                    "verified": false,
+                    "created_at": "2021-11-04T12:08:26.000Z",
+                    "name": "无名",
+                    "id": "1456231777224347651",
+                    "description": "江湖有缘再见",
+                    "protected": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+                    "username": "dDguwkiRkZcCSrt",
+                    "public_metrics": {
+                      "followers_count": 326,
+                      "following_count": 78,
+                      "tweet_count": 11138,
+                      "listed_count": 0,
+                      "like_count": 4164,
+                      "media_count": 797
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

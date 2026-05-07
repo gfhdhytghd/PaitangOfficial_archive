@@ -1,0 +1,845 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1917325889789976958",
+    "created_at": "2025-04-30T08:12:48.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-04-30T09:12:48.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1917492317906428315"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "OverSpeed_Wiki",
+          "id": "1804587925805596672"
+        },
+        {
+          "start": 16,
+          "end": 26,
+          "username": "Minokakay",
+          "id": "1597257668313260033"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1917492317906428315",
+    "in_reply_to_user_id": "1804587925805596672",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1917492189153882423"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@OverSpeed_Wiki @Minokakay 罗通定"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️推特号私信目前几乎不回 TG信息100%会回😼：@paitangcuzhi3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 24,
+                "end": 38,
+                "username": "paipaipaitang"
+              },
+              {
+                "start": 93,
+                "end": 107,
+                "username": "paitangcuzhi3"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+        "name": "☯️🧬無極生命科学及研究化合物实验室供应商",
+        "pinned_tweet_id": "1913497862714831028",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1910622977047072768/b7DaYSTk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9070,
+          "following_count": 423,
+          "tweet_count": 12098,
+          "listed_count": 26,
+          "like_count": 7140,
+          "media_count": 1497
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-06-22T18:51:15.000Z",
+        "description": "本号为Oswiki编辑组人员多人共同使用",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/YS4b5CWFxU",
+                "expanded_url": "https://overspeed.wiki/",
+                "display_url": "overspeed.wiki"
+              }
+            ]
+          }
+        },
+        "id": "1804587925805596672",
+        "name": "OverSpeed Wiki",
+        "pinned_tweet_id": "1903403105963872404",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1849769703323115520/zFJO4jWH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3490,
+          "following_count": 535,
+          "tweet_count": 2687,
+          "listed_count": 6,
+          "like_count": 9291,
+          "media_count": 197
+        },
+        "url": "https://t.co/YS4b5CWFxU",
+        "username": "OverSpeed_Wiki",
+        "verified": false
+      },
+      {
+        "created_at": "2022-11-28T15:54:46.000Z",
+        "description": "悲しくなるならそれでもいいなら，\nずっと一人で笑えよ。成渝半休学陰暗比高三生 阿斯ADHD Pansexual INFP MtX🇺🇦🏳️‍⚧️🏳️‍🌈买药找@ChosekiNoraneko\nMino私人TG https://t.co/jLmgEIa7Rt",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 104,
+                "end": 127,
+                "url": "https://t.co/jLmgEIa7Rt",
+                "expanded_url": "http://t.me/minokakay",
+                "display_url": "t.me/minokakay"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 78,
+                "end": 94,
+                "username": "ChosekiNoraneko"
+              }
+            ]
+          }
+        },
+        "id": "1597257668313260033",
+        "location": "重庆市精神卫生中心门诊5楼",
+        "name": "Minokakay（日雌泰补色诺",
+        "pinned_tweet_id": "1916475690863726978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6570,
+          "following_count": 866,
+          "tweet_count": 16772,
+          "listed_count": 29,
+          "like_count": 41369,
+          "media_count": 872
+        },
+        "username": "Minokakay",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1917325889789976958",
+        "created_at": "2025-04-30T08:12:48.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-30T09:12:48.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1917492317906428315"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "OverSpeed_Wiki",
+              "id": "1804587925805596672"
+            },
+            {
+              "start": 16,
+              "end": 26,
+              "username": "Minokakay",
+              "id": "1597257668313260033"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1917492317906428315",
+        "in_reply_to_user_id": "1804587925805596672",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1917492189153882423"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OverSpeed_Wiki @Minokakay 罗通定"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1804587925805596672",
+        "conversation_id": "1917325889789976958",
+        "created_at": "2025-04-30T08:12:17.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-30T09:12:17.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1917492189153882423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 27,
+              "username": "Minokakay",
+              "id": "1597257668313260033"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1917492189153882423",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1917489195418857570"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @Minokakay MAOI没有，得用抗耐受，mino这是多巴胺受体脱敏了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1917489195418857570": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:59:40Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1917489195418857570",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1917325889789976958",
+                "created_at": "2025-04-30T08:00:24.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-04-30T09:00:24.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1917489195418857570"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "Minokakay",
+                      "id": "1597257668313260033"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1917489195418857570",
+                "in_reply_to_user_id": "1597257668313260033",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1917325889789976958"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Minokakay 建议用mao-i"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1917325880428564480",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/Gpu1utWbkAA4GTj.jpg",
+                    "width": 933
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️推特号私信目前几乎不回 TG信息100%会回😼：@paitangcuzhi3",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 38,
+                            "username": "paipaipaitang"
+                          },
+                          {
+                            "start": 93,
+                            "end": 107,
+                            "username": "paitangcuzhi3"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生命科学及研究化合物实验室供应商",
+                    "pinned_tweet_id": "1913497862714831028",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1910622977047072768/b7DaYSTk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9069,
+                      "following_count": 422,
+                      "tweet_count": 12097,
+                      "listed_count": 26,
+                      "like_count": 7139,
+                      "media_count": 1497
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-11-28T15:54:46.000Z",
+                    "description": "悲しくなるならそれでもいいなら，\nずっと一人で笑えよ。成渝半休学陰暗比高三生 阿斯ADHD Pansexual INFP MtX🇺🇦🏳️‍⚧️🏳️‍🌈买药找@ChosekiNoraneko\nMino私人TG https://t.co/jLmgEIa7Rt",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 104,
+                            "end": 127,
+                            "url": "https://t.co/jLmgEIa7Rt",
+                            "expanded_url": "http://t.me/minokakay",
+                            "display_url": "t.me/minokakay"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 78,
+                            "end": 94,
+                            "username": "ChosekiNoraneko"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1597257668313260033",
+                    "location": "重庆市精神卫生中心门诊5楼",
+                    "name": "Minokakay（日雌泰补色诺",
+                    "pinned_tweet_id": "1916475690863726978",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 6570,
+                      "following_count": 866,
+                      "tweet_count": 16772,
+                      "listed_count": 29,
+                      "like_count": 41369,
+                      "media_count": 872
+                    },
+                    "username": "Minokakay",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1917325889789976958",
+                    "created_at": "2025-04-30T08:00:24.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-30T09:00:24.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1917489195418857570"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "Minokakay",
+                          "id": "1597257668313260033"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1917489195418857570",
+                    "in_reply_to_user_id": "1597257668313260033",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1917325889789976958"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Minokakay 建议用mao-i"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1917325880428564480"
+                      ]
+                    },
+                    "author_id": "1597257668313260033",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1917325889789976958",
+                    "created_at": "2025-04-29T21:11:28.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-04-29T22:11:28.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1917325889789976958"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 8,
+                          "end": 31,
+                          "url": "https://t.co/t8X728anS9",
+                          "expanded_url": "https://x.com/Minokakay/status/1917325889789976958/photo/1",
+                          "display_url": "pic.x.com/t8X728anS9",
+                          "media_key": "3_1917325880428564480"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1917325889789976958",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 26,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 1274
+                    },
+                    "reply_settings": "everyone",
+                    "text": "多巴胺，你在哪 https://t.co/t8X728anS9"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1917325889789976958",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1917325889789976958",
+                "created_at": "2025-04-30T08:00:24.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-04-30T09:00:24.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1917489195418857570"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "Minokakay",
+                      "id": "1597257668313260033"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1917489195418857570",
+                "in_reply_to_user_id": "1597257668313260033",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1917325889789976958"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Minokakay 建议用mao-i"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1917325880428564480",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/Gpu1utWbkAA4GTj.jpg",
+                    "width": 933
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD商店 ｜｜｜促智店 ｜｜｜X/✈️：客服@paipaipaitang｜｜｜ ⚠️本研究性仅供实验室研究使用，严禁用于人体和动物⚠️推特号私信目前几乎不回 TG信息100%会回😼：@paitangcuzhi3",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 38,
+                            "username": "paipaipaitang"
+                          },
+                          {
+                            "start": 93,
+                            "end": 107,
+                            "username": "paitangcuzhi3"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生命科学及研究化合物实验室供应商",
+                    "pinned_tweet_id": "1913497862714831028",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1910622977047072768/b7DaYSTk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9069,
+                      "following_count": 422,
+                      "tweet_count": 12097,
+                      "listed_count": 26,
+                      "like_count": 7139,
+                      "media_count": 1497
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-11-28T15:54:46.000Z",
+                    "description": "悲しくなるならそれでもいいなら，\nずっと一人で笑えよ。成渝半休学陰暗比高三生 阿斯ADHD Pansexual INFP MtX🇺🇦🏳️‍⚧️🏳️‍🌈买药找@ChosekiNoraneko\nMino私人TG https://t.co/jLmgEIa7Rt",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 104,
+                            "end": 127,
+                            "url": "https://t.co/jLmgEIa7Rt",
+                            "expanded_url": "http://t.me/minokakay",
+                            "display_url": "t.me/minokakay"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 78,
+                            "end": 94,
+                            "username": "ChosekiNoraneko"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1597257668313260033",
+                    "location": "重庆市精神卫生中心门诊5楼",
+                    "name": "Minokakay（日雌泰补色诺",
+                    "pinned_tweet_id": "1916475690863726978",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 6570,
+                      "following_count": 866,
+                      "tweet_count": 16772,
+                      "listed_count": 29,
+                      "like_count": 41369,
+                      "media_count": 872
+                    },
+                    "username": "Minokakay",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1917325889789976958",
+                    "created_at": "2025-04-30T08:00:24.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-30T09:00:24.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1917489195418857570"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "Minokakay",
+                          "id": "1597257668313260033"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1917489195418857570",
+                    "in_reply_to_user_id": "1597257668313260033",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1917325889789976958"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Minokakay 建议用mao-i"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1917325880428564480"
+                      ]
+                    },
+                    "author_id": "1597257668313260033",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1917325889789976958",
+                    "created_at": "2025-04-29T21:11:28.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-04-29T22:11:28.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1917325889789976958"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 8,
+                          "end": 31,
+                          "url": "https://t.co/t8X728anS9",
+                          "expanded_url": "https://x.com/Minokakay/status/1917325889789976958/photo/1",
+                          "display_url": "pic.x.com/t8X728anS9",
+                          "media_key": "3_1917325880428564480"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1917325889789976958",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 26,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 1274
+                    },
+                    "reply_settings": "everyone",
+                    "text": "多巴胺，你在哪 https://t.co/t8X728anS9"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

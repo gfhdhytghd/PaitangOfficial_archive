@@ -1,0 +1,1477 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1965647208059113565",
+    "created_at": "2025-09-10T09:37:51.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-09-10T10:37:51.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1965711307136721374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 7,
+          "username": "8964_Y",
+          "id": "1732356232290222080"
+        },
+        {
+          "start": 8,
+          "end": 21,
+          "username": "Drugs_Kitten",
+          "id": "1960026902418321408"
+        },
+        {
+          "start": 22,
+          "end": 36,
+          "username": "CuteKittenO3O",
+          "id": "1879395690230738944"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1965711307136721374",
+    "in_reply_to_user_id": "1732356232290222080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1965711190635745325"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@8964_Y @Drugs_Kitten @CuteKittenO3O 给你吃🍍"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1964228445598011661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9533,
+          "following_count": 523,
+          "tweet_count": 13322,
+          "listed_count": 26,
+          "like_count": 7682,
+          "media_count": 1594
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "全身心投入去演绎吧 全力以赴就这点程度？ ｜只过信任的人：@LLYY221113｜专门发画的：@QY_art7 ｜偶尔看推 用来堆照片.ᐟ.ᐟ｜🚪100/188/288/520没区别⁖✦ ˖ ⊹ ｡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 29,
+                "end": 40,
+                "username": "LLYY221113"
+              },
+              {
+                "start": 47,
+                "end": 55,
+                "username": "QY_art7"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "location": "神域市",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "1950446099254112526",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1937433822024597505/Se9_jaWg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5740,
+          "following_count": 879,
+          "tweet_count": 12513,
+          "listed_count": 18,
+          "like_count": 16005,
+          "media_count": 846
+        },
+        "username": "8964_Y",
+        "verified": false
+      },
+      {
+        "created_at": "2025-08-25T17:10:16.000Z",
+        "description": "💖你好，这里是小猫。｜药物百科副Wiki主｜有任何药物相关问题都可以私信免费咨询哦💕｜ 私信回fo｜谨慎关注里推:@CuteKittenO3O会有大量负能/药物使用",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 57,
+                "end": 71,
+                "username": "CuteKittenO3O"
+              }
+            ]
+          }
+        },
+        "id": "1960026902418321408",
+        "name": "💊MediKitty🌌",
+        "pinned_tweet_id": "1960031991401005577",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960036096215224320/DqeocQbY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 476,
+          "following_count": 137,
+          "tweet_count": 204,
+          "listed_count": 0,
+          "like_count": 452,
+          "media_count": 6
+        },
+        "username": "Drugs_Kitten",
+        "verified": false
+      },
+      {
+        "created_at": "2025-01-15T05:10:34.000Z",
+        "description": "𝓢𝓬𝓲𝓮𝓷𝓽𝓲𝓼𝓽 | 𝓟𝓱𝓲𝓵𝓸𝓼𝓸𝓹𝓱𝓮𝓻 | 𝓛𝓪𝓫 𝓡𝓪𝓽｜🍧:@Chufeinya",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/nRpYRqPS2U",
+                "expanded_url": "https://ngl.link/6thcutek1tten1",
+                "display_url": "ngl.link/6thcutek1tten1"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 36,
+                "end": 46,
+                "username": "Chufeinya"
+              }
+            ]
+          }
+        },
+        "id": "1879395690230738944",
+        "name": "小猫",
+        "pinned_tweet_id": "1960304514504044996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1964380508445679616/vaBwEQUe_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 481,
+          "following_count": 524,
+          "tweet_count": 5007,
+          "listed_count": 0,
+          "like_count": 11765,
+          "media_count": 300
+        },
+        "url": "https://t.co/nRpYRqPS2U",
+        "username": "CuteKittenO3O",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1965647208059113565",
+        "created_at": "2025-09-10T09:37:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-10T10:37:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1965711307136721374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 7,
+              "username": "8964_Y",
+              "id": "1732356232290222080"
+            },
+            {
+              "start": 8,
+              "end": 21,
+              "username": "Drugs_Kitten",
+              "id": "1960026902418321408"
+            },
+            {
+              "start": 22,
+              "end": 36,
+              "username": "CuteKittenO3O",
+              "id": "1879395690230738944"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1965711307136721374",
+        "in_reply_to_user_id": "1732356232290222080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1965711190635745325"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@8964_Y @Drugs_Kitten @CuteKittenO3O 给你吃🍍"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "1965647208059113565",
+        "created_at": "2025-09-10T09:37:23.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-10T10:37:23.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1965711190635745325"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 30,
+              "username": "Drugs_Kitten",
+              "id": "1960026902418321408"
+            },
+            {
+              "start": 31,
+              "end": 45,
+              "username": "CuteKittenO3O",
+              "id": "1879395690230738944"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1965711190635745325",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1965650810588856586"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @Drugs_Kitten @CuteKittenO3O 老叶我是学生"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1965650810588856586": {
+        "version": 1,
+        "fetched_at": "2026-05-07T09:17:54Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1965650810588856586",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1965647208059113565",
+                "created_at": "2025-09-10T05:37:27.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-10T06:37:27.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1965650810588856586"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "Drugs_Kitten",
+                      "id": "1960026902418321408"
+                    },
+                    {
+                      "start": 14,
+                      "end": 28,
+                      "username": "CuteKittenO3O",
+                      "id": "1879395690230738944"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1965650810588856586",
+                "in_reply_to_user_id": "1960026902418321408",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1965649949863149604"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Drugs_Kitten @CuteKittenO3O 🌵不贵了🥺"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1964228445598011661",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9533,
+                      "following_count": 523,
+                      "tweet_count": 13321,
+                      "listed_count": 26,
+                      "like_count": 7681,
+                      "media_count": 1594
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-08-25T17:10:16.000Z",
+                    "description": "💖你好，这里是小猫。｜药物百科副Wiki主｜有任何药物相关问题都可以私信免费咨询哦💕｜ 私信回fo｜谨慎关注里推:@CuteKittenO3O会有大量负能/药物使用",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 57,
+                            "end": 71,
+                            "username": "CuteKittenO3O"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1960026902418321408",
+                    "name": "💊MediKitty🌌",
+                    "pinned_tweet_id": "1960031991401005577",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1960036096215224320/DqeocQbY_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 473,
+                      "following_count": 137,
+                      "tweet_count": 202,
+                      "listed_count": 0,
+                      "like_count": 449,
+                      "media_count": 6
+                    },
+                    "username": "Drugs_Kitten",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-01-15T05:10:34.000Z",
+                    "description": "𝓢𝓬𝓲𝓮𝓷𝓽𝓲𝓼𝓽 | 𝓟𝓱𝓲𝓵𝓸𝓼𝓸𝓹𝓱𝓮𝓻 | 𝓛𝓪𝓫 𝓡𝓪𝓽｜🍧:@Chufeinya",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/nRpYRqPS2U",
+                            "expanded_url": "https://ngl.link/6thcutek1tten1",
+                            "display_url": "ngl.link/6thcutek1tten1"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 36,
+                            "end": 46,
+                            "username": "Chufeinya"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1879395690230738944",
+                    "name": "小猫",
+                    "pinned_tweet_id": "1960304514504044996",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1964380508445679616/vaBwEQUe_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 481,
+                      "following_count": 524,
+                      "tweet_count": 5006,
+                      "listed_count": 0,
+                      "like_count": 11760,
+                      "media_count": 300
+                    },
+                    "url": "https://t.co/nRpYRqPS2U",
+                    "username": "CuteKittenO3O",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1965647208059113565",
+                    "created_at": "2025-09-10T05:37:27.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-10T06:37:27.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1965650810588856586"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "Drugs_Kitten",
+                          "id": "1960026902418321408"
+                        },
+                        {
+                          "start": 14,
+                          "end": 28,
+                          "username": "CuteKittenO3O",
+                          "id": "1879395690230738944"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1965650810588856586",
+                    "in_reply_to_user_id": "1960026902418321408",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1965649949863149604"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Drugs_Kitten @CuteKittenO3O 🌵不贵了🥺"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1960026902418321408",
+                    "conversation_id": "1965647208059113565",
+                    "created_at": "2025-09-10T05:34:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-10T06:34:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1965649949863149604"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        },
+                        {
+                          "start": 17,
+                          "end": 31,
+                          "username": "CuteKittenO3O",
+                          "id": "1879395690230738944"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1965649949863149604",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 10
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1965649375503564841"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial @CuteKittenO3O 没有啊我觉得你很伟大来着 因为促智药这条路我们也考虑过但最后发现根本不怎么赚钱。也不知道你们初期是怎么做起来的 反正的确挺伟大的。唯一的问题就是我觉得🍄🌵有点贵（"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1965649949863149604",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1965647208059113565",
+                "created_at": "2025-09-10T05:37:27.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-10T06:37:27.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1965650810588856586"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "Drugs_Kitten",
+                      "id": "1960026902418321408"
+                    },
+                    {
+                      "start": 14,
+                      "end": 28,
+                      "username": "CuteKittenO3O",
+                      "id": "1879395690230738944"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1965650810588856586",
+                "in_reply_to_user_id": "1960026902418321408",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1965649949863149604"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Drugs_Kitten @CuteKittenO3O 🌵不贵了🥺"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1964228445598011661",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9533,
+                      "following_count": 523,
+                      "tweet_count": 13321,
+                      "listed_count": 26,
+                      "like_count": 7681,
+                      "media_count": 1594
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-08-25T17:10:16.000Z",
+                    "description": "💖你好，这里是小猫。｜药物百科副Wiki主｜有任何药物相关问题都可以私信免费咨询哦💕｜ 私信回fo｜谨慎关注里推:@CuteKittenO3O会有大量负能/药物使用",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 57,
+                            "end": 71,
+                            "username": "CuteKittenO3O"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1960026902418321408",
+                    "name": "💊MediKitty🌌",
+                    "pinned_tweet_id": "1960031991401005577",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1960036096215224320/DqeocQbY_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 473,
+                      "following_count": 137,
+                      "tweet_count": 202,
+                      "listed_count": 0,
+                      "like_count": 449,
+                      "media_count": 6
+                    },
+                    "username": "Drugs_Kitten",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-01-15T05:10:34.000Z",
+                    "description": "𝓢𝓬𝓲𝓮𝓷𝓽𝓲𝓼𝓽 | 𝓟𝓱𝓲𝓵𝓸𝓼𝓸𝓹𝓱𝓮𝓻 | 𝓛𝓪𝓫 𝓡𝓪𝓽｜🍧:@Chufeinya",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/nRpYRqPS2U",
+                            "expanded_url": "https://ngl.link/6thcutek1tten1",
+                            "display_url": "ngl.link/6thcutek1tten1"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 36,
+                            "end": 46,
+                            "username": "Chufeinya"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1879395690230738944",
+                    "name": "小猫",
+                    "pinned_tweet_id": "1960304514504044996",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1964380508445679616/vaBwEQUe_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 481,
+                      "following_count": 524,
+                      "tweet_count": 5006,
+                      "listed_count": 0,
+                      "like_count": 11760,
+                      "media_count": 300
+                    },
+                    "url": "https://t.co/nRpYRqPS2U",
+                    "username": "CuteKittenO3O",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1965647208059113565",
+                    "created_at": "2025-09-10T05:37:27.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-10T06:37:27.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1965650810588856586"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "Drugs_Kitten",
+                          "id": "1960026902418321408"
+                        },
+                        {
+                          "start": 14,
+                          "end": 28,
+                          "username": "CuteKittenO3O",
+                          "id": "1879395690230738944"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1965650810588856586",
+                    "in_reply_to_user_id": "1960026902418321408",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1965649949863149604"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Drugs_Kitten @CuteKittenO3O 🌵不贵了🥺"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1960026902418321408",
+                    "conversation_id": "1965647208059113565",
+                    "created_at": "2025-09-10T05:34:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-10T06:34:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1965649949863149604"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        },
+                        {
+                          "start": 17,
+                          "end": 31,
+                          "username": "CuteKittenO3O",
+                          "id": "1879395690230738944"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1965649949863149604",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 10
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1965649375503564841"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial @CuteKittenO3O 没有啊我觉得你很伟大来着 因为促智药这条路我们也考虑过但最后发现根本不怎么赚钱。也不知道你们初期是怎么做起来的 反正的确挺伟大的。唯一的问题就是我觉得🍄🌵有点贵（"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1965649375503564841",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1965647208059113565",
+                "created_at": "2025-09-10T05:31:45.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-10T06:31:45.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1965649375503564841"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "Drugs_Kitten",
+                      "id": "1960026902418321408"
+                    },
+                    {
+                      "start": 14,
+                      "end": 28,
+                      "username": "CuteKittenO3O",
+                      "id": "1879395690230738944"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1965649375503564841",
+                "in_reply_to_user_id": "1960026902418321408",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1965647208059113565"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Drugs_Kitten @CuteKittenO3O 我寻思咱水平也不行🤡"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1964228445598011661",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9533,
+                      "following_count": 523,
+                      "tweet_count": 13320,
+                      "listed_count": 26,
+                      "like_count": 7681,
+                      "media_count": 1594
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-08-25T17:10:16.000Z",
+                    "description": "💖你好，这里是小猫。｜药物百科副Wiki主｜有任何药物相关问题都可以私信免费咨询哦💕｜ 私信回fo｜谨慎关注里推:@CuteKittenO3O会有大量负能/药物使用",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 57,
+                            "end": 71,
+                            "username": "CuteKittenO3O"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1960026902418321408",
+                    "name": "💊MediKitty🌌",
+                    "pinned_tweet_id": "1960031991401005577",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1960036096215224320/DqeocQbY_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 473,
+                      "following_count": 137,
+                      "tweet_count": 201,
+                      "listed_count": 0,
+                      "like_count": 448,
+                      "media_count": 6
+                    },
+                    "username": "Drugs_Kitten",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-01-15T05:10:34.000Z",
+                    "description": "𝓢𝓬𝓲𝓮𝓷𝓽𝓲𝓼𝓽 | 𝓟𝓱𝓲𝓵𝓸𝓼𝓸𝓹𝓱𝓮𝓻 | 𝓛𝓪𝓫 𝓡𝓪𝓽｜🍧:@Chufeinya",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/nRpYRqPS2U",
+                            "expanded_url": "https://ngl.link/6thcutek1tten1",
+                            "display_url": "ngl.link/6thcutek1tten1"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 36,
+                            "end": 46,
+                            "username": "Chufeinya"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1879395690230738944",
+                    "name": "小猫",
+                    "pinned_tweet_id": "1960304514504044996",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1964380508445679616/vaBwEQUe_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 481,
+                      "following_count": 524,
+                      "tweet_count": 5006,
+                      "listed_count": 0,
+                      "like_count": 11760,
+                      "media_count": 300
+                    },
+                    "url": "https://t.co/nRpYRqPS2U",
+                    "username": "CuteKittenO3O",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1965647208059113565",
+                    "created_at": "2025-09-10T05:31:45.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-10T06:31:45.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1965649375503564841"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "Drugs_Kitten",
+                          "id": "1960026902418321408"
+                        },
+                        {
+                          "start": 14,
+                          "end": 28,
+                          "username": "CuteKittenO3O",
+                          "id": "1879395690230738944"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1965649375503564841",
+                    "in_reply_to_user_id": "1960026902418321408",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1965647208059113565"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Drugs_Kitten @CuteKittenO3O 我寻思咱水平也不行🤡"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1960026902418321408",
+                    "conversation_id": "1965647208059113565",
+                    "created_at": "2025-09-10T05:23:09.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-09-10T06:23:09.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1965647208059113565"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1965647208059113565",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 30
+                    },
+                    "reply_settings": "everyone",
+                    "text": "看到策划药商平均水平都是些什么样的了我们就放心了。稍微知名一点的我只认可凌驾和叶老板，其它的卖的怎么基本都是些答辩。噻奈普汀钠这种💩也能拎出来卖你们oder真是太饥渴了点。\n\n就让我们药物百科给大家见识见识什么叫真正的好东西吧🥰"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1965647208059113565",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1965647208059113565",
+                "created_at": "2025-09-10T05:31:45.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-10T06:31:45.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1965649375503564841"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "Drugs_Kitten",
+                      "id": "1960026902418321408"
+                    },
+                    {
+                      "start": 14,
+                      "end": 28,
+                      "username": "CuteKittenO3O",
+                      "id": "1879395690230738944"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1965649375503564841",
+                "in_reply_to_user_id": "1960026902418321408",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1965647208059113565"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Drugs_Kitten @CuteKittenO3O 我寻思咱水平也不行🤡"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1964228445598011661",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9533,
+                      "following_count": 523,
+                      "tweet_count": 13320,
+                      "listed_count": 26,
+                      "like_count": 7681,
+                      "media_count": 1594
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-08-25T17:10:16.000Z",
+                    "description": "💖你好，这里是小猫。｜药物百科副Wiki主｜有任何药物相关问题都可以私信免费咨询哦💕｜ 私信回fo｜谨慎关注里推:@CuteKittenO3O会有大量负能/药物使用",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 57,
+                            "end": 71,
+                            "username": "CuteKittenO3O"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1960026902418321408",
+                    "name": "💊MediKitty🌌",
+                    "pinned_tweet_id": "1960031991401005577",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1960036096215224320/DqeocQbY_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 473,
+                      "following_count": 137,
+                      "tweet_count": 201,
+                      "listed_count": 0,
+                      "like_count": 448,
+                      "media_count": 6
+                    },
+                    "username": "Drugs_Kitten",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-01-15T05:10:34.000Z",
+                    "description": "𝓢𝓬𝓲𝓮𝓷𝓽𝓲𝓼𝓽 | 𝓟𝓱𝓲𝓵𝓸𝓼𝓸𝓹𝓱𝓮𝓻 | 𝓛𝓪𝓫 𝓡𝓪𝓽｜🍧:@Chufeinya",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/nRpYRqPS2U",
+                            "expanded_url": "https://ngl.link/6thcutek1tten1",
+                            "display_url": "ngl.link/6thcutek1tten1"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 36,
+                            "end": 46,
+                            "username": "Chufeinya"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1879395690230738944",
+                    "name": "小猫",
+                    "pinned_tweet_id": "1960304514504044996",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1964380508445679616/vaBwEQUe_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 481,
+                      "following_count": 524,
+                      "tweet_count": 5006,
+                      "listed_count": 0,
+                      "like_count": 11760,
+                      "media_count": 300
+                    },
+                    "url": "https://t.co/nRpYRqPS2U",
+                    "username": "CuteKittenO3O",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1965647208059113565",
+                    "created_at": "2025-09-10T05:31:45.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-10T06:31:45.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1965649375503564841"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "Drugs_Kitten",
+                          "id": "1960026902418321408"
+                        },
+                        {
+                          "start": 14,
+                          "end": 28,
+                          "username": "CuteKittenO3O",
+                          "id": "1879395690230738944"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1965649375503564841",
+                    "in_reply_to_user_id": "1960026902418321408",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1965647208059113565"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Drugs_Kitten @CuteKittenO3O 我寻思咱水平也不行🤡"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1960026902418321408",
+                    "conversation_id": "1965647208059113565",
+                    "created_at": "2025-09-10T05:23:09.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-09-10T06:23:09.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1965647208059113565"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1965647208059113565",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 30
+                    },
+                    "reply_settings": "everyone",
+                    "text": "看到策划药商平均水平都是些什么样的了我们就放心了。稍微知名一点的我只认可凌驾和叶老板，其它的卖的怎么基本都是些答辩。噻奈普汀钠这种💩也能拎出来卖你们oder真是太饥渴了点。\n\n就让我们药物百科给大家见识见识什么叫真正的好东西吧🥰"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

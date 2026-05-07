@@ -1,0 +1,469 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1944708011496521997",
+    "created_at": "2025-07-14T10:48:11.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-07-14T11:48:11.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1944710510223778241"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1944710510223778241",
+    "in_reply_to_user_id": "1456231777224347651",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1944710319684890937"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dDguwkiRkZcCSrt 你不用等 之前我欠的客户可以按原价买"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1943745368799257059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9119,
+          "following_count": 413,
+          "tweet_count": 12454,
+          "listed_count": 24,
+          "like_count": 7347,
+          "media_count": 1513
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "",
+        "id": "1456231777224347651",
+        "name": "无名",
+        "pinned_tweet_id": "1922871209764560922",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 44,
+          "tweet_count": 7045,
+          "listed_count": 0,
+          "like_count": 2591,
+          "media_count": 524
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1944708011496521997",
+        "created_at": "2025-07-14T10:48:11.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-07-14T11:48:11.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1944710510223778241"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1944710510223778241",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1944710319684890937"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt 你不用等 之前我欠的客户可以按原价买"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1944710319684890937",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1944710319684890937",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1944710319684890937].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1944710319684890937": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:42:11Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1944710319684890937",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "lang": "zh",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1944708011496521997"
+                  }
+                ],
+                "possibly_sensitive": false,
+                "text": "@PaitangOfficial 等量产🤔",
+                "edit_history_tweet_ids": [
+                  "1944710319684890937"
+                ],
+                "in_reply_to_user_id": "1272405078683430913",
+                "created_at": "2025-07-14T10:47:25.000Z",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 93
+                },
+                "id": "1944710319684890937",
+                "conversation_id": "1944708011496521997",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-14T11:47:25.000Z"
+                },
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "reply_settings": "everyone",
+                "author_id": "1456231777224347651"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2021-11-04T12:08:26.000Z",
+                    "name": "无名",
+                    "description": "江湖有缘再见",
+                    "protected": false,
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 326,
+                      "following_count": 78,
+                      "tweet_count": 11138,
+                      "listed_count": 0,
+                      "like_count": 4164,
+                      "media_count": 797
+                    },
+                    "username": "dDguwkiRkZcCSrt",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+                    "id": "1456231777224347651"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1944708011496521997",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1944708011496521997",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1944708011496521997].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1944708011496521997",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1944708011496521997",
+                "created_at": "2025-07-14T10:38:15.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-07-14T11:38:15.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1944708011496521997"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 26,
+                      "end": 49,
+                      "url": "https://t.co/3yVk9XH3cx",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1944420644743164224",
+                      "display_url": "x.com/PaitangOfficia…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1944708011496521997",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 27
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1944420644743164224"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "不对外出售 非常昂贵\n\n硬是要买 288/20mg https://t.co/3yVk9XH3cx"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1943745368799257059",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9119,
+                      "following_count": 412,
+                      "tweet_count": 12452,
+                      "listed_count": 24,
+                      "like_count": 7347,
+                      "media_count": 1513
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1944708011496521997",
+                    "created_at": "2025-07-14T10:38:15.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-07-14T11:38:15.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944708011496521997"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 26,
+                          "end": 49,
+                          "url": "https://t.co/3yVk9XH3cx",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1944420644743164224",
+                          "display_url": "x.com/PaitangOfficia…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1944708011496521997",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 27
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1944420644743164224"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "不对外出售 非常昂贵\n\n硬是要买 288/20mg https://t.co/3yVk9XH3cx"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1944420644743164224",
+                    "created_at": "2025-07-13T15:36:21.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-07-13T16:36:21.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1944420644743164224"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1944420644743164224",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 3,
+                      "reply_count": 12,
+                      "like_count": 40,
+                      "quote_count": 0,
+                      "bookmark_count": 3,
+                      "impression_count": 3288
+                    },
+                    "reply_settings": "everyone",
+                    "text": "新突破：4-Ho-MET研发成功\n\n并且通过测试"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

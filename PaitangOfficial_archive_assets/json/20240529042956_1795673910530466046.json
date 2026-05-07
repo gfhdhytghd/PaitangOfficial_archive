@@ -1,0 +1,472 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1795633397735571943",
+    "created_at": "2024-05-29T04:29:56.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-29T05:29:56.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1795673910530466046"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "zhngl180356",
+          "id": "1743637177630601216"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1795673910530466046",
+    "in_reply_to_user_id": "1743637177630601216",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1795673835188175187"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhngl180356 要不然全是农药"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7087,
+          "following_count": 325,
+          "tweet_count": 7865,
+          "listed_count": 24,
+          "like_count": 5113
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-06T14:15:01.000Z",
+        "description": "学习中适应能力强肉体修炼者，强大意志力下限低，提高上限中，神经科学初学者，药理学初学者，骇道教，理性主义，生物黑客，反对滥用药物，娱乐用药",
+        "id": "1743637177630601216",
+        "name": "GABA",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745123935451250688/qpWOXoDT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 25,
+          "tweet_count": 45,
+          "listed_count": 0,
+          "like_count": 82
+        },
+        "username": "zhngl180356",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1795633397735571943",
+        "created_at": "2024-05-29T04:29:56.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-29T05:29:56.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1795673910530466046"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "zhngl180356",
+              "id": "1743637177630601216"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1795673910530466046",
+        "in_reply_to_user_id": "1743637177630601216",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1795673835188175187"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhngl180356 要不然全是农药"
+      },
+      {
+        "attachments": {},
+        "author_id": "1743637177630601216",
+        "conversation_id": "1795633397735571943",
+        "created_at": "2024-05-29T04:29:38.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-29T05:29:38.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1795673835188175187"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1795673835188175187",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1795633397735571943"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 洗干净喔"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1795633397735571943": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:30:44Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1795633397735571943",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1795633376667242497"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696888568045569",
+                      "name": "Food & Beverage Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "65",
+                      "name": "Interests and Hobbies Vertical",
+                      "description": "Top level interests and hobbies groupings, like Food or Travel"
+                    },
+                    "entity": {
+                      "id": "903303816698671104",
+                      "name": "Wellness and health",
+                      "description": "Wellness & Health"
+                    }
+                  }
+                ],
+                "conversation_id": "1795633397735571943",
+                "created_at": "2024-05-29T01:48:57.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-05-29T02:48:57.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1795633397735571943"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 11,
+                      "end": 34,
+                      "url": "https://t.co/OUskebRsjd",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1795633397735571943/photo/1",
+                      "display_url": "pic.twitter.com/OUskebRsjd",
+                      "media_key": "3_1795633376667242497"
+                    },
+                    {
+                      "start": 35,
+                      "end": 58,
+                      "url": "https://t.co/nPSIeSlVSi",
+                      "expanded_url": "https://twitter.com/usagiblueberry/status/1750564861988544747",
+                      "display_url": "x.com/usagiblueberry…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1795633397735571943",
+                "lang": "ja",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1750564861988544747"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "全生吃（除牛肉鸡蛋） https://t.co/OUskebRsjd https://t.co/nPSIeSlVSi"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1359,
+                    "media_key": "3_1795633376667242497",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GOtfCtsWEAE-_Bn.jpg",
+                    "width": 1812
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7087,
+                      "following_count": 325,
+                      "tweet_count": 7861,
+                      "listed_count": 24,
+                      "like_count": 5111
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-03-22T06:21:54.000Z",
+                    "description": "I stand with Iranians not Khamenei",
+                    "id": "1506154024252448770",
+                    "location": "Rabbit Hill",
+                    "name": "ᕱᕱ",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1744245582183768065/fbPsnqHp_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1531,
+                      "following_count": 458,
+                      "tweet_count": 2449,
+                      "listed_count": 4,
+                      "like_count": 48466
+                    },
+                    "username": "Usagiblueberry",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1795633376667242497"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696888568045569",
+                          "name": "Food & Beverage Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "903303816698671104",
+                          "name": "Wellness and health",
+                          "description": "Wellness & Health"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1795633397735571943",
+                    "created_at": "2024-05-29T01:48:57.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-29T02:48:57.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1795633397735571943"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 11,
+                          "end": 34,
+                          "url": "https://t.co/OUskebRsjd",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1795633397735571943/photo/1",
+                          "display_url": "pic.twitter.com/OUskebRsjd",
+                          "media_key": "3_1795633376667242497"
+                        },
+                        {
+                          "start": 35,
+                          "end": 58,
+                          "url": "https://t.co/nPSIeSlVSi",
+                          "expanded_url": "https://twitter.com/usagiblueberry/status/1750564861988544747",
+                          "display_url": "x.com/usagiblueberry…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1795633397735571943",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1750564861988544747"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "全生吃（除牛肉鸡蛋） https://t.co/OUskebRsjd https://t.co/nPSIeSlVSi"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1506154024252448770",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "903303816698671104",
+                          "name": "Wellness and health",
+                          "description": "Wellness & Health"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1750564861988544747",
+                    "created_at": "2024-01-25T17:02:41.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-01-25T18:02:41.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1750564861988544747"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 16,
+                          "end": 39,
+                          "url": "https://t.co/gZpbxeNLPP",
+                          "expanded_url": "https://twitter.com/Usagiblueberry/status/1750563831083045130",
+                          "display_url": "x.com/Usagiblueberry…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1750564861988544747",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 2,
+                      "bookmark_count": 0,
+                      "impression_count": 841
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1750563831083045130"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "今年的目标是健康饮食和每日运动 https://t.co/gZpbxeNLPP"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

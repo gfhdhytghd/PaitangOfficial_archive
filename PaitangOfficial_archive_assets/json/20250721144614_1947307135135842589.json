@@ -1,0 +1,604 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1947301091114365406",
+    "created_at": "2025-07-21T14:46:14.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-07-21T15:46:14.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1947307135135842589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 8,
+          "username": "VVV8964",
+          "id": "1561334508212723713"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1947307135135842589",
+    "in_reply_to_user_id": "1561334508212723713",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1947306470845915484"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@VVV8964 no"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商",
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1947056887876497745",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9158,
+          "following_count": 418,
+          "tweet_count": 12479,
+          "listed_count": 24,
+          "like_count": 7362,
+          "media_count": 1513
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-08-21T12:49:09.000Z",
+        "description": "会好的",
+        "id": "1561334508212723713",
+        "location": "Vancouver, British Columbia",
+        "name": "VVV",
+        "pinned_tweet_id": "1899626980380995781",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1831347605709926400/0nb02hLH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 845,
+          "following_count": 284,
+          "tweet_count": 2371,
+          "listed_count": 2,
+          "like_count": 1552,
+          "media_count": 90
+        },
+        "username": "VVV8964",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1947301091114365406",
+        "created_at": "2025-07-21T14:46:14.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-07-21T15:46:14.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1947307135135842589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 8,
+              "username": "VVV8964",
+              "id": "1561334508212723713"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1947307135135842589",
+        "in_reply_to_user_id": "1561334508212723713",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1947306470845915484"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@VVV8964 no"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561334508212723713",
+        "conversation_id": "1947301091114365406",
+        "created_at": "2025-07-21T14:43:36.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-07-21T15:43:36.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1947306470845915484"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1947306470845915484",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1947303085522506003"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 我是跟你说过我的计划吗 我忘了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1947303085522506003": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:40:33Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1947303085522506003",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1947301091114365406",
+                "created_at": "2025-07-21T14:30:09.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-21T15:30:09.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1947303085522506003"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 8,
+                      "username": "VVV8964",
+                      "id": "1561334508212723713"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1947303085522506003",
+                "in_reply_to_user_id": "1561334508212723713",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 105
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1947301091114365406"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@VVV8964 我那天还和炽烈已极在Space里面吐槽这里 她以为你进去了 我说销号"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商",
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1947056887876497745",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9159,
+                      "following_count": 416,
+                      "tweet_count": 12490,
+                      "listed_count": 24,
+                      "like_count": 7363,
+                      "media_count": 1513
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-08-21T12:49:09.000Z",
+                    "description": "会好的",
+                    "id": "1561334508212723713",
+                    "location": "Vancouver, British Columbia",
+                    "name": "VVV",
+                    "pinned_tweet_id": "1899626980380995781",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1831347605709926400/0nb02hLH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 847,
+                      "following_count": 284,
+                      "tweet_count": 2393,
+                      "listed_count": 2,
+                      "like_count": 1566,
+                      "media_count": 90
+                    },
+                    "username": "VVV8964",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1947301091114365406",
+                    "created_at": "2025-07-21T14:30:09.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-21T15:30:09.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1947303085522506003"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "VVV8964",
+                          "id": "1561334508212723713"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1947303085522506003",
+                    "in_reply_to_user_id": "1561334508212723713",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 105
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1947301091114365406"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@VVV8964 我那天还和炽烈已极在Space里面吐槽这里 她以为你进去了 我说销号"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1561334508212723713",
+                    "conversation_id": "1947301091114365406",
+                    "created_at": "2025-07-21T14:22:13.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-07-21T15:22:13.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1947301091114365406"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 46,
+                          "end": 69,
+                          "url": "https://t.co/E87rNWDAYW",
+                          "expanded_url": "https://twitter.com/VVV8964/status/1947173712014491938",
+                          "display_url": "x.com/VVV8964/status…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1947301091114365406",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 8,
+                      "like_count": 20,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 1209
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1947173712014491938"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "本来以为本小透明注销都没人发现，这么一看好像炒作还是颇有成效的\n谢谢推友们的关心，我爱你们 https://t.co/E87rNWDAYW"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1947301091114365406",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1947301091114365406",
+                "created_at": "2025-07-21T14:30:09.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-21T15:30:09.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1947303085522506003"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 8,
+                      "username": "VVV8964",
+                      "id": "1561334508212723713"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1947303085522506003",
+                "in_reply_to_user_id": "1561334508212723713",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 105
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1947301091114365406"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@VVV8964 我那天还和炽烈已极在Space里面吐槽这里 她以为你进去了 我说销号"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商",
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1947056887876497745",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9159,
+                      "following_count": 416,
+                      "tweet_count": 12490,
+                      "listed_count": 24,
+                      "like_count": 7363,
+                      "media_count": 1513
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-08-21T12:49:09.000Z",
+                    "description": "会好的",
+                    "id": "1561334508212723713",
+                    "location": "Vancouver, British Columbia",
+                    "name": "VVV",
+                    "pinned_tweet_id": "1899626980380995781",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1831347605709926400/0nb02hLH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 847,
+                      "following_count": 284,
+                      "tweet_count": 2393,
+                      "listed_count": 2,
+                      "like_count": 1566,
+                      "media_count": 90
+                    },
+                    "username": "VVV8964",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1947301091114365406",
+                    "created_at": "2025-07-21T14:30:09.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-07-21T15:30:09.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1947303085522506003"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "VVV8964",
+                          "id": "1561334508212723713"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1947303085522506003",
+                    "in_reply_to_user_id": "1561334508212723713",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 105
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1947301091114365406"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@VVV8964 我那天还和炽烈已极在Space里面吐槽这里 她以为你进去了 我说销号"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1561334508212723713",
+                    "conversation_id": "1947301091114365406",
+                    "created_at": "2025-07-21T14:22:13.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-07-21T15:22:13.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1947301091114365406"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 46,
+                          "end": 69,
+                          "url": "https://t.co/E87rNWDAYW",
+                          "expanded_url": "https://twitter.com/VVV8964/status/1947173712014491938",
+                          "display_url": "x.com/VVV8964/status…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1947301091114365406",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 8,
+                      "like_count": 20,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 1209
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1947173712014491938"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "本来以为本小透明注销都没人发现，这么一看好像炒作还是颇有成效的\n谢谢推友们的关心，我爱你们 https://t.co/E87rNWDAYW"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

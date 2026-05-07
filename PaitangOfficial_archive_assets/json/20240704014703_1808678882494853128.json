@@ -1,0 +1,464 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1808660360121176458",
+    "created_at": "2024-07-04T01:47:03.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-04T02:47:03.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1808678882494853128"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "kusunoki_riko",
+          "id": "1442362841193795593"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808678882494853128",
+    "in_reply_to_user_id": "1272405078683430913",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1808677927523152014"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kusunoki_riko 我是说你！"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "邋遢的中年大叔 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 11,
+                "end": 21,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7350,
+          "following_count": 345,
+          "tweet_count": 8575,
+          "listed_count": 24,
+          "like_count": 5286
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-09-27T05:38:10.000Z",
+        "description": "为你明灯三千，为你花开满城： @Suzushirochika\n || \n旧墨已为陈迹，新章展卷待书\n || \n在这里，你可能看到不限于以下内容：①暴论  ②情绪宣泄  ③意义不明  ④日常  ⑤凡尔赛",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/n7zJdOnlgI",
+                "expanded_url": "https://t.me/kusunoki_riko",
+                "display_url": "t.me/kusunoki_riko"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 15,
+                "end": 30,
+                "username": "Suzushirochika"
+              }
+            ]
+          }
+        },
+        "id": "1442362841193795593",
+        "location": "此心安处是吾乡",
+        "name": "楠•理子",
+        "pinned_tweet_id": "1669604468877565952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1791833882444353536/SRl_9Z3V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8075,
+          "following_count": 1542,
+          "tweet_count": 54615,
+          "listed_count": 31,
+          "like_count": 112991
+        },
+        "url": "https://t.co/n7zJdOnlgI",
+        "username": "kusunoki_riko",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808660360121176458",
+        "created_at": "2024-07-04T01:47:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-04T02:47:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808678882494853128"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "kusunoki_riko",
+              "id": "1442362841193795593"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808678882494853128",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808677927523152014"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kusunoki_riko 我是说你！"
+      },
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808660360121176458",
+        "created_at": "2024-07-04T01:43:16.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-04T02:43:16.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808677927523152014"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "kusunoki_riko",
+              "id": "1442362841193795593"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808677927523152014",
+        "in_reply_to_user_id": "1442362841193795593",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808660360121176458"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kusunoki_riko 和男娘涩涩过😈"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1808660360121176458": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:51Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1808660360121176458",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808660360121176458",
+                "created_at": "2024-07-04T01:43:16.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-04T02:43:16.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808677927523152014"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "kusunoki_riko",
+                      "id": "1442362841193795593"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1808677927523152014",
+                "in_reply_to_user_id": "1442362841193795593",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1808660360121176458"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@kusunoki_riko 和男娘涩涩过😈"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7350,
+                      "following_count": 345,
+                      "tweet_count": 8574,
+                      "listed_count": 24,
+                      "like_count": 5286
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-09-27T05:38:10.000Z",
+                    "description": "为你明灯三千，为你花开满城： @Suzushirochika\n || \n旧墨已为陈迹，新章展卷待书\n || \n在这里，你可能看到不限于以下内容：①暴论  ②情绪宣泄  ③意义不明  ④日常  ⑤凡尔赛",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/n7zJdOnlgI",
+                            "expanded_url": "https://t.me/kusunoki_riko",
+                            "display_url": "t.me/kusunoki_riko"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 15,
+                            "end": 30,
+                            "username": "Suzushirochika"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1442362841193795593",
+                    "location": "此心安处是吾乡",
+                    "name": "楠•理子",
+                    "pinned_tweet_id": "1669604468877565952",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1791833882444353536/SRl_9Z3V_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8075,
+                      "following_count": 1542,
+                      "tweet_count": 54613,
+                      "listed_count": 31,
+                      "like_count": 112989
+                    },
+                    "url": "https://t.co/n7zJdOnlgI",
+                    "username": "kusunoki_riko",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808660360121176458",
+                    "created_at": "2024-07-04T01:43:16.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-04T02:43:16.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808677927523152014"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "kusunoki_riko",
+                          "id": "1442362841193795593"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808677927523152014",
+                    "in_reply_to_user_id": "1442362841193795593",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808660360121176458"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@kusunoki_riko 和男娘涩涩过😈"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1808660351262863360",
+                        "3_1808660352613429253"
+                      ]
+                    },
+                    "author_id": "1442362841193795593",
+                    "conversation_id": "1808660360121176458",
+                    "created_at": "2024-07-04T00:33:27.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-04T01:33:27.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808660360121176458"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 9,
+                          "end": 32,
+                          "url": "https://t.co/9YmiRmTJFX",
+                          "expanded_url": "https://twitter.com/kusunoki_riko/status/1808660360121176458/photo/1",
+                          "display_url": "pic.twitter.com/9YmiRmTJFX",
+                          "media_key": "3_1808660351262863360"
+                        },
+                        {
+                          "start": 9,
+                          "end": 32,
+                          "url": "https://t.co/9YmiRmTJFX",
+                          "expanded_url": "https://twitter.com/kusunoki_riko/status/1808660360121176458/photo/1",
+                          "display_url": "pic.twitter.com/9YmiRmTJFX",
+                          "media_key": "3_1808660352613429253"
+                        },
+                        {
+                          "start": 33,
+                          "end": 56,
+                          "url": "https://t.co/sixUsHumws",
+                          "expanded_url": "https://twitter.com/kokowamakotsu/status/1808509317467013206",
+                          "display_url": "x.com/kokowamakotsu/…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808660360121176458",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 1,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 243
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1808509317467013206"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "差点变成楠娘了😣 https://t.co/9YmiRmTJFX https://t.co/sixUsHumws"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

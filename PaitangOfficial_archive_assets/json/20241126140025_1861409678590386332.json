@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1861409678590386332",
+    "created_at": "2024-11-26T14:00:25.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": true,
+      "editable_until": "2024-11-26T15:00:25.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1861409678590386332"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "start": 5,
+          "end": 28,
+          "url": "https://t.co/X8rLEPtb1T",
+          "expanded_url": "https://twitter.com/paitangofficial/status/1631143267227271173",
+          "display_url": "x.com/paitangofficia…"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1861409678590386332",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "quoted",
+        "id": "1631143267227271173"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我又有了 https://t.co/X8rLEPtb1T"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 29,
+                "username": "Hagakuru"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8382,
+          "following_count": 331,
+          "tweet_count": 10057,
+          "listed_count": 25,
+          "like_count": 5553
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1861409678590386332",
+        "created_at": "2024-11-26T14:00:25.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-11-26T15:00:25.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1861409678590386332"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 5,
+              "end": 28,
+              "url": "https://t.co/X8rLEPtb1T",
+              "expanded_url": "https://twitter.com/paitangofficial/status/1631143267227271173",
+              "display_url": "x.com/paitangofficia…"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1861409678590386332",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1631143267227271173"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我又有了 https://t.co/X8rLEPtb1T"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1631143242069872642",
+            "3_1631143256636665858"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1631143267227271173",
+        "created_at": "2023-03-02T04:03:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2023-03-02T04:33:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1631143267227271173"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 2,
+              "end": 25,
+              "url": "https://t.co/WmK8GBWiRM",
+              "expanded_url": "https://x.com/49Addict/status/1631143267227271173/photo/1",
+              "display_url": "pic.x.com/WmK8GBWiRM",
+              "media_key": "3_1631143242069872642"
+            },
+            {
+              "start": 2,
+              "end": 25,
+              "url": "https://t.co/WmK8GBWiRM",
+              "expanded_url": "https://x.com/49Addict/status/1631143267227271173/photo/1",
+              "display_url": "pic.x.com/WmK8GBWiRM",
+              "media_key": "3_1631143256636665858"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1631143267227271173",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 1,
+          "reply_count": 7,
+          "like_count": 39,
+          "quote_count": 2,
+          "bookmark_count": 3,
+          "impression_count": 12747
+        },
+        "reply_settings": "everyone",
+        "text": "🥲 https://t.co/WmK8GBWiRM"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1631143267227271173": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:50:14Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1631143267227271173",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1631143267227271173]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1631143267227271173]."
+        }
+      }
+    }
+  }
+}

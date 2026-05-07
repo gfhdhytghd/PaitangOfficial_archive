@@ -1,0 +1,462 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1861409990072058236",
+    "created_at": "2024-11-26T14:05:00.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-26T15:05:00.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1861410831529046086"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "Orangefish0902",
+          "id": "1467340813763964931"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1861410831529046086",
+    "in_reply_to_user_id": "1467340813763964931",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1861410755201188345"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Orangefish0902 提出建议意见 \n\n批判错误"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 29,
+                "username": "Hagakuru"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8382,
+          "following_count": 332,
+          "tweet_count": 10061,
+          "listed_count": 25,
+          "like_count": 5553
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-12-05T03:51:38.000Z",
+        "description": "おやすみ💤(数学の授業中",
+        "id": "1467340813763964931",
+        "location": "天国",
+        "name": "別に",
+        "pinned_tweet_id": "1857366716659257820",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1857367371725623296/o_7kVQxN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59,
+          "following_count": 249,
+          "tweet_count": 1698,
+          "listed_count": 3,
+          "like_count": 4137
+        },
+        "username": "Orangefish0902",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1861409990072058236",
+        "created_at": "2024-11-26T14:05:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-26T15:05:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1861410831529046086"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "Orangefish0902",
+              "id": "1467340813763964931"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1861410831529046086",
+        "in_reply_to_user_id": "1467340813763964931",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1861410755201188345"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Orangefish0902 提出建议意见 \n\n批判错误"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1467340813763964931",
+        "conversation_id": "1861409990072058236",
+        "created_at": "2024-11-26T14:04:42.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-26T15:04:42.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1861410755201188345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1861410755201188345",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1861409990072058236"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 批斗啥"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1861409990072058236": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:50:12Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1861409990072058236",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1861411348904862136",
+                "created_at": "2024-11-26T14:07:03.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-26T15:07:03.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1861411348904862136"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 19,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 21,
+                      "end": 44,
+                      "url": "https://t.co/J0OMckvxjI",
+                      "expanded_url": "https://x.com/i/spaces/1djGXrOyRBdxZ",
+                      "display_url": "x.com/i/spaces/1djGX…",
+                      "images": [
+                        {
+                          "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=orig",
+                          "width": 1200,
+                          "height": 630
+                        },
+                        {
+                          "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=150x150",
+                          "width": 150,
+                          "height": 150
+                        }
+                      ],
+                      "status": 200,
+                      "title": "Happening now: 叶洪文批斗会",
+                      "description": "🏴☯️葉經理不是利他林’s Space · 0 listening · Where live audio conversations happen",
+                      "unwound_url": "https://twitter.com/i/spaces/1djGXrOyRBdxZ/peek"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1861411348904862136",
+                "lang": "zxx",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 1,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1861409990072058236"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @PaitangOfficial: https://t.co/J0OMckvxjI"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 29,
+                            "username": "Hagakuru"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1848717596360904886",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8382,
+                      "following_count": 332,
+                      "tweet_count": 10065,
+                      "listed_count": 25,
+                      "like_count": 5554
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1861411348904862136",
+                    "created_at": "2024-11-26T14:07:03.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-26T15:07:03.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1861411348904862136"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 19,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 21,
+                          "end": 44,
+                          "url": "https://t.co/J0OMckvxjI",
+                          "expanded_url": "https://x.com/i/spaces/1djGXrOyRBdxZ",
+                          "display_url": "x.com/i/spaces/1djGX…",
+                          "images": [
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=orig",
+                              "width": 1200,
+                              "height": 630
+                            },
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=150x150",
+                              "width": 150,
+                              "height": 150
+                            }
+                          ],
+                          "status": 200,
+                          "title": "Happening now: 叶洪文批斗会",
+                          "description": "🏴☯️葉經理不是利他林’s Space · 0 listening · Where live audio conversations happen",
+                          "unwound_url": "https://twitter.com/i/spaces/1djGXrOyRBdxZ/peek"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1861411348904862136",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1861409990072058236"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @PaitangOfficial: https://t.co/J0OMckvxjI"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1861409990072058236",
+                    "created_at": "2024-11-26T14:01:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-26T15:01:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1861409990072058236"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/J0OMckvxjI",
+                          "expanded_url": "https://x.com/i/spaces/1djGXrOyRBdxZ",
+                          "display_url": "x.com/i/spaces/1djGX…",
+                          "images": [
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=orig",
+                              "width": 1200,
+                              "height": 630
+                            },
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861409991095357440/BiRJ6HFu?format=jpg&name=150x150",
+                              "width": 150,
+                              "height": 150
+                            }
+                          ],
+                          "status": 200,
+                          "title": "Happening now: 叶洪文批斗会",
+                          "description": "🏴☯️葉經理不是利他林’s Space · 0 listening · Where live audio conversations happen",
+                          "unwound_url": "https://twitter.com/i/spaces/1djGXrOyRBdxZ/peek"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1861409990072058236",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 5,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 31
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/J0OMckvxjI"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

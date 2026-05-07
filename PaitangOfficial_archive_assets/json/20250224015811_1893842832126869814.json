@@ -1,0 +1,466 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1893842815945420800"
+      ]
+    },
+    "author_id": "1272405078683430913",
+    "conversation_id": "1893662367218614720",
+    "created_at": "2025-02-24T01:58:11.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-02-24T02:58:11.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1893842832126869814"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        },
+        {
+          "start": 11,
+          "end": 22,
+          "username": "tuitewanii",
+          "id": "1867612241480364033"
+        }
+      ],
+      "urls": [
+        {
+          "start": 23,
+          "end": 46,
+          "url": "https://t.co/8xSBwEWXtL",
+          "expanded_url": "https://x.com/PaitangOfficial/status/1893842832126869814/photo/1",
+          "display_url": "pic.x.com/8xSBwEWXtL",
+          "media_key": "3_1893842815945420800"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1893842832126869814",
+    "in_reply_to_user_id": "1650760116918943744",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1893842703718203500"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yusanyyy8 @tuitewanii https://t.co/8xSBwEWXtL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 389,
+        "media_key": "3_1893842815945420800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GkhIAdDaMAA1q4u.jpg",
+        "width": 417
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌 #让人类保持理智确实是一种奢求",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "hashtags": [
+              {
+                "start": 111,
+                "end": 126,
+                "tag": "让人类保持理智确实是一种奢求"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 84,
+                "end": 98,
+                "username": "paitangcuzhi3"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "Nootropic/向知性藥",
+        "name": "☯️🧬無極生物科技公司",
+        "pinned_tweet_id": "1892849447391973449",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1893507154717315072/V2x7ffGN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8742,
+          "following_count": 372,
+          "tweet_count": 11476,
+          "listed_count": 26,
+          "like_count": 6702,
+          "media_count": 1404
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "我是小南，你是谁呀？",
+        "id": "1650760116918943744",
+        "location": "鼠鼠星",
+        "name": "TFEI终端机",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1892591220695920640/2Znqf_LP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3608,
+          "following_count": 919,
+          "tweet_count": 9823,
+          "listed_count": 5,
+          "like_count": 48532,
+          "media_count": 403
+        },
+        "username": "yusanyyy8",
+        "verified": false
+      },
+      {
+        "created_at": "2024-12-13T16:47:21.000Z",
+        "description": "🌈在星星之间遐想 | 15+刚休学休息中（大陆三线人/无特定立场/不是跨🤦‍/宅社恐只爱一个人玩游戏）",
+        "id": "1867612241480364033",
+        "location": "来财来我们这的憋佬仔脖上喜欢挂玉牌香炉供台上摆长大才开白黄牌",
+        "name": "熙（光明、明亮）",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1893337994859630592/uiFH0YR7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 149,
+          "tweet_count": 759,
+          "listed_count": 1,
+          "like_count": 14375,
+          "media_count": 33
+        },
+        "username": "tuitewanii",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1893842815945420800"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1893662367218614720",
+        "created_at": "2025-02-24T01:58:11.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-24T02:58:11.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1893842832126869814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            },
+            {
+              "start": 11,
+              "end": 22,
+              "username": "tuitewanii",
+              "id": "1867612241480364033"
+            }
+          ],
+          "urls": [
+            {
+              "start": 23,
+              "end": 46,
+              "url": "https://t.co/8xSBwEWXtL",
+              "expanded_url": "https://x.com/PaitangOfficial/status/1893842832126869814/photo/1",
+              "display_url": "pic.x.com/8xSBwEWXtL",
+              "media_key": "3_1893842815945420800"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1893842832126869814",
+        "in_reply_to_user_id": "1650760116918943744",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1893842703718203500"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yusanyyy8 @tuitewanii https://t.co/8xSBwEWXtL"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650760116918943744",
+        "conversation_id": "1893662367218614720",
+        "created_at": "2025-02-24T01:57:41.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-02-24T02:57:41.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1893842703718203500"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "tuitewanii",
+              "id": "1867612241480364033"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1893842703718203500",
+        "in_reply_to_user_id": "1867612241480364033",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1893662367218614720"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tuitewanii 到底怎么做才能像以前一样话痨"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1893662367218614720": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:44:15Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1893662367218614720",
+            "source": "wayback:20250223140105:https://twitter.com/tuitewanii/status/1893662367218614720",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1867612241480364033",
+                "conversation_id": "1893662367218614720",
+                "created_at": "2025-02-23T14:01:05.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-02-23T15:01:05.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1893662367218614720"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 73,
+                      "end": 96,
+                      "url": "https://t.co/dWIKSGjXkf",
+                      "expanded_url": "https://twitter.com/tuitewanii/status/1893495104515776611",
+                      "display_url": "x.com/tuitewanii/sta…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1893662367218614720",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1893495104515776611"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "抗玉玉药给人都搞麻了，想要像以前一样靠其它一些思维活动来获取快感和成就感都办不到，一想到这一点，做的时候总是会哭得不行，怎么样才能像以前一样话痨 https://t.co/dWIKSGjXkf"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2024-12-13T16:47:21.000Z",
+                    "description": "被爱欲驱使的微小个体彼此依赖，马不停蹄地分享相同的情感、去同一个地方、体会一样的冷暖🌈(只喜欢女人) | 🚪 a morsel of Compassion and Empathy | 100%友一切",
+                    "id": "1867612241480364033",
+                    "location": "来财来我们这的憋佬仔脖上喜欢挂玉牌香炉供台上摆长大才开白黄牌",
+                    "name": "熙（光明、明亮）",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1893337994859630592/uiFH0YR7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 202,
+                      "following_count": 149,
+                      "tweet_count": 754,
+                      "listed_count": 1,
+                      "like_count": 14338,
+                      "media_count": 33
+                    },
+                    "username": "tuitewanii",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1867612241480364033",
+                    "conversation_id": "1893662367218614720",
+                    "created_at": "2025-02-23T14:01:05.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-02-23T15:01:05.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1893662367218614720"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 73,
+                          "end": 96,
+                          "url": "https://t.co/dWIKSGjXkf",
+                          "expanded_url": "https://twitter.com/tuitewanii/status/1893495104515776611",
+                          "display_url": "x.com/tuitewanii/sta…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1893662367218614720",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1893495104515776611"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "抗玉玉药给人都搞麻了，想要像以前一样靠其它一些思维活动来获取快感和成就感都办不到，一想到这一点，做的时候总是会哭得不行，怎么样才能像以前一样话痨 https://t.co/dWIKSGjXkf"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1867612241480364033",
+                    "conversation_id": "1893495104515776611",
+                    "created_at": "2025-02-23T02:56:27.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-02-23T03:56:27.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1893495104515776611"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1893495104515776611",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 7,
+                      "like_count": 37,
+                      "quote_count": 1,
+                      "bookmark_count": 1,
+                      "impression_count": 1311
+                    },
+                    "reply_settings": "everyone",
+                    "text": "越做爱越想做爱怎么办，好可怕，感觉这样下去没完没了了，谁来用万能的哲学分析一下我......"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

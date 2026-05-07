@@ -1,0 +1,389 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1790372302946963469",
+    "created_at": "2024-05-14T13:23:15.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": true,
+      "editable_until": "2024-05-14T14:23:15.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1790372302946963469"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "start": 11,
+          "end": 34,
+          "url": "https://t.co/R2Kgv5tdcx",
+          "expanded_url": "https://twitter.com/paitangofficial/status/1718638450277224856",
+          "display_url": "x.com/paitangofficia…"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1790372302946963469",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "quoted",
+        "id": "1718638450277224856"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的这件西装已经丢了 https://t.co/R2Kgv5tdcx"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6946,
+          "following_count": 393,
+          "tweet_count": 7705,
+          "listed_count": 23,
+          "like_count": 5069
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1790372302946963469",
+        "created_at": "2024-05-14T13:23:15.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-05-14T14:23:15.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1790372302946963469"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 11,
+              "end": 34,
+              "url": "https://t.co/R2Kgv5tdcx",
+              "expanded_url": "https://twitter.com/paitangofficial/status/1718638450277224856",
+              "display_url": "x.com/paitangofficia…"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1790372302946963469",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1718638450277224856"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的这件西装已经丢了 https://t.co/R2Kgv5tdcx"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1718638443713241088"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1718638450277224856",
+        "created_at": "2023-10-29T14:38:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2023-10-29T15:38:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1718638450277224856"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 0,
+              "end": 23,
+              "url": "https://t.co/z0KVFfA2ws",
+              "expanded_url": "https://twitter.com/49addict/status/1718638450277224856/photo/1",
+              "display_url": "pic.twitter.com/z0KVFfA2ws",
+              "media_key": "3_1718638443713241088"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1718638450277224856",
+        "lang": "zxx",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 2,
+          "reply_count": 17,
+          "like_count": 95,
+          "quote_count": 3,
+          "bookmark_count": 4,
+          "impression_count": 13941
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/z0KVFfA2ws"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1718638450277224856": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:43:04Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1718638450277224856",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1893985498168807860",
+                "created_at": "2025-02-24T11:25:05.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-02-24T12:25:05.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1893985498168807860"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 2,
+                      "end": 25,
+                      "url": "https://t.co/R2Kgv5sFmZ",
+                      "expanded_url": "https://twitter.com/paitangofficial/status/1718638450277224856",
+                      "display_url": "x.com/paitangofficia…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1893985498168807860",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1718638450277224856"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "唉 https://t.co/R2Kgv5sFmZ"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1024,
+                    "media_key": "3_1718638443713241088",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/F9nUjw7boAADfJn.jpg",
+                    "width": 993
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌 #让人类保持理智确实是一种奢求",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 111,
+                            "end": 126,
+                            "tag": "让人类保持理智确实是一种奢求"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi3"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技公司",
+                    "pinned_tweet_id": "1893902253808910351",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1893507154717315072/V2x7ffGN_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8747,
+                      "following_count": 372,
+                      "tweet_count": 11490,
+                      "listed_count": 26,
+                      "like_count": 6652,
+                      "media_count": 1407
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1893985498168807860",
+                    "created_at": "2025-02-24T11:25:05.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-02-24T12:25:05.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1893985498168807860"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 2,
+                          "end": 25,
+                          "url": "https://t.co/R2Kgv5sFmZ",
+                          "expanded_url": "https://twitter.com/paitangofficial/status/1718638450277224856",
+                          "display_url": "x.com/paitangofficia…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1893985498168807860",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1718638450277224856"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "唉 https://t.co/R2Kgv5sFmZ"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1718638443713241088"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1718638450277224856",
+                    "created_at": "2023-10-29T14:38:31.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2023-10-29T15:38:31.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1718638450277224856"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/z0KVFfA2ws",
+                          "expanded_url": "https://x.com/49addict/status/1718638450277224856/photo/1",
+                          "display_url": "pic.x.com/z0KVFfA2ws",
+                          "media_key": "3_1718638443713241088"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1718638450277224856",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 2,
+                      "reply_count": 20,
+                      "like_count": 94,
+                      "quote_count": 3,
+                      "bookmark_count": 5,
+                      "impression_count": 18543
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/z0KVFfA2ws"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

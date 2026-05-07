@@ -1,0 +1,196 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1822284986331943136",
+    "created_at": "2024-08-10T15:10:00.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-10T16:10:00.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1822289302618832940"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "xiaosansanmiao",
+          "id": "1787145453769011201"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1822289302618832940",
+    "in_reply_to_user_id": "1787145453769011201",
+    "lang": "und",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1822284986331943136"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaosansanmiao 99"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🈹中国精神病人",
+        "pinned_tweet_id": "1821780348117905811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821803757698506752/DGJqi5ZB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8074,
+          "following_count": 362,
+          "tweet_count": 9092,
+          "listed_count": 24,
+          "like_count": 5391
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-05T15:41:21.000Z",
+        "description": "懒得喷。。。不是黄推哈不捞钱 很恶毒",
+        "id": "1787145453769011201",
+        "location": "无政府主义",
+        "name": "33不是三三",
+        "pinned_tweet_id": "1818943232954585098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821219150146236419/PxE4ac8x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 274,
+          "tweet_count": 1102,
+          "listed_count": 0,
+          "like_count": 4919
+        },
+        "username": "xiaosansanmiao",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1822284986331943136",
+        "created_at": "2024-08-10T15:10:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-10T16:10:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1822289302618832940"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "xiaosansanmiao",
+              "id": "1787145453769011201"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1822289302618832940",
+        "in_reply_to_user_id": "1787145453769011201",
+        "lang": "und",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1822284986331943136"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaosansanmiao 99"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1822284976882163712"
+          ]
+        },
+        "author_id": "1787145453769011201",
+        "conversation_id": "1822284986331943136",
+        "created_at": "2024-08-10T14:52:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-08-10T15:52:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1822284986331943136"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 15,
+              "end": 38,
+              "url": "https://t.co/4O5bS8fxva",
+              "expanded_url": "https://twitter.com/xiaosansanmiao/status/1822284986331943136/photo/1",
+              "display_url": "pic.x.com/4o5bs8fxva",
+              "media_key": "3_1822284976882163712"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1822284986331943136",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "这是我过几天搭小女同的姐姐欸 https://t.co/4O5bS8fxva"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1822284986331943136": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:11:55Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1822284986331943136",
+          "message": "./.env: Could not find tweet with id: [1822284986331943136]. ./env.pale-fire: Could not find tweet with id: [1822284986331943136]."
+        }
+      }
+    }
+  }
+}

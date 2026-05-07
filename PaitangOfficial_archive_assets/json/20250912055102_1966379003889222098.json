@@ -1,0 +1,923 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1966369661790073168",
+    "created_at": "2025-09-12T05:51:02.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-09-12T06:51:02.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1966379003889222098"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "3863430227Lily",
+          "id": "1911665994277289984"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1966379003889222098",
+    "in_reply_to_user_id": "1911665994277289984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1966378735923548569"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@3863430227Lily 好啊 而且比例大于10%🫨"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1965978169992691781",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9530,
+          "following_count": 525,
+          "tweet_count": 13337,
+          "listed_count": 26,
+          "like_count": 7689,
+          "media_count": 1598
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2025-04-14T06:21:11.000Z",
+        "description": "08",
+        "id": "1911665994277289984",
+        "name": "在逃跑的时候会不会也被人讨厌啊所以你讨厌我你很装你不会真的讨厌我为什么讨厌我不要讨厌我好不好",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1963198371730255872/S9gUadl4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 74,
+          "tweet_count": 176,
+          "listed_count": 3,
+          "like_count": 1875,
+          "media_count": 9
+        },
+        "username": "3863430227Lily",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1966369661790073168",
+        "created_at": "2025-09-12T05:51:02.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-12T06:51:02.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1966379003889222098"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "3863430227Lily",
+              "id": "1911665994277289984"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1966379003889222098",
+        "in_reply_to_user_id": "1911665994277289984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1966378735923548569"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3863430227Lily 好啊 而且比例大于10%🫨"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1911665994277289984",
+        "conversation_id": "1966369661790073168",
+        "created_at": "2025-09-12T05:49:58.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-12T06:49:58.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1966378735923548569"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1966378735923548569",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1966378426006430196"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 🙀我离维港超近有空一定去"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1966378426006430196": {
+        "version": 1,
+        "fetched_at": "2026-05-07T09:15:59Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1966378426006430196",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1966369661790073168",
+                "created_at": "2025-09-12T05:48:44.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-12T06:48:44.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1966378426006430196"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "3863430227Lily",
+                      "id": "1911665994277289984"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1966378426006430196",
+                "in_reply_to_user_id": "1911665994277289984",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1966377840334745630"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@3863430227Lily 晚上维多利亚港那里 是不是冒出日语"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1965978169992691781",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9530,
+                      "following_count": 524,
+                      "tweet_count": 13336,
+                      "listed_count": 26,
+                      "like_count": 7689,
+                      "media_count": 1598
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-04-14T06:21:11.000Z",
+                    "description": "08",
+                    "id": "1911665994277289984",
+                    "name": "在逃跑的时候会不会也被人讨厌啊所以你讨厌我你很装你不会真的讨厌我为什么讨厌我不要讨厌我好不好",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1963198371730255872/S9gUadl4_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 289,
+                      "following_count": 74,
+                      "tweet_count": 175,
+                      "listed_count": 3,
+                      "like_count": 1872,
+                      "media_count": 9
+                    },
+                    "username": "3863430227Lily",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1966369661790073168",
+                    "created_at": "2025-09-12T05:48:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-12T06:48:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966378426006430196"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "3863430227Lily",
+                          "id": "1911665994277289984"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966378426006430196",
+                    "in_reply_to_user_id": "1911665994277289984",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1966377840334745630"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@3863430227Lily 晚上维多利亚港那里 是不是冒出日语"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1911665994277289984",
+                    "conversation_id": "1966369661790073168",
+                    "created_at": "2025-09-12T05:46:25.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-12T06:46:25.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966377840334745630"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966377840334745630",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 5
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1966369661790073168"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 真的很多樱花妹吗我这里只有韩女"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1966377840334745630",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1966369661790073168",
+                "created_at": "2025-09-12T05:48:44.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-12T06:48:44.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1966378426006430196"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "3863430227Lily",
+                      "id": "1911665994277289984"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1966378426006430196",
+                "in_reply_to_user_id": "1911665994277289984",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1966377840334745630"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@3863430227Lily 晚上维多利亚港那里 是不是冒出日语"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1965978169992691781",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9530,
+                      "following_count": 524,
+                      "tweet_count": 13336,
+                      "listed_count": 26,
+                      "like_count": 7689,
+                      "media_count": 1598
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-04-14T06:21:11.000Z",
+                    "description": "08",
+                    "id": "1911665994277289984",
+                    "name": "在逃跑的时候会不会也被人讨厌啊所以你讨厌我你很装你不会真的讨厌我为什么讨厌我不要讨厌我好不好",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1963198371730255872/S9gUadl4_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 289,
+                      "following_count": 74,
+                      "tweet_count": 175,
+                      "listed_count": 3,
+                      "like_count": 1872,
+                      "media_count": 9
+                    },
+                    "username": "3863430227Lily",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1966369661790073168",
+                    "created_at": "2025-09-12T05:48:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-12T06:48:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966378426006430196"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "3863430227Lily",
+                          "id": "1911665994277289984"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966378426006430196",
+                    "in_reply_to_user_id": "1911665994277289984",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1966377840334745630"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@3863430227Lily 晚上维多利亚港那里 是不是冒出日语"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1911665994277289984",
+                    "conversation_id": "1966369661790073168",
+                    "created_at": "2025-09-12T05:46:25.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-12T06:46:25.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966377840334745630"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966377840334745630",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 5
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1966369661790073168"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 真的很多樱花妹吗我这里只有韩女"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1966369661790073168",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "10",
+                      "name": "Person",
+                      "description": "Named people in the world like Nelson Mandela"
+                    },
+                    "entity": {
+                      "id": "1431391913815408642",
+                      "name": "Chiikawa"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "122",
+                      "name": "Fictional Character",
+                      "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow"
+                    },
+                    "entity": {
+                      "id": "1431391913815408642",
+                      "name": "Chiikawa"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1431391913815408642",
+                      "name": "Chiikawa"
+                    }
+                  }
+                ],
+                "conversation_id": "1966387253837705659",
+                "created_at": "2025-09-12T06:23:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-09-12T07:23:49.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1966387253837705659"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 16,
+                      "end": 39,
+                      "url": "https://t.co/eoKNmJ2YvK",
+                      "expanded_url": "https://twitter.com/paitangofficial/status/1966369661790073168",
+                      "display_url": "x.com/paitangofficia…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1966387253837705659",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1966369661790073168"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "🇭🇰是chiikawa境外首都 https://t.co/eoKNmJ2YvK"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1965978169992691781",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9530,
+                      "following_count": 526,
+                      "tweet_count": 13338,
+                      "listed_count": 26,
+                      "like_count": 7691,
+                      "media_count": 1598
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "10",
+                          "name": "Person",
+                          "description": "Named people in the world like Nelson Mandela"
+                        },
+                        "entity": {
+                          "id": "1431391913815408642",
+                          "name": "Chiikawa"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "122",
+                          "name": "Fictional Character",
+                          "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow"
+                        },
+                        "entity": {
+                          "id": "1431391913815408642",
+                          "name": "Chiikawa"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "1431391913815408642",
+                          "name": "Chiikawa"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1966387253837705659",
+                    "created_at": "2025-09-12T06:23:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-09-12T07:23:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966387253837705659"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 16,
+                          "end": 39,
+                          "url": "https://t.co/eoKNmJ2YvK",
+                          "expanded_url": "https://twitter.com/paitangofficial/status/1966369661790073168",
+                          "display_url": "x.com/paitangofficia…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966387253837705659",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1966369661790073168"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "🇭🇰是chiikawa境外首都 https://t.co/eoKNmJ2YvK"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1966369661790073168",
+                    "created_at": "2025-09-12T05:13:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-09-12T06:13:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966369661790073168"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1966369661790073168",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 4,
+                      "like_count": 7,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 235
+                    },
+                    "reply_settings": "everyone",
+                    "text": "想认识更多🇭🇰的朋友🥺"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

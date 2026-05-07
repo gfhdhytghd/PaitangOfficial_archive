@@ -1,0 +1,1667 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "2030676449271910414",
+    "created_at": "2026-03-09T08:27:44.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2026-03-09T09:27:44.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "2030923479474688293"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 5,
+          "username": "grok",
+          "id": "1720665183188922368"
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "username": "DXMDusk",
+          "id": "1974276207496867842"
+        },
+        {
+          "start": 15,
+          "end": 28,
+          "username": "Summer4Night",
+          "id": "1066186101713395712"
+        },
+        {
+          "start": 29,
+          "end": 34,
+          "username": "grok",
+          "id": "1720665183188922368"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2030923479474688293",
+    "in_reply_to_user_id": "1720665183188922368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "2030923078545310086"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@grok @DXMDusk @Summer4Night @grok 深度推理 两者时间效果曲线有何不同"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” 客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 80,
+                "end": 94,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达🦞",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10008,
+          "following_count": 526,
+          "tweet_count": 14281,
+          "listed_count": 25,
+          "like_count": 8420,
+          "media_count": 1703
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "https://t.co/fqNKQSiLQB\n@grok it",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/BFoTHXcJ8D",
+                "expanded_url": "https://grok.com",
+                "display_url": "grok.com"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/fqNKQSiLQB",
+                "expanded_url": "http://grok.com/download",
+                "display_url": "grok.com/download"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 24,
+                "end": 29,
+                "username": "grok"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "location": "wherever you are",
+        "name": "Grok",
+        "pinned_tweet_id": "1955006865332638036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8347254,
+          "following_count": 3,
+          "tweet_count": 115124282,
+          "listed_count": 6456,
+          "like_count": 87,
+          "media_count": 8592227
+        },
+        "url": "https://t.co/BFoTHXcJ8D",
+        "username": "grok",
+        "verified": true
+      },
+      {
+        "created_at": "2025-10-04T00:52:02.000Z",
+        "description": "荒诞主义者/BPD/ADHD\n不属于这个身体/这个世界。",
+        "id": "1974276207496867842",
+        "name": "蓝狗🏳️‍⚧️🍥二代目（互关喵",
+        "pinned_tweet_id": "2016517163864199227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015443154850508800/JEO0K6Ms_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1225,
+          "following_count": 615,
+          "tweet_count": 929,
+          "listed_count": 2,
+          "like_count": 612,
+          "media_count": 171
+        },
+        "username": "DXMDusk",
+        "verified": true
+      },
+      {
+        "created_at": "2018-11-24T04:25:50.000Z",
+        "description": "只会一个形容词「草」的人型机器人/INFP?/会说些奇怪的呓语/回复我会很开心。骂我也没关系/随便私信，我不太会我聊天，希望不会冒犯你/妈妈→@Yz1am_1226/『请不要问我性别，喊我哥哥姐姐都可以』/ 永远的18↑不要问我具体年龄https://t.co/1fZ4iGKnpb匿名提问箱！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 118,
+                "end": 141,
+                "url": "https://t.co/1fZ4iGKnpb",
+                "expanded_url": "https://ngl.link/summer8night",
+                "display_url": "ngl.link/summer8night"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 71,
+                "end": 82,
+                "username": "Yz1am_1226"
+              }
+            ]
+          }
+        },
+        "id": "1066186101713395712",
+        "location": "♁不存于世间的天堂♁",
+        "name": "死了的夏夜",
+        "pinned_tweet_id": "1671473524836552704",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1455849269106184193/5dOsbHcr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1469,
+          "following_count": 678,
+          "tweet_count": 10653,
+          "listed_count": 9,
+          "like_count": 33040,
+          "media_count": 616
+        },
+        "username": "Summer4Night",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "2030676449271910414",
+        "created_at": "2026-03-09T08:27:44.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-09T09:27:44.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2030923479474688293"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 5,
+              "username": "grok",
+              "id": "1720665183188922368"
+            },
+            {
+              "start": 6,
+              "end": 14,
+              "username": "DXMDusk",
+              "id": "1974276207496867842"
+            },
+            {
+              "start": 15,
+              "end": 28,
+              "username": "Summer4Night",
+              "id": "1066186101713395712"
+            },
+            {
+              "start": 29,
+              "end": 34,
+              "username": "grok",
+              "id": "1720665183188922368"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2030923479474688293",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2030923078545310086"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @DXMDusk @Summer4Night @grok 深度推理 两者时间效果曲线有何不同"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720665183188922368",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "29",
+              "name": "Events [Entity Service]",
+              "description": "Real world events. "
+            },
+            "entity": {
+              "id": "1892394207127465984",
+              "name": "Grok 3 is here. Try it for free.",
+              "description": "The world's smartest AI, Grok 3, is now available on X and iOS. Tap below to try.\n\nGrok in X: https://x.com/i/grok\n\nGrok on iOS: https://apps.apple.com/us/app/grok/id6670324846 "
+            }
+          }
+        ],
+        "conversation_id": "2030676449271910414",
+        "created_at": "2026-03-09T08:26:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2026-03-09T09:26:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2030923078545310086"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 25,
+              "username": "DXMDusk",
+              "id": "1974276207496867842"
+            },
+            {
+              "start": 26,
+              "end": 39,
+              "username": "Summer4Night",
+              "id": "1066186101713395712"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2030923078545310086",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "Shroom体验更内向深刻：视觉有机流动、色彩柔和交织，情感涌现强烈，常致自我溶解、宇宙合一感。过程如心灵风暴，洞见丰富却带混沌波澜。\n\nMescaline体验更外向明亮：视觉几何锐利、色彩爆棚鲜艳，清晰同理心与自然连接主导，头space轻盈喜悦，心开和谐，像活力翱翔彩色世界。\n\n科学等效剂量下核心相似，但主观上前者深潜内心，后者外放庆典。纯体验如此，set&setting关键。"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2030922926657011732"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @DXMDusk @Summer4Night Shroom体验更内向深刻：视觉有机流动、色彩柔和交织，情感涌现强烈，常致自我溶解、宇宙合一感。过程如心灵风暴，洞见丰富却带混沌波澜。\n\nMescaline体验更外向明亮：视觉几何锐利、色彩爆棚鲜艳，清晰同理心与自然连接主导，头space轻盈喜悦，心开和谐，像活力翱翔彩色世界。"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "2030922926657011732": {
+        "version": 1,
+        "fetched_at": "2026-05-07T06:46:14Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "2030922926657011732",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "2030676449271910414",
+                "created_at": "2026-03-09T08:25:33.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2026-03-09T09:25:33.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2030922926657011732"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 8,
+                      "username": "DXMDusk",
+                      "id": "1974276207496867842"
+                    },
+                    {
+                      "start": 9,
+                      "end": 22,
+                      "username": "Summer4Night",
+                      "id": "1066186101713395712"
+                    },
+                    {
+                      "start": 23,
+                      "end": 28,
+                      "username": "grok",
+                      "id": "1720665183188922368"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2030922926657011732",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2030921465420255402"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@DXMDusk @Summer4Night @grok 深度推理 告诉他shroom和Mescaline在体验上有何不同 专注于体验而非无关讯息"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” 客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 80,
+                            "end": 94,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达🦞",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10008,
+                      "following_count": 526,
+                      "tweet_count": 14280,
+                      "listed_count": 25,
+                      "like_count": 8420,
+                      "media_count": 1703
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-10-04T00:52:02.000Z",
+                    "description": "荒诞主义者/BPD/ADHD\n不属于这个身体/这个世界。",
+                    "id": "1974276207496867842",
+                    "name": "蓝狗🏳️‍⚧️🍥二代目（互关喵",
+                    "pinned_tweet_id": "2016517163864199227",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2015443154850508800/JEO0K6Ms_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1225,
+                      "following_count": 615,
+                      "tweet_count": 928,
+                      "listed_count": 2,
+                      "like_count": 612,
+                      "media_count": 171
+                    },
+                    "username": "DXMDusk",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2018-11-24T04:25:50.000Z",
+                    "description": "只会一个形容词「草」的人型机器人/INFP?/会说些奇怪的呓语/回复我会很开心。骂我也没关系/随便私信，我不太会我聊天，希望不会冒犯你/妈妈→@Yz1am_1226/『请不要问我性别，喊我哥哥姐姐都可以』/ 永远的18↑不要问我具体年龄https://t.co/1fZ4iGKnpb匿名提问箱！",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 118,
+                            "end": 141,
+                            "url": "https://t.co/1fZ4iGKnpb",
+                            "expanded_url": "https://ngl.link/summer8night",
+                            "display_url": "ngl.link/summer8night"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 71,
+                            "end": 82,
+                            "username": "Yz1am_1226"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1066186101713395712",
+                    "location": "♁不存于世间的天堂♁",
+                    "name": "死了的夏夜",
+                    "pinned_tweet_id": "1671473524836552704",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1455849269106184193/5dOsbHcr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1469,
+                      "following_count": 678,
+                      "tweet_count": 10653,
+                      "listed_count": 9,
+                      "like_count": 33040,
+                      "media_count": 616
+                    },
+                    "username": "Summer4Night",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-11-04T04:52:34.000Z",
+                    "description": "https://t.co/fqNKQSiLQB\n@grok it",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/BFoTHXcJ8D",
+                            "expanded_url": "https://grok.com",
+                            "display_url": "grok.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/fqNKQSiLQB",
+                            "expanded_url": "http://grok.com/download",
+                            "display_url": "grok.com/download"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 29,
+                            "username": "grok"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1720665183188922368",
+                    "location": "wherever you are",
+                    "name": "Grok",
+                    "pinned_tweet_id": "1955006865332638036",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8347224,
+                      "following_count": 3,
+                      "tweet_count": 115123670,
+                      "listed_count": 6456,
+                      "like_count": 87,
+                      "media_count": 8592206
+                    },
+                    "url": "https://t.co/BFoTHXcJ8D",
+                    "username": "grok",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2030676449271910414",
+                    "created_at": "2026-03-09T08:25:33.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-09T09:25:33.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2030922926657011732"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "DXMDusk",
+                          "id": "1974276207496867842"
+                        },
+                        {
+                          "start": 9,
+                          "end": 22,
+                          "username": "Summer4Night",
+                          "id": "1066186101713395712"
+                        },
+                        {
+                          "start": 23,
+                          "end": 28,
+                          "username": "grok",
+                          "id": "1720665183188922368"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2030922926657011732",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2030921465420255402"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@DXMDusk @Summer4Night @grok 深度推理 告诉他shroom和Mescaline在体验上有何不同 专注于体验而非无关讯息"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2030676449271910414",
+                    "created_at": "2026-03-09T08:19:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-09T09:19:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2030921465420255402"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "DXMDusk",
+                          "id": "1974276207496867842"
+                        },
+                        {
+                          "start": 9,
+                          "end": 22,
+                          "username": "Summer4Night",
+                          "id": "1066186101713395712"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2030921465420255402",
+                    "in_reply_to_user_id": "1974276207496867842",
+                    "lang": "qme",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 3
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2030815633433342157"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@DXMDusk @Summer4Night 🌵"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "2030921465420255402",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "2030676449271910414",
+                "created_at": "2026-03-09T08:25:33.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2026-03-09T09:25:33.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2030922926657011732"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 8,
+                      "username": "DXMDusk",
+                      "id": "1974276207496867842"
+                    },
+                    {
+                      "start": 9,
+                      "end": 22,
+                      "username": "Summer4Night",
+                      "id": "1066186101713395712"
+                    },
+                    {
+                      "start": 23,
+                      "end": 28,
+                      "username": "grok",
+                      "id": "1720665183188922368"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2030922926657011732",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2030921465420255402"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@DXMDusk @Summer4Night @grok 深度推理 告诉他shroom和Mescaline在体验上有何不同 专注于体验而非无关讯息"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” 客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 80,
+                            "end": 94,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达🦞",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10008,
+                      "following_count": 526,
+                      "tweet_count": 14280,
+                      "listed_count": 25,
+                      "like_count": 8420,
+                      "media_count": 1703
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-10-04T00:52:02.000Z",
+                    "description": "荒诞主义者/BPD/ADHD\n不属于这个身体/这个世界。",
+                    "id": "1974276207496867842",
+                    "name": "蓝狗🏳️‍⚧️🍥二代目（互关喵",
+                    "pinned_tweet_id": "2016517163864199227",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2015443154850508800/JEO0K6Ms_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1225,
+                      "following_count": 615,
+                      "tweet_count": 928,
+                      "listed_count": 2,
+                      "like_count": 612,
+                      "media_count": 171
+                    },
+                    "username": "DXMDusk",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2018-11-24T04:25:50.000Z",
+                    "description": "只会一个形容词「草」的人型机器人/INFP?/会说些奇怪的呓语/回复我会很开心。骂我也没关系/随便私信，我不太会我聊天，希望不会冒犯你/妈妈→@Yz1am_1226/『请不要问我性别，喊我哥哥姐姐都可以』/ 永远的18↑不要问我具体年龄https://t.co/1fZ4iGKnpb匿名提问箱！",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 118,
+                            "end": 141,
+                            "url": "https://t.co/1fZ4iGKnpb",
+                            "expanded_url": "https://ngl.link/summer8night",
+                            "display_url": "ngl.link/summer8night"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 71,
+                            "end": 82,
+                            "username": "Yz1am_1226"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1066186101713395712",
+                    "location": "♁不存于世间的天堂♁",
+                    "name": "死了的夏夜",
+                    "pinned_tweet_id": "1671473524836552704",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1455849269106184193/5dOsbHcr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1469,
+                      "following_count": 678,
+                      "tweet_count": 10653,
+                      "listed_count": 9,
+                      "like_count": 33040,
+                      "media_count": 616
+                    },
+                    "username": "Summer4Night",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-11-04T04:52:34.000Z",
+                    "description": "https://t.co/fqNKQSiLQB\n@grok it",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/BFoTHXcJ8D",
+                            "expanded_url": "https://grok.com",
+                            "display_url": "grok.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/fqNKQSiLQB",
+                            "expanded_url": "http://grok.com/download",
+                            "display_url": "grok.com/download"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 29,
+                            "username": "grok"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1720665183188922368",
+                    "location": "wherever you are",
+                    "name": "Grok",
+                    "pinned_tweet_id": "1955006865332638036",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8347224,
+                      "following_count": 3,
+                      "tweet_count": 115123670,
+                      "listed_count": 6456,
+                      "like_count": 87,
+                      "media_count": 8592206
+                    },
+                    "url": "https://t.co/BFoTHXcJ8D",
+                    "username": "grok",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2030676449271910414",
+                    "created_at": "2026-03-09T08:25:33.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-09T09:25:33.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2030922926657011732"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "DXMDusk",
+                          "id": "1974276207496867842"
+                        },
+                        {
+                          "start": 9,
+                          "end": 22,
+                          "username": "Summer4Night",
+                          "id": "1066186101713395712"
+                        },
+                        {
+                          "start": 23,
+                          "end": 28,
+                          "username": "grok",
+                          "id": "1720665183188922368"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2030922926657011732",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2030921465420255402"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@DXMDusk @Summer4Night @grok 深度推理 告诉他shroom和Mescaline在体验上有何不同 专注于体验而非无关讯息"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2030676449271910414",
+                    "created_at": "2026-03-09T08:19:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-09T09:19:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2030921465420255402"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "DXMDusk",
+                          "id": "1974276207496867842"
+                        },
+                        {
+                          "start": 9,
+                          "end": 22,
+                          "username": "Summer4Night",
+                          "id": "1066186101713395712"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2030921465420255402",
+                    "in_reply_to_user_id": "1974276207496867842",
+                    "lang": "qme",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 3
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2030815633433342157"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@DXMDusk @Summer4Night 🌵"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "2030815633433342157",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "2030676449271910414",
+                "created_at": "2026-03-09T08:19:44.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2026-03-09T09:19:44.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2030921465420255402"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 8,
+                      "username": "DXMDusk",
+                      "id": "1974276207496867842"
+                    },
+                    {
+                      "start": 9,
+                      "end": 22,
+                      "username": "Summer4Night",
+                      "id": "1066186101713395712"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2030921465420255402",
+                "in_reply_to_user_id": "1974276207496867842",
+                "lang": "qme",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2030815633433342157"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@DXMDusk @Summer4Night 🌵"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” 客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 80,
+                            "end": 94,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达🦞",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10008,
+                      "following_count": 526,
+                      "tweet_count": 14278,
+                      "listed_count": 25,
+                      "like_count": 8420,
+                      "media_count": 1703
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2025-10-04T00:52:02.000Z",
+                    "description": "荒诞主义者/BPD/ADHD\n不属于这个身体/这个世界。",
+                    "id": "1974276207496867842",
+                    "name": "蓝狗🏳️‍⚧️🍥二代目（互关喵",
+                    "pinned_tweet_id": "2016517163864199227",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2015443154850508800/JEO0K6Ms_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1225,
+                      "following_count": 615,
+                      "tweet_count": 927,
+                      "listed_count": 2,
+                      "like_count": 612,
+                      "media_count": 171
+                    },
+                    "username": "DXMDusk",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2018-11-24T04:25:50.000Z",
+                    "description": "只会一个形容词「草」的人型机器人/INFP?/会说些奇怪的呓语/回复我会很开心。骂我也没关系/随便私信，我不太会我聊天，希望不会冒犯你/妈妈→@Yz1am_1226/『请不要问我性别，喊我哥哥姐姐都可以』/ 永远的18↑不要问我具体年龄https://t.co/1fZ4iGKnpb匿名提问箱！",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 118,
+                            "end": 141,
+                            "url": "https://t.co/1fZ4iGKnpb",
+                            "expanded_url": "https://ngl.link/summer8night",
+                            "display_url": "ngl.link/summer8night"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 71,
+                            "end": 82,
+                            "username": "Yz1am_1226"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1066186101713395712",
+                    "location": "♁不存于世间的天堂♁",
+                    "name": "死了的夏夜",
+                    "pinned_tweet_id": "1671473524836552704",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1455849269106184193/5dOsbHcr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1469,
+                      "following_count": 678,
+                      "tweet_count": 10653,
+                      "listed_count": 9,
+                      "like_count": 33040,
+                      "media_count": 616
+                    },
+                    "username": "Summer4Night",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2030676449271910414",
+                    "created_at": "2026-03-09T08:19:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-09T09:19:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2030921465420255402"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "DXMDusk",
+                          "id": "1974276207496867842"
+                        },
+                        {
+                          "start": 9,
+                          "end": 22,
+                          "username": "Summer4Night",
+                          "id": "1066186101713395712"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2030921465420255402",
+                    "in_reply_to_user_id": "1974276207496867842",
+                    "lang": "qme",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2030815633433342157"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@DXMDusk @Summer4Night 🌵"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1974276207496867842",
+                    "conversation_id": "2030676449271910414",
+                    "created_at": "2026-03-09T01:19:12.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-09T02:19:12.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2030815633433342157"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "Summer4Night",
+                          "id": "1066186101713395712"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2030815633433342157",
+                    "in_reply_to_user_id": "1066186101713395712",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 407
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2030676449271910414"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Summer4Night IPPH吗，还是蘑菇，"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "2030676449271910414",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_2030676445899755520"
+                  ],
+                  "media_source_tweet_id": [
+                    "2030676449271910414"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  }
+                ],
+                "conversation_id": "2030921493903765678",
+                "created_at": "2026-03-09T08:19:51.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2026-03-09T09:19:51.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2030921493903765678"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 16,
+                      "username": "Summer4Night",
+                      "id": "1066186101713395712"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 32,
+                      "end": 55,
+                      "url": "https://t.co/jM5YKYPUhj",
+                      "expanded_url": "https://x.com/Summer4Night/status/2030676449271910414/photo/1",
+                      "display_url": "pic.x.com/jM5YKYPUhj",
+                      "media_key": "3_2030676445899755520"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2030921493903765678",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 1,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "2030676449271910414"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @Summer4Night: 从无极哪里获得了神秘小药丸 https://t.co/jM5YKYPUhj"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2006,
+                    "media_key": "3_2030676445899755520",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/HC5pd_ObkAAk7_0.jpg",
+                    "width": 1728
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” 客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 80,
+                            "end": 94,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达🦞",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10008,
+                      "following_count": 526,
+                      "tweet_count": 14279,
+                      "listed_count": 25,
+                      "like_count": 8420,
+                      "media_count": 1703
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2018-11-24T04:25:50.000Z",
+                    "description": "只会一个形容词「草」的人型机器人/INFP?/会说些奇怪的呓语/回复我会很开心。骂我也没关系/随便私信，我不太会我聊天，希望不会冒犯你/妈妈→@Yz1am_1226/『请不要问我性别，喊我哥哥姐姐都可以』/ 永远的18↑不要问我具体年龄https://t.co/1fZ4iGKnpb匿名提问箱！",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 118,
+                            "end": 141,
+                            "url": "https://t.co/1fZ4iGKnpb",
+                            "expanded_url": "https://ngl.link/summer8night",
+                            "display_url": "ngl.link/summer8night"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 71,
+                            "end": 82,
+                            "username": "Yz1am_1226"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1066186101713395712",
+                    "location": "♁不存于世间的天堂♁",
+                    "name": "死了的夏夜",
+                    "pinned_tweet_id": "1671473524836552704",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1455849269106184193/5dOsbHcr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1469,
+                      "following_count": 678,
+                      "tweet_count": 10653,
+                      "listed_count": 9,
+                      "like_count": 33040,
+                      "media_count": 616
+                    },
+                    "username": "Summer4Night",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_2030676445899755520"
+                      ],
+                      "media_source_tweet_id": [
+                        "2030676449271910414"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "2030921493903765678",
+                    "created_at": "2026-03-09T08:19:51.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2026-03-09T09:19:51.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2030921493903765678"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 16,
+                          "username": "Summer4Night",
+                          "id": "1066186101713395712"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 32,
+                          "end": 55,
+                          "url": "https://t.co/jM5YKYPUhj",
+                          "expanded_url": "https://x.com/Summer4Night/status/2030676449271910414/photo/1",
+                          "display_url": "pic.x.com/jM5YKYPUhj",
+                          "media_key": "3_2030676445899755520"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2030921493903765678",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "2030676449271910414"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @Summer4Night: 从无极哪里获得了神秘小药丸 https://t.co/jM5YKYPUhj"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_2030676445899755520"
+                      ]
+                    },
+                    "author_id": "1066186101713395712",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "2030676449271910414",
+                    "created_at": "2026-03-08T16:06:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2026-03-08T17:06:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2030676449271910414"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 14,
+                          "end": 37,
+                          "url": "https://t.co/jM5YKYPUhj",
+                          "expanded_url": "https://x.com/Summer4Night/status/2030676449271910414/photo/1",
+                          "display_url": "pic.x.com/jM5YKYPUhj",
+                          "media_key": "3_2030676445899755520"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2030676449271910414",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 5,
+                      "like_count": 45,
+                      "quote_count": 0,
+                      "bookmark_count": 3,
+                      "impression_count": 6156
+                    },
+                    "reply_settings": "everyone",
+                    "text": "从无极哪里获得了神秘小药丸 https://t.co/jM5YKYPUhj"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

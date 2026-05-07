@@ -1,0 +1,336 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1795914134304780644",
+    "created_at": "2024-05-30T01:49:01.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-30T02:49:01.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1795995799811211342"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "SapphireRapids_",
+          "id": "1195900004893908993"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1795995799811211342",
+    "in_reply_to_user_id": "1195900004893908993",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1795914134304780644"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SapphireRapids_ 开你盒！"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1795817918145638508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7137,
+          "following_count": 325,
+          "tweet_count": 7903,
+          "listed_count": 24,
+          "like_count": 5123
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2019-11-17T03:02:42.000Z",
+        "description": "工科狗｜肥宅｜PC发烧友｜固定翼FPV｜云沪国人 ｜逃生舱@FishhawkFalls_",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/t5blu2xXxk",
+                "expanded_url": "https://brightspace.nyu.edu",
+                "display_url": "brightspace.nyu.edu"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 29,
+                "end": 44,
+                "username": "FishhawkFalls_"
+              }
+            ]
+          }
+        },
+        "id": "1195900004893908993",
+        "location": "6 Metrotech Center",
+        "name": "Sapphire Rapids🌹🚩",
+        "pinned_tweet_id": "1760161895573504183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1655986796478464038/Ea_mTQLD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2036,
+          "following_count": 2986,
+          "tweet_count": 19144,
+          "listed_count": 9,
+          "like_count": 105098
+        },
+        "url": "https://t.co/t5blu2xXxk",
+        "username": "SapphireRapids_",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1795914134304780644",
+        "created_at": "2024-05-30T01:49:01.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-30T02:49:01.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1795995799811211342"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "SapphireRapids_",
+              "id": "1195900004893908993"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1795995799811211342",
+        "in_reply_to_user_id": "1195900004893908993",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1795914134304780644"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SapphireRapids_ 开你盒！"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1795914127258292224"
+          ]
+        },
+        "author_id": "1195900004893908993",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696940178935808",
+              "name": "Gaming Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+            }
+          }
+        ],
+        "conversation_id": "1795914134304780644",
+        "created_at": "2024-05-29T20:24:30.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-05-29T21:24:30.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1795914134304780644"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 7,
+              "end": 30,
+              "url": "https://t.co/9ptMBDMrGB",
+              "expanded_url": "https://twitter.com/SapphireRapids_/status/1795914134304780644/photo/1",
+              "display_url": "pic.twitter.com/9ptMBDMrGB",
+              "media_key": "3_1795914127258292224"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1795914134304780644",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 8,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 96
+        },
+        "reply_settings": "everyone",
+        "text": "爱丽丝找工作 https://t.co/9ptMBDMrGB"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1795914134304780644": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:30:37Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1795914134304780644",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "possibly_sensitive": true,
+                "author_id": "1195900004893908993",
+                "lang": "zh",
+                "edit_history_tweet_ids": [
+                  "1795914134304780644"
+                ],
+                "created_at": "2024-05-29T20:24:30.000Z",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  }
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 7,
+                      "end": 30,
+                      "url": "https://t.co/9ptMBDMrGB",
+                      "expanded_url": "https://x.com/SapphireRapids_/status/1795914134304780644/photo/1",
+                      "display_url": "pic.x.com/9ptMBDMrGB",
+                      "media_key": "3_1795914127258292224"
+                    }
+                  ]
+                },
+                "conversation_id": "1795914134304780644",
+                "attachments": {
+                  "media_keys": [
+                    "3_1795914127258292224"
+                  ]
+                },
+                "reply_settings": "everyone",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 13,
+                  "quote_count": 1,
+                  "bookmark_count": 0,
+                  "impression_count": 1522
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-05-29T21:24:30.000Z"
+                },
+                "id": "1795914134304780644",
+                "text": "爱丽丝找工作 https://t.co/9ptMBDMrGB"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "url": "https://pbs.twimg.com/media/GOxeYjJWEAAtTF6.jpg",
+                    "width": 1269,
+                    "type": "photo",
+                    "media_key": "3_1795914127258292224",
+                    "height": 2048
+                  }
+                ],
+                "users": [
+                  {
+                    "description": "Never tell me the odds",
+                    "location": "Jay Street Metrotech",
+                    "id": "1195900004893908993",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/fhLZOHVZmy",
+                            "expanded_url": "http://sapphire.rapids.moe",
+                            "display_url": "sapphire.rapids.moe"
+                          }
+                        ]
+                      }
+                    },
+                    "created_at": "2019-11-17T03:02:42.000Z",
+                    "verified": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2018514044819218432/xQqJZ_wF_normal.png",
+                    "public_metrics": {
+                      "followers_count": 2117,
+                      "following_count": 3767,
+                      "tweet_count": 26393,
+                      "listed_count": 9,
+                      "like_count": 176453,
+                      "media_count": 6248
+                    },
+                    "url": "https://t.co/fhLZOHVZmy",
+                    "name": "栖鸦之绵🕊️",
+                    "protected": false,
+                    "username": "SapphireRapids_"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

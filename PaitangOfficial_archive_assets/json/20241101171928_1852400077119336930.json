@@ -1,0 +1,435 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1852400062602850305",
+        "3_1852400062594461700"
+      ]
+    },
+    "author_id": "1272405078683430913",
+    "conversation_id": "1852400042210144748",
+    "created_at": "2024-11-01T17:19:28.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-01T18:19:28.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1852400077119336930"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "start": 0,
+          "end": 23,
+          "url": "https://t.co/x3Xg9c4IUn",
+          "expanded_url": "https://x.com/PaitangOfficial/status/1852400077119336930/photo/1",
+          "display_url": "pic.x.com/x3Xg9c4IUn",
+          "media_key": "3_1852400062602850305"
+        },
+        {
+          "start": 0,
+          "end": 23,
+          "url": "https://t.co/x3Xg9c4IUn",
+          "expanded_url": "https://x.com/PaitangOfficial/status/1852400077119336930/photo/1",
+          "display_url": "pic.x.com/x3Xg9c4IUn",
+          "media_key": "3_1852400062594461700"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1852400077119336930",
+    "in_reply_to_user_id": "1272405078683430913",
+    "lang": "zxx",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1852400042210144748"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/x3Xg9c4IUn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 872,
+        "media_key": "3_1852400062602850305",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GbUMCuFasAE60vW.jpg",
+        "width": 1170
+      },
+      {
+        "height": 2000,
+        "media_key": "3_1852400062594461700",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GbUMCuDasAQxTPo.jpg",
+        "width": 800
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1848044464083726414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8225,
+          "following_count": 407,
+          "tweet_count": 9761,
+          "listed_count": 24,
+          "like_count": 5457
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1852400062602850305",
+            "3_1852400062594461700"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1852400042210144748",
+        "created_at": "2024-11-01T17:19:28.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-01T18:19:28.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1852400077119336930"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 0,
+              "end": 23,
+              "url": "https://t.co/x3Xg9c4IUn",
+              "expanded_url": "https://x.com/PaitangOfficial/status/1852400077119336930/photo/1",
+              "display_url": "pic.x.com/x3Xg9c4IUn",
+              "media_key": "3_1852400062602850305"
+            },
+            {
+              "start": 0,
+              "end": 23,
+              "url": "https://t.co/x3Xg9c4IUn",
+              "expanded_url": "https://x.com/PaitangOfficial/status/1852400077119336930/photo/1",
+              "display_url": "pic.x.com/x3Xg9c4IUn",
+              "media_key": "3_1852400062594461700"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1852400077119336930",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zxx",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1852400042210144748"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/x3Xg9c4IUn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1852400026645102592"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1852400042210144748",
+        "created_at": "2024-11-01T17:19:20.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-01T18:19:20.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1852400042210144748"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "start": 0,
+              "end": 4,
+              "tag": "促智药"
+            },
+            {
+              "start": 6,
+              "end": 11,
+              "tag": "莫达菲尼"
+            },
+            {
+              "start": 13,
+              "end": 17,
+              "tag": "利他林"
+            },
+            {
+              "start": 19,
+              "end": 23,
+              "tag": "阿德拉"
+            },
+            {
+              "start": 25,
+              "end": 29,
+              "tag": "专注达"
+            }
+          ],
+          "urls": [
+            {
+              "start": 40,
+              "end": 63,
+              "url": "https://t.co/2DYRVypnoS",
+              "expanded_url": "https://x.com/PaitangOfficial/status/1852400042210144748/photo/1",
+              "display_url": "pic.x.com/2DYRVypnoS",
+              "media_key": "3_1852400026645102592"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1852400042210144748",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#促智药\n\n#莫达菲尼\n\n#利他林\n\n#阿德拉\n\n#专注达\n\n中高考的救命稻草 https://t.co/2DYRVypnoS"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1852400042210144748": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:01:05Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1852400042210144748",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1852400026645102592"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1852400042210144748",
+                "created_at": "2024-11-01T17:19:20.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-11-01T18:19:20.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1852400042210144748"
+                ],
+                "entities": {
+                  "hashtags": [
+                    {
+                      "start": 0,
+                      "end": 4,
+                      "tag": "促智药"
+                    },
+                    {
+                      "start": 6,
+                      "end": 11,
+                      "tag": "莫达菲尼"
+                    },
+                    {
+                      "start": 13,
+                      "end": 17,
+                      "tag": "利他林"
+                    },
+                    {
+                      "start": 19,
+                      "end": 23,
+                      "tag": "阿德拉"
+                    },
+                    {
+                      "start": 25,
+                      "end": 29,
+                      "tag": "专注达"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 40,
+                      "end": 63,
+                      "url": "https://t.co/2DYRVypnoS",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1852400042210144748/photo/1",
+                      "display_url": "pic.x.com/2DYRVypnoS",
+                      "media_key": "3_1852400026645102592"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1852400042210144748",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "#促智药\n\n#莫达菲尼\n\n#利他林\n\n#阿德拉\n\n#专注达\n\n中高考的救命稻草 https://t.co/2DYRVypnoS"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1852400026645102592",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GbUMAoIbAAACjzU.jpg",
+                    "width": 946
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1848044464083726414",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8225,
+                      "following_count": 407,
+                      "tweet_count": 9760,
+                      "listed_count": 24,
+                      "like_count": 5457
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1852400026645102592"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1852400042210144748",
+                    "created_at": "2024-11-01T17:19:20.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-01T18:19:20.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1852400042210144748"
+                    ],
+                    "entities": {
+                      "hashtags": [
+                        {
+                          "start": 0,
+                          "end": 4,
+                          "tag": "促智药"
+                        },
+                        {
+                          "start": 6,
+                          "end": 11,
+                          "tag": "莫达菲尼"
+                        },
+                        {
+                          "start": 13,
+                          "end": 17,
+                          "tag": "利他林"
+                        },
+                        {
+                          "start": 19,
+                          "end": 23,
+                          "tag": "阿德拉"
+                        },
+                        {
+                          "start": 25,
+                          "end": 29,
+                          "tag": "专注达"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 40,
+                          "end": 63,
+                          "url": "https://t.co/2DYRVypnoS",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1852400042210144748/photo/1",
+                          "display_url": "pic.x.com/2DYRVypnoS",
+                          "media_key": "3_1852400026645102592"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1852400042210144748",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "#促智药\n\n#莫达菲尼\n\n#利他林\n\n#阿德拉\n\n#专注达\n\n中高考的救命稻草 https://t.co/2DYRVypnoS"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

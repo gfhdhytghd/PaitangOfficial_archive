@@ -1,0 +1,318 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1792431176013041665",
+    "created_at": "2024-05-20T14:53:34.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-20T15:53:34.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1792569362324262959"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "rinkawa_sakurai",
+          "id": "1675867625656840192"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1792569362324262959",
+    "in_reply_to_user_id": "1675867625656840192",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1792560142715912554"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rinkawa_sakurai 搞了嘛"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7003,
+          "following_count": 393,
+          "tweet_count": 7778,
+          "listed_count": 23,
+          "like_count": 5088
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-03T14:02:33.000Z",
+        "description": "06/上海/赛博百合mtx/吸血鬼/死宅萌豚lolicon",
+        "id": "1675867625656840192",
+        "name": "櫻井凛川 Ver.4.0",
+        "pinned_tweet_id": "1769134332218912962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1735344460106715136/HiDBTdHG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 298,
+          "tweet_count": 1093,
+          "listed_count": 0,
+          "like_count": 2864
+        },
+        "username": "rinkawa_sakurai",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1792431176013041665",
+        "created_at": "2024-05-20T14:53:34.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-20T15:53:34.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1792569362324262959"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "rinkawa_sakurai",
+              "id": "1675867625656840192"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1792569362324262959",
+        "in_reply_to_user_id": "1675867625656840192",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1792560142715912554"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rinkawa_sakurai 搞了嘛"
+      },
+      {
+        "attachments": {},
+        "author_id": "1675867625656840192",
+        "conversation_id": "1792431176013041665",
+        "created_at": "2024-05-20T14:16:56.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-20T15:16:56.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1792560142715912554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1792560142715912554",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1792431176013041665"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 草我也鼻炎（"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1792431176013041665": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:37:45Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1792431176013041665",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1792431164549902336"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1792431176013041665",
+                "created_at": "2024-05-20T05:44:28.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-05-20T06:44:28.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1792431176013041665"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 11,
+                      "end": 34,
+                      "url": "https://t.co/Gv5mbvszc5",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1792431176013041665/photo/1",
+                      "display_url": "pic.twitter.com/Gv5mbvszc5",
+                      "media_key": "3_1792431164549902336"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1792431176013041665",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "关于ISRIB使用～ https://t.co/Gv5mbvszc5"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1718,
+                    "media_key": "3_1792431164549902336",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GN_-pb9WMAArqyt.jpg",
+                    "width": 1491
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7013,
+                      "following_count": 393,
+                      "tweet_count": 7774,
+                      "listed_count": 23,
+                      "like_count": 5087
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1792431164549902336"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1792431176013041665",
+                    "created_at": "2024-05-20T05:44:28.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-20T06:44:28.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1792431176013041665"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 11,
+                          "end": 34,
+                          "url": "https://t.co/Gv5mbvszc5",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1792431176013041665/photo/1",
+                          "display_url": "pic.twitter.com/Gv5mbvszc5",
+                          "media_key": "3_1792431164549902336"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1792431176013041665",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "关于ISRIB使用～ https://t.co/Gv5mbvszc5"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

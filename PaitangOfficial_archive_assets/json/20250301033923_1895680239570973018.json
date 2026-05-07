@@ -1,0 +1,440 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1895677145227411797",
+    "created_at": "2025-03-01T03:39:23.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-03-01T04:39:23.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1895680239570973018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "yuu00401",
+          "id": "1554424317483655175"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1895680239570973018",
+    "in_reply_to_user_id": "1554424317483655175",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1895679653052104804"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuu00401 那你交不交粮？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ASD+ADHD+INTP｜东方生物黑客｜合法过检利他林替代品｜ADHD弥赛亚｜逆转抑郁症｜消灭失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌 #让人类保持理智确实是一种奢求",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "hashtags": [
+              {
+                "start": 141,
+                "end": 156,
+                "tag": "让人类保持理智确实是一种奢求"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 114,
+                "end": 128,
+                "username": "paitangcuzhi3"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+        "name": "☯️🧬無極生物科技公司",
+        "pinned_tweet_id": "1895057483812741226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1895373899451203584/iYVTiUNb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8795,
+          "following_count": 379,
+          "tweet_count": 11588,
+          "listed_count": 26,
+          "like_count": 6736,
+          "media_count": 1424
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-08-02T11:10:23.000Z",
+        "description": "时光啊就像潮水，带来一切，又送走一切",
+        "id": "1554424317483655175",
+        "location": "拉尼亚凯亚超星系",
+        "name": "yuu🎀",
+        "pinned_tweet_id": "1889188855439614213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1848599077329756160/QtNPMZSe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2781,
+          "following_count": 646,
+          "tweet_count": 26280,
+          "listed_count": 4,
+          "like_count": 60018,
+          "media_count": 1884
+        },
+        "username": "yuu00401",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1895677145227411797",
+        "created_at": "2025-03-01T03:39:23.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-03-01T04:39:23.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1895680239570973018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "yuu00401",
+              "id": "1554424317483655175"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1895680239570973018",
+        "in_reply_to_user_id": "1554424317483655175",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1895679653052104804"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuu00401 那你交不交粮？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554424317483655175",
+        "conversation_id": "1895677145227411797",
+        "created_at": "2025-03-01T03:37:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-03-01T04:37:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1895679653052104804"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1895679653052104804",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1895679067946697199"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 寸不已"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1895679067946697199": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:41:19Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1895677145227411797",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1895677137446985728"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  }
+                ],
+                "conversation_id": "1895677145227411797",
+                "created_at": "2025-03-01T03:27:06.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-03-01T04:27:06.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1895677145227411797"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 32,
+                      "end": 55,
+                      "url": "https://t.co/Te0ds3HpCn",
+                      "expanded_url": "https://x.com/PaitangOfficial/status/1895677145227411797/photo/1",
+                      "display_url": "pic.x.com/Te0ds3HpCn",
+                      "media_key": "3_1895677137446985728"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1895677145227411797",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "我要彻底和重金属、微塑料、农药残留、有毒添加剂、反复加热油分手 https://t.co/Te0ds3HpCn"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 622,
+                    "media_key": "3_1895677137446985728",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/Gk7MUBJbYAASkKR.jpg",
+                    "width": 480
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ASD+ADHD+INTP｜东方生物黑客｜合法过检利他林替代品｜ADHD弥赛亚｜逆转抑郁症｜消灭失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi3加速回復｜ENG OK👌 #让人类保持理智确实是一种奢求",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 141,
+                            "end": 156,
+                            "tag": "让人类保持理智确实是一种奢求"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 114,
+                            "end": 128,
+                            "username": "paitangcuzhi3"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "生物工程从业者，从事逆转衰老、干细胞和基因治疗研发",
+                    "name": "☯️🧬無極生物科技公司",
+                    "pinned_tweet_id": "1895057483812741226",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1895373899451203584/iYVTiUNb_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8795,
+                      "following_count": 379,
+                      "tweet_count": 11586,
+                      "listed_count": 26,
+                      "like_count": 6735,
+                      "media_count": 1424
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1895677137446985728"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1895677145227411797",
+                    "created_at": "2025-03-01T03:27:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-03-01T04:27:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1895677145227411797"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 32,
+                          "end": 55,
+                          "url": "https://t.co/Te0ds3HpCn",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1895677145227411797/photo/1",
+                          "display_url": "pic.x.com/Te0ds3HpCn",
+                          "media_key": "3_1895677137446985728"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1895677145227411797",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我要彻底和重金属、微塑料、农药残留、有毒添加剂、反复加热油分手 https://t.co/Te0ds3HpCn"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1895679067946697199",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1895679067946697199]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1895679067946697199]. Wayback fallback: Wayback fallback did not find archived JSON for tweet id 1895679067946697199."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1895679067946697199"
+        }
+      }
+    }
+  }
+}

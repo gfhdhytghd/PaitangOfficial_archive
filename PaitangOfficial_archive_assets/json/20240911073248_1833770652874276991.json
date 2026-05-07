@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1833561781576601826",
+    "created_at": "2024-09-11T07:32:48.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-11T08:32:48.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1833770652874276991"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "zqtlovekris99",
+          "id": "1390652924481527810"
+        },
+        {
+          "start": 15,
+          "end": 24,
+          "username": "liyaosha",
+          "id": "1550346730423533569"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1833770652874276991",
+    "in_reply_to_user_id": "1390652924481527810",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1833769578553598151"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zqtlovekris99 @liyaosha 还真 基因就决定这里"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8142,
+          "following_count": 400,
+          "tweet_count": 9499,
+          "listed_count": 24,
+          "like_count": 5490
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "猫蜻蜓/猫咪四叶草/🐱🍀 翻车顺女 | HRT 2023.05.29 | OD💊软件名是PsychonautWiki Journal | 里号 @RinkokoroQwQ 只通过认识人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Svj1Xc1cJ0",
+                "expanded_url": "http://t.me/RinNeKokoTonbo",
+                "display_url": "t.me/RinNeKokoTonbo"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 72,
+                "end": 85,
+                "username": "RinkokoroQwQ"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "location": "They/them",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4362,
+          "following_count": 517,
+          "tweet_count": 10588,
+          "listed_count": 5,
+          "like_count": 13777
+        },
+        "url": "https://t.co/Svj1Xc1cJ0",
+        "username": "zqtlovekris99",
+        "verified": false
+      },
+      {
+        "created_at": "2022-07-22T05:07:38.000Z",
+        "description": "记者、作家、历史学者。代表作《暗访十年》、《江湖三十年》。youtube账号：李幺傻看世界。",
+        "id": "1550346730423533569",
+        "location": "洛杉矶",
+        "name": "李幺傻",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1550358110199377921/ligC_MjX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70201,
+          "following_count": 68,
+          "tweet_count": 8643,
+          "listed_count": 198,
+          "like_count": 9
+        },
+        "username": "liyaosha",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1833561781576601826",
+        "created_at": "2024-09-11T07:32:48.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-11T08:32:48.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1833770652874276991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "zqtlovekris99",
+              "id": "1390652924481527810"
+            },
+            {
+              "start": 15,
+              "end": 24,
+              "username": "liyaosha",
+              "id": "1550346730423533569"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1833770652874276991",
+        "in_reply_to_user_id": "1390652924481527810",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1833769578553598151"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zqtlovekris99 @liyaosha 还真 基因就决定这里"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1390652924481527810",
+        "conversation_id": "1833561781576601826",
+        "created_at": "2024-09-11T07:28:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-11T08:28:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1833769578553598151"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "liyaosha",
+              "id": "1550346730423533569"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1833769578553598151",
+        "in_reply_to_user_id": "1550346730423533569",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1833561781576601826"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@liyaosha 因为男的废物"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1833561781576601826": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:04:20Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1833561781576601826",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1833561772214915165"
+                  ]
+                },
+                "possibly_sensitive": false,
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 53,
+                      "end": 76,
+                      "url": "https://t.co/bGnr9QiDXS",
+                      "expanded_url": "https://x.com/liyaosha/status/1833561781576601826/photo/1",
+                      "display_url": "pic.x.com/bGnr9QiDXS",
+                      "media_key": "3_1833561772214915165"
+                    }
+                  ]
+                },
+                "author_id": "1550346730423533569",
+                "created_at": "2024-09-10T17:42:49.000Z",
+                "edit_history_tweet_ids": [
+                  "1833561781576601826"
+                ],
+                "id": "1833561781576601826",
+                "reply_settings": "everyone",
+                "public_metrics": {
+                  "retweet_count": 38,
+                  "reply_count": 400,
+                  "like_count": 858,
+                  "quote_count": 25,
+                  "bookmark_count": 130,
+                  "impression_count": 541070
+                },
+                "text": "参考了很多家庭，发现了一个共同点：夫妻二人同时来到美国，妻子适应新环境的能力，远远超过丈夫，这是为什么？ https://t.co/bGnr9QiDXS",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-09-10T18:42:49.000Z"
+                },
+                "lang": "zh",
+                "conversation_id": "1833561781576601826"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "media_key": "3_1833561772214915165",
+                    "width": 1024,
+                    "height": 646,
+                    "url": "https://pbs.twimg.com/media/GXIet5qbEF0-oSF.jpg",
+                    "type": "photo"
+                  }
+                ],
+                "users": [
+                  {
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1550358110199377921/ligC_MjX_normal.jpg",
+                    "created_at": "2022-07-22T05:07:38.000Z",
+                    "verified": false,
+                    "protected": false,
+                    "username": "liyaosha",
+                    "description": "记者、作家、历史学者。代表作《暗访十年》、《江湖三十年》。youtube账号：李幺傻看世界。",
+                    "location": "洛杉矶",
+                    "id": "1550346730423533569",
+                    "name": "李幺傻",
+                    "public_metrics": {
+                      "followers_count": 89491,
+                      "following_count": 215,
+                      "tweet_count": 11703,
+                      "listed_count": 246,
+                      "like_count": 10,
+                      "media_count": 7602
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,745 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1918859573294776575",
+    "created_at": "2025-05-04T02:50:42.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-04T03:50:42.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1918860810073297385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "yuu00401",
+          "id": "1554424317483655175"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1918860810073297385",
+    "in_reply_to_user_id": "1554424317483655175",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1918860700966928831"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuu00401 目前迎来人生最大挑战"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "生物黑客/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9066,
+          "following_count": 355,
+          "tweet_count": 12162,
+          "listed_count": 26,
+          "like_count": 7196,
+          "media_count": 1488
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-08-02T11:10:23.000Z",
+        "description": "时光啊就像潮水，带来一切，又送走一切",
+        "id": "1554424317483655175",
+        "location": "拉尼亚凯亚超星系",
+        "name": "yuu🎀",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1848599077329756160/QtNPMZSe_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 3047,
+          "following_count": 681,
+          "tweet_count": 28255,
+          "listed_count": 6,
+          "like_count": 63760,
+          "media_count": 1975
+        },
+        "username": "yuu00401",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1918859573294776575",
+        "created_at": "2025-05-04T02:50:42.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-04T03:50:42.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1918860810073297385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "yuu00401",
+              "id": "1554424317483655175"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1918860810073297385",
+        "in_reply_to_user_id": "1554424317483655175",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1918860700966928831"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuu00401 目前迎来人生最大挑战"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1918860700966928831",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1918860700966928831",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1918860700966928831].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1918860700966928831": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:57:26Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1918860700966928831",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-04T03:50:16.000Z"
+                },
+                "possibly_sensitive": false,
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "created_at": "2025-05-04T02:50:16.000Z",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1918860625519776229"
+                  }
+                ],
+                "in_reply_to_user_id": "1272405078683430913",
+                "author_id": "1554424317483655175",
+                "id": "1918860700966928831",
+                "lang": "zh",
+                "edit_history_tweet_ids": [
+                  "1918860700966928831"
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 58
+                },
+                "conversation_id": "1918859573294776575",
+                "text": "@PaitangOfficial 别鼠",
+                "reply_settings": "everyone"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "description": "原来我走了那么远，远到那些无话不谈，渐渐听不清了",
+                    "public_metrics": {
+                      "followers_count": 4013,
+                      "following_count": 767,
+                      "tweet_count": 34635,
+                      "listed_count": 6,
+                      "like_count": 73424,
+                      "media_count": 2347
+                    },
+                    "username": "yuu00401",
+                    "id": "1554424317483655175",
+                    "verified": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1931386075710365696/hZ7z3fLj_normal.jpg",
+                    "created_at": "2022-08-02T11:10:23.000Z",
+                    "protected": false,
+                    "name": "yuu🎀",
+                    "location": "拉尼亚凯亚超星系"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1918860625519776229",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1918860625519776229",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1918860625519776229].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1918860625519776229",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1918859573294776575",
+                "created_at": "2025-05-04T02:49:58.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-04T03:49:58.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1918860625519776229"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 9,
+                      "username": "yuu00401",
+                      "id": "1554424317483655175"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1918860625519776229",
+                "in_reply_to_user_id": "1554424317483655175",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1918860412176736270"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yuu00401 我不知道"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "生物黑客/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9066,
+                      "following_count": 355,
+                      "tweet_count": 12161,
+                      "listed_count": 26,
+                      "like_count": 7196,
+                      "media_count": 1488
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-08-02T11:10:23.000Z",
+                    "description": "时光啊就像潮水，带来一切，又送走一切",
+                    "id": "1554424317483655175",
+                    "location": "拉尼亚凯亚超星系",
+                    "name": "yuu🎀",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1848599077329756160/QtNPMZSe_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 3047,
+                      "following_count": 681,
+                      "tweet_count": 28254,
+                      "listed_count": 6,
+                      "like_count": 63759,
+                      "media_count": 1975
+                    },
+                    "username": "yuu00401",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1918859573294776575",
+                    "created_at": "2025-05-04T02:49:58.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-04T03:49:58.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1918860625519776229"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 9,
+                          "username": "yuu00401",
+                          "id": "1554424317483655175"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1918860625519776229",
+                    "in_reply_to_user_id": "1554424317483655175",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1918860412176736270"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yuu00401 我不知道"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1918860412176736270",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1918860412176736270",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1918860412176736270].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1918860412176736270",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-04T03:49:07.000Z"
+                },
+                "author_id": "1554424317483655175",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 104
+                },
+                "text": "@PaitangOfficial 要牢了吗？",
+                "possibly_sensitive": false,
+                "in_reply_to_user_id": "1272405078683430913",
+                "reply_settings": "everyone",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1918859573294776575"
+                  }
+                ],
+                "created_at": "2025-05-04T02:49:07.000Z",
+                "edit_history_tweet_ids": [
+                  "1918860412176736270"
+                ],
+                "id": "1918860412176736270",
+                "conversation_id": "1918859573294776575",
+                "lang": "zh",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "name": "yuu🎀",
+                    "protected": false,
+                    "verified": false,
+                    "created_at": "2022-08-02T11:10:23.000Z",
+                    "id": "1554424317483655175",
+                    "location": "拉尼亚凯亚超星系",
+                    "public_metrics": {
+                      "followers_count": 4013,
+                      "following_count": 767,
+                      "tweet_count": 34635,
+                      "listed_count": 6,
+                      "like_count": 73424,
+                      "media_count": 2347
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1931386075710365696/hZ7z3fLj_normal.jpg",
+                    "description": "原来我走了那么远，远到那些无话不谈，渐渐听不清了",
+                    "username": "yuu00401"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1918859573294776575",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1918859573294776575",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1918859573294776575].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1918859573294776575",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1918859573294776575",
+                "created_at": "2025-05-04T02:45:47.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-05-04T03:45:47.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1918859573294776575"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 9,
+                      "end": 32,
+                      "url": "https://t.co/4hQQQW1F1C",
+                      "expanded_url": "https://twitter.com/paitangofficial/status/1792729331132719143",
+                      "display_url": "x.com/paitangofficia…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1918859573294776575",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1792729331132719143"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "我知道怎么回事了 https://t.co/4hQQQW1F1C"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1792729309158748161",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GOENzvLWsAEbYne.jpg",
+                    "width": 1536
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "生物黑客/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9066,
+                      "following_count": 355,
+                      "tweet_count": 12158,
+                      "listed_count": 26,
+                      "like_count": 7196,
+                      "media_count": 1488
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1918859573294776575",
+                    "created_at": "2025-05-04T02:45:47.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-05-04T03:45:47.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1918859573294776575"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 9,
+                          "end": 32,
+                          "url": "https://t.co/4hQQQW1F1C",
+                          "expanded_url": "https://twitter.com/paitangofficial/status/1792729331132719143",
+                          "display_url": "x.com/paitangofficia…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1918859573294776575",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1792729331132719143"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "我知道怎么回事了 https://t.co/4hQQQW1F1C"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1792729309158748161"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1792729331132719143",
+                    "created_at": "2024-05-21T01:29:14.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-21T02:29:14.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1792729331132719143"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/lGORUZVVK1",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1792729331132719143/photo/1",
+                          "display_url": "pic.x.com/lGORUZVVK1",
+                          "media_key": "3_1792729309158748161"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1792729331132719143",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 7,
+                      "like_count": 10,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 2798
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/lGORUZVVK1"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

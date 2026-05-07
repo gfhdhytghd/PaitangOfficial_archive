@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1956001393103528316",
+    "created_at": "2025-08-15T03:22:50.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-08-15T04:22:50.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1956194846835904689"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "k_bowl09",
+          "id": "1750358566479736832"
+        },
+        {
+          "start": 10,
+          "end": 22,
+          "username": "Sexytodashu",
+          "id": "1823248694805962752"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1956194846835904689",
+    "in_reply_to_user_id": "1750358566479736832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1956044574436319320"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@k_bowl09 @Sexytodashu 视觉冲击力"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang tg客服 @paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              },
+              {
+                "start": 102,
+                "end": 116,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1955566211783389373",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9279,
+          "following_count": 507,
+          "tweet_count": 12819,
+          "listed_count": 25,
+          "like_count": 7516,
+          "media_count": 1536
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-25T03:23:14.000Z",
+        "description": "hello👋我是k-bowl/米糖｜mai mai，tanoc粉丝，削厨｜🤔或许是个bi｜友好一切｜也许会在推里发一些我的画（？｜enby",
+        "id": "1750358566479736832",
+        "location": "A place with no name",
+        "name": "k-bowl",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1940103365632913408/-wkqVgle_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 220,
+          "tweet_count": 1732,
+          "listed_count": 2,
+          "like_count": 5898,
+          "media_count": 231
+        },
+        "username": "k_bowl09",
+        "verified": false
+      },
+      {
+        "created_at": "2024-08-13T06:42:31.000Z",
+        "description": "『 解答各类黄推问题 · 记录网友发骚日常原· 原创黄推知心奶妈 』Web3.被套小白菜一枚『#BTC｜#ETH｜#SOL｜#每日大赛 』希望大家能在X上开心快乐冲浪，晚上一定要大头控制住小头！不要上当受骗！#无法回复大赛的女生联系阿房宫进行 “原创验证@SexytoGbds” 啵啵🫶",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 47,
+                "end": 51,
+                "tag": "BTC"
+              },
+              {
+                "start": 52,
+                "end": 56,
+                "tag": "ETH"
+              },
+              {
+                "start": 57,
+                "end": 61,
+                "tag": "SOL"
+              },
+              {
+                "start": 62,
+                "end": 67,
+                "tag": "每日大赛"
+              },
+              {
+                "start": 104,
+                "end": 121,
+                "tag": "无法回复大赛的女生联系阿房宫进行"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 127,
+                "end": 138,
+                "username": "SexytoGbds"
+              }
+            ]
+          }
+        },
+        "id": "1823248694805962752",
+        "name": "Big叔",
+        "pinned_tweet_id": "1949138225530077360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1891054819605147648/dth3Do_l_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1948081,
+          "following_count": 1393,
+          "tweet_count": 4871,
+          "listed_count": 1632,
+          "like_count": 18,
+          "media_count": 2306
+        },
+        "username": "Sexytodashu",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1956001393103528316",
+        "created_at": "2025-08-15T03:22:50.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-15T04:22:50.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1956194846835904689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "k_bowl09",
+              "id": "1750358566479736832"
+            },
+            {
+              "start": 10,
+              "end": 22,
+              "username": "Sexytodashu",
+              "id": "1823248694805962752"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1956194846835904689",
+        "in_reply_to_user_id": "1750358566479736832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1956044574436319320"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@k_bowl09 @Sexytodashu 视觉冲击力"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1750358566479736832",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557697333571112960",
+              "name": "Technology Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+            }
+          }
+        ],
+        "conversation_id": "1956001393103528316",
+        "created_at": "2025-08-14T17:25:42.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-14T18:25:42.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1956044574436319320"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "Sexytodashu",
+              "id": "1823248694805962752"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1956044574436319320",
+        "in_reply_to_user_id": "1823248694805962752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2423
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1956001393103528316"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sexytodashu 为什么一些3D的片子里的男生总爱撅女生后门。"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1956001393103528316": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:14:11Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1956001393103528316",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "reply_settings": "everyone",
+                "conversation_id": "1956001393103528316",
+                "text": "女生问，男生答！",
+                "author_id": "1823248694805962752",
+                "possibly_sensitive": false,
+                "lang": "zh",
+                "public_metrics": {
+                  "retweet_count": 14,
+                  "reply_count": 319,
+                  "like_count": 525,
+                  "quote_count": 0,
+                  "bookmark_count": 186,
+                  "impression_count": 1169794
+                },
+                "edit_history_tweet_ids": [
+                  "1956001393103528316"
+                ],
+                "id": "1956001393103528316",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-08-14T15:34:07.000Z"
+                },
+                "created_at": "2025-08-14T14:34:07.000Z"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "protected": false,
+                    "entities": {
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 46,
+                            "end": 50,
+                            "tag": "BTC"
+                          },
+                          {
+                            "start": 51,
+                            "end": 55,
+                            "tag": "ETH"
+                          }
+                        ]
+                      }
+                    },
+                    "public_metrics": {
+                      "followers_count": 1991803,
+                      "following_count": 937,
+                      "tweet_count": 6370,
+                      "listed_count": 1752,
+                      "like_count": 37,
+                      "media_count": 3188
+                    },
+                    "created_at": "2024-08-13T06:42:31.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1891054819605147648/dth3Do_l_normal.png",
+                    "verified": false,
+                    "name": "Big叔",
+                    "id": "1823248694805962752",
+                    "username": "Sexytodashu",
+                    "description": "『 解答粉丝各种小问题·分享网友日常小故事·原创创作者知心大叔 』Web3.被套小白菜一枚『#BTC｜#ETH 』希望大家能在X上开心快乐冲浪，晚上一定要大脑控制住小脑！不要上当受骗哟~  啵啵🫶"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

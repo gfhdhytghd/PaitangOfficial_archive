@@ -1,0 +1,946 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1804110312397738301",
+    "created_at": "2024-06-21T12:53:01.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-21T13:53:01.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1804135436102627569"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "SUKI_2023wasted",
+          "id": "1664988013406089217"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1804135436102627569",
+    "in_reply_to_user_id": "1664988013406089217",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1804134198611186014"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SUKI_2023wasted 过去就两个小时😋😋"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7296,
+          "following_count": 345,
+          "tweet_count": 8271,
+          "listed_count": 24,
+          "like_count": 5224
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-06-03T13:31:13.000Z",
+        "description": "ftx🏳️‍⚧️｜泛｜🚩Ⓐ 🏴｜18⬆️｜0.5switch｜妹妹：@EwayYii 日常号：@donk1llmyv1b3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/yteTKdGiVD",
+                "expanded_url": "https://t.me/suki_2023wasted",
+                "display_url": "t.me/suki_2023wasted"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 34,
+                "end": 42,
+                "username": "EwayYii"
+              },
+              {
+                "start": 47,
+                "end": 61,
+                "username": "donk1llmyv1b3"
+              }
+            ]
+          }
+        },
+        "id": "1664988013406089217",
+        "name": "SUKI-2.0｜",
+        "pinned_tweet_id": "1803416435588473065",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1796051320518086657/cbvtCnnU_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 844,
+          "following_count": 363,
+          "tweet_count": 3101,
+          "listed_count": 0,
+          "like_count": 12154
+        },
+        "url": "https://t.co/yteTKdGiVD",
+        "username": "SUKI_2023wasted",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1804110312397738301",
+        "created_at": "2024-06-21T12:53:01.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-21T13:53:01.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1804135436102627569"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "SUKI_2023wasted",
+              "id": "1664988013406089217"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1804135436102627569",
+        "in_reply_to_user_id": "1664988013406089217",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1804134198611186014"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SUKI_2023wasted 过去就两个小时😋😋"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1804134198611186014",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1804134198611186014",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1804134198611186014].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1804134198611186014": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:26:04Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1804133996198297692",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1804110312397738301",
+                "created_at": "2024-06-21T12:47:18.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-21T13:47:18.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1804133996198297692"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "SUKI_2023wasted",
+                      "id": "1664988013406089217"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1804133996198297692",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1804110312397738301"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@SUKI_2023wasted 下一个就是你"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7296,
+                      "following_count": 345,
+                      "tweet_count": 8270,
+                      "listed_count": 24,
+                      "like_count": 5224
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-06-03T13:31:13.000Z",
+                    "description": "ftx🏳️‍⚧️｜泛｜🚩Ⓐ 🏴｜18⬆️｜0.5switch｜妹妹：@EwayYii 日常号：@donk1llmyv1b3",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/yteTKdGiVD",
+                            "expanded_url": "https://t.me/suki_2023wasted",
+                            "display_url": "t.me/suki_2023wasted"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 34,
+                            "end": 42,
+                            "username": "EwayYii"
+                          },
+                          {
+                            "start": 47,
+                            "end": 61,
+                            "username": "donk1llmyv1b3"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1664988013406089217",
+                    "name": "SUKI-2.0｜",
+                    "pinned_tweet_id": "1803416435588473065",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1796051320518086657/cbvtCnnU_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 844,
+                      "following_count": 363,
+                      "tweet_count": 3100,
+                      "listed_count": 0,
+                      "like_count": 12153
+                    },
+                    "url": "https://t.co/yteTKdGiVD",
+                    "username": "SUKI_2023wasted",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1804110312397738301",
+                    "created_at": "2024-06-21T12:47:18.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-21T13:47:18.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804133996198297692"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "SUKI_2023wasted",
+                          "id": "1664988013406089217"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1804133996198297692",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1804110312397738301"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@SUKI_2023wasted 下一个就是你"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1804110312397738301",
+                    "created_at": "2024-06-21T11:13:11.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-21T12:13:11.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804110312397738301"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1804110312397738301",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 6,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 248
+                    },
+                    "reply_settings": "everyone",
+                    "text": "去杭州真实绵香中"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1804112285012758931",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1804110312397738301",
+                "created_at": "2024-06-21T11:21:02.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-21T12:21:02.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1804112285012758931"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 8,
+                      "username": "funwinn",
+                      "id": "1479811966503772160"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1804112285012758931",
+                "in_reply_to_user_id": "1479811966503772160",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1804112133518692456"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@funwinn 怎么东西"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7292,
+                      "following_count": 344,
+                      "tweet_count": 8269,
+                      "listed_count": 24,
+                      "like_count": 5223
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-01-08T13:47:42.000Z",
+                    "description": "我是一个巨型坦克牲口 Just Funny Winnie (Funwinn)",
+                    "id": "1479811966503772160",
+                    "location": "一个不为人知地方",
+                    "name": "Funny Winnie",
+                    "pinned_tweet_id": "1597634648246394880",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1567126036852408320/kR11QTEC_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 13114,
+                      "following_count": 706,
+                      "tweet_count": 48478,
+                      "listed_count": 38,
+                      "like_count": 102566
+                    },
+                    "username": "funwinn",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1804110312397738301",
+                    "created_at": "2024-06-21T11:21:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-21T12:21:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804112285012758931"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "funwinn",
+                          "id": "1479811966503772160"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1804112285012758931",
+                    "in_reply_to_user_id": "1479811966503772160",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1804112133518692456"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@funwinn 怎么东西"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1479811966503772160",
+                    "conversation_id": "1804110312397738301",
+                    "created_at": "2024-06-21T11:20:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-21T12:20:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804112133518692456"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1804112133518692456",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1804110312397738301"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 去杭州不吃西湖醋魚？"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1804112133518692456",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1804110312397738301",
+                "created_at": "2024-06-21T11:21:02.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-21T12:21:02.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1804112285012758931"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 8,
+                      "username": "funwinn",
+                      "id": "1479811966503772160"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1804112285012758931",
+                "in_reply_to_user_id": "1479811966503772160",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1804112133518692456"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@funwinn 怎么东西"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7292,
+                      "following_count": 344,
+                      "tweet_count": 8269,
+                      "listed_count": 24,
+                      "like_count": 5223
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-01-08T13:47:42.000Z",
+                    "description": "我是一个巨型坦克牲口 Just Funny Winnie (Funwinn)",
+                    "id": "1479811966503772160",
+                    "location": "一个不为人知地方",
+                    "name": "Funny Winnie",
+                    "pinned_tweet_id": "1597634648246394880",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1567126036852408320/kR11QTEC_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 13114,
+                      "following_count": 706,
+                      "tweet_count": 48478,
+                      "listed_count": 38,
+                      "like_count": 102566
+                    },
+                    "username": "funwinn",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1804110312397738301",
+                    "created_at": "2024-06-21T11:21:02.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-21T12:21:02.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804112285012758931"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 8,
+                          "username": "funwinn",
+                          "id": "1479811966503772160"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1804112285012758931",
+                    "in_reply_to_user_id": "1479811966503772160",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1804112133518692456"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@funwinn 怎么东西"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1479811966503772160",
+                    "conversation_id": "1804110312397738301",
+                    "created_at": "2024-06-21T11:20:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-21T12:20:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804112133518692456"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1804112133518692456",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1804110312397738301"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 去杭州不吃西湖醋魚？"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1804110312397738301",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1804110312397738301",
+                "created_at": "2024-06-21T12:47:18.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-21T13:47:18.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1804133996198297692"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "SUKI_2023wasted",
+                      "id": "1664988013406089217"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1804133996198297692",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1804110312397738301"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@SUKI_2023wasted 下一个就是你"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7296,
+                      "following_count": 345,
+                      "tweet_count": 8270,
+                      "listed_count": 24,
+                      "like_count": 5224
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-06-03T13:31:13.000Z",
+                    "description": "ftx🏳️‍⚧️｜泛｜🚩Ⓐ 🏴｜18⬆️｜0.5switch｜妹妹：@EwayYii 日常号：@donk1llmyv1b3",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/yteTKdGiVD",
+                            "expanded_url": "https://t.me/suki_2023wasted",
+                            "display_url": "t.me/suki_2023wasted"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 34,
+                            "end": 42,
+                            "username": "EwayYii"
+                          },
+                          {
+                            "start": 47,
+                            "end": 61,
+                            "username": "donk1llmyv1b3"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1664988013406089217",
+                    "name": "SUKI-2.0｜",
+                    "pinned_tweet_id": "1803416435588473065",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1796051320518086657/cbvtCnnU_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 844,
+                      "following_count": 363,
+                      "tweet_count": 3100,
+                      "listed_count": 0,
+                      "like_count": 12153
+                    },
+                    "url": "https://t.co/yteTKdGiVD",
+                    "username": "SUKI_2023wasted",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1804110312397738301",
+                    "created_at": "2024-06-21T12:47:18.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-21T13:47:18.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804133996198297692"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "SUKI_2023wasted",
+                          "id": "1664988013406089217"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1804133996198297692",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1804110312397738301"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@SUKI_2023wasted 下一个就是你"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1804110312397738301",
+                    "created_at": "2024-06-21T11:13:11.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-21T12:13:11.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1804110312397738301"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1804110312397738301",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 6,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 248
+                    },
+                    "reply_settings": "everyone",
+                    "text": "去杭州真实绵香中"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1804134198611186014",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1804134198611186014]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1804134198611186014]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1804134198611186014"
+        }
+      }
+    }
+  }
+}

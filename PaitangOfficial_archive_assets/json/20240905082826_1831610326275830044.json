@@ -1,0 +1,194 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1831607658702676373",
+    "created_at": "2024-09-05T08:28:26.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-05T09:28:26.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1831610326275830044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "rinkawa_sakurai",
+          "id": "1675867625656840192"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1831610326275830044",
+    "in_reply_to_user_id": "1675867625656840192",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1831607658702676373"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rinkawa_sakurai 可以盗图吗 🥺"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8117,
+          "following_count": 400,
+          "tweet_count": 9426,
+          "listed_count": 24,
+          "like_count": 5471
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-03T14:02:33.000Z",
+        "description": "06/上海/赛博百合mtx/吸血鬼/死宅萌豚lolicon/ADHD/CS在读/中文.日本語",
+        "id": "1675867625656840192",
+        "name": "櫻井凛川 Ver.4.0",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1814671988860002304/ffd1D9y8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 459,
+          "tweet_count": 2225,
+          "listed_count": 0,
+          "like_count": 6156
+        },
+        "username": "rinkawa_sakurai",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1831607658702676373",
+        "created_at": "2024-09-05T08:28:26.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-05T09:28:26.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1831610326275830044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "rinkawa_sakurai",
+              "id": "1675867625656840192"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1831610326275830044",
+        "in_reply_to_user_id": "1675867625656840192",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1831607658702676373"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rinkawa_sakurai 可以盗图吗 🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1831607631255142400"
+          ]
+        },
+        "author_id": "1675867625656840192",
+        "conversation_id": "1831607658702676373",
+        "created_at": "2024-09-05T08:17:50.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-09-05T09:17:50.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1831607658702676373"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 11,
+              "end": 34,
+              "url": "https://t.co/EUshUPUumK",
+              "expanded_url": "https://twitter.com/rinkawa_sakurai/status/1831607658702676373/photo/1",
+              "display_url": "pic.x.com/eushupuumk",
+              "media_key": "3_1831607631255142400"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1831607658702676373",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 3,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "古希腊掌管专注达的神 https://t.co/EUshUPUumK"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1831607658702676373": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:05:52Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1831607658702676373",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1831607658702676373]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1831607658702676373]."
+        }
+      }
+    }
+  }
+}

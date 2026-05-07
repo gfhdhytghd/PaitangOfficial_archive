@@ -1,0 +1,605 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1918551723158720881",
+    "created_at": "2025-05-04T02:18:09.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-04T03:18:09.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1918852616672407889"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "fnggnjn1",
+          "id": "1614594152062406656"
+        },
+        {
+          "start": 10,
+          "end": 23,
+          "username": "overdose_day",
+          "id": "1867639848569372672"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1918852616672407889",
+    "in_reply_to_user_id": "1614594152062406656",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1918554550996259166"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fnggnjn1 @overdose_day 怎么毒法 根据在哪里"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "生物黑客/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917519720225394688/2jVCu-Iq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9066,
+          "following_count": 355,
+          "tweet_count": 12156,
+          "listed_count": 26,
+          "like_count": 7196,
+          "media_count": 1489
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-01-15T12:04:03.000Z",
+        "description": "药理药化研究者 物种：蛆 可以叫我蛆老师 反超人主义 提供用药及药理咨询（不包括任何已列管毒品！） 不推荐任何人使用我提到的药品",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Nc6Ly3FTVF",
+                "expanded_url": "https://t.me/yiqunfeiwu",
+                "display_url": "t.me/yiqunfeiwu"
+              }
+            ]
+          }
+        },
+        "id": "1614594152062406656",
+        "location": "北京安定医院",
+        "name": "Delirium",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1884396929767071746/vz8FuozQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 398,
+          "following_count": 47,
+          "tweet_count": 532,
+          "listed_count": 0,
+          "like_count": 279,
+          "media_count": 27
+        },
+        "url": "https://t.co/Nc6Ly3FTVF",
+        "username": "fnggnjn1",
+        "verified": false
+      },
+      {
+        "created_at": "2024-12-13T18:37:15.000Z",
+        "description": "化学极乐百科🧪 未来可能会倒闭，但绝不会变味\n\n官网:https://t.co/bwfCFLxN8g",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/W009AsBfUr",
+                "expanded_url": "https://www.overdose.day",
+                "display_url": "overdose.day"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 27,
+                "end": 50,
+                "url": "https://t.co/bwfCFLxN8g",
+                "expanded_url": "https://overdose.day",
+                "display_url": "overdose.day"
+              }
+            ]
+          }
+        },
+        "id": "1867639848569372672",
+        "name": "化学极乐百科⚛️",
+        "pinned_tweet_id": "1911617640910688727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909493731260289024/ezggnfUN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1849,
+          "following_count": 825,
+          "tweet_count": 614,
+          "listed_count": 1,
+          "like_count": 483,
+          "media_count": 75
+        },
+        "url": "https://t.co/W009AsBfUr",
+        "username": "overdose_day",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1918551723158720881",
+        "created_at": "2025-05-04T02:18:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-04T03:18:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1918852616672407889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "fnggnjn1",
+              "id": "1614594152062406656"
+            },
+            {
+              "start": 10,
+              "end": 23,
+              "username": "overdose_day",
+              "id": "1867639848569372672"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1918852616672407889",
+        "in_reply_to_user_id": "1614594152062406656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1918554550996259166"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fnggnjn1 @overdose_day 怎么毒法 根据在哪里"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1614594152062406656",
+        "conversation_id": "1918551723158720881",
+        "created_at": "2025-05-03T06:33:44.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-03T07:33:44.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1918554550996259166"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "overdose_day",
+              "id": "1867639848569372672"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1918554550996259166",
+        "in_reply_to_user_id": "1867639848569372672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 3,
+          "like_count": 26,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3779
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1918551723158720881"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@overdose_day 别鼓吹这东西……有心脏毒性……"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1918551723158720881": {
+        "version": 1,
+        "fetched_at": "2026-05-07T11:00:00Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1918551723158720881",
+            "source": "wayback:20250503062230:https://twitter.com/overdose_day/status/1918551723158720881",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1918551701558267904",
+                    "3_1918551700312608769",
+                    "3_1918551704305582083",
+                    "3_1918551704334893056"
+                  ]
+                },
+                "author_id": "1867639848569372672",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557697333571112960",
+                      "name": "Technology Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "30",
+                      "name": "Entities [Entity Service]",
+                      "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                    },
+                    "entity": {
+                      "id": "1085628093627195392",
+                      "name": "5G",
+                      "description": "5G"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "165",
+                      "name": "Technology",
+                      "description": "for individual and types of technology, e.g., food technology, 3D printing"
+                    },
+                    "entity": {
+                      "id": "848920371311001600",
+                      "name": "Technology",
+                      "description": "Technology and computing"
+                    }
+                  }
+                ],
+                "conversation_id": "1918551723158720881",
+                "created_at": "2025-05-03T06:22:30.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-05-03T07:22:30.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1918551723158720881"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 55,
+                      "end": 78,
+                      "url": "https://t.co/eS1dDj9WUK",
+                      "expanded_url": "https://x.com/overdose_day/status/1918551723158720881/photo/1",
+                      "display_url": "pic.x.com/eS1dDj9WUK",
+                      "media_key": "3_1918551701558267904"
+                    },
+                    {
+                      "start": 55,
+                      "end": 78,
+                      "url": "https://t.co/eS1dDj9WUK",
+                      "expanded_url": "https://x.com/overdose_day/status/1918551723158720881/photo/1",
+                      "display_url": "pic.x.com/eS1dDj9WUK",
+                      "media_key": "3_1918551700312608769"
+                    },
+                    {
+                      "start": 55,
+                      "end": 78,
+                      "url": "https://t.co/eS1dDj9WUK",
+                      "expanded_url": "https://x.com/overdose_day/status/1918551723158720881/photo/1",
+                      "display_url": "pic.x.com/eS1dDj9WUK",
+                      "media_key": "3_1918551704305582083"
+                    },
+                    {
+                      "start": 55,
+                      "end": 78,
+                      "url": "https://t.co/eS1dDj9WUK",
+                      "expanded_url": "https://x.com/overdose_day/status/1918551723158720881/photo/1",
+                      "display_url": "pic.x.com/eS1dDj9WUK",
+                      "media_key": "3_1918551704334893056"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1918551723158720881",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "尼玛比34块钱5g的兴奋剂\n能兴奋两天，我就想问问哪个毒贩\n能把价格做到这么便宜。\n用量:20mg-80mg https://t.co/eS1dDj9WUK"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1445,
+                    "media_key": "3_1918551701558267904",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GqAQm46aEAA3sHe.jpg",
+                    "width": 1080
+                  },
+                  {
+                    "height": 1069,
+                    "media_key": "3_1918551700312608769",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GqAQm0Ra0AEBUj1.jpg",
+                    "width": 1080
+                  },
+                  {
+                    "height": 1650,
+                    "media_key": "3_1918551704305582083",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GqAQnDJawAMI8s5.jpg",
+                    "width": 1080
+                  },
+                  {
+                    "height": 1946,
+                    "media_key": "3_1918551704334893056",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GqAQnDQaAAAZDVg.jpg",
+                    "width": 1080
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2024-12-13T18:37:15.000Z",
+                    "description": "化学极乐百科🧪 未来可能会倒闭，但绝不会变味\n\n官网:https://t.co/bwfCFLxN8g",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/W009AsBfUr",
+                            "expanded_url": "https://www.overdose.day",
+                            "display_url": "overdose.day"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 27,
+                            "end": 50,
+                            "url": "https://t.co/bwfCFLxN8g",
+                            "expanded_url": "https://overdose.day",
+                            "display_url": "overdose.day"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1867639848569372672",
+                    "name": "化学极乐百科⚛️",
+                    "pinned_tweet_id": "1911617640910688727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1909493731260289024/ezggnfUN_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1676,
+                      "following_count": 789,
+                      "tweet_count": 585,
+                      "listed_count": 0,
+                      "like_count": 466,
+                      "media_count": 72
+                    },
+                    "url": "https://t.co/W009AsBfUr",
+                    "username": "overdose_day",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1918551701558267904",
+                        "3_1918551700312608769",
+                        "3_1918551704305582083",
+                        "3_1918551704334893056"
+                      ]
+                    },
+                    "author_id": "1867639848569372672",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557697333571112960",
+                          "name": "Technology Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "30",
+                          "name": "Entities [Entity Service]",
+                          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                        },
+                        "entity": {
+                          "id": "1085628093627195392",
+                          "name": "5G",
+                          "description": "5G"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "165",
+                          "name": "Technology",
+                          "description": "for individual and types of technology, e.g., food technology, 3D printing"
+                        },
+                        "entity": {
+                          "id": "848920371311001600",
+                          "name": "Technology",
+                          "description": "Technology and computing"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1918551723158720881",
+                    "created_at": "2025-05-03T06:22:30.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-05-03T07:22:30.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1918551723158720881"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 55,
+                          "end": 78,
+                          "url": "https://t.co/eS1dDj9WUK",
+                          "expanded_url": "https://x.com/overdose_day/status/1918551723158720881/photo/1",
+                          "display_url": "pic.x.com/eS1dDj9WUK",
+                          "media_key": "3_1918551701558267904"
+                        },
+                        {
+                          "start": 55,
+                          "end": 78,
+                          "url": "https://t.co/eS1dDj9WUK",
+                          "expanded_url": "https://x.com/overdose_day/status/1918551723158720881/photo/1",
+                          "display_url": "pic.x.com/eS1dDj9WUK",
+                          "media_key": "3_1918551700312608769"
+                        },
+                        {
+                          "start": 55,
+                          "end": 78,
+                          "url": "https://t.co/eS1dDj9WUK",
+                          "expanded_url": "https://x.com/overdose_day/status/1918551723158720881/photo/1",
+                          "display_url": "pic.x.com/eS1dDj9WUK",
+                          "media_key": "3_1918551704305582083"
+                        },
+                        {
+                          "start": 55,
+                          "end": 78,
+                          "url": "https://t.co/eS1dDj9WUK",
+                          "expanded_url": "https://x.com/overdose_day/status/1918551723158720881/photo/1",
+                          "display_url": "pic.x.com/eS1dDj9WUK",
+                          "media_key": "3_1918551704334893056"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1918551723158720881",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "尼玛比34块钱5g的兴奋剂\n能兴奋两天，我就想问问哪个毒贩\n能把价格做到这么便宜。\n用量:20mg-80mg https://t.co/eS1dDj9WUK"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

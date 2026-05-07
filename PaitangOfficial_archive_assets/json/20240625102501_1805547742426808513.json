@@ -1,0 +1,189 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1805547196903047519",
+    "created_at": "2024-06-25T10:25:01.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-25T11:25:01.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1805547742426808513"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "SUKI_2023wasted",
+          "id": "1664988013406089217"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1805547742426808513",
+    "in_reply_to_user_id": "1664988013406089217",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1805547196903047519"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SUKI_2023wasted 你这是在杀人"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1805268628465647833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7315,
+          "following_count": 350,
+          "tweet_count": 8420,
+          "listed_count": 24,
+          "like_count": 5264
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-06-03T13:31:13.000Z",
+        "description": "ftx🏳️‍⚧️｜泛｜🚩Ⓐ 🏴｜18⬆️｜0.5switch｜妹妹：@EwayYii 日常号：@donk1llmyv1b3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/AfoN2jyGT2",
+                "expanded_url": "https://t.me/suki_2023wasted",
+                "display_url": "t.me/suki_2023wasted"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 34,
+                "end": 42,
+                "username": "EwayYii"
+              },
+              {
+                "start": 47,
+                "end": 61,
+                "username": "donk1llmyv1b3"
+              }
+            ]
+          }
+        },
+        "id": "1664988013406089217",
+        "location": "距离你＜100m",
+        "name": "SUKI-2.0｜",
+        "pinned_tweet_id": "1803416435588473065",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1796051320518086657/cbvtCnnU_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 856,
+          "following_count": 383,
+          "tweet_count": 3261,
+          "listed_count": 0,
+          "like_count": 12399
+        },
+        "url": "https://t.co/AfoN2jyGT2",
+        "username": "SUKI_2023wasted",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1805547196903047519",
+        "created_at": "2024-06-25T10:25:01.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-25T11:25:01.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1805547742426808513"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "SUKI_2023wasted",
+              "id": "1664988013406089217"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1805547742426808513",
+        "in_reply_to_user_id": "1664988013406089217",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1805547196903047519"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SUKI_2023wasted 你这是在杀人"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1805547196903047519",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1805547196903047519",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1805547196903047519].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1805547196903047519": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:22:21Z",
+        "max_depth": 64,
+        "posts": [],
+        "terminal_error": {
+          "id": "1805547196903047519",
+          "message": "./.env: Could not find tweet with id: [1805547196903047519]. ./env.pale-fire: Could not find tweet with id: [1805547196903047519]."
+        }
+      }
+    }
+  }
+}

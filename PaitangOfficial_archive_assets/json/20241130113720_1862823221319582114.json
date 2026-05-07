@@ -1,0 +1,780 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1862550506532729195",
+    "created_at": "2024-11-30T11:37:20.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-30T12:37:20.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1862823221319582114"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 7,
+          "username": "Yu1Yu0",
+          "id": "1085522003895869440"
+        },
+        {
+          "start": 8,
+          "end": 18,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1862823221319582114",
+    "in_reply_to_user_id": "1085522003895869440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1862817714987012098"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yu1Yu0 @yusanyyy8 意思是有没有入我门的"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8391,
+          "following_count": 344,
+          "tweet_count": 10147,
+          "listed_count": 25,
+          "like_count": 5564,
+          "media_count": 1195
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2019-01-16T12:59:48.000Z",
+        "description": "社恐自闭NEET想要变得可爱！(*╹▽╹*)/开口说话太可怕了！(划掉）订正:让我开口可是一件很可怕的事哦~/性别什么的才不重要呢/双相障碍/不敢妄称共产主义者，仅仅是个信众/偶尔日记，碎碎念~/是个永远长不大的孩子……但是喜欢色色！",
+        "id": "1085522003895869440",
+        "location": "一个无人知晓的小城市，不过这里很漂亮，真的很漂亮",
+        "name": "雨云Cumulonimbus(大脑降级版)",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1670818464557305856/QveSusgi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 299,
+          "following_count": 976,
+          "tweet_count": 2651,
+          "listed_count": 2,
+          "like_count": 14512,
+          "media_count": 181
+        },
+        "username": "Yu1Yu0",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "",
+        "id": "1650760116918943744",
+        "location": "   ",
+        "name": "TFEI终端机",
+        "pinned_tweet_id": "1851282744200015873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3453,
+          "following_count": 863,
+          "tweet_count": 8375,
+          "listed_count": 5,
+          "like_count": 42687,
+          "media_count": 286
+        },
+        "username": "yusanyyy8",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1862550506532729195",
+        "created_at": "2024-11-30T11:37:20.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-30T12:37:20.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1862823221319582114"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 7,
+              "username": "Yu1Yu0",
+              "id": "1085522003895869440"
+            },
+            {
+              "start": 8,
+              "end": 18,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1862823221319582114",
+        "in_reply_to_user_id": "1085522003895869440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1862817714987012098"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yu1Yu0 @yusanyyy8 意思是有没有入我门的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1862817552629379072"
+          ]
+        },
+        "author_id": "1085522003895869440",
+        "conversation_id": "1862550506532729195",
+        "created_at": "2024-11-30T11:15:27.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-30T12:15:27.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1862817714987012098"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 27,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ],
+          "urls": [
+            {
+              "start": 36,
+              "end": 59,
+              "url": "https://t.co/65K3hex5Zf",
+              "expanded_url": "https://x.com/Yu1Yu0/status/1862817714987012098/photo/1",
+              "display_url": "pic.x.com/65K3hex5Zf",
+              "media_key": "3_1862817552629379072"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1862817714987012098",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1862695402971308532"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @yusanyyy8 不是很相信…… https://t.co/65K3hex5Zf"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1862817714987012098": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:49:58Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1862817714987012098",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "lang": "ja",
+                "id": "1862817714987012098",
+                "created_at": "2024-11-30T11:15:27.000Z",
+                "possibly_sensitive": false,
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-30T12:15:27.000Z"
+                },
+                "conversation_id": "1862550506532729195",
+                "in_reply_to_user_id": "1272405078683430913",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 182
+                },
+                "attachments": {
+                  "media_keys": [
+                    "3_1862817552629379072"
+                  ]
+                },
+                "author_id": "1085522003895869440",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 36,
+                      "end": 59,
+                      "url": "https://t.co/65K3hex5Zf",
+                      "expanded_url": "https://x.com/Yu1Yu0/status/1862817714987012098/photo/1",
+                      "display_url": "pic.x.com/65K3hex5Zf",
+                      "media_key": "3_1862817552629379072"
+                    }
+                  ]
+                },
+                "reply_settings": "everyone",
+                "edit_history_tweet_ids": [
+                  "1862817714987012098"
+                ],
+                "text": "@PaitangOfficial @yusanyyy8 不是很相信…… https://t.co/65K3hex5Zf",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1862695402971308532"
+                  }
+                ]
+              },
+              "includes": {
+                "media": [
+                  {
+                    "type": "photo",
+                    "media_key": "3_1862817552629379072",
+                    "url": "https://pbs.twimg.com/media/GdoOscnWMAApekY.jpg",
+                    "width": 1378,
+                    "height": 1614
+                  }
+                ],
+                "users": [
+                  {
+                    "username": "Yu1Yu0",
+                    "description": "社恐自闭NEET想要变得可爱！(*╹▽╹*)/开口说话太可怕了！(划掉）订正:让我开口可是一件很可怕的事哦~/性别什么的才不重要呢/双相障碍/不敢妄称共产主义者，仅仅是个信众/偶尔日记，碎碎念~/是个永远长不大的孩子……但是喜欢色色！",
+                    "created_at": "2019-01-16T12:59:48.000Z",
+                    "protected": false,
+                    "id": "1085522003895869440",
+                    "name": "U1",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1670818464557305856/QveSusgi_normal.jpg",
+                    "verified": false,
+                    "location": "一个无人知晓的小城市，不过这里很漂亮，真的很漂亮",
+                    "public_metrics": {
+                      "followers_count": 206,
+                      "following_count": 1209,
+                      "tweet_count": 2696,
+                      "listed_count": 2,
+                      "like_count": 15032,
+                      "media_count": 185
+                    }
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1862695402971308532",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1862695402971308532",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1862695402971308532].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "1862695402971308532": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:49:58Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1862695402971308532",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1862550506532729195",
+                "created_at": "2024-11-30T03:09:25.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-30T04:09:25.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1862695402971308532"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1862695402971308532",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1862550506532729195"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 别问我 我不看"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1861692574358196534",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8391,
+                      "following_count": 343,
+                      "tweet_count": 10132,
+                      "listed_count": 25,
+                      "like_count": 5559,
+                      "media_count": 1193
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "",
+                    "id": "1650760116918943744",
+                    "location": "   ",
+                    "name": "TFEI终端机",
+                    "pinned_tweet_id": "1851282744200015873",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3450,
+                      "following_count": 862,
+                      "tweet_count": 8374,
+                      "listed_count": 5,
+                      "like_count": 42638,
+                      "media_count": 286
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1862550506532729195",
+                    "created_at": "2024-11-30T03:09:25.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-30T04:09:25.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1862695402971308532"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1862695402971308532",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1862550506532729195"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 别问我 我不看"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1862550506532729195",
+                    "created_at": "2024-11-29T17:33:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-29T18:33:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1862550506532729195"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1862550506532729195",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 5,
+                      "like_count": 21,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 605
+                    },
+                    "reply_settings": "everyone",
+                    "text": "为什么我会看到小红薯上女生问男友看擦边要不要分手这种问题 (⁠@⁠_⁠@⁠)我会和劳叶说什么的（）"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1862550506532729195",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1862550506532729195",
+                "created_at": "2024-11-30T03:09:25.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-30T04:09:25.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1862695402971308532"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1862695402971308532",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1862550506532729195"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 别问我 我不看"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1861692574358196534",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8391,
+                      "following_count": 343,
+                      "tweet_count": 10132,
+                      "listed_count": 25,
+                      "like_count": 5559,
+                      "media_count": 1193
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "",
+                    "id": "1650760116918943744",
+                    "location": "   ",
+                    "name": "TFEI终端机",
+                    "pinned_tweet_id": "1851282744200015873",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3450,
+                      "following_count": 862,
+                      "tweet_count": 8374,
+                      "listed_count": 5,
+                      "like_count": 42638,
+                      "media_count": 286
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1862550506532729195",
+                    "created_at": "2024-11-30T03:09:25.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-30T04:09:25.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1862695402971308532"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1862695402971308532",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1862550506532729195"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 别问我 我不看"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1862550506532729195",
+                    "created_at": "2024-11-29T17:33:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-29T18:33:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1862550506532729195"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1862550506532729195",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 5,
+                      "like_count": 21,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 605
+                    },
+                    "reply_settings": "everyone",
+                    "text": "为什么我会看到小红薯上女生问男友看擦边要不要分手这种问题 (⁠@⁠_⁠@⁠)我会和劳叶说什么的（）"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

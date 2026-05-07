@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1853339946196914176"
+      ]
+    },
+    "author_id": "1272405078683430913",
+    "conversation_id": "1853039632344383985",
+    "created_at": "2024-11-04T07:34:13.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-04T08:34:13.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1853339956296475023"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "OvO_Qian",
+          "id": "1760996307705982976"
+        },
+        {
+          "start": 10,
+          "end": 24,
+          "username": "Rabbubble550W",
+          "id": "1429829081684537345"
+        }
+      ],
+      "urls": [
+        {
+          "start": 25,
+          "end": 48,
+          "url": "https://t.co/6xR0k8fWDC",
+          "expanded_url": "https://x.com/PaitangOfficial/status/1853339956296475023/photo/1",
+          "display_url": "pic.x.com/6xR0k8fWDC",
+          "media_key": "3_1853339946196914176"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1853339956296475023",
+    "in_reply_to_user_id": "1760996307705982976",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1853039632344383985"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@OvO_Qian @Rabbubble550W https://t.co/6xR0k8fWDC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 878,
+        "media_key": "3_1853339946196914176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Gbhi3JUb0AAe4-i.jpg",
+        "width": 1000
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8217,
+          "following_count": 321,
+          "tweet_count": 9781,
+          "listed_count": 24,
+          "like_count": 5468
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-23T11:54:22.000Z",
+        "description": "含糖🍥丨无聊上来玩玩推丨H内容都在门槛内丨🚪198＝vx好友位（朋友圈有脸照）+涩涩福利（视蘋群+🐰包+定制）丨全国✈️过门咨询线下",
+        "id": "1760996307705982976",
+        "location": "随机刷新",
+        "name": "铃木 花音🍥",
+        "pinned_tweet_id": "1807744637500850302",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1785920004632039424/jlwAGGKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32095,
+          "following_count": 286,
+          "tweet_count": 2323,
+          "listed_count": 65,
+          "like_count": 2050
+        },
+        "username": "OvO_Qian",
+        "verified": false
+      },
+      {
+        "created_at": "2021-08-23T15:33:28.000Z",
+        "description": "常驻香港，喜欢面基，欢迎私信互fo。喜欢分享日常，段子梗图大多来源于QQ空间与微信群聊，点赞转推梗图梗文不代表本人的意见 ，如有侵权请私信删除。最最最最喜欢对咱最好的人 @vu_yoyo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/xUAoJzmKgp",
+                "expanded_url": "https://bsky.app/profile/pocarosa2381.xiaoyaoniang.com",
+                "display_url": "bsky.app/profile/pocaro…"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 85,
+                "end": 93,
+                "username": "vu_yoyo"
+              }
+            ]
+          }
+        },
+        "id": "1429829081684537345",
+        "location": "上水",
+        "name": "早露泡泡兔",
+        "pinned_tweet_id": "1849349107871330725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1845026694765346817/mJG2NgwD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14435,
+          "following_count": 10402,
+          "tweet_count": 82302,
+          "listed_count": 44,
+          "like_count": 86799
+        },
+        "url": "https://t.co/xUAoJzmKgp",
+        "username": "Rabbubble550W",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1853339946196914176"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1853039632344383985",
+        "created_at": "2024-11-04T07:34:13.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-04T08:34:13.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1853339956296475023"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "OvO_Qian",
+              "id": "1760996307705982976"
+            },
+            {
+              "start": 10,
+              "end": 24,
+              "username": "Rabbubble550W",
+              "id": "1429829081684537345"
+            }
+          ],
+          "urls": [
+            {
+              "start": 25,
+              "end": 48,
+              "url": "https://t.co/6xR0k8fWDC",
+              "expanded_url": "https://x.com/PaitangOfficial/status/1853339956296475023/photo/1",
+              "display_url": "pic.x.com/6xR0k8fWDC",
+              "media_key": "3_1853339946196914176"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1853339956296475023",
+        "in_reply_to_user_id": "1760996307705982976",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1853039632344383985"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OvO_Qian @Rabbubble550W https://t.co/6xR0k8fWDC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1853039629680979968"
+          ]
+        },
+        "author_id": "1760996307705982976",
+        "conversation_id": "1853039632344383985",
+        "created_at": "2024-11-03T11:40:50.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-11-03T12:40:50.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1853039632344383985"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 27,
+              "end": 50,
+              "url": "https://t.co/r3uIgwbW8W",
+              "expanded_url": "https://x.com/OvO_Qian/status/1853039632344383985/photo/1",
+              "display_url": "pic.x.com/r3uIgwbW8W",
+              "media_key": "3_1853039629680979968"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1853039632344383985",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 6,
+          "reply_count": 283,
+          "like_count": 299,
+          "quote_count": 43,
+          "bookmark_count": 4,
+          "impression_count": 53231
+        },
+        "reply_settings": "everyone",
+        "text": "如果你手机上最后存的一张图是心理医生给你的建议--👀 https://t.co/r3uIgwbW8W"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1853039632344383985": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:58:45Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1853039632344383985",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "public_metrics": {
+                  "retweet_count": 7,
+                  "reply_count": 393,
+                  "like_count": 442,
+                  "quote_count": 86,
+                  "bookmark_count": 22,
+                  "impression_count": 330535
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-11-03T12:40:50.000Z"
+                },
+                "id": "1853039632344383985",
+                "reply_settings": "everyone",
+                "lang": "zh",
+                "created_at": "2024-11-03T11:40:50.000Z",
+                "attachments": {
+                  "media_keys": [
+                    "3_1853039629680979968"
+                  ]
+                },
+                "possibly_sensitive": false,
+                "conversation_id": "1853039632344383985",
+                "edit_history_tweet_ids": [
+                  "1853039632344383985"
+                ],
+                "author_id": "1760996307705982976",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 27,
+                      "end": 50,
+                      "url": "https://t.co/r3uIgwbW8W",
+                      "expanded_url": "https://x.com/OvO_Qian/status/1853039632344383985/photo/1",
+                      "display_url": "pic.x.com/r3uIgwbW8W",
+                      "media_key": "3_1853039629680979968"
+                    }
+                  ]
+                },
+                "text": "如果你手机上最后存的一张图是心理医生给你的建议--👀 https://t.co/r3uIgwbW8W"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "media_key": "3_1853039629680979968",
+                    "height": 803,
+                    "width": 937,
+                    "url": "https://pbs.twimg.com/media/GbdRubHbMAAPe2X.jpg",
+                    "type": "photo"
+                  }
+                ],
+                "users": [
+                  {
+                    "username": "OvO_Qian",
+                    "verified": false,
+                    "protected": false,
+                    "id": "1760996307705982976",
+                    "description": "男娘♂丨同好可扩列～丨🚪198＝vx好友位（朋友圈有脸照）+涩涩福利（福利群+🐰包+定制）丨",
+                    "created_at": "2024-02-23T11:54:22.000Z",
+                    "public_metrics": {
+                      "followers_count": 57812,
+                      "following_count": 385,
+                      "tweet_count": 5382,
+                      "listed_count": 130,
+                      "like_count": 5165,
+                      "media_count": 205
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1785920004632039424/jlwAGGKD_normal.jpg",
+                    "name": "铃木 花音",
+                    "location": "随机刷新"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1881255360788676794",
+    "created_at": "2025-01-20T15:19:19.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-01-20T16:19:19.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1881360868904202583"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "dameiliuhe111",
+          "id": "1840055966525726720"
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "username": "oopsie06020861",
+          "id": "1230349619332173824"
+        },
+        {
+          "start": 31,
+          "end": 43,
+          "username": "xilihutu116",
+          "id": "763972405739999233"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1881360868904202583",
+    "in_reply_to_user_id": "1840055966525726720",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1881346348945174711"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dameiliuhe111 @oopsie06020861 @xilihutu116 你是不是忘记了 特斯拉是美国的？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 84,
+                "end": 98,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "Nootropic/向知性藥",
+        "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+        "pinned_tweet_id": "1880249297268273573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8533,
+          "following_count": 358,
+          "tweet_count": 11073,
+          "listed_count": 25,
+          "like_count": 6211,
+          "media_count": 1338
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2024-09-28T15:48:30.000Z",
+        "description": "红色的旗帜，一定会在全球飘扬！",
+        "id": "1840055966525726720",
+        "name": "大美六合（链条）互fo",
+        "pinned_tweet_id": "1878366884816674871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840917985864925184/qCauo_Ey_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1180,
+          "following_count": 1601,
+          "tweet_count": 10250,
+          "listed_count": 14,
+          "like_count": 34211,
+          "media_count": 647
+        },
+        "username": "dameiliuhe111",
+        "verified": false
+      },
+      {
+        "created_at": "2020-02-20T04:33:14.000Z",
+        "description": "我有一双看透一切的慧眼。 我只说实话！ 更希望看我推的同学能学习到这个真实的世界！ 对你有所帮助？ e/acc",
+        "id": "1230349619332173824",
+        "name": "细奶奶",
+        "pinned_tweet_id": "1874396479844172133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1230482608162623488/NxgVyelf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9342,
+          "following_count": 516,
+          "tweet_count": 52704,
+          "listed_count": 55,
+          "like_count": 15971,
+          "media_count": 7721
+        },
+        "username": "oopsie06020861",
+        "verified": false
+      },
+      {
+        "created_at": "2016-08-12T05:36:30.000Z",
+        "description": "",
+        "id": "763972405739999233",
+        "name": "mou",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1611695834609102848/znGUb17N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 904,
+          "following_count": 193,
+          "tweet_count": 7454,
+          "listed_count": 11,
+          "like_count": 1483,
+          "media_count": 549
+        },
+        "username": "xilihutu116",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1881255360788676794",
+        "created_at": "2025-01-20T15:19:19.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-01-20T16:19:19.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1881360868904202583"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "dameiliuhe111",
+              "id": "1840055966525726720"
+            },
+            {
+              "start": 15,
+              "end": 30,
+              "username": "oopsie06020861",
+              "id": "1230349619332173824"
+            },
+            {
+              "start": 31,
+              "end": 43,
+              "username": "xilihutu116",
+              "id": "763972405739999233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1881360868904202583",
+        "in_reply_to_user_id": "1840055966525726720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1881346348945174711"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dameiliuhe111 @oopsie06020861 @xilihutu116 你是不是忘记了 特斯拉是美国的？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1840055966525726720",
+        "conversation_id": "1881255360788676794",
+        "created_at": "2025-01-20T14:21:37.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-01-20T15:21:37.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1881346348945174711"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "oopsie06020861",
+              "id": "1230349619332173824"
+            },
+            {
+              "start": 16,
+              "end": 28,
+              "username": "xilihutu116",
+              "id": "763972405739999233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1881346348945174711",
+        "in_reply_to_user_id": "1230349619332173824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1881334335229636843"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oopsie06020861 @xilihutu116 要不要开放美国市场，让中国的汽车去跟美国的汽车公平竞争？？？"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1881334335229636843": {
+        "version": 1,
+        "fetched_at": "2026-05-07T12:28:36Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1881334335229636843",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1881334335229636843",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "xilihutu116",
+                      "id": "763972405739999233"
+                    }
+                  ]
+                },
+                "author_id": "1230349619332173824",
+                "lang": "zh",
+                "created_at": "2025-01-20T13:33:53.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-01-20T14:33:53.000Z"
+                },
+                "conversation_id": "1881255360788676794",
+                "reply_settings": "everyone",
+                "edit_history_tweet_ids": [
+                  "1881334335229636843"
+                ],
+                "in_reply_to_user_id": "763972405739999233",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1881255360788676794"
+                  }
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 25,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 13608
+                },
+                "possibly_sensitive": false,
+                "text": "@xilihutu116 还有要接受网警审查"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "description": "我有一双看透一切的慧眼。 我只说实话！ 更希望看我推的同学能学习到这个真实的世界！ 对你有所帮助？ e/acc",
+                    "public_metrics": {
+                      "followers_count": 10695,
+                      "following_count": 571,
+                      "tweet_count": 61178,
+                      "listed_count": 73,
+                      "like_count": 17413,
+                      "media_count": 8271
+                    },
+                    "username": "oopsie06020861",
+                    "verified": false,
+                    "id": "1230349619332173824",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1230482608162623488/NxgVyelf_normal.jpg",
+                    "name": "细奶奶",
+                    "protected": false,
+                    "created_at": "2020-02-20T04:33:14.000Z"
+                  },
+                  {
+                    "description": "",
+                    "public_metrics": {
+                      "followers_count": 3874,
+                      "following_count": 266,
+                      "tweet_count": 13306,
+                      "listed_count": 56,
+                      "like_count": 3255,
+                      "media_count": 1103
+                    },
+                    "username": "xilihutu116",
+                    "verified": false,
+                    "id": "763972405739999233",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1611695834609102848/znGUb17N_normal.jpg",
+                    "name": "mou",
+                    "protected": false,
+                    "created_at": "2016-08-12T05:36:30.000Z"
+                  }
+                ],
+                "tweets": [
+                  {
+                    "id": "1881255360788676794",
+                    "author_id": "763972405739999233",
+                    "lang": "zh",
+                    "created_at": "2025-01-20T08:20:04.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-01-20T09:20:04.000Z"
+                    },
+                    "conversation_id": "1881255360788676794",
+                    "reply_settings": "everyone",
+                    "edit_history_tweet_ids": [
+                      "1881255360788676794"
+                    ],
+                    "public_metrics": {
+                      "retweet_count": 28,
+                      "reply_count": 270,
+                      "like_count": 651,
+                      "quote_count": 10,
+                      "bookmark_count": 28,
+                      "impression_count": 350639
+                    },
+                    "possibly_sensitive": false,
+                    "text": "马斯克想要中国开放X, 聊几句.\n1, 中国从来都不禁止任何外国app\n2，条件就是遵守中国“法律”\n3，俺认为马斯克不是不明白，而是故意装糊涂\n4，最核心的焦点，其实就是数据。你把X的dataBase放到中国贵州，电价便宜，省不少钱，可是你马斯克肯吗？(1)"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1881255360788676794",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1881356891647090844",
+                "created_at": "2025-01-20T15:03:31.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-01-20T16:03:31.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1881356891647090844"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 69,
+                      "end": 92,
+                      "url": "https://t.co/7uI5dDnP57",
+                      "expanded_url": "https://twitter.com/xilihutu116/status/1881255360788676794",
+                      "display_url": "x.com/xilihutu116/st…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1881356891647090844",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1881255360788676794"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "5必须要接受网警审查\n\n6必须使用实名使用+86和身份证号注册\n\n7显示ip地址\n\n8图片添加人脸自动识别，识别到国家领导人照片自动永封 https://t.co/7uI5dDnP57"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                    "pinned_tweet_id": "1880249297268273573",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8533,
+                      "following_count": 357,
+                      "tweet_count": 11071,
+                      "listed_count": 25,
+                      "like_count": 6209,
+                      "media_count": 1338
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2016-08-12T05:36:30.000Z",
+                    "description": "",
+                    "id": "763972405739999233",
+                    "name": "mou",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1611695834609102848/znGUb17N_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 903,
+                      "following_count": 193,
+                      "tweet_count": 7454,
+                      "listed_count": 11,
+                      "like_count": 1483,
+                      "media_count": 549
+                    },
+                    "username": "xilihutu116",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1881356891647090844",
+                    "created_at": "2025-01-20T15:03:31.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-01-20T16:03:31.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1881356891647090844"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 69,
+                          "end": 92,
+                          "url": "https://t.co/7uI5dDnP57",
+                          "expanded_url": "https://twitter.com/xilihutu116/status/1881255360788676794",
+                          "display_url": "x.com/xilihutu116/st…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1881356891647090844",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1881255360788676794"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "5必须要接受网警审查\n\n6必须使用实名使用+86和身份证号注册\n\n7显示ip地址\n\n8图片添加人脸自动识别，识别到国家领导人照片自动永封 https://t.co/7uI5dDnP57"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "763972405739999233",
+                    "conversation_id": "1881255360788676794",
+                    "created_at": "2025-01-20T08:20:04.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-01-20T09:20:04.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1881255360788676794"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1881255360788676794",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 10,
+                      "reply_count": 52,
+                      "like_count": 173,
+                      "quote_count": 4,
+                      "bookmark_count": 5,
+                      "impression_count": 25668
+                    },
+                    "reply_settings": "everyone",
+                    "text": "马斯克想要中国开放X, 聊几句.\n1, 中国从来都不禁止任何外国app\n2，条件就是遵守中国“法律”\n3，俺认为马斯克不是不明白，而是故意装糊涂\n4，最核心的焦点，其实就是数据。你把X的dataBase放到中国贵州，电价便宜，省不少钱，可是你马斯克肯吗？(1)"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

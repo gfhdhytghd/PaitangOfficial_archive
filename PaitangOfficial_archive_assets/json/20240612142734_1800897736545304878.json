@@ -1,0 +1,453 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1800881033807864014",
+    "created_at": "2024-06-12T14:27:34.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-12T15:27:34.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1800897736545304878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "OVERDOSE_Wiki",
+          "id": "1747138924450029568"
+        },
+        {
+          "start": 15,
+          "end": 31,
+          "username": "SUKI_2023wasted",
+          "id": "1664988013406089217"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1800897736545304878",
+    "in_reply_to_user_id": "1747138924450029568",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1800889578481705200"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@OVERDOSE_Wiki @SUKI_2023wasted 他是我的！"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1795821275992269003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7242,
+          "following_count": 328,
+          "tweet_count": 8123,
+          "listed_count": 24,
+          "like_count": 5191
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-16T06:09:23.000Z",
+        "description": "欢迎来到 overdose维基！\n这里是或许可以给予帮助的地方...\nhttps://t.co/Se3CfE5xNq 致力于成为一个免费且持续更新的入门参考od 知识整合站点\n\nwiki主比较nb，会乱关注人，会乱向别人发私信，请见谅\n该账号由多名人员运营，有些东西是wiki主发的，有些东西是后藤发的，请仔细鉴别",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/UVKr7EgL3R",
+                "expanded_url": "https://overdose.wiki",
+                "display_url": "overdose.wiki"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 35,
+                "end": 58,
+                "url": "https://t.co/Se3CfE5xNq",
+                "expanded_url": "http://overdose.wiki",
+                "display_url": "overdose.wiki"
+              }
+            ]
+          }
+        },
+        "id": "1747138924450029568",
+        "location": "✝️天国✝️",
+        "name": "Overdose Wiki（维护中）",
+        "pinned_tweet_id": "1796780832750989603",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1786914046882516992/r_sKIFUd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5011,
+          "following_count": 2625,
+          "tweet_count": 932,
+          "listed_count": 4,
+          "like_count": 1515
+        },
+        "url": "https://t.co/UVKr7EgL3R",
+        "username": "OVERDOSE_Wiki",
+        "verified": false
+      },
+      {
+        "created_at": "2023-06-03T13:31:13.000Z",
+        "description": "ftx🏳️‍⚧️｜泛｜🚩Ⓐ 🏴｜18⬆️｜0.5switch｜妹妹：@EwayYii  日常号：@donk1llmyv1b3",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 34,
+                "end": 42,
+                "username": "EwayYii"
+              },
+              {
+                "start": 48,
+                "end": 62,
+                "username": "donk1llmyv1b3"
+              }
+            ]
+          }
+        },
+        "id": "1664988013406089217",
+        "name": "SUKI-2.0｜",
+        "pinned_tweet_id": "1800546439921340592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1796051320518086657/cbvtCnnU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 764,
+          "following_count": 339,
+          "tweet_count": 2892,
+          "listed_count": 0,
+          "like_count": 11602
+        },
+        "username": "SUKI_2023wasted",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1800881033807864014",
+        "created_at": "2024-06-12T14:27:34.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-12T15:27:34.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1800897736545304878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "OVERDOSE_Wiki",
+              "id": "1747138924450029568"
+            },
+            {
+              "start": 15,
+              "end": 31,
+              "username": "SUKI_2023wasted",
+              "id": "1664988013406089217"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1800897736545304878",
+        "in_reply_to_user_id": "1747138924450029568",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1800889578481705200"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OVERDOSE_Wiki @SUKI_2023wasted 他是我的！"
+      },
+      {
+        "attachments": {},
+        "author_id": "1747138924450029568",
+        "conversation_id": "1800881033807864014",
+        "created_at": "2024-06-12T13:55:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-12T14:55:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1800889578481705200"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "SUKI_2023wasted",
+              "id": "1664988013406089217"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1800889578481705200",
+        "in_reply_to_user_id": "1747138924450029568",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 202
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1800881033807864014"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SUKI_2023wasted @参谋一下吧"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1800881033807864014": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:29:31Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1800881033807864014",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1800897685798674435",
+                "created_at": "2024-06-12T14:27:22.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-12T15:27:22.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1800897685798674435"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 17,
+                      "username": "OVERDOSE_Wiki",
+                      "id": "1747138924450029568"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1800897685798674435",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 1,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1800881033807864014"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @OVERDOSE_Wiki: 波奇酱不要我了\n有人能和我谈恋爱吗"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1795821275992269003",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7242,
+                      "following_count": 328,
+                      "tweet_count": 8122,
+                      "listed_count": 24,
+                      "like_count": 5191
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-01-16T06:09:23.000Z",
+                    "description": "欢迎来到 overdose维基！\n这里是或许可以给予帮助的地方...\nhttps://t.co/Se3CfE5xNq 致力于成为一个免费且持续更新的入门参考od 知识整合站点\n\nwiki主比较nb，会乱关注人，会乱向别人发私信，请见谅\n该账号由多名人员运营，有些东西是wiki主发的，有些东西是后藤发的，请仔细鉴别",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/UVKr7EgL3R",
+                            "expanded_url": "https://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 35,
+                            "end": 58,
+                            "url": "https://t.co/Se3CfE5xNq",
+                            "expanded_url": "http://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1747138924450029568",
+                    "location": "✝️天国✝️",
+                    "name": "Overdose Wiki（维护中）",
+                    "pinned_tweet_id": "1796780832750989603",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1786914046882516992/r_sKIFUd_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5011,
+                      "following_count": 2625,
+                      "tweet_count": 932,
+                      "listed_count": 4,
+                      "like_count": 1515
+                    },
+                    "url": "https://t.co/UVKr7EgL3R",
+                    "username": "OVERDOSE_Wiki",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1800897685798674435",
+                    "created_at": "2024-06-12T14:27:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-12T15:27:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1800897685798674435"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 17,
+                          "username": "OVERDOSE_Wiki",
+                          "id": "1747138924450029568"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1800897685798674435",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1800881033807864014"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @OVERDOSE_Wiki: 波奇酱不要我了\n有人能和我谈恋爱吗"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1747138924450029568",
+                    "conversation_id": "1800881033807864014",
+                    "created_at": "2024-06-12T13:21:11.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-12T14:21:11.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1800881033807864014"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1800881033807864014",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 1,
+                      "reply_count": 6,
+                      "like_count": 24,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 886
+                    },
+                    "reply_settings": "everyone",
+                    "text": "波奇酱不要我了\n有人能和我谈恋爱吗"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

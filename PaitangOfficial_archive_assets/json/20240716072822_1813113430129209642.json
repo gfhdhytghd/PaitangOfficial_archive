@@ -1,0 +1,440 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1812942885668725209",
+    "created_at": "2024-07-16T07:28:22.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-16T08:28:22.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1813113430129209642"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "IUSTITIA_CX",
+          "id": "1713013072632410112"
+        },
+        {
+          "start": 13,
+          "end": 23,
+          "username": "Pomb0ring",
+          "id": "1800047166003826688"
+        },
+        {
+          "start": 24,
+          "end": 40,
+          "username": "71V2WZ6PTj86844",
+          "id": "1769078117052854272"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1813113430129209642",
+    "in_reply_to_user_id": "1713013072632410112",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1813111162151784542"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IUSTITIA_CX @Pomb0ring @71V2WZ6PTj86844 好的牢斯"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 | 雅牧和Efan最喜欢的学生| 不一定要卖药 但是一定要解决你的问题 |是服务不是零售| 擅长认知神经科学 精神药理学 | 曾经的政治公众人物| 梦想是人类智力总和+5%|",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7872,
+          "following_count": 353,
+          "tweet_count": 8760,
+          "listed_count": 25,
+          "like_count": 5332
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-10-14T02:05:44.000Z",
+        "description": "消灭一切无政府主义左下。另类马克思列宁主义。#FuckPalestine 备用账号 @VIRTUTE_WX @AXIOMA_HC",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 22,
+                "end": 36,
+                "tag": "FuckPalestine"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 42,
+                "end": 53,
+                "username": "VIRTUTE_WX"
+              },
+              {
+                "start": 54,
+                "end": 64,
+                "username": "AXIOMA_HC"
+              }
+            ]
+          }
+        },
+        "id": "1713013072632410112",
+        "location": "利伯塔利亚共和国 人民自由党",
+        "name": "✝LAURANTIUS🇷🇺🇺🇸🇮🇱🇰🇷✝",
+        "pinned_tweet_id": "1813092937510887654",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1812702396365058048/OsdR_0Hz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 907,
+          "following_count": 564,
+          "tweet_count": 12854,
+          "listed_count": 6,
+          "like_count": 28672
+        },
+        "username": "IUSTITIA_CX",
+        "verified": false
+      },
+      {
+        "created_at": "2024-06-10T06:07:52.000Z",
+        "description": "迷信现实，虚构远方",
+        "id": "1800047166003826688",
+        "location": "河流，湖泊，和海洋",
+        "name": "猫在雷",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1810050983441158144/ffDk_Lqc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 146,
+          "tweet_count": 727,
+          "listed_count": 0,
+          "like_count": 6144
+        },
+        "username": "Pomb0ring",
+        "verified": false
+      },
+      {
+        "created_at": "2024-03-16T19:07:54.000Z",
+        "description": "诶嘿～好无聊呀~",
+        "id": "1769078117052854272",
+        "location": "匹诺康尼",
+        "name": "花火酱～",
+        "pinned_tweet_id": "1812955693412151347",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1770720359312240640/qCqdMpdW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 768,
+          "tweet_count": 3882,
+          "listed_count": 2,
+          "like_count": 10811
+        },
+        "username": "71V2WZ6PTj86844",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1812942885668725209",
+        "created_at": "2024-07-16T07:28:22.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-16T08:28:22.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1813113430129209642"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "IUSTITIA_CX",
+              "id": "1713013072632410112"
+            },
+            {
+              "start": 13,
+              "end": 23,
+              "username": "Pomb0ring",
+              "id": "1800047166003826688"
+            },
+            {
+              "start": 24,
+              "end": 40,
+              "username": "71V2WZ6PTj86844",
+              "id": "1769078117052854272"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1813113430129209642",
+        "in_reply_to_user_id": "1713013072632410112",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1813111162151784542"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IUSTITIA_CX @Pomb0ring @71V2WZ6PTj86844 好的牢斯"
+      },
+      {
+        "attachments": {},
+        "author_id": "1713013072632410112",
+        "conversation_id": "1812942885668725209",
+        "created_at": "2024-07-16T07:19:21.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-16T08:19:21.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1813111162151784542"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "Pomb0ring",
+              "id": "1800047166003826688"
+            },
+            {
+              "start": 11,
+              "end": 27,
+              "username": "71V2WZ6PTj86844",
+              "id": "1769078117052854272"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1813111162151784542",
+        "in_reply_to_user_id": "1800047166003826688",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1813110968119099467"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Pomb0ring @71V2WZ6PTj86844 叫我劳伦斯好了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1813110968119099467": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:18:00Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1813110968119099467",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1813110968119099467",
+                "possibly_sensitive": false,
+                "text": "@IUSTITIA_CX @71V2WZ6PTj86844 原来小钢不喜欢被这样叫吗…🥺我都不知道叫什么好了",
+                "lang": "zh",
+                "conversation_id": "1812942885668725209",
+                "edit_history_tweet_ids": [
+                  "1813110968119099467"
+                ],
+                "created_at": "2024-07-16T07:18:35.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-16T08:18:35.000Z"
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 59
+                },
+                "in_reply_to_user_id": "1713013072632410112",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1813028616655314949"
+                  }
+                ],
+                "author_id": "1800047166003826688",
+                "reply_settings": "everyone"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "username": "Pomb0ring",
+                    "location": "河流，湖泊，和海洋",
+                    "description": "浮游生物猫在雷",
+                    "public_metrics": {
+                      "followers_count": 382,
+                      "following_count": 196,
+                      "tweet_count": 6463,
+                      "listed_count": 1,
+                      "like_count": 33140,
+                      "media_count": 9
+                    },
+                    "protected": false,
+                    "verified": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1810050983441158144/ffDk_Lqc_normal.jpg",
+                    "id": "1800047166003826688",
+                    "created_at": "2024-06-10T06:07:52.000Z",
+                    "name": "猫在雷"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1713013072632410112",
+                  "value": "1713013072632410112",
+                  "detail": "User has been suspended: [1713013072632410112].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1813028616655314949",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1813028616655314949",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1813028616655314949].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1812942885668725209",
+            "source": "conversation_recovery:x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-15T21:10:41.000Z"
+                },
+                "possibly_sensitive": false,
+                "author_id": "1769078117052854272",
+                "id": "1812942885668725209",
+                "reply_settings": "everyone",
+                "text": "最近不停的看到钢姐钢姐这个称呼，他到底是某个人呢，还是什么代号呢？",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 6,
+                  "like_count": 24,
+                  "quote_count": 0,
+                  "bookmark_count": 1,
+                  "impression_count": 1274
+                },
+                "created_at": "2024-07-15T20:10:41.000Z",
+                "lang": "zh",
+                "edit_history_tweet_ids": [
+                  "1812942885668725209"
+                ],
+                "conversation_id": "1812942885668725209"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 27,
+                            "end": 50,
+                            "url": "https://t.co/0C8gTeJyHd",
+                            "expanded_url": "https://ngl.link/huahuojiang2",
+                            "display_url": "ngl.link/huahuojiang2"
+                          }
+                        ]
+                      }
+                    },
+                    "verified": false,
+                    "name": "花火酱～",
+                    "created_at": "2024-03-16T19:07:54.000Z",
+                    "username": "huahuojiang_",
+                    "protected": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2039013777560227840/6M7222YJ_normal.jpg",
+                    "public_metrics": {
+                      "followers_count": 7036,
+                      "following_count": 3589,
+                      "tweet_count": 94005,
+                      "listed_count": 17,
+                      "like_count": 100769,
+                      "media_count": 7625
+                    },
+                    "description": "诶嘿～好无聊呀~｜加点东西@这里没有人｜换一个提问箱：https://t.co/0C8gTeJyHd",
+                    "id": "1769078117052854272",
+                    "location": "匹诺康尼"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1813028616655314949",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1813028616655314949]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1813028616655314949]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1813028616655314949"
+        }
+      }
+    }
+  }
+}

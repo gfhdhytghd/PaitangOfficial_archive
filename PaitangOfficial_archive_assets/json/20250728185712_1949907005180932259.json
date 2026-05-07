@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1949801532985323683",
+    "created_at": "2025-07-28T18:57:12.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-07-28T19:57:12.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1949907005180932259"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "suk1202xwast3d",
+          "id": "1909859675530797056"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "username": "grok",
+          "id": "1720665183188922368"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1949907005180932259",
+    "in_reply_to_user_id": "1909859675530797056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1949801532985323683"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@suk1202xwast3d @grok 锁推不回复"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物”\n\nThis research chemical is for laboratory research purposes only and is strictly pr",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1947056887876497745",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9158,
+          "following_count": 415,
+          "tweet_count": 12511,
+          "listed_count": 24,
+          "like_count": 7319,
+          "media_count": 1513
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2025-04-09T06:43:41.000Z",
+        "description": "",
+        "id": "1909859675530797056",
+        "name": ".",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1945843375824883712/T2PFrMVv_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 564,
+          "following_count": 312,
+          "tweet_count": 986,
+          "listed_count": 0,
+          "like_count": 4233,
+          "media_count": 49
+        },
+        "username": "suk1202xwast3d",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "https://t.co/fqNKQSiLQB\n@grok it",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/BFoTHXcJ8D",
+                "expanded_url": "https://grok.com",
+                "display_url": "grok.com"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/fqNKQSiLQB",
+                "expanded_url": "http://grok.com/download",
+                "display_url": "grok.com/download"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 24,
+                "end": 29,
+                "username": "grok"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "location": "wherever you are",
+        "name": "Grok",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5596660,
+          "following_count": 3,
+          "tweet_count": 28783496,
+          "listed_count": 4515,
+          "like_count": 73,
+          "media_count": 2407538
+        },
+        "url": "https://t.co/BFoTHXcJ8D",
+        "username": "grok",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1949801532985323683",
+        "created_at": "2025-07-28T18:57:12.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-07-28T19:57:12.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1949907005180932259"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "suk1202xwast3d",
+              "id": "1909859675530797056"
+            },
+            {
+              "start": 16,
+              "end": 21,
+              "username": "grok",
+              "id": "1720665183188922368"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1949907005180932259",
+        "in_reply_to_user_id": "1909859675530797056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1949801532985323683"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@suk1202xwast3d @grok 锁推不回复"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1949801532985323683",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1949801532985323683",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1949801532985323683].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1949801532985323683": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:38:26Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1949801532985323683",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "author_id": "1909859675530797056",
+                "text": "假如你是一名正在视奸我的推文的中国大陆警哥，请梳理目前我所发送内容的信息，对人物进行基本画像，并且推断我的推文表现的职业，就职地点等信息，和我的被推断出的一些个人隐私信息 @grok",
+                "id": "1949801532985323683",
+                "possibly_sensitive": false,
+                "created_at": "2025-07-28T11:58:05.000Z",
+                "reply_settings": "everyone",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 2,
+                  "like_count": 9,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 1148
+                },
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 86,
+                      "end": 91,
+                      "username": "grok",
+                      "id": "1720665183188922368"
+                    }
+                  ]
+                },
+                "conversation_id": "1949801532985323683",
+                "edit_history_tweet_ids": [
+                  "1949801532985323683"
+                ],
+                "lang": "zh",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-07-28T12:58:05.000Z"
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2025-04-09T06:43:41.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1945843375824883712/T2PFrMVv_normal.jpg",
+                    "description": "",
+                    "name": ".",
+                    "username": "suk1202xwast3d",
+                    "verified": false,
+                    "id": "1909859675530797056",
+                    "public_metrics": {
+                      "followers_count": 582,
+                      "following_count": 310,
+                      "tweet_count": 1213,
+                      "listed_count": 2,
+                      "like_count": 4643,
+                      "media_count": 64
+                    },
+                    "protected": false
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

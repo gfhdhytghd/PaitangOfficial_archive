@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1819690573152092565",
+    "created_at": "2024-08-04T12:31:28.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-04T13:31:28.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1820075078777967045"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "CamanoDiana444",
+          "id": "1470943033365438470"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1820075078777967045",
+    "in_reply_to_user_id": "1470943033365438470",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1820074855305502790"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CamanoDiana444 射射"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1819718753149759729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8011,
+          "following_count": 357,
+          "tweet_count": 9028,
+          "listed_count": 24,
+          "like_count": 5379
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-12-15T02:25:55.000Z",
+        "description": "Queer🏳️‍⚧️ 生态主义 独身/不婚主义 社会化抚养 自发毛主义",
+        "id": "1470943033365438470",
+        "location": "社会主义城邦联盟",
+        "name": "🏳️‍⚧️❄️然书记🚩🌲",
+        "pinned_tweet_id": "1663076707853541376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1818881566640066560/QAJKIoUz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2406,
+          "following_count": 897,
+          "tweet_count": 12168,
+          "listed_count": 15,
+          "like_count": 20553
+        },
+        "username": "CamanoDiana444",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1819690573152092565",
+        "created_at": "2024-08-04T12:31:28.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-04T13:31:28.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1820075078777967045"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "CamanoDiana444",
+              "id": "1470943033365438470"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1820075078777967045",
+        "in_reply_to_user_id": "1470943033365438470",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1820074855305502790"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CamanoDiana444 射射"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1470943033365438470",
+        "conversation_id": "1819690573152092565",
+        "created_at": "2024-08-04T12:30:35.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-04T13:30:35.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1820074855305502790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1820074855305502790",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819690573152092565"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 小然的肚子好好看😋"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1819690573152092565": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:12:29Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1819690573152092565",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1819690565677772800"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  }
+                ],
+                "conversation_id": "1819690573152092565",
+                "created_at": "2024-08-03T11:03:35.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-03T12:03:35.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1819690573152092565"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 4,
+                      "end": 27,
+                      "url": "https://t.co/NzglfbRAVg",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1819690573152092565/photo/1",
+                      "display_url": "pic.twitter.com/NzglfbRAVg",
+                      "media_key": "3_1819690565677772800"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1819690573152092565",
+                "lang": "qme",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "😍😍😍 https://t.co/NzglfbRAVg"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1453,
+                    "media_key": "3_1819690565677772800",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GUDW7ahacAAAzBj.jpg",
+                    "width": 1169
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8002,
+                      "following_count": 357,
+                      "tweet_count": 8984,
+                      "listed_count": 24,
+                      "like_count": 5372
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1819690565677772800"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "46",
+                          "name": "Business Taxonomy",
+                          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                        },
+                        "entity": {
+                          "id": "1557696940178935808",
+                          "name": "Gaming Business",
+                          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1819690573152092565",
+                    "created_at": "2024-08-03T11:03:35.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-03T12:03:35.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819690573152092565"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 4,
+                          "end": 27,
+                          "url": "https://t.co/NzglfbRAVg",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1819690573152092565/photo/1",
+                          "display_url": "pic.twitter.com/NzglfbRAVg",
+                          "media_key": "3_1819690565677772800"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819690573152092565",
+                    "lang": "qme",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "😍😍😍 https://t.co/NzglfbRAVg"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

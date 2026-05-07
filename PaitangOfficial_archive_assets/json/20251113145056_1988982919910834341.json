@@ -1,0 +1,996 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1988950825222422531",
+    "created_at": "2025-11-13T14:50:56.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-11-13T15:50:56.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1988982919910834341"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "NashiMoe233",
+          "id": "1726969617850286080"
+        },
+        {
+          "start": 13,
+          "end": 27,
+          "username": "CoilofFaraday",
+          "id": "1355178308460187653"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1988982919910834341",
+    "in_reply_to_user_id": "1726969617850286080",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1988959861795946503"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NashiMoe233 @CoilofFaraday 😭😭😭😭"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9888,
+          "following_count": 547,
+          "tweet_count": 13730,
+          "listed_count": 27,
+          "like_count": 8038,
+          "media_count": 1639
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-21T14:23:48.000Z",
+        "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨不回答药物滥用相关问题丨💜@Rinko_zero8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 52,
+                "end": 67,
+                "username": "Rinko_zero8964"
+              }
+            ]
+          }
+        },
+        "id": "1726969617850286080",
+        "location": "天目山路305号",
+        "name": "涙の販売機",
+        "pinned_tweet_id": "1942953404315394445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978850989756014592/OU24UMSh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1811,
+          "following_count": 198,
+          "tweet_count": 11888,
+          "listed_count": 3,
+          "like_count": 20837,
+          "media_count": 589
+        },
+        "username": "NashiMoe233",
+        "verified": false
+      },
+      {
+        "created_at": "2021-01-29T15:37:49.000Z",
+        "description": "no I don’t have a fucking profile 最爱的小豹@yoselindead🐆",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/dtOyzU5Rv6",
+                "expanded_url": "http://www.github.com/coiloffaraday",
+                "display_url": "github.com/coiloffaraday"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 39,
+                "end": 51,
+                "username": "yoselindead"
+              }
+            ]
+          }
+        },
+        "id": "1355178308460187653",
+        "location": "Zhejiang",
+        "name": "Faraday",
+        "pinned_tweet_id": "1966875019822477415",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987410658934358016/69Dk5ABQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 414,
+          "following_count": 508,
+          "tweet_count": 2409,
+          "listed_count": 1,
+          "like_count": 439,
+          "media_count": 79
+        },
+        "url": "https://t.co/dtOyzU5Rv6",
+        "username": "CoilofFaraday",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1988950825222422531",
+        "created_at": "2025-11-13T14:50:56.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-13T15:50:56.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1988982919910834341"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "NashiMoe233",
+              "id": "1726969617850286080"
+            },
+            {
+              "start": 13,
+              "end": 27,
+              "username": "CoilofFaraday",
+              "id": "1355178308460187653"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1988982919910834341",
+        "in_reply_to_user_id": "1726969617850286080",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1988959861795946503"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NashiMoe233 @CoilofFaraday 😭😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1726969617850286080",
+        "conversation_id": "1988950825222422531",
+        "created_at": "2025-11-13T13:19:18.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-13T14:19:18.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1988959861795946503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "CoilofFaraday",
+              "id": "1355178308460187653"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1988959861795946503",
+        "in_reply_to_user_id": "1726969617850286080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1988959682170613784"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CoilofFaraday 现在回来了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1988959682170613784": {
+        "version": 1,
+        "fetched_at": "2026-05-07T08:27:41Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1988959682170613784",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-11-13T14:18:35.000Z"
+                },
+                "author_id": "1726969617850286080",
+                "id": "1988959682170613784",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1988954142862372986"
+                  }
+                ],
+                "conversation_id": "1988950825222422531",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 130
+                },
+                "possibly_sensitive": false,
+                "reply_settings": "everyone",
+                "lang": "zh",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "CoilofFaraday",
+                      "id": "1355178308460187653"
+                    }
+                  ]
+                },
+                "created_at": "2025-11-13T13:18:35.000Z",
+                "text": "@CoilofFaraday 她胃出血然后失踪了…",
+                "edit_history_tweet_ids": [
+                  "1988959682170613784"
+                ],
+                "in_reply_to_user_id": "1355178308460187653"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 1865,
+                      "following_count": 218,
+                      "tweet_count": 13816,
+                      "listed_count": 3,
+                      "like_count": 25040,
+                      "media_count": 689
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2042151256266043392/ZqvxTlaY_normal.jpg",
+                    "id": "1726969617850286080",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/5udd6ZTiV6",
+                            "expanded_url": "http://t.me/Kikunashi",
+                            "display_url": "t.me/Kikunashi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 69,
+                            "username": "Yesmynamehaer1"
+                          },
+                          {
+                            "start": 70,
+                            "end": 80,
+                            "username": "MukugeOvO"
+                          },
+                          {
+                            "start": 81,
+                            "end": 93,
+                            "username": "Nijika_Dark"
+                          },
+                          {
+                            "start": 94,
+                            "end": 108,
+                            "username": "winterfruit_1"
+                          },
+                          {
+                            "start": 109,
+                            "end": 122,
+                            "username": "tianxiao0502"
+                          },
+                          {
+                            "start": 123,
+                            "end": 136,
+                            "username": "Akinoyo_desu"
+                          }
+                        ]
+                      }
+                    },
+                    "protected": false,
+                    "username": "Kikunashi30712",
+                    "name": "涙の販売機",
+                    "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨osdd-1a丨碎碎念推\n关注@Yesmynamehaer1 @MukugeOvO @Nijika_Dark @winterfruit_1 @tianxiao0502 @Akinoyo_desu谢谢喵！",
+                    "created_at": "2023-11-21T14:23:48.000Z",
+                    "location": "天目山路305号",
+                    "url": "https://t.co/5udd6ZTiV6"
+                  },
+                  {
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 377,
+                      "following_count": 503,
+                      "tweet_count": 2466,
+                      "listed_count": 1,
+                      "like_count": 385,
+                      "media_count": 78
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1991511826216243200/141wtvL1_normal.jpg",
+                    "id": "1355178308460187653",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/XzXLhNHfaA",
+                            "expanded_url": "http://www.github.com/coiloffaraday",
+                            "display_url": "github.com/coiloffaraday"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 35,
+                            "end": 43,
+                            "username": "ams0762"
+                          }
+                        ]
+                      }
+                    },
+                    "protected": true,
+                    "username": "CoilofFaraday",
+                    "name": "Faraday",
+                    "description": "no I don’t have a fucking profile 💓@ams0762",
+                    "created_at": "2021-01-29T15:37:49.000Z",
+                    "location": "Zhejiang",
+                    "url": "https://t.co/XzXLhNHfaA"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1988954142862372986",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1988954142862372986",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1988954142862372986].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1988954142862372986",
+            "source": "wayback:20251113125635:https://twitter.com/CoilofFaraday/status/1988954142862372986",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1355178308460187653",
+                "conversation_id": "1988950825222422531",
+                "created_at": "2025-11-13T12:56:35.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-11-13T13:56:35.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1988954142862372986"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "NashiMoe233",
+                      "id": "1726969617850286080"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1988954142862372986",
+                "in_reply_to_user_id": "1726969617850286080",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1988953122774086052"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@NashiMoe233 啊rinko不是搞定了么 又怎么了🥺"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2021-01-29T15:37:49.000Z",
+                    "description": "no I don’t have a fucking profile 最爱的小豹@yoselindead🐆",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/dtOyzU5Rv6",
+                            "expanded_url": "http://www.github.com/coiloffaraday",
+                            "display_url": "github.com/coiloffaraday"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 39,
+                            "end": 51,
+                            "username": "yoselindead"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1355178308460187653",
+                    "location": "Zhejiang",
+                    "name": "Faraday",
+                    "pinned_tweet_id": "1966875019822477415",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1987410658934358016/69Dk5ABQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 413,
+                      "following_count": 507,
+                      "tweet_count": 2408,
+                      "listed_count": 1,
+                      "like_count": 439,
+                      "media_count": 79
+                    },
+                    "url": "https://t.co/dtOyzU5Rv6",
+                    "username": "CoilofFaraday",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-11-21T14:23:48.000Z",
+                    "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨不回答药物滥用相关问题丨💜@Rinko_zero8964",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 52,
+                            "end": 67,
+                            "username": "Rinko_zero8964"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1726969617850286080",
+                    "location": "天目山路305号",
+                    "name": "涙の販売機",
+                    "pinned_tweet_id": "1942953404315394445",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1978850989756014592/OU24UMSh_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1811,
+                      "following_count": 198,
+                      "tweet_count": 11886,
+                      "listed_count": 3,
+                      "like_count": 20834,
+                      "media_count": 589
+                    },
+                    "username": "NashiMoe233",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1355178308460187653",
+                    "conversation_id": "1988950825222422531",
+                    "created_at": "2025-11-13T12:56:35.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-11-13T13:56:35.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1988954142862372986"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "NashiMoe233",
+                          "id": "1726969617850286080"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1988954142862372986",
+                    "in_reply_to_user_id": "1726969617850286080",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1988953122774086052"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@NashiMoe233 啊rinko不是搞定了么 又怎么了🥺"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1726969617850286080",
+                    "conversation_id": "1988950825222422531",
+                    "created_at": "2025-11-13T12:52:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-11-13T13:52:32.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1988953122774086052"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "CoilofFaraday",
+                          "id": "1355178308460187653"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1988953122774086052",
+                    "in_reply_to_user_id": "1355178308460187653",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 6
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1988950825222422531"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@CoilofFaraday 我真的宁愿rinko是生我气不理我哎"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1988953122774086052",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "reply_settings": "everyone",
+                "conversation_id": "1988950825222422531",
+                "text": "@CoilofFaraday 我真的宁愿rinko是生我气不理我哎",
+                "author_id": "1726969617850286080",
+                "possibly_sensitive": false,
+                "lang": "zh",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 2,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 176
+                },
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "CoilofFaraday",
+                      "id": "1355178308460187653"
+                    }
+                  ]
+                },
+                "in_reply_to_user_id": "1355178308460187653",
+                "edit_history_tweet_ids": [
+                  "1988953122774086052"
+                ],
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1988950825222422531"
+                  }
+                ],
+                "id": "1988953122774086052",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-11-13T13:52:32.000Z"
+                },
+                "created_at": "2025-11-13T12:52:32.000Z"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "protected": false,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/5udd6ZTiV6",
+                            "expanded_url": "http://t.me/Kikunashi",
+                            "display_url": "t.me/Kikunashi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 69,
+                            "username": "Yesmynamehaer1"
+                          },
+                          {
+                            "start": 70,
+                            "end": 80,
+                            "username": "MukugeOvO"
+                          },
+                          {
+                            "start": 81,
+                            "end": 93,
+                            "username": "Nijika_Dark"
+                          },
+                          {
+                            "start": 94,
+                            "end": 108,
+                            "username": "winterfruit_1"
+                          },
+                          {
+                            "start": 109,
+                            "end": 122,
+                            "username": "tianxiao0502"
+                          },
+                          {
+                            "start": 123,
+                            "end": 136,
+                            "username": "Akinoyo_desu"
+                          }
+                        ]
+                      }
+                    },
+                    "location": "天目山路305号",
+                    "public_metrics": {
+                      "followers_count": 1865,
+                      "following_count": 218,
+                      "tweet_count": 13816,
+                      "listed_count": 3,
+                      "like_count": 25040,
+                      "media_count": 689
+                    },
+                    "created_at": "2023-11-21T14:23:48.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2042151256266043392/ZqvxTlaY_normal.jpg",
+                    "verified": false,
+                    "name": "涙の販売機",
+                    "url": "https://t.co/5udd6ZTiV6",
+                    "id": "1726969617850286080",
+                    "username": "Kikunashi30712",
+                    "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨osdd-1a丨碎碎念推\n关注@Yesmynamehaer1 @MukugeOvO @Nijika_Dark @winterfruit_1 @tianxiao0502 @Akinoyo_desu谢谢喵！"
+                  },
+                  {
+                    "protected": true,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/XzXLhNHfaA",
+                            "expanded_url": "http://www.github.com/coiloffaraday",
+                            "display_url": "github.com/coiloffaraday"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 35,
+                            "end": 43,
+                            "username": "ams0762"
+                          }
+                        ]
+                      }
+                    },
+                    "location": "Zhejiang",
+                    "public_metrics": {
+                      "followers_count": 377,
+                      "following_count": 503,
+                      "tweet_count": 2466,
+                      "listed_count": 1,
+                      "like_count": 385,
+                      "media_count": 78
+                    },
+                    "created_at": "2021-01-29T15:37:49.000Z",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1991511826216243200/141wtvL1_normal.jpg",
+                    "verified": false,
+                    "name": "Faraday",
+                    "url": "https://t.co/XzXLhNHfaA",
+                    "id": "1355178308460187653",
+                    "username": "CoilofFaraday",
+                    "description": "no I don’t have a fucking profile 💓@ams0762"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "value": "1988950825222422531",
+                  "detail": "Could not find tweet with referenced_tweets.id: [1988950825222422531].",
+                  "title": "Not Found Error",
+                  "resource_type": "tweet",
+                  "parameter": "referenced_tweets.id",
+                  "resource_id": "1988950825222422531",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1988950825222422531",
+            "source": "wayback:20251113124324:https://twitter.com/CoilofFaraday/status/1988950825222422531",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1355178308460187653",
+                "conversation_id": "1988950825222422531",
+                "created_at": "2025-11-13T12:43:24.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-11-13T13:43:24.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1988950825222422531"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1988950825222422531",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "我真的宁愿yoselin是生我气不理我哎"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2021-01-29T15:37:49.000Z",
+                    "description": "no I don’t have a fucking profile 最爱的小豹@yoselindead🐆",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/dtOyzU5Rv6",
+                            "expanded_url": "http://www.github.com/coiloffaraday",
+                            "display_url": "github.com/coiloffaraday"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 39,
+                            "end": 51,
+                            "username": "yoselindead"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1355178308460187653",
+                    "location": "Zhejiang",
+                    "name": "Faraday",
+                    "pinned_tweet_id": "1966875019822477415",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1987410658934358016/69Dk5ABQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 413,
+                      "following_count": 507,
+                      "tweet_count": 2417,
+                      "listed_count": 1,
+                      "like_count": 439,
+                      "media_count": 83
+                    },
+                    "url": "https://t.co/dtOyzU5Rv6",
+                    "username": "CoilofFaraday",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1355178308460187653",
+                    "conversation_id": "1988950825222422531",
+                    "created_at": "2025-11-13T12:43:24.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-11-13T13:43:24.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1988950825222422531"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1988950825222422531",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我真的宁愿yoselin是生我气不理我哎"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1809503186799194442",
+    "created_at": "2024-07-06T09:23:56.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-06T10:23:56.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1809518635247104302"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "dont_stareatme",
+          "id": "1441272389522771968"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1809518635247104302",
+    "in_reply_to_user_id": "1441272389522771968",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1809518491067904451"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dont_stareatme 🤷不清楚"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7360,
+          "following_count": 348,
+          "tweet_count": 8622,
+          "listed_count": 23,
+          "like_count": 5298
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-09-24T05:25:01.000Z",
+        "description": "祝我快快死",
+        "id": "1441272389522771968",
+        "location": "天国驻华大使馆",
+        "name": "越远越好",
+        "pinned_tweet_id": "1546762650775760896",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1545779702572654593/U_64tZDy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 191,
+          "tweet_count": 333,
+          "listed_count": 0,
+          "like_count": 908
+        },
+        "username": "dont_stareatme",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1809503186799194442",
+        "created_at": "2024-07-06T09:23:56.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-06T10:23:56.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809518635247104302"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "dont_stareatme",
+              "id": "1441272389522771968"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809518635247104302",
+        "in_reply_to_user_id": "1441272389522771968",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809518491067904451"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dont_stareatme 🤷不清楚"
+      },
+      {
+        "attachments": {},
+        "author_id": "1441272389522771968",
+        "conversation_id": "1809503186799194442",
+        "created_at": "2024-07-06T09:23:22.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-06T10:23:22.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809518491067904451"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809518491067904451",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809503186799194442"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 有点好奇为什么o普瑞巴林的都吃75mg，既然要大剂量150mg不是更方便吗🤔有啥说法吗难道"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1809503186799194442": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:37Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1809503186799194442",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1809503169279586304"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1809503186799194442",
+                "created_at": "2024-07-06T08:22:33.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-06T09:22:33.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1809503186799194442"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 6,
+                      "end": 29,
+                      "url": "https://t.co/l26Ww5cs75",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1809503186799194442/photo/1",
+                      "display_url": "pic.twitter.com/l26Ww5cs75",
+                      "media_key": "3_1809503169279586304"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1809503186799194442",
+                "lang": "ja",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "去某O友家 https://t.co/l26Ww5cs75"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1809503169279586304",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GRyli5jacAAppGW.jpg",
+                    "width": 1536
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 8,
+                            "end": 18,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7360,
+                      "following_count": 348,
+                      "tweet_count": 8620,
+                      "listed_count": 23,
+                      "like_count": 5298
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1809503169279586304"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1809503186799194442",
+                    "created_at": "2024-07-06T08:22:33.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-06T09:22:33.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1809503186799194442"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 6,
+                          "end": 29,
+                          "url": "https://t.co/l26Ww5cs75",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1809503186799194442/photo/1",
+                          "display_url": "pic.twitter.com/l26Ww5cs75",
+                          "media_key": "3_1809503169279586304"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1809503186799194442",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "去某O友家 https://t.co/l26Ww5cs75"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

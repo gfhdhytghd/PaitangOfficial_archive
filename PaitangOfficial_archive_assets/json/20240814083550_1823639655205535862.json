@@ -1,0 +1,496 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "46",
+          "name": "Business Taxonomy",
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+        },
+        "entity": {
+          "id": "1557696420500541440",
+          "name": "Automotive, Aircraft & Boat Business",
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing"
+        }
+      },
+      {
+        "domain": {
+          "id": "30",
+          "name": "Entities [Entity Service]",
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+        },
+        "entity": {
+          "id": "781972125179518977",
+          "name": "Auto Manufacturer - Auto"
+        }
+      },
+      {
+        "domain": {
+          "id": "47",
+          "name": "Brand",
+          "description": "Brands and Companies"
+        },
+        "entity": {
+          "id": "10044199219",
+          "name": "Tesla"
+        }
+      },
+      {
+        "domain": {
+          "id": "65",
+          "name": "Interests and Hobbies Vertical",
+          "description": "Top level interests and hobbies groupings, like Food or Travel"
+        },
+        "entity": {
+          "id": "847528391163092993",
+          "name": "Automotive",
+          "description": "Car culture"
+        }
+      },
+      {
+        "domain": {
+          "id": "66",
+          "name": "Interests and Hobbies Category",
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+        },
+        "entity": {
+          "id": "847528576551337984",
+          "name": "Hybrid and electric vehicles",
+          "description": "Hybrid and electric vehicles"
+        }
+      },
+      {
+        "domain": {
+          "id": "66",
+          "name": "Interests and Hobbies Category",
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+        },
+        "entity": {
+          "id": "847528646185070592",
+          "name": "Luxury Cars",
+          "description": "Luxury"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "10044199219",
+          "name": "Tesla"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "847528391163092993",
+          "name": "Automotive",
+          "description": "Car culture"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "1196845866138533888",
+          "name": "Automobile Brands"
+        }
+      }
+    ],
+    "conversation_id": "1823633441079873542",
+    "created_at": "2024-08-14T08:35:50.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-14T09:35:50.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1823639655205535862"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "jym66662",
+          "id": "1515668818013696000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1823639655205535862",
+    "in_reply_to_user_id": "1515668818013696000",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1823639334911971340"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jym66662 德州Tesla喷漆车间见🤓🤓"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "［Tao-Anarchist］一个小政府主义者| 在中原生活、学习、斗争|自由意志左派|朋克、摇滚、法革、文艺复兴|为一切平等与进步呼喊！（普通话）他/（EN）he/they/（DE）er| 顺男但是激进跨权战士🏳️‍⚧️_|为了安那其与公社！我们在道德里探索",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉醫生vs利他林",
+        "pinned_tweet_id": "1821780348117905811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1823048023238144000/ADhWUyje_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8065,
+          "following_count": 366,
+          "tweet_count": 9121,
+          "listed_count": 24,
+          "like_count": 5399
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-04-17T12:29:50.000Z",
+        "description": "07年9.18日 事高中牲（逆天一男的ADHD精神大病全占） 假如生活欺骗了你，不要悲伤，不要心急！忧郁的日子里须要镇静，相信吧，快乐的日子将会来临！心儿永远向往着未来…",
+        "id": "1515668818013696000",
+        "location": "加拿大 温哥华",
+        "name": "作业homework",
+        "pinned_tweet_id": "1819062909978529961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1815078632462876672/85kdaz1y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164,
+          "following_count": 297,
+          "tweet_count": 1089,
+          "listed_count": 0,
+          "like_count": 156
+        },
+        "username": "jym66662",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing"
+            }
+          },
+          {
+            "domain": {
+              "id": "30",
+              "name": "Entities [Entity Service]",
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "id": "65",
+              "name": "Interests and Hobbies Vertical",
+              "description": "Top level interests and hobbies groupings, like Food or Travel"
+            },
+            "entity": {
+              "id": "847528391163092993",
+              "name": "Automotive",
+              "description": "Car culture"
+            }
+          },
+          {
+            "domain": {
+              "id": "66",
+              "name": "Interests and Hobbies Category",
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+            },
+            "entity": {
+              "id": "847528576551337984",
+              "name": "Hybrid and electric vehicles",
+              "description": "Hybrid and electric vehicles"
+            }
+          },
+          {
+            "domain": {
+              "id": "66",
+              "name": "Interests and Hobbies Category",
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+            },
+            "entity": {
+              "id": "847528646185070592",
+              "name": "Luxury Cars",
+              "description": "Luxury"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "847528391163092993",
+              "name": "Automotive",
+              "description": "Car culture"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1196845866138533888",
+              "name": "Automobile Brands"
+            }
+          }
+        ],
+        "conversation_id": "1823633441079873542",
+        "created_at": "2024-08-14T08:35:50.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-14T09:35:50.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1823639655205535862"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "jym66662",
+              "id": "1515668818013696000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1823639655205535862",
+        "in_reply_to_user_id": "1515668818013696000",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1823639334911971340"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jym66662 德州Tesla喷漆车间见🤓🤓"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1515668818013696000",
+        "conversation_id": "1823633441079873542",
+        "created_at": "2024-08-14T08:34:33.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-14T09:34:33.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1823639334911971340"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1823639334911971340",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1823633441079873542"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 老叶怎么去阿妈若卡了 什么时候带我走"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1823633441079873542": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:11:26Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1823633441079873542",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1823633441079873542",
+                "created_at": "2024-08-14T08:11:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-14T09:11:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1823633441079873542"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1823633441079873542",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "如果川普胜选我就去美国🇺🇸\n\n🤓🤓🤓☝️我马上去读书\n\n说到做到"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "▪️⬜️葉醫生vs利他林",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1823048023238144000/ADhWUyje_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8067,
+                      "following_count": 366,
+                      "tweet_count": 9118,
+                      "listed_count": 24,
+                      "like_count": 5398
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1823633441079873542",
+                    "created_at": "2024-08-14T08:11:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-14T09:11:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1823633441079873542"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1823633441079873542",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "如果川普胜选我就去美国🇺🇸\n\n🤓🤓🤓☝️我马上去读书\n\n说到做到"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

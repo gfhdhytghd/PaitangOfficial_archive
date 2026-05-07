@@ -1,0 +1,617 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1911240081802977571",
+    "created_at": "2025-09-16T15:05:44.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-09-16T16:05:44.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1967968151142011236"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "maid_crypto",
+          "id": "1535225423658770434"
+        },
+        {
+          "start": 13,
+          "end": 21,
+          "username": "0x_Todd",
+          "id": "779201879913803776"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1967968151142011236",
+    "in_reply_to_user_id": "1535225423658770434",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1911247840522997765"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@maid_crypto @0x_Todd 怎么用u支付"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1967856059303051574",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1967686157631987712/DUjlsOQP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9573,
+          "following_count": 534,
+          "tweet_count": 13389,
+          "listed_count": 26,
+          "like_count": 7728,
+          "media_count": 1605
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2022-06-10T11:40:45.000Z",
+        "description": "期权王子：https://t.co/0MJMGti62i\nDEX之王（返20%+）: https://t.co/6QLwVMjqeE\n打狗神器: https://t.co/pzbgNAkc7y\n美股就上：https://t.co/MzvWub3XgB\n绿皮体育搭子：https://t.co/aIIFlfvrKu",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 5,
+                "end": 28,
+                "url": "https://t.co/0MJMGti62i",
+                "expanded_url": "https://www.coincall.com/r/64426528",
+                "display_url": "coincall.com/r/64426528"
+              },
+              {
+                "start": 43,
+                "end": 66,
+                "url": "https://t.co/6QLwVMjqeE",
+                "expanded_url": "https://web3.okx.com/ul/joindex?ref=MAID20",
+                "display_url": "web3.okx.com/ul/joindex?ref…"
+              },
+              {
+                "start": 73,
+                "end": 96,
+                "url": "https://t.co/pzbgNAkc7y",
+                "expanded_url": "https://inv.debot.ai/r/174112?lang=zh",
+                "display_url": "inv.debot.ai/r/174112?lang=…"
+              },
+              {
+                "start": 102,
+                "end": 125,
+                "url": "https://t.co/MzvWub3XgB",
+                "expanded_url": "https://mystonks.org/?code=5AVA44",
+                "display_url": "mystonks.org/?code=5AVA44"
+              },
+              {
+                "start": 133,
+                "end": 156,
+                "url": "https://t.co/aIIFlfvrKu",
+                "expanded_url": "http://bc.game",
+                "display_url": "bc.game"
+              }
+            ]
+          }
+        },
+        "id": "1535225423658770434",
+        "name": "CryptoMaid加密女仆（不是👉）お嬢様",
+        "pinned_tweet_id": "1967945019513528783",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1954884001342341120/0OmJrznn_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127222,
+          "following_count": 5404,
+          "tweet_count": 21762,
+          "listed_count": 1197,
+          "like_count": 40031,
+          "media_count": 3193
+        },
+        "username": "maid_crypto",
+        "verified": true
+      },
+      {
+        "created_at": "2016-09-23T06:12:59.000Z",
+        "description": "Long BTC, Love the World\n\n热衷研究\n\n在 @researchnothing 琢磨策略\n在 @ebunker_eth 打包区块\n\n常驻 #Binance 交易 https://t.co/42whA3ioyb\n资深 #OKX 钱包用户 https://t.co/8Aes1jx1Xn\n\n🦅🟠",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 92,
+                "end": 115,
+                "url": "https://t.co/42whA3ioyb",
+                "expanded_url": "http://binance.com",
+                "display_url": "binance.com"
+              },
+              {
+                "start": 129,
+                "end": 152,
+                "url": "https://t.co/8Aes1jx1Xn",
+                "expanded_url": "http://web3.okx.com",
+                "display_url": "web3.okx.com"
+              }
+            ],
+            "hashtags": [
+              {
+                "start": 80,
+                "end": 88,
+                "tag": "Binance"
+              },
+              {
+                "start": 119,
+                "end": 123,
+                "tag": "OKX"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 34,
+                "end": 50,
+                "username": "researchnothing"
+              },
+              {
+                "start": 58,
+                "end": 70,
+                "username": "ebunker_eth"
+              }
+            ]
+          }
+        },
+        "id": "779201879913803776",
+        "location": "Singapore",
+        "name": "0xTodd",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1863860454348791808/77qlWd0q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65193,
+          "following_count": 2809,
+          "tweet_count": 8804,
+          "listed_count": 1488,
+          "like_count": 3645,
+          "media_count": 1254
+        },
+        "username": "0x_Todd",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1911240081802977571",
+        "created_at": "2025-09-16T15:05:44.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-16T16:05:44.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1967968151142011236"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "maid_crypto",
+              "id": "1535225423658770434"
+            },
+            {
+              "start": 13,
+              "end": 21,
+              "username": "0x_Todd",
+              "id": "779201879913803776"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1967968151142011236",
+        "in_reply_to_user_id": "1535225423658770434",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1911247840522997765"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@maid_crypto @0x_Todd 怎么用u支付"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1535225423658770434",
+        "conversation_id": "1911240081802977571",
+        "created_at": "2025-04-13T02:39:29.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-04-13T03:39:29.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1911247840522997765"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 8,
+              "username": "0x_Todd",
+              "id": "779201879913803776"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1911247840522997765",
+        "in_reply_to_user_id": "779201879913803776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 5,
+          "reply_count": 11,
+          "like_count": 53,
+          "quote_count": 0,
+          "bookmark_count": 11,
+          "impression_count": 39483
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1911240081802977571"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0x_Todd 全球最大的 换u的地方 这里"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1911240081802977571": {
+        "version": 1,
+        "fetched_at": "2026-05-07T09:11:03Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1911240081802977571",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1967968574196375852",
+                "created_at": "2025-09-16T15:07:25.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-16T16:07:25.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1967968574196375852"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 11,
+                      "username": "0x_Todd",
+                      "id": "779201879913803776"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1967968574196375852",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 117,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1911240081802977571"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @0x_Todd: 昨天在深圳转机，特意慕名去水贝的黄金交易市场看了。\n\n我很少用震撼来形容一个交易市场，密密麻麻的黄金、白银、铂金和各种宝石，大家像逛菜市场一样拥挤着讨价还价。\n\n昨天国际金价是760左右，水贝也就往上下浮动个5块钱，简单的金条+10块工费，复杂点的饰品…"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 3024,
+                    "media_key": "3_1911240023048953856",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GoYWrL5XoAAsmaS.jpg",
+                    "width": 4032
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1967856059303051574",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1967686157631987712/DUjlsOQP_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9573,
+                      "following_count": 534,
+                      "tweet_count": 13390,
+                      "listed_count": 26,
+                      "like_count": 7729,
+                      "media_count": 1605
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2016-09-23T06:12:59.000Z",
+                    "description": "Long BTC, Love the World\n\n热衷研究\n\n在 @researchnothing 琢磨策略\n在 @ebunker_eth 打包区块\n\n常驻 #Binance 交易 https://t.co/42whA3ioyb\n资深 #OKX 钱包用户 https://t.co/8Aes1jx1Xn\n\n🦅🟠",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 92,
+                            "end": 115,
+                            "url": "https://t.co/42whA3ioyb",
+                            "expanded_url": "http://binance.com",
+                            "display_url": "binance.com"
+                          },
+                          {
+                            "start": 129,
+                            "end": 152,
+                            "url": "https://t.co/8Aes1jx1Xn",
+                            "expanded_url": "http://web3.okx.com",
+                            "display_url": "web3.okx.com"
+                          }
+                        ],
+                        "hashtags": [
+                          {
+                            "start": 80,
+                            "end": 88,
+                            "tag": "Binance"
+                          },
+                          {
+                            "start": 119,
+                            "end": 123,
+                            "tag": "OKX"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 34,
+                            "end": 50,
+                            "username": "researchnothing"
+                          },
+                          {
+                            "start": 58,
+                            "end": 70,
+                            "username": "ebunker_eth"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "779201879913803776",
+                    "location": "Singapore",
+                    "name": "0xTodd",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1863860454348791808/77qlWd0q_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 65193,
+                      "following_count": 2809,
+                      "tweet_count": 8804,
+                      "listed_count": 1488,
+                      "like_count": 3645,
+                      "media_count": 1254
+                    },
+                    "username": "0x_Todd",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1967968574196375852",
+                    "created_at": "2025-09-16T15:07:25.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-16T16:07:25.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1967968574196375852"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 11,
+                          "username": "0x_Todd",
+                          "id": "779201879913803776"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1967968574196375852",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 117,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1911240081802977571"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @0x_Todd: 昨天在深圳转机，特意慕名去水贝的黄金交易市场看了。\n\n我很少用震撼来形容一个交易市场，密密麻麻的黄金、白银、铂金和各种宝石，大家像逛菜市场一样拥挤着讨价还价。\n\n昨天国际金价是760左右，水贝也就往上下浮动个5块钱，简单的金条+10块工费，复杂点的饰品…"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1911240023048953856"
+                      ]
+                    },
+                    "author_id": "779201879913803776",
+                    "conversation_id": "1911240081802977571",
+                    "created_at": "2025-04-13T02:08:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-04-13T03:08:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1911240081802977571"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 137,
+                          "end": 160,
+                          "url": "https://t.co/VY8TZ5j85G",
+                          "expanded_url": "https://x.com/0x_Todd/status/1911240081802977571/photo/1",
+                          "display_url": "pic.x.com/VY8TZ5j85G",
+                          "media_key": "3_1911240023048953856"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1911240081802977571",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {},
+                      "text": "昨天在深圳转机，特意慕名去水贝的黄金交易市场看了。\n\n我很少用震撼来形容一个交易市场，密密麻麻的黄金、白银、铂金和各种宝石，大家像逛菜市场一样拥挤着讨价还价。\n\n昨天国际金价是760左右，水贝也就往上下浮动个5块钱，简单的金条+10块工费，复杂点的饰品+20-30块不等。\n\n这特别符合我对深圳的印象，把一切商品都打到利润超薄。\n\n你别看工费15-35看起来也不少，但是这是相当于因为一个700多单价的东西。这还需要先进货，利润才5%，所有的房租、人工和税都要从这5%里出，不愧是深圳。\n\n有人说他们靠囤金赚钱，那是因为现在涨了，当然是大家都舒坦。但是有涨就有跌，未来的某个时刻，总有一次进货是进在山顶上，现在货物本身的增值是要偿还未来某次的亏损的。"
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 117,
+                      "reply_count": 135,
+                      "like_count": 935,
+                      "quote_count": 7,
+                      "bookmark_count": 444,
+                      "impression_count": 640648
+                    },
+                    "reply_settings": "everyone",
+                    "text": "昨天在深圳转机，特意慕名去水贝的黄金交易市场看了。\n\n我很少用震撼来形容一个交易市场，密密麻麻的黄金、白银、铂金和各种宝石，大家像逛菜市场一样拥挤着讨价还价。\n\n昨天国际金价是760左右，水贝也就往上下浮动个5块钱，简单的金条+10块工费，复杂点的饰品+20-30块不等。 https://t.co/VY8TZ5j85G"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1863586901707686077",
+    "created_at": "2024-12-02T15:17:06.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-02T16:17:06.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1863603305194180921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "username": "anltouk",
+          "id": "1589578886861320192"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1863603305194180921",
+    "in_reply_to_user_id": "1650760116918943744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1863599984517726591"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yusanyyy8 @anltouk 奎硫平你还吃吗？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1863482436979446025",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8392,
+          "following_count": 344,
+          "tweet_count": 10213,
+          "listed_count": 25,
+          "like_count": 5615,
+          "media_count": 1203
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "",
+        "id": "1650760116918943744",
+        "location": "   ",
+        "name": "TFEI终端机",
+        "pinned_tweet_id": "1851282744200015873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3454,
+          "following_count": 871,
+          "tweet_count": 8414,
+          "listed_count": 5,
+          "like_count": 42851,
+          "media_count": 287
+        },
+        "username": "yusanyyy8",
+        "verified": false
+      },
+      {
+        "created_at": "2022-11-07T11:22:12.000Z",
+        "description": "文字败坏记忆",
+        "id": "1589578886861320192",
+        "location": "Shanghai",
+        "name": "文拉我辛",
+        "pinned_tweet_id": "1776631479017328678",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1605928882695462912/WbtG83jl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 186,
+          "following_count": 394,
+          "tweet_count": 3583,
+          "listed_count": 0,
+          "like_count": 15046,
+          "media_count": 491
+        },
+        "username": "anltouk",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1863586901707686077",
+        "created_at": "2024-12-02T15:17:06.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-02T16:17:06.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1863603305194180921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            },
+            {
+              "start": 11,
+              "end": 19,
+              "username": "anltouk",
+              "id": "1589578886861320192"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1863603305194180921",
+        "in_reply_to_user_id": "1650760116918943744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1863599984517726591"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yusanyyy8 @anltouk 奎硫平你还吃吗？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650760116918943744",
+        "conversation_id": "1863586901707686077",
+        "created_at": "2024-12-02T15:03:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-02T16:03:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1863599984517726591"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 8,
+              "username": "anltouk",
+              "id": "1589578886861320192"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1863599984517726591",
+        "in_reply_to_user_id": "1589578886861320192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1863596029163282444"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@anltouk 我靠我要控制饮食了😱😱😱 我现在体重和高一时候一样😱😱😱"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1863596029163282444": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:43:41Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1863596029163282444",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-02T15:48:11.000Z"
+                },
+                "author_id": "1589578886861320192",
+                "id": "1863596029163282444",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1863586901707686077"
+                  }
+                ],
+                "conversation_id": "1863586901707686077",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 50
+                },
+                "possibly_sensitive": false,
+                "reply_settings": "everyone",
+                "lang": "zh",
+                "created_at": "2024-12-02T14:48:11.000Z",
+                "text": "@yusanyyy8 奎硫平有高血脂的不良反应，不会就是把人变成🐷狠狠吃出来的吧？",
+                "edit_history_tweet_ids": [
+                  "1863596029163282444"
+                ],
+                "in_reply_to_user_id": "1650760116918943744"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 145,
+                      "following_count": 521,
+                      "tweet_count": 4055,
+                      "listed_count": 2,
+                      "like_count": 16710,
+                      "media_count": 602
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1605928882695462912/WbtG83jl_normal.jpg",
+                    "id": "1589578886861320192",
+                    "protected": false,
+                    "username": "anltouk",
+                    "name": "文拉我辛",
+                    "description": "文字败坏记忆",
+                    "created_at": "2022-11-07T11:22:12.000Z",
+                    "location": "Shanghai"
+                  },
+                  {
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 3277,
+                      "following_count": 878,
+                      "tweet_count": 12906,
+                      "listed_count": 5,
+                      "like_count": 56467,
+                      "media_count": 599
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1993369268914917376/XvDfQ5d7_normal.jpg",
+                    "id": "1650760116918943744",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/OXuM4vbTaK",
+                            "expanded_url": "http://xnmoe.com",
+                            "display_url": "xnmoe.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 25,
+                            "end": 35,
+                            "username": "NNNullptr"
+                          }
+                        ]
+                      }
+                    },
+                    "protected": true,
+                    "username": "minami886886",
+                    "name": "🍀南南南南南",
+                    "description": "我是南，这个号不想再更新了大概也不太会登了，冲浪用@NNNullptr",
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "location": "鼠鼠星",
+                    "url": "https://t.co/OXuM4vbTaK"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1863586901707686077",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1863586901707686077",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1863586901707686077].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1863586901707686077",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1863586901707686077]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1863586901707686077]."
+        }
+      }
+    }
+  }
+}

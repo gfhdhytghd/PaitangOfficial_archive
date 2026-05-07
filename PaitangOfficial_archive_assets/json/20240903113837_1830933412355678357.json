@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1830927430716137541",
+    "created_at": "2024-09-03T11:38:37.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-03T12:38:37.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1830933412355678357"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "Benzyl_titanium",
+          "id": "1638893284218261504"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1830933412355678357",
+    "in_reply_to_user_id": "1638893284218261504",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1830927430716137541"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Benzyl_titanium emo捏"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8120,
+          "following_count": 398,
+          "tweet_count": 9398,
+          "listed_count": 24,
+          "like_count": 5464
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-03-23T13:19:49.000Z",
+        "description": "Tetrabenzyl titanium 四苄基钛 @sibianjitai 苄钛 死变态 mtf 无证不含🍥 Fuck Organic Chemistry 友姬花穴 喜欢研究药物化学,有机合成,神经药理学,计算机辅助药物设计 脑婆@wB97M_V",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 26,
+                "end": 38,
+                "username": "sibianjitai"
+              },
+              {
+                "start": 116,
+                "end": 124,
+                "username": "wB97M_V"
+              }
+            ]
+          }
+        },
+        "id": "1638893284218261504",
+        "name": "Benzyl titanium",
+        "pinned_tweet_id": "1689695640509435907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1680599042542440448/PBNg4y_Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 844,
+          "following_count": 486,
+          "tweet_count": 1474,
+          "listed_count": 4,
+          "like_count": 8197
+        },
+        "username": "Benzyl_titanium",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1830927430716137541",
+        "created_at": "2024-09-03T11:38:37.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-03T12:38:37.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1830933412355678357"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "Benzyl_titanium",
+              "id": "1638893284218261504"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1830933412355678357",
+        "in_reply_to_user_id": "1638893284218261504",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1830927430716137541"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Benzyl_titanium emo捏"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1830927427981451264"
+          ]
+        },
+        "author_id": "1638893284218261504",
+        "conversation_id": "1830927430716137541",
+        "created_at": "2024-09-03T11:14:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-09-03T12:14:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1830927430716137541"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 144,
+              "end": 167,
+              "url": "https://t.co/AK719EfSOI",
+              "expanded_url": "https://twitter.com/Benzyl_titanium/status/1830927430716137541/photo/1",
+              "display_url": "pic.x.com/ak719efsoi",
+              "media_key": "3_1830927427981451264"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1830927430716137541",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "关于我为什么停止hrt后还是会泌乳，原因是吃了奥氮平\n多巴胺能抑制垂体分泌泌乳素，而奥氮平可以阻断多巴胺D2受体，从而让垂体分泌更多的泌乳素，多巴胺D2受体主要位于突触后膜上，阻断多巴胺D2受体的主要作用是减少突触后神经元对多巴胺的反应\n同样的具有结构类似的氯氮平，喹硫平也具有类似效果 https://t.co/AK719EfSOI"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1830927430716137541": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:05:59Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1830927430716137541",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "created_at": "2024-09-03T11:14:51.000Z",
+                "attachments": {
+                  "media_keys": [
+                    "3_1830927427981451264"
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 3,
+                  "like_count": 14,
+                  "quote_count": 1,
+                  "bookmark_count": 3,
+                  "impression_count": 4812
+                },
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 144,
+                      "end": 167,
+                      "url": "https://t.co/AK719EfSOI",
+                      "expanded_url": "https://x.com/Benzyl_titanium/status/1830927430716137541/photo/1",
+                      "display_url": "pic.x.com/AK719EfSOI",
+                      "media_key": "3_1830927427981451264"
+                    }
+                  ]
+                },
+                "author_id": "1638893284218261504",
+                "possibly_sensitive": false,
+                "lang": "zh",
+                "reply_settings": "everyone",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-09-03T12:14:51.000Z"
+                },
+                "text": "关于我为什么停止hrt后还是会泌乳，原因是吃了奥氮平\n多巴胺能抑制垂体分泌泌乳素，而奥氮平可以阻断多巴胺D2受体，从而让垂体分泌更多的泌乳素，多巴胺D2受体主要位于突触后膜上，阻断多巴胺D2受体的主要作用是减少突触后神经元对多巴胺的反应\n同样的具有结构类似的氯氮平，喹硫平也具有类似效果 https://t.co/AK719EfSOI",
+                "conversation_id": "1830927430716137541",
+                "id": "1830927430716137541",
+                "edit_history_tweet_ids": [
+                  "1830927430716137541"
+                ]
+              },
+              "includes": {
+                "media": [
+                  {
+                    "media_key": "3_1830927427981451264",
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GWjCy4paoAAJRtF.png",
+                    "height": 305,
+                    "width": 877
+                  }
+                ],
+                "users": [
+                  {
+                    "url": "https://t.co/avoL4bMrR2",
+                    "username": "Benzyl_titanium",
+                    "verified": false,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/avoL4bMrR2",
+                            "expanded_url": "https://www.Benzyl-titanium.top",
+                            "display_url": "Benzyl-titanium.top"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 108,
+                            "end": 119,
+                            "username": "biantailab"
+                          }
+                        ]
+                      }
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2015678059941376000/rJnA2kJY_normal.jpg",
+                    "location": "BianTaiLab",
+                    "created_at": "2023-03-23T13:19:49.000Z",
+                    "description": "Tetrabenzyl titanium 四苄基钛 四苄钛 死变态 苄钛 Fuck Organic Chemistry 友姬花穴 | 药物画学 | 有机合不成 | 精神药理学 | 网络药理学 | 计算机辅助药物设计 @biantailab",
+                    "name": "Benzyl titanium",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1773,
+                      "following_count": 522,
+                      "tweet_count": 2190,
+                      "listed_count": 2,
+                      "like_count": 8240,
+                      "media_count": 388
+                    },
+                    "id": "1638893284218261504"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

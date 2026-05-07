@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1853317086648676378",
+    "created_at": "2024-11-05T07:20:35.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-05T08:20:35.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1853698914173734967"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "rici6o23c",
+          "id": "1299131221843140608"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1853698914173734967",
+    "in_reply_to_user_id": "1299131221843140608",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1853695355067781490"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rici6o23c 医生不可能给你开od剂量"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8236,
+          "following_count": 323,
+          "tweet_count": 9801,
+          "listed_count": 25,
+          "like_count": 5478
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2020-08-27T23:46:40.000Z",
+        "description": "梦想是当一个普通女孩子",
+        "id": "1299131221843140608",
+        "location": "云深不知处",
+        "name": "漓稚",
+        "pinned_tweet_id": "1840277904602837364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1809409003228917762/0hVo9WUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1053,
+          "following_count": 462,
+          "tweet_count": 4527,
+          "listed_count": 5,
+          "like_count": 7675
+        },
+        "username": "rici6o23c",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1853317086648676378",
+        "created_at": "2024-11-05T07:20:35.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-05T08:20:35.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1853698914173734967"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "rici6o23c",
+              "id": "1299131221843140608"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1853698914173734967",
+        "in_reply_to_user_id": "1299131221843140608",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1853695355067781490"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rici6o23c 医生不可能给你开od剂量"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1299131221843140608",
+        "conversation_id": "1853317086648676378",
+        "created_at": "2024-11-05T07:06:27.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-05T08:06:27.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1853695355067781490"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1853695355067781490",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1853317086648676378"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 医生开给我吃怎么办🥺"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1853317086648676378": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:58:37Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1853317086648676378",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1853818406946165228",
+                "created_at": "2024-11-05T15:15:25.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-11-05T16:15:25.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1853818406946165228"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 19,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1853818406946165228",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 10,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "retweeted",
+                    "id": "1853317086648676378"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "RT @PaitangOfficial: OD普瑞巴林最终都会走向自杀，这几乎是不可逆的，普瑞巴林对于人类的存在是远远危险于核武器的，我身边的亲友一个个离开来我要不就是在路上了，是在开启新生活的路上"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理是普羅米修斯嗎？",
+                    "pinned_tweet_id": "1848717596360904886",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8244,
+                      "following_count": 323,
+                      "tweet_count": 9805,
+                      "listed_count": 25,
+                      "like_count": 5480
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1853818406946165228",
+                    "created_at": "2024-11-05T15:15:25.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-11-05T16:15:25.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1853818406946165228"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 19,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1853818406946165228",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 10,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "retweeted",
+                        "id": "1853317086648676378"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "RT @PaitangOfficial: OD普瑞巴林最终都会走向自杀，这几乎是不可逆的，普瑞巴林对于人类的存在是远远危险于核武器的，我身边的亲友一个个离开来我要不就是在路上了，是在开启新生活的路上"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1853317086648676378",
+                    "created_at": "2024-11-04T06:03:21.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-04T07:03:21.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1853317086648676378"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1853317086648676378",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 10,
+                      "reply_count": 26,
+                      "like_count": 90,
+                      "quote_count": 9,
+                      "bookmark_count": 2,
+                      "impression_count": 10628
+                    },
+                    "reply_settings": "everyone",
+                    "text": "OD普瑞巴林最终都会走向自杀，这几乎是不可逆的，普瑞巴林对于人类的存在是远远危险于核武器的，我身边的亲友一个个离开来我要不就是在路上了，是在开启新生活的路上"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

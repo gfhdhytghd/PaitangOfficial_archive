@@ -1,0 +1,2718 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1880874317262831956",
+    "created_at": "2025-01-19T09:44:14.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-01-19T10:44:14.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1880914153541599608"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 11,
+          "username": "c1a0v2e0at",
+          "id": "1866424854112866304"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1880914153541599608",
+    "in_reply_to_user_id": "1866424854112866304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1880912590706233408"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@c1a0v2e0at 医生了排除过敏"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 84,
+                "end": 98,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "Nootropic/向知性藥",
+        "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+        "pinned_tweet_id": "1880249297268273573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8532,
+          "following_count": 360,
+          "tweet_count": 11052,
+          "listed_count": 25,
+          "like_count": 6191,
+          "media_count": 1333
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2024-12-10T10:09:15.000Z",
+        "description": "来都来了，磕个头再走吧(～o￣3￣)～",
+        "id": "1866424854112866304",
+        "location": "四川，重庆",
+        "name": "Caveat",
+        "pinned_tweet_id": "1880234757327581427",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1874828696667975680/u3RgUTtk_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 20,
+          "tweet_count": 616,
+          "listed_count": 0,
+          "like_count": 1263,
+          "media_count": 30
+        },
+        "username": "c1a0v2e0at",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1880874317262831956",
+        "created_at": "2025-01-19T09:44:14.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-01-19T10:44:14.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1880914153541599608"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "c1a0v2e0at",
+              "id": "1866424854112866304"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1880914153541599608",
+        "in_reply_to_user_id": "1866424854112866304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1880912590706233408"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@c1a0v2e0at 医生了排除过敏"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1880912590706233408",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1880912590706233408",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1880912590706233408].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1880912590706233408": {
+        "version": 1,
+        "fetched_at": "2026-05-07T12:34:55Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1880912260396401100",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1880874317262831956",
+                "created_at": "2025-01-19T09:36:43.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-01-19T10:36:43.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1880912260396401100"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 11,
+                      "username": "c1a0v2e0at",
+                      "id": "1866424854112866304"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1880912260396401100",
+                "in_reply_to_user_id": "1866424854112866304",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1880877671598694421"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@c1a0v2e0at 别瞎诊断"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                    "pinned_tweet_id": "1880249297268273573",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8533,
+                      "following_count": 360,
+                      "tweet_count": 11049,
+                      "listed_count": 25,
+                      "like_count": 6191,
+                      "media_count": 1333
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2024-12-10T10:09:15.000Z",
+                    "description": "来都来了，磕个头再走吧(～o￣3￣)～",
+                    "id": "1866424854112866304",
+                    "location": "四川，重庆",
+                    "name": "Caveat",
+                    "pinned_tweet_id": "1880234757327581427",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1874828696667975680/u3RgUTtk_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 20,
+                      "following_count": 20,
+                      "tweet_count": 615,
+                      "listed_count": 0,
+                      "like_count": 1260,
+                      "media_count": 30
+                    },
+                    "username": "c1a0v2e0at",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1880874317262831956",
+                    "created_at": "2025-01-19T09:36:43.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-01-19T10:36:43.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1880912260396401100"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 11,
+                          "username": "c1a0v2e0at",
+                          "id": "1866424854112866304"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1880912260396401100",
+                    "in_reply_to_user_id": "1866424854112866304",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1880877671598694421"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@c1a0v2e0at 别瞎诊断"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1880877671598694421",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1880877671598694421",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1880877671598694421].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ],
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1880877671598694421": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T12:34:08Z",
+                    "max_depth": 64,
+                    "posts": [
+                      {
+                        "id": "1880877606746399082",
+                        "source": "conversation_recovery:local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1880874317262831956",
+                            "created_at": "2025-01-19T07:19:01.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-01-19T08:19:01.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1880877606746399082"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 12,
+                                  "username": "Noce_I_Aeon",
+                                  "id": "1812056324567691264"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1880877606746399082",
+                            "in_reply_to_user_id": "1812056324567691264",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1880877433475481622"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@Noce_I_Aeon 没有"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                                "pinned_tweet_id": "1880249297268273573",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8532,
+                                  "following_count": 360,
+                                  "tweet_count": 11043,
+                                  "listed_count": 25,
+                                  "like_count": 6189,
+                                  "media_count": 1332
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": true
+                              },
+                              {
+                                "created_at": "2024-07-13T09:27:57.000Z",
+                                "description": "天无极曌，意志无垠🗽｜选择即宿命🧬 ｜🌕HyperHumanity｜BeyondPostmodernism| UniversalSynthesis| EndOfIdeology| PostCapitalistFuture| IntellectualRebirth| INFJ&ENTJ| Aeonmaker🌑",
+                                "id": "1812056324567691264",
+                                "name": "王靖尧🪬 Ō・Tenshō Banrei",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1812056505325068288/Cd3EsGzX_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 57,
+                                  "following_count": 341,
+                                  "tweet_count": 2580,
+                                  "listed_count": 0,
+                                  "like_count": 35790,
+                                  "media_count": 37
+                                },
+                                "username": "Noce_I_Aeon",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1880874317262831956",
+                                "created_at": "2025-01-19T07:19:01.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-01-19T08:19:01.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1880877606746399082"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 12,
+                                      "username": "Noce_I_Aeon",
+                                      "id": "1812056324567691264"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1880877606746399082",
+                                "in_reply_to_user_id": "1812056324567691264",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1880877433475481622"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@Noce_I_Aeon 没有"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1812056324567691264",
+                                "conversation_id": "1880874317262831956",
+                                "created_at": "2025-01-19T07:18:19.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-01-19T08:18:19.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1880877433475481622"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 16,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1880877433475481622",
+                                "in_reply_to_user_id": "1272405078683430913",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1880874317262831956"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@PaitangOfficial 你拿自己试药了？"
+                              }
+                            ]
+                          },
+                          "_pale_fire": {
+                            "x_api_reply_chains": {
+                              "1880874317262831956": {
+                                "version": 1,
+                                "fetched_at": "2026-05-07T12:33:33Z",
+                                "max_depth": 63,
+                                "posts": [
+                                  {
+                                    "id": "1880874317262831956",
+                                    "source": "local_json",
+                                    "payload": {
+                                      "data": {
+                                        "article": {},
+                                        "attachments": {
+                                          "media_keys": [
+                                            "3_1880874302037499904"
+                                          ]
+                                        },
+                                        "author_id": "1272405078683430913",
+                                        "conversation_id": "1880874317262831956",
+                                        "created_at": "2025-01-19T07:05:56.000Z",
+                                        "edit_controls": {
+                                          "edits_remaining": 5,
+                                          "is_edit_eligible": true,
+                                          "editable_until": "2025-01-19T08:05:56.000Z"
+                                        },
+                                        "edit_history_tweet_ids": [
+                                          "1880874317262831956"
+                                        ],
+                                        "entities": {
+                                          "urls": [
+                                            {
+                                              "start": 2,
+                                              "end": 25,
+                                              "url": "https://t.co/JFERYKPGtQ",
+                                              "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                              "display_url": "pic.x.com/JFERYKPGtQ",
+                                              "media_key": "3_1880874302037499904"
+                                            }
+                                          ]
+                                        },
+                                        "geo": {},
+                                        "id": "1880874317262831956",
+                                        "lang": "ja",
+                                        "note_tweet": {
+                                          "entities": {}
+                                        },
+                                        "possibly_sensitive": false,
+                                        "public_metrics": {
+                                          "retweet_count": 0,
+                                          "reply_count": 0,
+                                          "like_count": 0,
+                                          "quote_count": 0,
+                                          "bookmark_count": 0,
+                                          "impression_count": 0
+                                        },
+                                        "reply_settings": "everyone",
+                                        "text": "危 https://t.co/JFERYKPGtQ"
+                                      },
+                                      "includes": {
+                                        "media": [
+                                          {
+                                            "height": 2048,
+                                            "media_key": "3_1880874302037499904",
+                                            "public_metrics": {},
+                                            "type": "photo",
+                                            "url": "https://pbs.twimg.com/media/Gho1NmAbIAA0jvH.jpg",
+                                            "width": 1536
+                                          }
+                                        ],
+                                        "users": [
+                                          {
+                                            "created_at": "2020-06-15T05:46:41.000Z",
+                                            "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                            "entities": {
+                                              "url": {
+                                                "urls": [
+                                                  {
+                                                    "start": 0,
+                                                    "end": 23,
+                                                    "url": "https://t.co/r6ojtqNEYk",
+                                                    "expanded_url": "https://t.me/paitangcuzhi",
+                                                    "display_url": "t.me/paitangcuzhi"
+                                                  }
+                                                ]
+                                              },
+                                              "description": {
+                                                "mentions": [
+                                                  {
+                                                    "start": 84,
+                                                    "end": 98,
+                                                    "username": "paitangcuzhi2"
+                                                  }
+                                                ]
+                                              }
+                                            },
+                                            "id": "1272405078683430913",
+                                            "location": "Nootropic/向知性藥",
+                                            "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                                            "pinned_tweet_id": "1880249297268273573",
+                                            "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                                            "protected": false,
+                                            "public_metrics": {
+                                              "followers_count": 8532,
+                                              "following_count": 360,
+                                              "tweet_count": 11042,
+                                              "listed_count": 25,
+                                              "like_count": 6189,
+                                              "media_count": 1332
+                                            },
+                                            "url": "https://t.co/r6ojtqNEYk",
+                                            "username": "PaitangOfficial",
+                                            "verified": true
+                                          }
+                                        ],
+                                        "tweets": [
+                                          {
+                                            "article": {},
+                                            "attachments": {
+                                              "media_keys": [
+                                                "3_1880874302037499904"
+                                              ]
+                                            },
+                                            "author_id": "1272405078683430913",
+                                            "conversation_id": "1880874317262831956",
+                                            "created_at": "2025-01-19T07:05:56.000Z",
+                                            "edit_controls": {
+                                              "edits_remaining": 5,
+                                              "is_edit_eligible": true,
+                                              "editable_until": "2025-01-19T08:05:56.000Z"
+                                            },
+                                            "edit_history_tweet_ids": [
+                                              "1880874317262831956"
+                                            ],
+                                            "entities": {
+                                              "urls": [
+                                                {
+                                                  "start": 2,
+                                                  "end": 25,
+                                                  "url": "https://t.co/JFERYKPGtQ",
+                                                  "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                                  "display_url": "pic.x.com/JFERYKPGtQ",
+                                                  "media_key": "3_1880874302037499904"
+                                                }
+                                              ]
+                                            },
+                                            "geo": {},
+                                            "id": "1880874317262831956",
+                                            "lang": "ja",
+                                            "note_tweet": {
+                                              "entities": {}
+                                            },
+                                            "possibly_sensitive": false,
+                                            "public_metrics": {
+                                              "retweet_count": 0,
+                                              "reply_count": 0,
+                                              "like_count": 0,
+                                              "quote_count": 0,
+                                              "bookmark_count": 0,
+                                              "impression_count": 0
+                                            },
+                                            "reply_settings": "everyone",
+                                            "text": "危 https://t.co/JFERYKPGtQ"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "id": "1880877433475481622",
+                        "source": "conversation_recovery:local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1880874317262831956",
+                            "created_at": "2025-01-19T07:19:01.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": false,
+                              "editable_until": "2025-01-19T08:19:01.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1880877606746399082"
+                            ],
+                            "entities": {
+                              "mentions": [
+                                {
+                                  "start": 0,
+                                  "end": 12,
+                                  "username": "Noce_I_Aeon",
+                                  "id": "1812056324567691264"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1880877606746399082",
+                            "in_reply_to_user_id": "1812056324567691264",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "replied_to",
+                                "id": "1880877433475481622"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "@Noce_I_Aeon 没有"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                                "pinned_tweet_id": "1880249297268273573",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8532,
+                                  "following_count": 360,
+                                  "tweet_count": 11043,
+                                  "listed_count": 25,
+                                  "like_count": 6189,
+                                  "media_count": 1332
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": true
+                              },
+                              {
+                                "created_at": "2024-07-13T09:27:57.000Z",
+                                "description": "天无极曌，意志无垠🗽｜选择即宿命🧬 ｜🌕HyperHumanity｜BeyondPostmodernism| UniversalSynthesis| EndOfIdeology| PostCapitalistFuture| IntellectualRebirth| INFJ&ENTJ| Aeonmaker🌑",
+                                "id": "1812056324567691264",
+                                "name": "王靖尧🪬 Ō・Tenshō Banrei",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1812056505325068288/Cd3EsGzX_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 57,
+                                  "following_count": 341,
+                                  "tweet_count": 2580,
+                                  "listed_count": 0,
+                                  "like_count": 35790,
+                                  "media_count": 37
+                                },
+                                "username": "Noce_I_Aeon",
+                                "verified": false
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1880874317262831956",
+                                "created_at": "2025-01-19T07:19:01.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-01-19T08:19:01.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1880877606746399082"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 12,
+                                      "username": "Noce_I_Aeon",
+                                      "id": "1812056324567691264"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1880877606746399082",
+                                "in_reply_to_user_id": "1812056324567691264",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1880877433475481622"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@Noce_I_Aeon 没有"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1812056324567691264",
+                                "conversation_id": "1880874317262831956",
+                                "created_at": "2025-01-19T07:18:19.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": false,
+                                  "editable_until": "2025-01-19T08:18:19.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1880877433475481622"
+                                ],
+                                "entities": {
+                                  "mentions": [
+                                    {
+                                      "start": 0,
+                                      "end": 16,
+                                      "username": "PaitangOfficial",
+                                      "id": "1272405078683430913"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1880877433475481622",
+                                "in_reply_to_user_id": "1272405078683430913",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 1,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "replied_to",
+                                    "id": "1880874317262831956"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "@PaitangOfficial 你拿自己试药了？"
+                              }
+                            ]
+                          },
+                          "_pale_fire": {
+                            "x_api_reply_chains": {
+                              "1880874317262831956": {
+                                "version": 1,
+                                "fetched_at": "2026-05-07T12:33:33Z",
+                                "max_depth": 63,
+                                "posts": [
+                                  {
+                                    "id": "1880874317262831956",
+                                    "source": "local_json",
+                                    "payload": {
+                                      "data": {
+                                        "article": {},
+                                        "attachments": {
+                                          "media_keys": [
+                                            "3_1880874302037499904"
+                                          ]
+                                        },
+                                        "author_id": "1272405078683430913",
+                                        "conversation_id": "1880874317262831956",
+                                        "created_at": "2025-01-19T07:05:56.000Z",
+                                        "edit_controls": {
+                                          "edits_remaining": 5,
+                                          "is_edit_eligible": true,
+                                          "editable_until": "2025-01-19T08:05:56.000Z"
+                                        },
+                                        "edit_history_tweet_ids": [
+                                          "1880874317262831956"
+                                        ],
+                                        "entities": {
+                                          "urls": [
+                                            {
+                                              "start": 2,
+                                              "end": 25,
+                                              "url": "https://t.co/JFERYKPGtQ",
+                                              "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                              "display_url": "pic.x.com/JFERYKPGtQ",
+                                              "media_key": "3_1880874302037499904"
+                                            }
+                                          ]
+                                        },
+                                        "geo": {},
+                                        "id": "1880874317262831956",
+                                        "lang": "ja",
+                                        "note_tweet": {
+                                          "entities": {}
+                                        },
+                                        "possibly_sensitive": false,
+                                        "public_metrics": {
+                                          "retweet_count": 0,
+                                          "reply_count": 0,
+                                          "like_count": 0,
+                                          "quote_count": 0,
+                                          "bookmark_count": 0,
+                                          "impression_count": 0
+                                        },
+                                        "reply_settings": "everyone",
+                                        "text": "危 https://t.co/JFERYKPGtQ"
+                                      },
+                                      "includes": {
+                                        "media": [
+                                          {
+                                            "height": 2048,
+                                            "media_key": "3_1880874302037499904",
+                                            "public_metrics": {},
+                                            "type": "photo",
+                                            "url": "https://pbs.twimg.com/media/Gho1NmAbIAA0jvH.jpg",
+                                            "width": 1536
+                                          }
+                                        ],
+                                        "users": [
+                                          {
+                                            "created_at": "2020-06-15T05:46:41.000Z",
+                                            "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                            "entities": {
+                                              "url": {
+                                                "urls": [
+                                                  {
+                                                    "start": 0,
+                                                    "end": 23,
+                                                    "url": "https://t.co/r6ojtqNEYk",
+                                                    "expanded_url": "https://t.me/paitangcuzhi",
+                                                    "display_url": "t.me/paitangcuzhi"
+                                                  }
+                                                ]
+                                              },
+                                              "description": {
+                                                "mentions": [
+                                                  {
+                                                    "start": 84,
+                                                    "end": 98,
+                                                    "username": "paitangcuzhi2"
+                                                  }
+                                                ]
+                                              }
+                                            },
+                                            "id": "1272405078683430913",
+                                            "location": "Nootropic/向知性藥",
+                                            "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                                            "pinned_tweet_id": "1880249297268273573",
+                                            "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                                            "protected": false,
+                                            "public_metrics": {
+                                              "followers_count": 8532,
+                                              "following_count": 360,
+                                              "tweet_count": 11042,
+                                              "listed_count": 25,
+                                              "like_count": 6189,
+                                              "media_count": 1332
+                                            },
+                                            "url": "https://t.co/r6ojtqNEYk",
+                                            "username": "PaitangOfficial",
+                                            "verified": true
+                                          }
+                                        ],
+                                        "tweets": [
+                                          {
+                                            "article": {},
+                                            "attachments": {
+                                              "media_keys": [
+                                                "3_1880874302037499904"
+                                              ]
+                                            },
+                                            "author_id": "1272405078683430913",
+                                            "conversation_id": "1880874317262831956",
+                                            "created_at": "2025-01-19T07:05:56.000Z",
+                                            "edit_controls": {
+                                              "edits_remaining": 5,
+                                              "is_edit_eligible": true,
+                                              "editable_until": "2025-01-19T08:05:56.000Z"
+                                            },
+                                            "edit_history_tweet_ids": [
+                                              "1880874317262831956"
+                                            ],
+                                            "entities": {
+                                              "urls": [
+                                                {
+                                                  "start": 2,
+                                                  "end": 25,
+                                                  "url": "https://t.co/JFERYKPGtQ",
+                                                  "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                                  "display_url": "pic.x.com/JFERYKPGtQ",
+                                                  "media_key": "3_1880874302037499904"
+                                                }
+                                              ]
+                                            },
+                                            "geo": {},
+                                            "id": "1880874317262831956",
+                                            "lang": "ja",
+                                            "note_tweet": {
+                                              "entities": {}
+                                            },
+                                            "possibly_sensitive": false,
+                                            "public_metrics": {
+                                              "retweet_count": 0,
+                                              "reply_count": 0,
+                                              "like_count": 0,
+                                              "quote_count": 0,
+                                              "bookmark_count": 0,
+                                              "impression_count": 0
+                                            },
+                                            "reply_settings": "everyone",
+                                            "text": "危 https://t.co/JFERYKPGtQ"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "id": "1880874317262831956",
+                        "source": "conversation_recovery:local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {},
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1880912504467189886",
+                            "created_at": "2025-01-19T09:37:41.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-01-19T10:37:41.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1880912504467189886"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 34,
+                                  "end": 57,
+                                  "url": "https://t.co/2old3yUV4T",
+                                  "expanded_url": "https://twitter.com/paitangofficial/status/1880874317262831956",
+                                  "display_url": "x.com/paitangofficia…"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1880912504467189886",
+                            "lang": "zh",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "referenced_tweets": [
+                              {
+                                "type": "quoted",
+                                "id": "1880874317262831956"
+                              }
+                            ],
+                            "reply_settings": "everyone",
+                            "text": "医生说是我最近洗手洗多了导致的\n\n排除过敏、真菌细菌感染\n\n还真是 https://t.co/2old3yUV4T"
+                          },
+                          "includes": {
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                                "pinned_tweet_id": "1880249297268273573",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8533,
+                                  "following_count": 360,
+                                  "tweet_count": 11050,
+                                  "listed_count": 25,
+                                  "like_count": 6191,
+                                  "media_count": 1333
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": true
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {},
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1880912504467189886",
+                                "created_at": "2025-01-19T09:37:41.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-01-19T10:37:41.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1880912504467189886"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 34,
+                                      "end": 57,
+                                      "url": "https://t.co/2old3yUV4T",
+                                      "expanded_url": "https://twitter.com/paitangofficial/status/1880874317262831956",
+                                      "display_url": "x.com/paitangofficia…"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1880912504467189886",
+                                "lang": "zh",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "referenced_tweets": [
+                                  {
+                                    "type": "quoted",
+                                    "id": "1880874317262831956"
+                                  }
+                                ],
+                                "reply_settings": "everyone",
+                                "text": "医生说是我最近洗手洗多了导致的\n\n排除过敏、真菌细菌感染\n\n还真是 https://t.co/2old3yUV4T"
+                              },
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1880874302037499904"
+                                  ]
+                                },
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1880874317262831956",
+                                "created_at": "2025-01-19T07:05:56.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-01-19T08:05:56.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1880874317262831956"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 2,
+                                      "end": 25,
+                                      "url": "https://t.co/JFERYKPGtQ",
+                                      "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                      "display_url": "pic.x.com/JFERYKPGtQ",
+                                      "media_key": "3_1880874302037499904"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1880874317262831956",
+                                "lang": "ja",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 3,
+                                  "like_count": 10,
+                                  "quote_count": 1,
+                                  "bookmark_count": 0,
+                                  "impression_count": 398
+                                },
+                                "reply_settings": "everyone",
+                                "text": "危 https://t.co/JFERYKPGtQ"
+                              }
+                            ]
+                          },
+                          "_pale_fire": {
+                            "x_api_reply_chains": {
+                              "1880874317262831956": {
+                                "version": 1,
+                                "fetched_at": "2026-05-07T12:31:27Z",
+                                "max_depth": 1,
+                                "posts": [
+                                  {
+                                    "id": "1880874317262831956",
+                                    "source": "local_json",
+                                    "payload": {
+                                      "data": {
+                                        "article": {},
+                                        "attachments": {
+                                          "media_keys": [
+                                            "3_1880874302037499904"
+                                          ]
+                                        },
+                                        "author_id": "1272405078683430913",
+                                        "conversation_id": "1880874317262831956",
+                                        "created_at": "2025-01-19T07:05:56.000Z",
+                                        "edit_controls": {
+                                          "edits_remaining": 5,
+                                          "is_edit_eligible": true,
+                                          "editable_until": "2025-01-19T08:05:56.000Z"
+                                        },
+                                        "edit_history_tweet_ids": [
+                                          "1880874317262831956"
+                                        ],
+                                        "entities": {
+                                          "urls": [
+                                            {
+                                              "start": 2,
+                                              "end": 25,
+                                              "url": "https://t.co/JFERYKPGtQ",
+                                              "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                              "display_url": "pic.x.com/JFERYKPGtQ",
+                                              "media_key": "3_1880874302037499904"
+                                            }
+                                          ]
+                                        },
+                                        "geo": {},
+                                        "id": "1880874317262831956",
+                                        "lang": "ja",
+                                        "note_tweet": {
+                                          "entities": {}
+                                        },
+                                        "possibly_sensitive": false,
+                                        "public_metrics": {
+                                          "retweet_count": 0,
+                                          "reply_count": 0,
+                                          "like_count": 0,
+                                          "quote_count": 0,
+                                          "bookmark_count": 0,
+                                          "impression_count": 0
+                                        },
+                                        "reply_settings": "everyone",
+                                        "text": "危 https://t.co/JFERYKPGtQ"
+                                      },
+                                      "includes": {
+                                        "media": [
+                                          {
+                                            "height": 2048,
+                                            "media_key": "3_1880874302037499904",
+                                            "public_metrics": {},
+                                            "type": "photo",
+                                            "url": "https://pbs.twimg.com/media/Gho1NmAbIAA0jvH.jpg",
+                                            "width": 1536
+                                          }
+                                        ],
+                                        "users": [
+                                          {
+                                            "created_at": "2020-06-15T05:46:41.000Z",
+                                            "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                            "entities": {
+                                              "url": {
+                                                "urls": [
+                                                  {
+                                                    "start": 0,
+                                                    "end": 23,
+                                                    "url": "https://t.co/r6ojtqNEYk",
+                                                    "expanded_url": "https://t.me/paitangcuzhi",
+                                                    "display_url": "t.me/paitangcuzhi"
+                                                  }
+                                                ]
+                                              },
+                                              "description": {
+                                                "mentions": [
+                                                  {
+                                                    "start": 84,
+                                                    "end": 98,
+                                                    "username": "paitangcuzhi2"
+                                                  }
+                                                ]
+                                              }
+                                            },
+                                            "id": "1272405078683430913",
+                                            "location": "Nootropic/向知性藥",
+                                            "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                                            "pinned_tweet_id": "1880249297268273573",
+                                            "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                                            "protected": false,
+                                            "public_metrics": {
+                                              "followers_count": 8532,
+                                              "following_count": 360,
+                                              "tweet_count": 11042,
+                                              "listed_count": 25,
+                                              "like_count": 6189,
+                                              "media_count": 1332
+                                            },
+                                            "url": "https://t.co/r6ojtqNEYk",
+                                            "username": "PaitangOfficial",
+                                            "verified": true
+                                          }
+                                        ],
+                                        "tweets": [
+                                          {
+                                            "article": {},
+                                            "attachments": {
+                                              "media_keys": [
+                                                "3_1880874302037499904"
+                                              ]
+                                            },
+                                            "author_id": "1272405078683430913",
+                                            "conversation_id": "1880874317262831956",
+                                            "created_at": "2025-01-19T07:05:56.000Z",
+                                            "edit_controls": {
+                                              "edits_remaining": 5,
+                                              "is_edit_eligible": true,
+                                              "editable_until": "2025-01-19T08:05:56.000Z"
+                                            },
+                                            "edit_history_tweet_ids": [
+                                              "1880874317262831956"
+                                            ],
+                                            "entities": {
+                                              "urls": [
+                                                {
+                                                  "start": 2,
+                                                  "end": 25,
+                                                  "url": "https://t.co/JFERYKPGtQ",
+                                                  "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                                  "display_url": "pic.x.com/JFERYKPGtQ",
+                                                  "media_key": "3_1880874302037499904"
+                                                }
+                                              ]
+                                            },
+                                            "geo": {},
+                                            "id": "1880874317262831956",
+                                            "lang": "ja",
+                                            "note_tweet": {
+                                              "entities": {}
+                                            },
+                                            "possibly_sensitive": false,
+                                            "public_metrics": {
+                                              "retweet_count": 0,
+                                              "reply_count": 0,
+                                              "like_count": 0,
+                                              "quote_count": 0,
+                                              "bookmark_count": 0,
+                                              "impression_count": 0
+                                            },
+                                            "reply_settings": "everyone",
+                                            "text": "危 https://t.co/JFERYKPGtQ"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "terminal_error": {
+                      "id": "1880877671598694421",
+                      "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1880877671598694421]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1880877671598694421]. Wayback fallback: Wayback fallback did not find archived JSON for tweet id 1880877671598694421."
+                    },
+                    "recovery": {
+                      "method": "conversation_id_timestamp",
+                      "missing_id": "1880877671598694421"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1880877606746399082",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1880874317262831956",
+                "created_at": "2025-01-19T07:19:01.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-01-19T08:19:01.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1880877606746399082"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "Noce_I_Aeon",
+                      "id": "1812056324567691264"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1880877606746399082",
+                "in_reply_to_user_id": "1812056324567691264",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1880877433475481622"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Noce_I_Aeon 没有"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                    "pinned_tweet_id": "1880249297268273573",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8532,
+                      "following_count": 360,
+                      "tweet_count": 11043,
+                      "listed_count": 25,
+                      "like_count": 6189,
+                      "media_count": 1332
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2024-07-13T09:27:57.000Z",
+                    "description": "天无极曌，意志无垠🗽｜选择即宿命🧬 ｜🌕HyperHumanity｜BeyondPostmodernism| UniversalSynthesis| EndOfIdeology| PostCapitalistFuture| IntellectualRebirth| INFJ&ENTJ| Aeonmaker🌑",
+                    "id": "1812056324567691264",
+                    "name": "王靖尧🪬 Ō・Tenshō Banrei",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1812056505325068288/Cd3EsGzX_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 57,
+                      "following_count": 341,
+                      "tweet_count": 2580,
+                      "listed_count": 0,
+                      "like_count": 35790,
+                      "media_count": 37
+                    },
+                    "username": "Noce_I_Aeon",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1880874317262831956",
+                    "created_at": "2025-01-19T07:19:01.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-01-19T08:19:01.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1880877606746399082"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "Noce_I_Aeon",
+                          "id": "1812056324567691264"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1880877606746399082",
+                    "in_reply_to_user_id": "1812056324567691264",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1880877433475481622"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Noce_I_Aeon 没有"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1812056324567691264",
+                    "conversation_id": "1880874317262831956",
+                    "created_at": "2025-01-19T07:18:19.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-01-19T08:18:19.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1880877433475481622"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1880877433475481622",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1880874317262831956"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 你拿自己试药了？"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1880874317262831956": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T12:33:33Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1880874317262831956",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {
+                              "media_keys": [
+                                "3_1880874302037499904"
+                              ]
+                            },
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1880874317262831956",
+                            "created_at": "2025-01-19T07:05:56.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-01-19T08:05:56.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1880874317262831956"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 2,
+                                  "end": 25,
+                                  "url": "https://t.co/JFERYKPGtQ",
+                                  "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                  "display_url": "pic.x.com/JFERYKPGtQ",
+                                  "media_key": "3_1880874302037499904"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1880874317262831956",
+                            "lang": "ja",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "reply_settings": "everyone",
+                            "text": "危 https://t.co/JFERYKPGtQ"
+                          },
+                          "includes": {
+                            "media": [
+                              {
+                                "height": 2048,
+                                "media_key": "3_1880874302037499904",
+                                "public_metrics": {},
+                                "type": "photo",
+                                "url": "https://pbs.twimg.com/media/Gho1NmAbIAA0jvH.jpg",
+                                "width": 1536
+                              }
+                            ],
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                                "pinned_tweet_id": "1880249297268273573",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8532,
+                                  "following_count": 360,
+                                  "tweet_count": 11042,
+                                  "listed_count": 25,
+                                  "like_count": 6189,
+                                  "media_count": 1332
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": true
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1880874302037499904"
+                                  ]
+                                },
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1880874317262831956",
+                                "created_at": "2025-01-19T07:05:56.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-01-19T08:05:56.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1880874317262831956"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 2,
+                                      "end": 25,
+                                      "url": "https://t.co/JFERYKPGtQ",
+                                      "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                      "display_url": "pic.x.com/JFERYKPGtQ",
+                                      "media_key": "3_1880874302037499904"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1880874317262831956",
+                                "lang": "ja",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "reply_settings": "everyone",
+                                "text": "危 https://t.co/JFERYKPGtQ"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1880877433475481622",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1880874317262831956",
+                "created_at": "2025-01-19T07:19:01.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-01-19T08:19:01.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1880877606746399082"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "Noce_I_Aeon",
+                      "id": "1812056324567691264"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1880877606746399082",
+                "in_reply_to_user_id": "1812056324567691264",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1880877433475481622"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Noce_I_Aeon 没有"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                    "pinned_tweet_id": "1880249297268273573",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8532,
+                      "following_count": 360,
+                      "tweet_count": 11043,
+                      "listed_count": 25,
+                      "like_count": 6189,
+                      "media_count": 1332
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2024-07-13T09:27:57.000Z",
+                    "description": "天无极曌，意志无垠🗽｜选择即宿命🧬 ｜🌕HyperHumanity｜BeyondPostmodernism| UniversalSynthesis| EndOfIdeology| PostCapitalistFuture| IntellectualRebirth| INFJ&ENTJ| Aeonmaker🌑",
+                    "id": "1812056324567691264",
+                    "name": "王靖尧🪬 Ō・Tenshō Banrei",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1812056505325068288/Cd3EsGzX_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 57,
+                      "following_count": 341,
+                      "tweet_count": 2580,
+                      "listed_count": 0,
+                      "like_count": 35790,
+                      "media_count": 37
+                    },
+                    "username": "Noce_I_Aeon",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1880874317262831956",
+                    "created_at": "2025-01-19T07:19:01.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-01-19T08:19:01.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1880877606746399082"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "Noce_I_Aeon",
+                          "id": "1812056324567691264"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1880877606746399082",
+                    "in_reply_to_user_id": "1812056324567691264",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1880877433475481622"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Noce_I_Aeon 没有"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1812056324567691264",
+                    "conversation_id": "1880874317262831956",
+                    "created_at": "2025-01-19T07:18:19.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-01-19T08:18:19.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1880877433475481622"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1880877433475481622",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1880874317262831956"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 你拿自己试药了？"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1880874317262831956": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T12:33:33Z",
+                    "max_depth": 63,
+                    "posts": [
+                      {
+                        "id": "1880874317262831956",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {
+                              "media_keys": [
+                                "3_1880874302037499904"
+                              ]
+                            },
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1880874317262831956",
+                            "created_at": "2025-01-19T07:05:56.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-01-19T08:05:56.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1880874317262831956"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 2,
+                                  "end": 25,
+                                  "url": "https://t.co/JFERYKPGtQ",
+                                  "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                  "display_url": "pic.x.com/JFERYKPGtQ",
+                                  "media_key": "3_1880874302037499904"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1880874317262831956",
+                            "lang": "ja",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "reply_settings": "everyone",
+                            "text": "危 https://t.co/JFERYKPGtQ"
+                          },
+                          "includes": {
+                            "media": [
+                              {
+                                "height": 2048,
+                                "media_key": "3_1880874302037499904",
+                                "public_metrics": {},
+                                "type": "photo",
+                                "url": "https://pbs.twimg.com/media/Gho1NmAbIAA0jvH.jpg",
+                                "width": 1536
+                              }
+                            ],
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                                "pinned_tweet_id": "1880249297268273573",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8532,
+                                  "following_count": 360,
+                                  "tweet_count": 11042,
+                                  "listed_count": 25,
+                                  "like_count": 6189,
+                                  "media_count": 1332
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": true
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1880874302037499904"
+                                  ]
+                                },
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1880874317262831956",
+                                "created_at": "2025-01-19T07:05:56.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-01-19T08:05:56.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1880874317262831956"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 2,
+                                      "end": 25,
+                                      "url": "https://t.co/JFERYKPGtQ",
+                                      "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                      "display_url": "pic.x.com/JFERYKPGtQ",
+                                      "media_key": "3_1880874302037499904"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1880874317262831956",
+                                "lang": "ja",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "reply_settings": "everyone",
+                                "text": "危 https://t.co/JFERYKPGtQ"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1880874317262831956",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1880912504467189886",
+                "created_at": "2025-01-19T09:37:41.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-01-19T10:37:41.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1880912504467189886"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 34,
+                      "end": 57,
+                      "url": "https://t.co/2old3yUV4T",
+                      "expanded_url": "https://twitter.com/paitangofficial/status/1880874317262831956",
+                      "display_url": "x.com/paitangofficia…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1880912504467189886",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1880874317262831956"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "医生说是我最近洗手洗多了导致的\n\n排除过敏、真菌细菌感染\n\n还真是 https://t.co/2old3yUV4T"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 84,
+                            "end": 98,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "Nootropic/向知性藥",
+                    "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                    "pinned_tweet_id": "1880249297268273573",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8533,
+                      "following_count": 360,
+                      "tweet_count": 11050,
+                      "listed_count": 25,
+                      "like_count": 6191,
+                      "media_count": 1333
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1880912504467189886",
+                    "created_at": "2025-01-19T09:37:41.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-01-19T10:37:41.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1880912504467189886"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 34,
+                          "end": 57,
+                          "url": "https://t.co/2old3yUV4T",
+                          "expanded_url": "https://twitter.com/paitangofficial/status/1880874317262831956",
+                          "display_url": "x.com/paitangofficia…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1880912504467189886",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1880874317262831956"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "医生说是我最近洗手洗多了导致的\n\n排除过敏、真菌细菌感染\n\n还真是 https://t.co/2old3yUV4T"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1880874302037499904"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1880874317262831956",
+                    "created_at": "2025-01-19T07:05:56.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-01-19T08:05:56.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1880874317262831956"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 2,
+                          "end": 25,
+                          "url": "https://t.co/JFERYKPGtQ",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                          "display_url": "pic.x.com/JFERYKPGtQ",
+                          "media_key": "3_1880874302037499904"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1880874317262831956",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 10,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 398
+                    },
+                    "reply_settings": "everyone",
+                    "text": "危 https://t.co/JFERYKPGtQ"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1880874317262831956": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T12:31:27Z",
+                    "max_depth": 1,
+                    "posts": [
+                      {
+                        "id": "1880874317262831956",
+                        "source": "local_json",
+                        "payload": {
+                          "data": {
+                            "article": {},
+                            "attachments": {
+                              "media_keys": [
+                                "3_1880874302037499904"
+                              ]
+                            },
+                            "author_id": "1272405078683430913",
+                            "conversation_id": "1880874317262831956",
+                            "created_at": "2025-01-19T07:05:56.000Z",
+                            "edit_controls": {
+                              "edits_remaining": 5,
+                              "is_edit_eligible": true,
+                              "editable_until": "2025-01-19T08:05:56.000Z"
+                            },
+                            "edit_history_tweet_ids": [
+                              "1880874317262831956"
+                            ],
+                            "entities": {
+                              "urls": [
+                                {
+                                  "start": 2,
+                                  "end": 25,
+                                  "url": "https://t.co/JFERYKPGtQ",
+                                  "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                  "display_url": "pic.x.com/JFERYKPGtQ",
+                                  "media_key": "3_1880874302037499904"
+                                }
+                              ]
+                            },
+                            "geo": {},
+                            "id": "1880874317262831956",
+                            "lang": "ja",
+                            "note_tweet": {
+                              "entities": {}
+                            },
+                            "possibly_sensitive": false,
+                            "public_metrics": {
+                              "retweet_count": 0,
+                              "reply_count": 0,
+                              "like_count": 0,
+                              "quote_count": 0,
+                              "bookmark_count": 0,
+                              "impression_count": 0
+                            },
+                            "reply_settings": "everyone",
+                            "text": "危 https://t.co/JFERYKPGtQ"
+                          },
+                          "includes": {
+                            "media": [
+                              {
+                                "height": 2048,
+                                "media_key": "3_1880874302037499904",
+                                "public_metrics": {},
+                                "type": "photo",
+                                "url": "https://pbs.twimg.com/media/Gho1NmAbIAA0jvH.jpg",
+                                "width": 1536
+                              }
+                            ],
+                            "users": [
+                              {
+                                "created_at": "2020-06-15T05:46:41.000Z",
+                                "description": "合法过检利他林｜您的抑郁症痊愈｜杀死失眠｜無限進步 Don’t Die｜互助论支持‼️欢迎互惠互利、资源交换｜X第二大💊商｜ADHD/ASD贴贴大欢迎～ ｜TG✈️ ：@paitangcuzhi2加速回復｜ENG OK👌",
+                                "entities": {
+                                  "url": {
+                                    "urls": [
+                                      {
+                                        "start": 0,
+                                        "end": 23,
+                                        "url": "https://t.co/r6ojtqNEYk",
+                                        "expanded_url": "https://t.me/paitangcuzhi",
+                                        "display_url": "t.me/paitangcuzhi"
+                                      }
+                                    ]
+                                  },
+                                  "description": {
+                                    "mentions": [
+                                      {
+                                        "start": 84,
+                                        "end": 98,
+                                        "username": "paitangcuzhi2"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "id": "1272405078683430913",
+                                "location": "Nootropic/向知性藥",
+                                "name": "☯️🧬無極生物科技｜利他林 莫达非尼 专注达",
+                                "pinned_tweet_id": "1880249297268273573",
+                                "profile_image_url": "https://pbs.twimg.com/profile_images/1880246510853722112/ccqRc5aW_normal.jpg",
+                                "protected": false,
+                                "public_metrics": {
+                                  "followers_count": 8532,
+                                  "following_count": 360,
+                                  "tweet_count": 11042,
+                                  "listed_count": 25,
+                                  "like_count": 6189,
+                                  "media_count": 1332
+                                },
+                                "url": "https://t.co/r6ojtqNEYk",
+                                "username": "PaitangOfficial",
+                                "verified": true
+                              }
+                            ],
+                            "tweets": [
+                              {
+                                "article": {},
+                                "attachments": {
+                                  "media_keys": [
+                                    "3_1880874302037499904"
+                                  ]
+                                },
+                                "author_id": "1272405078683430913",
+                                "conversation_id": "1880874317262831956",
+                                "created_at": "2025-01-19T07:05:56.000Z",
+                                "edit_controls": {
+                                  "edits_remaining": 5,
+                                  "is_edit_eligible": true,
+                                  "editable_until": "2025-01-19T08:05:56.000Z"
+                                },
+                                "edit_history_tweet_ids": [
+                                  "1880874317262831956"
+                                ],
+                                "entities": {
+                                  "urls": [
+                                    {
+                                      "start": 2,
+                                      "end": 25,
+                                      "url": "https://t.co/JFERYKPGtQ",
+                                      "expanded_url": "https://x.com/PaitangOfficial/status/1880874317262831956/photo/1",
+                                      "display_url": "pic.x.com/JFERYKPGtQ",
+                                      "media_key": "3_1880874302037499904"
+                                    }
+                                  ]
+                                },
+                                "geo": {},
+                                "id": "1880874317262831956",
+                                "lang": "ja",
+                                "note_tweet": {
+                                  "entities": {}
+                                },
+                                "possibly_sensitive": false,
+                                "public_metrics": {
+                                  "retweet_count": 0,
+                                  "reply_count": 0,
+                                  "like_count": 0,
+                                  "quote_count": 0,
+                                  "bookmark_count": 0,
+                                  "impression_count": 0
+                                },
+                                "reply_settings": "everyone",
+                                "text": "危 https://t.co/JFERYKPGtQ"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1880912590706233408",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1880912590706233408]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1880912590706233408]. Wayback fallback: Wayback fallback did not find archived JSON for tweet id 1880912590706233408."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1880912590706233408"
+        }
+      }
+    }
+  }
+}

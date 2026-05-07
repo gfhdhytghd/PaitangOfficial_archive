@@ -1,0 +1,504 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1817228806769553823",
+    "created_at": "2024-07-27T16:01:24.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": true,
+      "editable_until": "2024-07-27T17:01:24.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1817228806769553823"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "start": 15,
+          "end": 38,
+          "url": "https://t.co/eNmbM8rnCL",
+          "expanded_url": "https://twitter.com/elonmusk/status/1817224599467147384",
+          "display_url": "x.com/elonmusk/statu…"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1817228806769553823",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "quoted",
+        "id": "1817224599467147384"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "SAVE OUR KIDS！ https://t.co/eNmbM8rnCL"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1815693208657301643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7991,
+          "following_count": 355,
+          "tweet_count": 8917,
+          "listed_count": 24,
+          "like_count": 5364
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2009-06-02T20:12:29.000Z",
+        "description": "",
+        "id": "44196397",
+        "name": "Elon Musk",
+        "pinned_tweet_id": "1817095034220449992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1815749056821346304/jS8I28PL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191208160,
+          "following_count": 671,
+          "tweet_count": 48071,
+          "listed_count": 150611,
+          "like_count": 63208
+        },
+        "username": "elonmusk",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1817228806769553823",
+        "created_at": "2024-07-27T16:01:24.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-27T17:01:24.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1817228806769553823"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 15,
+              "end": 38,
+              "url": "https://t.co/eNmbM8rnCL",
+              "expanded_url": "https://twitter.com/elonmusk/status/1817224599467147384",
+              "display_url": "x.com/elonmusk/statu…"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1817228806769553823",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1817224599467147384"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "SAVE OUR KIDS！ https://t.co/eNmbM8rnCL"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "7_1817009176070991873"
+          ],
+          "media_source_tweet_id": [
+            "1817009237194616895"
+          ]
+        },
+        "author_id": "44196397",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696848252391426",
+              "name": "Financial Services Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks "
+            }
+          },
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557697333571112960",
+              "name": "Technology Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+            }
+          },
+          {
+            "domain": {
+              "id": "10",
+              "name": "Person",
+              "description": "Named people in the world like Nelson Mandela"
+            },
+            "entity": {
+              "id": "808713037230157824",
+              "name": "Elon Musk",
+              "description": "Elon Musk"
+            }
+          },
+          {
+            "domain": {
+              "id": "65",
+              "name": "Interests and Hobbies Vertical",
+              "description": "Top level interests and hobbies groupings, like Food or Travel"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "id": "66",
+              "name": "Interests and Hobbies Category",
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+            },
+            "entity": {
+              "id": "857878777191211008",
+              "name": "Leadership",
+              "description": "Leadership"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "808713037230157824",
+              "name": "Elon Musk",
+              "description": "Elon Musk"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1091420346660470784",
+              "name": "Tech personalities",
+              "description": "Tech Professionals"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "1166406108623163392",
+              "name": "Business personalities"
+            }
+          }
+        ],
+        "conversation_id": "1817224599467147384",
+        "created_at": "2024-07-27T15:44:41.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-27T16:44:41.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1817224599467147384"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 16,
+              "end": 39,
+              "url": "https://t.co/1obaIHBv0A",
+              "expanded_url": "https://twitter.com/simonateba/status/1817009237194616895/video/1",
+              "display_url": "pic.twitter.com/1obaIHBv0A",
+              "media_key": "7_1817009176070991873"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1817224599467147384",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 9083,
+          "reply_count": 3628,
+          "like_count": 49142,
+          "quote_count": 693,
+          "bookmark_count": 2242,
+          "impression_count": 1487166
+        },
+        "reply_settings": "everyone",
+        "text": "Save our kids!\n https://t.co/1obaIHBv0A"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1817224599467147384": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:14:23Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1817224599467147384",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "text": "Save our kids!\n https://t.co/1obaIHBv0A",
+                "attachments": {
+                  "media_source_tweet_id": [
+                    "1817009237194616895"
+                  ],
+                  "media_keys": [
+                    "7_1817009176070991873"
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 130697,
+                  "reply_count": 25258,
+                  "like_count": 789950,
+                  "quote_count": 8298,
+                  "bookmark_count": 38489,
+                  "impression_count": 95006094
+                },
+                "created_at": "2024-07-27T15:44:41.000Z",
+                "id": "1817224599467147384",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 16,
+                      "end": 39,
+                      "url": "https://t.co/1obaIHBv0A",
+                      "expanded_url": "https://x.com/simonateba/status/1817009237194616895/video/1",
+                      "display_url": "pic.x.com/1obaIHBv0A",
+                      "media_key": "7_1817009176070991873"
+                    }
+                  ]
+                },
+                "conversation_id": "1817224599467147384",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696848252391426",
+                      "name": "Financial Services Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks "
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557697333571112960",
+                      "name": "Technology Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "10",
+                      "name": "Person",
+                      "description": "Named people in the world like Nelson Mandela"
+                    },
+                    "entity": {
+                      "id": "808713037230157824",
+                      "name": "Elon Musk",
+                      "description": "Elon Musk"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "65",
+                      "name": "Interests and Hobbies Vertical",
+                      "description": "Top level interests and hobbies groupings, like Food or Travel"
+                    },
+                    "entity": {
+                      "id": "781974596148793345",
+                      "name": "Business & finance"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "66",
+                      "name": "Interests and Hobbies Category",
+                      "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations"
+                    },
+                    "entity": {
+                      "id": "857878777191211008",
+                      "name": "Leadership",
+                      "description": "Leadership"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "808713037230157824",
+                      "name": "Elon Musk",
+                      "description": "Elon Musk"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1091420346660470784",
+                      "name": "Tech personalities",
+                      "description": "Tech Professionals"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "1166406108623163392",
+                      "name": "Business personalities"
+                    }
+                  }
+                ],
+                "edit_history_tweet_ids": [
+                  "1817224599467147384"
+                ],
+                "possibly_sensitive": false,
+                "reply_settings": "everyone",
+                "lang": "en",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-27T16:44:41.000Z"
+                },
+                "author_id": "44196397"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "public_metrics": {
+                      "view_count": 34243140
+                    },
+                    "width": 1280,
+                    "type": "video",
+                    "media_key": "7_1817009176070991873",
+                    "height": 720,
+                    "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1817009176070991873/pu/img/LPbQ_Y4JbkFVLplz.jpg",
+                    "variants": [
+                      {
+                        "bit_rate": 256000,
+                        "content_type": "video/mp4",
+                        "url": "https://video.twimg.com/ext_tw_video/1817009176070991873/pu/vid/avc1/480x270/mTxJrlr633ip7acj.mp4?tag=12"
+                      },
+                      {
+                        "bit_rate": 832000,
+                        "content_type": "video/mp4",
+                        "url": "https://video.twimg.com/ext_tw_video/1817009176070991873/pu/vid/avc1/640x360/_uGCv3scd_DPjReu.mp4?tag=12"
+                      },
+                      {
+                        "bit_rate": 2176000,
+                        "content_type": "video/mp4",
+                        "url": "https://video.twimg.com/ext_tw_video/1817009176070991873/pu/vid/avc1/1280x720/Y-MnsIdPxJC5HNHY.mp4?tag=12"
+                      },
+                      {
+                        "content_type": "application/x-mpegURL",
+                        "url": "https://video.twimg.com/ext_tw_video/1817009176070991873/pu/pl/Eh0u_4UFzPVHHWvF.m3u8?tag=12&v=0cc"
+                      }
+                    ]
+                  }
+                ],
+                "users": [
+                  {
+                    "public_metrics": {
+                      "followers_count": 239989656,
+                      "following_count": 1325,
+                      "tweet_count": 102221,
+                      "listed_count": 168784,
+                      "like_count": 226098,
+                      "media_count": 4482
+                    },
+                    "verified": false,
+                    "created_at": "2009-06-02T20:12:29.000Z",
+                    "description": "https://t.co/dDtDyVssfm",
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/dDtDyVssfm",
+                            "expanded_url": "http://Terafab.ai",
+                            "display_url": "Terafab.ai"
+                          }
+                        ]
+                      }
+                    },
+                    "name": "Elon Musk",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2035314704307081216/71U1ftM3_normal.jpg",
+                    "protected": false,
+                    "id": "44196397",
+                    "username": "elonmusk"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

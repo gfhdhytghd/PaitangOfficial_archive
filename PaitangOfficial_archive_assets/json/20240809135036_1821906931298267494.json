@@ -1,0 +1,603 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1821904858628436422",
+    "created_at": "2024-08-09T13:50:36.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-09T14:50:36.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1821906931298267494"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "xiaosansanmiao",
+          "id": "1787145453769011201"
+        }
+      ],
+      "urls": [
+        {
+          "start": 16,
+          "end": 39,
+          "url": "https://t.co/yIrvBfBL1g",
+          "expanded_url": "https://x.com/m4frr/status/1512472499275145217?s=46",
+          "display_url": "x.com/m4frr/status/1…"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1821906931298267494",
+    "in_reply_to_user_id": "1787145453769011201",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "type": "quoted",
+        "id": "1512472499275145217"
+      },
+      {
+        "type": "replied_to",
+        "id": "1821906228311970002"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaosansanmiao https://t.co/yIrvBfBL1g"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🈹中国精神病人",
+        "pinned_tweet_id": "1821780348117905811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821803757698506752/DGJqi5ZB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8062,
+          "following_count": 360,
+          "tweet_count": 9067,
+          "listed_count": 24,
+          "like_count": 5385
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-05T15:41:21.000Z",
+        "description": "懒得喷。。。不是黄推哈不捞钱",
+        "id": "1787145453769011201",
+        "location": "无政府主义",
+        "name": "33不是三三",
+        "pinned_tweet_id": "1818943232954585098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821219150146236419/PxE4ac8x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 270,
+          "tweet_count": 1020,
+          "listed_count": 0,
+          "like_count": 4606
+        },
+        "username": "xiaosansanmiao",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1821904858628436422",
+        "created_at": "2024-08-09T13:50:36.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-09T14:50:36.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1821906931298267494"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "xiaosansanmiao",
+              "id": "1787145453769011201"
+            }
+          ],
+          "urls": [
+            {
+              "start": 16,
+              "end": 39,
+              "url": "https://t.co/yIrvBfBL1g",
+              "expanded_url": "https://x.com/m4frr/status/1512472499275145217?s=46",
+              "display_url": "x.com/m4frr/status/1…"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1821906931298267494",
+        "in_reply_to_user_id": "1787145453769011201",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1512472499275145217"
+          },
+          {
+            "type": "replied_to",
+            "id": "1821906228311970002"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaosansanmiao https://t.co/yIrvBfBL1g"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1787145453769011201",
+        "conversation_id": "1821904858628436422",
+        "created_at": "2024-08-09T13:47:48.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-09T14:47:48.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1821906228311970002"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1821906228311970002",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1821905180675260426"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 可以可以"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "value": "1512472499275145217",
+      "detail": "Could not find tweet with referenced_tweets.id: [1512472499275145217].",
+      "title": "Not Found Error",
+      "resource_type": "tweet",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1512472499275145217",
+      "type": "https://api.twitter.com/2/problems/resource-not-found"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1821905180675260426": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:12:11Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1821905180675260426",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1821904858628436422",
+                "created_at": "2024-08-09T13:43:39.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-09T14:43:39.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1821905180675260426"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "xiaosansanmiao",
+                      "id": "1787145453769011201"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1821905180675260426",
+                "in_reply_to_user_id": "1787145453769011201",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1821904858628436422"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@xiaosansanmiao 天上太阳红呀红彤彤唉！"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🈹中国精神病人",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1821803757698506752/DGJqi5ZB_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8062,
+                      "following_count": 360,
+                      "tweet_count": 9066,
+                      "listed_count": 24,
+                      "like_count": 5385
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-05-05T15:41:21.000Z",
+                    "description": "懒得喷。。。不是黄推哈不捞钱",
+                    "id": "1787145453769011201",
+                    "location": "无政府主义",
+                    "name": "33不是三三",
+                    "pinned_tweet_id": "1818943232954585098",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1821219150146236419/PxE4ac8x_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 266,
+                      "following_count": 270,
+                      "tweet_count": 1015,
+                      "listed_count": 0,
+                      "like_count": 4592
+                    },
+                    "username": "xiaosansanmiao",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1821904858628436422",
+                    "created_at": "2024-08-09T13:43:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-09T14:43:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1821905180675260426"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "xiaosansanmiao",
+                          "id": "1787145453769011201"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1821905180675260426",
+                    "in_reply_to_user_id": "1787145453769011201",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1821904858628436422"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@xiaosansanmiao 天上太阳红呀红彤彤唉！"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1821904767595245571"
+                      ]
+                    },
+                    "author_id": "1787145453769011201",
+                    "conversation_id": "1821904858628436422",
+                    "created_at": "2024-08-09T13:42:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-09T14:42:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1821904858628436422"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 5,
+                          "end": 28,
+                          "url": "https://t.co/rQH0cCYub7",
+                          "expanded_url": "https://twitter.com/xiaosansanmiao/status/1821904858628436422/photo/1",
+                          "display_url": "pic.x.com/rqh0ccyub7",
+                          "media_key": "3_1821904767595245571"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1821904858628436422",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 1
+                    },
+                    "reply_settings": "everyone",
+                    "text": "可以可以 https://t.co/rQH0cCYub7"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1821904858628436422",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1821904858628436422",
+                "created_at": "2024-08-09T13:43:39.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-09T14:43:39.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1821905180675260426"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "xiaosansanmiao",
+                      "id": "1787145453769011201"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1821905180675260426",
+                "in_reply_to_user_id": "1787145453769011201",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1821904858628436422"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@xiaosansanmiao 天上太阳红呀红彤彤唉！"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🈹中国精神病人",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1821803757698506752/DGJqi5ZB_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8062,
+                      "following_count": 360,
+                      "tweet_count": 9066,
+                      "listed_count": 24,
+                      "like_count": 5385
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-05-05T15:41:21.000Z",
+                    "description": "懒得喷。。。不是黄推哈不捞钱",
+                    "id": "1787145453769011201",
+                    "location": "无政府主义",
+                    "name": "33不是三三",
+                    "pinned_tweet_id": "1818943232954585098",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1821219150146236419/PxE4ac8x_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 266,
+                      "following_count": 270,
+                      "tweet_count": 1015,
+                      "listed_count": 0,
+                      "like_count": 4592
+                    },
+                    "username": "xiaosansanmiao",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1821904858628436422",
+                    "created_at": "2024-08-09T13:43:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-09T14:43:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1821905180675260426"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "xiaosansanmiao",
+                          "id": "1787145453769011201"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1821905180675260426",
+                    "in_reply_to_user_id": "1787145453769011201",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1821904858628436422"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@xiaosansanmiao 天上太阳红呀红彤彤唉！"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1821904767595245571"
+                      ]
+                    },
+                    "author_id": "1787145453769011201",
+                    "conversation_id": "1821904858628436422",
+                    "created_at": "2024-08-09T13:42:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-09T14:42:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1821904858628436422"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 5,
+                          "end": 28,
+                          "url": "https://t.co/rQH0cCYub7",
+                          "expanded_url": "https://twitter.com/xiaosansanmiao/status/1821904858628436422/photo/1",
+                          "display_url": "pic.x.com/rqh0ccyub7",
+                          "media_key": "3_1821904767595245571"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1821904858628436422",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 1
+                    },
+                    "reply_settings": "everyone",
+                    "text": "可以可以 https://t.co/rQH0cCYub7"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

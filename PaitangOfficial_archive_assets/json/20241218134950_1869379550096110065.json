@@ -1,0 +1,382 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1869041988194148375",
+    "created_at": "2024-12-18T13:49:50.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-18T14:49:50.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1869379550096110065"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "zhao_flowers13",
+          "id": "1818255225054240768"
+        },
+        {
+          "start": 16,
+          "end": 30,
+          "username": "benpaoping666",
+          "id": "1845000472832376835"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1869379550096110065",
+    "in_reply_to_user_id": "1818255225054240768",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1869217542373626311"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhao_flowers13 @benpaoping666 👀？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "鉴证圈最会药理的 药圈最会冲塔的 ADHD+轻躁狂 “能救一个是一个” 本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 56,
+                "end": 70,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8419,
+          "following_count": 347,
+          "tweet_count": 10392,
+          "listed_count": 25,
+          "like_count": 5742,
+          "media_count": 1232
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2024-07-30T12:01:07.000Z",
+        "description": "前世@glassflowers13 ｜15岁 自卑猫｜双相 受虐｜间断割手｜喜欢可爱小女孩｜小猫@KawaiiCheshire_ ｜丰原@Yomigaeri510478 芝士 @ShiTiao80173 六花@zhao_mama 流体性别ftm｜女宝互fo｜抽象超现实核艺术家｜政治中立🏳️已老实🇨🇳爱国🙏✝️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/gjSYyZxKZ8",
+                "expanded_url": "https://t.me/+xyTz-Pg4-hA5MTY1",
+                "display_url": "t.me/+xyTz-Pg4-hA5M…"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 2,
+                "end": 17,
+                "username": "glassflowers13"
+              },
+              {
+                "start": 48,
+                "end": 64,
+                "username": "KawaiiCheshire_"
+              },
+              {
+                "start": 68,
+                "end": 84,
+                "username": "Yomigaeri510478"
+              },
+              {
+                "start": 88,
+                "end": 101,
+                "username": "ShiTiao80173"
+              },
+              {
+                "start": 104,
+                "end": 114,
+                "username": "zhao_mama"
+              }
+            ]
+          }
+        },
+        "id": "1818255225054240768",
+        "location": "Hong Kong",
+        "name": "༺ 坂下るり花༻ இωஇ🇨🇳🇺🇸🇯🇵",
+        "pinned_tweet_id": "1818511069968843266",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1849827187488325632/0n3UlgDi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2502,
+          "following_count": 2199,
+          "tweet_count": 2825,
+          "listed_count": 2,
+          "like_count": 5715,
+          "media_count": 519
+        },
+        "url": "https://t.co/gjSYyZxKZ8",
+        "username": "zhao_flowers13",
+        "verified": true
+      },
+      {
+        "created_at": "2024-10-12T07:16:50.000Z",
+        "description": "此号发图，发点情感，讲点段子，欢迎投稿欢迎关注我哦，杭州人",
+        "id": "1845000472832376835",
+        "name": "奔跑的萍萍",
+        "pinned_tweet_id": "1854893519447769121",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1845015209628532740/oXBljsoJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17415,
+          "following_count": 6,
+          "tweet_count": 182,
+          "listed_count": 11,
+          "like_count": 891,
+          "media_count": 23
+        },
+        "username": "benpaoping666",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1869041988194148375",
+        "created_at": "2024-12-18T13:49:50.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-18T14:49:50.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1869379550096110065"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "zhao_flowers13",
+              "id": "1818255225054240768"
+            },
+            {
+              "start": 16,
+              "end": 30,
+              "username": "benpaoping666",
+              "id": "1845000472832376835"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1869379550096110065",
+        "in_reply_to_user_id": "1818255225054240768",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1869217542373626311"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhao_flowers13 @benpaoping666 👀？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1818255225054240768",
+        "conversation_id": "1869041988194148375",
+        "created_at": "2024-12-18T03:06:05.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-18T04:06:05.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1869217542373626311"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "benpaoping666",
+              "id": "1845000472832376835"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1869217542373626311",
+        "in_reply_to_user_id": "1845000472832376835",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 15,
+          "quote_count": 0,
+          "bookmark_count": 1,
+          "impression_count": 8836
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1869041988194148375"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@benpaoping666 体育课真空被老师看见了🤔👊😺👊，毕业之后才跟我说🤕✝️"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1869041988194148375": {
+        "version": 1,
+        "fetched_at": "2026-05-07T15:37:29Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1869041988194148375",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "lang": "zh",
+                "author_id": "1845000472832376835",
+                "id": "1869041988194148375",
+                "public_metrics": {
+                  "retweet_count": 691,
+                  "reply_count": 2919,
+                  "like_count": 13766,
+                  "quote_count": 92,
+                  "bookmark_count": 3055,
+                  "impression_count": 9343057
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-12-17T16:28:29.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1869041988194148375"
+                ],
+                "reply_settings": "everyone",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 18,
+                      "end": 41,
+                      "url": "https://t.co/Symdg07NJE",
+                      "expanded_url": "https://x.com/benpaoping666/status/1869041988194148375/photo/1",
+                      "display_url": "pic.x.com/Symdg07NJE",
+                      "media_key": "3_1869041981751771136"
+                    }
+                  ]
+                },
+                "possibly_sensitive": false,
+                "conversation_id": "1869041988194148375",
+                "text": "反正这里谁也不认识谁，就当做娱乐了 https://t.co/Symdg07NJE",
+                "attachments": {
+                  "media_keys": [
+                    "3_1869041981751771136"
+                  ]
+                },
+                "created_at": "2024-12-17T15:28:29.000Z"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1351,
+                    "media_key": "3_1869041981751771136",
+                    "width": 1079,
+                    "url": "https://pbs.twimg.com/media/GfArx6CbQAAaZFg.jpg",
+                    "type": "photo"
+                  }
+                ],
+                "users": [
+                  {
+                    "protected": false,
+                    "name": "奔跑的萍萍",
+                    "description": "此号发图，发点情感，讲点段子，欢迎投稿欢迎关注我哦，杭州人，大号 @Xiaoyumama9968",
+                    "username": "benpaoping666",
+                    "verified": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1845015209628532740/oXBljsoJ_normal.jpg",
+                    "public_metrics": {
+                      "followers_count": 45881,
+                      "following_count": 5,
+                      "tweet_count": 1311,
+                      "listed_count": 87,
+                      "like_count": 6182,
+                      "media_count": 754
+                    },
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 33,
+                            "end": 48,
+                            "username": "Xiaoyumama9968"
+                          }
+                        ]
+                      }
+                    },
+                    "created_at": "2024-10-12T07:16:50.000Z",
+                    "id": "1845000472832376835"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

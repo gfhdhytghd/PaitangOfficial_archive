@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1829513821901430897",
+    "created_at": "2024-08-31T22:38:51.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-31T23:38:51.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1830012404878430428"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "icecream80141",
+          "id": "1704167611477417984"
+        },
+        {
+          "start": 15,
+          "end": 29,
+          "username": "Fkmaomaochong",
+          "id": "1790831068729229312"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1830012404878430428",
+    "in_reply_to_user_id": "1704167611477417984",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1829967109868450034"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@icecream80141 @Fkmaomaochong ？变态"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8099,
+          "following_count": 396,
+          "tweet_count": 9387,
+          "listed_count": 24,
+          "like_count": 5461
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-09-19T16:17:05.000Z",
+        "description": "渴了就喝水，别掰我的腿",
+        "id": "1704167611477417984",
+        "location": "在你心里",
+        "name": "甜甜冰淇淋",
+        "pinned_tweet_id": "1819460784424210537",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1808954719890780162/GRYzgM62_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 285,
+          "following_count": 65,
+          "tweet_count": 680,
+          "listed_count": 1,
+          "like_count": 793
+        },
+        "username": "icecream80141",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-15T19:47:54.000Z",
+        "description": "🦈的爱人 @qing2202",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/ut1t1xDksE",
+                "expanded_url": "https://xyz.damo3.site/#/register?code=TNgWSGKQ",
+                "display_url": "xyz.damo3.site/#/register?cod…"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 5,
+                "end": 14,
+                "username": "qing2202"
+              }
+            ]
+          }
+        },
+        "id": "1790831068729229312",
+        "location": "极乐世界",
+        "name": "绒松松",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1793329315767037952/1_2IYQBJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3413,
+          "following_count": 60,
+          "tweet_count": 1266,
+          "listed_count": 6,
+          "like_count": 10251
+        },
+        "url": "https://t.co/ut1t1xDksE",
+        "username": "Fkmaomaochong",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1829513821901430897",
+        "created_at": "2024-08-31T22:38:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-31T23:38:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1830012404878430428"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "icecream80141",
+              "id": "1704167611477417984"
+            },
+            {
+              "start": 15,
+              "end": 29,
+              "username": "Fkmaomaochong",
+              "id": "1790831068729229312"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1830012404878430428",
+        "in_reply_to_user_id": "1704167611477417984",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1829967109868450034"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@icecream80141 @Fkmaomaochong ？变态"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1704167611477417984",
+        "conversation_id": "1829513821901430897",
+        "created_at": "2024-08-31T19:38:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-31T20:38:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1829967109868450034"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "Fkmaomaochong",
+              "id": "1790831068729229312"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1829967109868450034",
+        "in_reply_to_user_id": "1790831068729229312",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1829513821901430897"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fkmaomaochong 我第一眼看成了擦几把的粉…我寻思什么几把要擦粉"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1829513821901430897": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:06:02Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1829513821901430897",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-30T14:37:40.000Z"
+                },
+                "author_id": "1790831068729229312",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 88,
+                  "like_count": 132,
+                  "quote_count": 3,
+                  "bookmark_count": 5,
+                  "impression_count": 63497
+                },
+                "text": "不是\n这几把粉为什么这么贵？？？？ https://t.co/Jg0lAFLdCe",
+                "possibly_sensitive": false,
+                "reply_settings": "everyone",
+                "created_at": "2024-08-30T13:37:40.000Z",
+                "edit_history_tweet_ids": [
+                  "1829513821901430897"
+                ],
+                "id": "1829513821901430897",
+                "attachments": {
+                  "media_keys": [
+                    "3_1829513814435364864"
+                  ]
+                },
+                "conversation_id": "1829513821901430897",
+                "lang": "zh",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 18,
+                      "end": 41,
+                      "url": "https://t.co/Jg0lAFLdCe",
+                      "expanded_url": "https://x.com/Fkmaomaochong/status/1829513821901430897/photo/1",
+                      "display_url": "pic.x.com/Jg0lAFLdCe",
+                      "media_key": "3_1829513814435364864"
+                    }
+                  ]
+                }
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2556,
+                    "url": "https://pbs.twimg.com/media/GWO9Hv0XAAAb0yQ.jpg",
+                    "media_key": "3_1829513814435364864",
+                    "width": 1179,
+                    "type": "photo"
+                  }
+                ],
+                "users": [
+                  {
+                    "name": "绒松松‎ •᷄ࡇ•᷅ ಣ",
+                    "protected": false,
+                    "verified": false,
+                    "created_at": "2024-05-15T19:47:54.000Z",
+                    "id": "1790831068729229312",
+                    "location": "极乐世界",
+                    "public_metrics": {
+                      "followers_count": 35874,
+                      "following_count": 20,
+                      "tweet_count": 20499,
+                      "listed_count": 42,
+                      "like_count": 23895,
+                      "media_count": 245
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1903870962488987648/xXMjf-aw_normal.jpg",
+                    "description": "无",
+                    "username": "Fkmaomaochong"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

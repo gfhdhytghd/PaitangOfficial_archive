@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1840264214851567828",
+    "created_at": "2024-09-29T05:58:09.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-29T06:58:09.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1840269814658416816"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "han_zi53015",
+          "id": "1756228033558843392"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1840269814658416816",
+    "in_reply_to_user_id": "1756228033558843392",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1840268681248456775"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@han_zi53015 不可以涩涩（划掉）"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1839193479433617861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8186,
+          "following_count": 410,
+          "tweet_count": 9633,
+          "listed_count": 25,
+          "like_count": 5518
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-10T08:06:25.000Z",
+        "description": "祝你早安午安和晚安",
+        "id": "1756228033558843392",
+        "name": "星语",
+        "pinned_tweet_id": "1840264214851567828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 291,
+          "following_count": 322,
+          "tweet_count": 4399,
+          "listed_count": 0,
+          "like_count": 19936
+        },
+        "username": "han_zi53015",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1840264214851567828",
+        "created_at": "2024-09-29T05:58:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-29T06:58:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1840269814658416816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "han_zi53015",
+              "id": "1756228033558843392"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1840269814658416816",
+        "in_reply_to_user_id": "1756228033558843392",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1840268681248456775"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@han_zi53015 不可以涩涩（划掉）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1756228033558843392",
+        "conversation_id": "1840264214851567828",
+        "created_at": "2024-09-29T05:53:38.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-29T06:53:38.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1840268681248456775"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1840268681248456775",
+        "in_reply_to_user_id": "1756228033558843392",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1840264214851567828"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "但是有好处也有不好的地方🤔（确信）"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1840264214851567828": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:01:51Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1840264214851567828",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1840264214851567828",
+                "created_at": "2024-09-29T05:47:25.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-09-29T06:47:25.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1840267114323599774"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "han_zi53015",
+                      "id": "1756228033558843392"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1840267114323599774",
+                "in_reply_to_user_id": "1756228033558843392",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1840264214851567828"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@han_zi53015 可以抱抱"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1839193479433617861",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8186,
+                      "following_count": 410,
+                      "tweet_count": 9630,
+                      "listed_count": 25,
+                      "like_count": 5518
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-02-10T08:06:25.000Z",
+                    "description": "祝你早安午安和晚安",
+                    "id": "1756228033558843392",
+                    "name": "星语",
+                    "pinned_tweet_id": "1840264214851567828",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 291,
+                      "following_count": 322,
+                      "tweet_count": 4392,
+                      "listed_count": 0,
+                      "like_count": 19935
+                    },
+                    "username": "han_zi53015",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1840264214851567828",
+                    "created_at": "2024-09-29T05:47:25.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-09-29T06:47:25.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1840267114323599774"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "han_zi53015",
+                          "id": "1756228033558843392"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1840267114323599774",
+                    "in_reply_to_user_id": "1756228033558843392",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1840264214851567828"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@han_zi53015 可以抱抱"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1756228033558843392",
+                    "conversation_id": "1840264214851567828",
+                    "created_at": "2024-09-29T05:35:53.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-09-29T06:35:53.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1840264214851567828"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1840264214851567828",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 5,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 36
+                    },
+                    "reply_settings": "everyone",
+                    "text": "和我做朋友有什么好处😈"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

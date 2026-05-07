@@ -1,0 +1,395 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1797167048637772002",
+    "created_at": "2024-06-02T08:27:02.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-02T09:27:02.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1797183128122876001"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "psyofsouthwest",
+          "id": "385760660"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1797183128122876001",
+    "in_reply_to_user_id": "385760660",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1797181836596068473"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@psyofsouthwest 显微镜"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1795817918145638508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7186,
+          "following_count": 323,
+          "tweet_count": 7933,
+          "listed_count": 24,
+          "like_count": 5130
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "星空合眾国应急管理部服务号\n\n不定期发布自杀干预的内容，联系可发送邮件至：psyofsouthwest@proton.me",
+        "id": "385760660",
+        "location": "赫歇城中区圣武巷33号",
+        "name": "西南偏南",
+        "pinned_tweet_id": "1752219810216222766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1736910176631033856/f8tLJ3cF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1013,
+          "following_count": 2164,
+          "tweet_count": 5990,
+          "listed_count": 4,
+          "like_count": 11436
+        },
+        "username": "psyofsouthwest",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1797167048637772002",
+        "created_at": "2024-06-02T08:27:02.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-02T09:27:02.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1797183128122876001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "psyofsouthwest",
+              "id": "385760660"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1797183128122876001",
+        "in_reply_to_user_id": "385760660",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1797181836596068473"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@psyofsouthwest 显微镜"
+      },
+      {
+        "attachments": {},
+        "author_id": "385760660",
+        "conversation_id": "1797167048637772002",
+        "created_at": "2024-06-02T08:21:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-02T09:21:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1797181836596068473"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1797181836596068473",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1797167048637772002"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 你鞋带开了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1797167048637772002": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:30:32Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1797167048637772002",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1797167762751545345"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1797167048637772002",
+                "created_at": "2024-06-02T07:26:03.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-02T08:26:03.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1797167779965014388"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/EFWI4f3r6m",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1797167779965014388/photo/1",
+                      "display_url": "pic.twitter.com/EFWI4f3r6m",
+                      "media_key": "3_1797167762751545345"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1797167779965014388",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zxx",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1797167048637772002"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "https://t.co/EFWI4f3r6m"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 822,
+                    "media_key": "3_1797167762751545345",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GPDSjvSW4AE23oP.jpg",
+                    "width": 1050
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1795817918145638508",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7185,
+                      "following_count": 323,
+                      "tweet_count": 7924,
+                      "listed_count": 24,
+                      "like_count": 5129
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1797167762751545345"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1797167048637772002",
+                    "created_at": "2024-06-02T07:26:03.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-02T08:26:03.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1797167779965014388"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/EFWI4f3r6m",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1797167779965014388/photo/1",
+                          "display_url": "pic.twitter.com/EFWI4f3r6m",
+                          "media_key": "3_1797167762751545345"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1797167779965014388",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zxx",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1797167048637772002"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/EFWI4f3r6m"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1797167029142564864",
+                        "3_1797167029163528193",
+                        "3_1797167029167779840"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1797167048637772002",
+                    "created_at": "2024-06-02T07:23:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-02T08:23:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1797167048637772002"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 7,
+                          "end": 30,
+                          "url": "https://t.co/2Nd0aqK90k",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1797167048637772002/photo/1",
+                          "display_url": "pic.twitter.com/2Nd0aqK90k",
+                          "media_key": "3_1797167029142564864"
+                        },
+                        {
+                          "start": 7,
+                          "end": 30,
+                          "url": "https://t.co/2Nd0aqK90k",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1797167048637772002/photo/1",
+                          "display_url": "pic.twitter.com/2Nd0aqK90k",
+                          "media_key": "3_1797167029163528193"
+                        },
+                        {
+                          "start": 7,
+                          "end": 30,
+                          "url": "https://t.co/2Nd0aqK90k",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1797167048637772002/photo/1",
+                          "display_url": "pic.twitter.com/2Nd0aqK90k",
+                          "media_key": "3_1797167029167779840"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1797167048637772002",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 3,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 24
+                    },
+                    "reply_settings": "everyone",
+                    "text": "儿童节快乐～ https://t.co/2Nd0aqK90k"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

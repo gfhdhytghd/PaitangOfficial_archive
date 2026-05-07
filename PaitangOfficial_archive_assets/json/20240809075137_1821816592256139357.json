@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1821808078188163202",
+    "created_at": "2024-08-09T07:51:37.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-09T08:51:37.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1821816592256139357"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "start": 16,
+          "end": 18,
+          "probability": 0.5461,
+          "type": "Person",
+          "normalized_text": "野仔回"
+        }
+      ],
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "Myristicaceae_",
+          "id": "1796427186557100032"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1821816592256139357",
+    "in_reply_to_user_id": "1796427186557100032",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1821816462153281901"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Myristicaceae_ 野仔回信息"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🈹中国精神病人",
+        "pinned_tweet_id": "1821780348117905811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821803757698506752/DGJqi5ZB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8065,
+          "following_count": 359,
+          "tweet_count": 9067,
+          "listed_count": 24,
+          "like_count": 5384
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-31T06:23:36.000Z",
+        "description": "US_984XN",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/zGSbRzj25u",
+                "expanded_url": "https://www.nature.com/articles/d41586-024-02153-7",
+                "display_url": "nature.com/articles/d4158…"
+              }
+            ]
+          }
+        },
+        "id": "1796427186557100032",
+        "location": "Province of Moscow, Russia",
+        "name": "Myristica",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821641775662166016/dcQlcbev_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48,
+          "following_count": 122,
+          "tweet_count": 17,
+          "listed_count": 0,
+          "like_count": 110
+        },
+        "url": "https://t.co/zGSbRzj25u",
+        "username": "Myristicaceae_",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1821808078188163202",
+        "created_at": "2024-08-09T07:51:37.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-09T08:51:37.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1821816592256139357"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "start": 16,
+              "end": 18,
+              "probability": 0.5461,
+              "type": "Person",
+              "normalized_text": "野仔回"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "Myristicaceae_",
+              "id": "1796427186557100032"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1821816592256139357",
+        "in_reply_to_user_id": "1796427186557100032",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1821816462153281901"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Myristicaceae_ 野仔回信息"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1796427186557100032",
+        "conversation_id": "1821808078188163202",
+        "created_at": "2024-08-09T07:51:06.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-09T08:51:06.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1821816462153281901"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1821816462153281901",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1821808078188163202"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 不是哥们 管了啊"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1821808078188163202": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:12:13Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1821808078188163202",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1821808063801683968"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1821808078188163202",
+                "created_at": "2024-08-09T07:17:48.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-08-09T08:17:48.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1821808078188163202"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 10,
+                      "end": 33,
+                      "url": "https://t.co/acixX41ujg",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1821808078188163202/photo/1",
+                      "display_url": "pic.x.com/acixx41ujg",
+                      "media_key": "3_1821808063801683968"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1821808078188163202",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "新产品 3-FPM https://t.co/acixX41ujg"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1821808063801683968",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GUhcyBvXcAAbIHf.jpg",
+                    "width": 946
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🈹中国精神病人",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1821803757698506752/DGJqi5ZB_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8065,
+                      "following_count": 359,
+                      "tweet_count": 9066,
+                      "listed_count": 24,
+                      "like_count": 5384
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1821808063801683968"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1821808078188163202",
+                    "created_at": "2024-08-09T07:17:48.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-09T08:17:48.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1821808078188163202"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 10,
+                          "end": 33,
+                          "url": "https://t.co/acixX41ujg",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1821808078188163202/photo/1",
+                          "display_url": "pic.x.com/acixx41ujg",
+                          "media_key": "3_1821808063801683968"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1821808078188163202",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "新产品 3-FPM https://t.co/acixX41ujg"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

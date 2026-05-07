@@ -1,0 +1,317 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1801132847035506707",
+    "created_at": "2024-06-13T07:33:10.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-13T08:33:10.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1801155837215301766"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1801155837215301766",
+    "in_reply_to_user_id": "1456231777224347651",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1801143863790448843"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dDguwkiRkZcCSrt 臭搞神经科学的"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1800928250967076989",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7261,
+          "following_count": 329,
+          "tweet_count": 8142,
+          "listed_count": 24,
+          "like_count": 5194
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "",
+        "id": "1456231777224347651",
+        "name": "徐翔",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1456231862645428232/EwsAhO0p_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 17,
+          "tweet_count": 83,
+          "listed_count": 0,
+          "like_count": 81
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1801132847035506707",
+        "created_at": "2024-06-13T07:33:10.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-13T08:33:10.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1801155837215301766"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1801155837215301766",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1801143863790448843"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt 臭搞神经科学的"
+      },
+      {
+        "attachments": {},
+        "author_id": "1456231777224347651",
+        "conversation_id": "1801132847035506707",
+        "created_at": "2024-06-13T06:45:35.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-13T07:45:35.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1801143863790448843"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1801143863790448843",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1801132847035506707"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 传说中的地下化学家"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1801132847035506707": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:27:08Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1801132847035506707",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1801132833819222016"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1801132847035506707",
+                "created_at": "2024-06-13T06:01:48.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-06-13T07:01:48.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1801132847035506707"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/KI64Z6JTKC",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1801132847035506707/photo/1",
+                      "display_url": "pic.twitter.com/KI64Z6JTKC",
+                      "media_key": "3_1801132833819222016"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1801132847035506707",
+                "lang": "zxx",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "https://t.co/KI64Z6JTKC"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 771,
+                    "media_key": "3_1801132833819222016",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GP7oxQEWYAAjlf1.jpg",
+                    "width": 828
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1800928250967076989",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7260,
+                      "following_count": 329,
+                      "tweet_count": 8141,
+                      "listed_count": 24,
+                      "like_count": 5194
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1801132833819222016"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1801132847035506707",
+                    "created_at": "2024-06-13T06:01:48.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-06-13T07:01:48.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1801132847035506707"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/KI64Z6JTKC",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1801132847035506707/photo/1",
+                          "display_url": "pic.twitter.com/KI64Z6JTKC",
+                          "media_key": "3_1801132833819222016"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1801132847035506707",
+                    "lang": "zxx",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/KI64Z6JTKC"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

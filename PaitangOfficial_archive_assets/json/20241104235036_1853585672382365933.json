@@ -1,0 +1,381 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1850793431229952373",
+    "created_at": "2024-11-04T23:50:36.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-05T00:50:36.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1853585672382365933"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 11,
+          "username": "owl8964cat",
+          "id": "1791348768690089984"
+        },
+        {
+          "start": 12,
+          "end": 23,
+          "username": "like122345",
+          "id": "1831672361848074242"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1853585672382365933",
+    "in_reply_to_user_id": "1791348768690089984",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1851074123600183697"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@owl8964cat @like122345 💢"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1848717596360904886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8232,
+          "following_count": 323,
+          "tweet_count": 9792,
+          "listed_count": 24,
+          "like_count": 5476
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-17T06:03:53.000Z",
+        "description": "男大學生|二次元|美少女ゲーム|液態|互fo(但查成分)二代目@saya8964cat只过熟人喵～ (隨機掉落喵咪的摸摸 )貓貓：@SakuraCatMoe @mengsanba54477 @Romanorum_ @od000721 铁道友@kiming568416百合醬@allknowbody 喵喵：@honxine",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/iTYnA0L5W0",
+                "expanded_url": "http://yozusoft8964.com",
+                "display_url": "yozusoft8964.com"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 31,
+                "end": 43,
+                "username": "saya8964cat"
+              },
+              {
+                "start": 65,
+                "end": 78,
+                "username": "SakuraCatMoe"
+              },
+              {
+                "start": 79,
+                "end": 94,
+                "username": "mengsanba54477"
+              },
+              {
+                "start": 95,
+                "end": 106,
+                "username": "Romanorum_"
+              },
+              {
+                "start": 107,
+                "end": 116,
+                "username": "od000721"
+              },
+              {
+                "start": 120,
+                "end": 133,
+                "username": "kiming568416"
+              },
+              {
+                "start": 136,
+                "end": 148,
+                "username": "allknowbody"
+              },
+              {
+                "start": 152,
+                "end": 160,
+                "username": "honxine"
+              }
+            ]
+          }
+        },
+        "id": "1791348768690089984",
+        "location": "北京市东城区新开路胡同71号",
+        "name": "魔法の喵～",
+        "pinned_tweet_id": "1853462555072839710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1812771583234068481/3J6UZdqY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 656,
+          "following_count": 702,
+          "tweet_count": 9053,
+          "listed_count": 1,
+          "like_count": 29397
+        },
+        "url": "https://t.co/iTYnA0L5W0",
+        "username": "owl8964cat",
+        "verified": false
+      },
+      {
+        "created_at": "2024-09-05T12:35:11.000Z",
+        "description": "天国不要让我见到你啊 ……顺女  友跨吧。od 自伤 做爱爱啦？！ 滥交什么的。 随便。我就这样了 缺钱哈。。。武汉可以线下什么的。。",
+        "id": "1831672361848074242",
+        "location": "Taiwan",
+        "name": "明鸮🇯🇵🇮🇱",
+        "pinned_tweet_id": "1849656706822963239",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1849906488812371968/MLqxGhJW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 29,
+          "tweet_count": 46,
+          "listed_count": 0,
+          "like_count": 96
+        },
+        "username": "like122345",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1850793431229952373",
+        "created_at": "2024-11-04T23:50:36.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-05T00:50:36.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1853585672382365933"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "owl8964cat",
+              "id": "1791348768690089984"
+            },
+            {
+              "start": 12,
+              "end": 23,
+              "username": "like122345",
+              "id": "1831672361848074242"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1853585672382365933",
+        "in_reply_to_user_id": "1791348768690089984",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1851074123600183697"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@owl8964cat @like122345 💢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791348768690089984",
+        "conversation_id": "1850793431229952373",
+        "created_at": "2024-10-29T01:30:37.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-10-29T02:30:37.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1851074123600183697"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "like122345",
+              "id": "1831672361848074242"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1851074123600183697",
+        "in_reply_to_user_id": "1831672361848074242",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1850927750279758033"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@like122345 亲你～"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1850927750279758033": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:58:43Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1850793431229952373",
+            "source": "conversation_recovery:x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "conversation_id": "1850793431229952373",
+                "edit_history_tweet_ids": [
+                  "1850793431229952373"
+                ],
+                "lang": "zh",
+                "reply_settings": "everyone",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "67",
+                      "name": "Interests and Hobbies",
+                      "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks"
+                    },
+                    "entity": {
+                      "id": "1045046778876153856",
+                      "name": "Going Out",
+                      "description": "This entity tracks all conversations about going out."
+                    }
+                  }
+                ],
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 24,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 522
+                },
+                "id": "1850793431229952373",
+                "created_at": "2024-10-28T06:55:14.000Z",
+                "text": "明天要外出一趟，去南方某二线城市，一线房价，当天来回了。",
+                "author_id": "1791348768690089984",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-10-28T07:55:14.000Z"
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "username": "saya8964cat",
+                    "name": "🍎天の川紗夜⭐️",
+                    "protected": false,
+                    "entities": {
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 63,
+                            "end": 86,
+                            "url": "https://t.co/0Uo3DcWNBu",
+                            "expanded_url": "https://ngl.link/sa%E2%80%86ya%E2%80%86ca%E2%80%86t",
+                            "display_url": "ngl.link/sa%E2%80%86ya%…"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 33,
+                            "end": 44,
+                            "username": "owl8964cat"
+                          }
+                        ]
+                      }
+                    },
+                    "public_metrics": {
+                      "followers_count": 1152,
+                      "following_count": 1220,
+                      "tweet_count": 43461,
+                      "listed_count": 4,
+                      "like_count": 101997,
+                      "media_count": 521
+                    },
+                    "description": "这里是沙夜，esfj，1i，互fo请评论，我查一下主页，魔法使い🐈@owl8964cat (^з^)-☆ ngl匿名提问箱： https://t.co/0Uo3DcWNBu",
+                    "created_at": "2024-05-17T06:03:53.000Z",
+                    "location": "アモイ",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1973424771590410240/2BBwS0ug_normal.jpg",
+                    "verified": false,
+                    "id": "1791348768690089984"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1850927750279758033",
+          "message": "./.env: Could not find tweet with id: [1850927750279758033]. ./env.pale-fire: Could not find tweet with id: [1850927750279758033]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1850927750279758033"
+        }
+      }
+    }
+  }
+}

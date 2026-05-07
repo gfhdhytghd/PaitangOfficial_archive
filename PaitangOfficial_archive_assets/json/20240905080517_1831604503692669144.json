@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1831604275476369867",
+    "created_at": "2024-09-05T08:05:17.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-05T09:05:17.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1831604503692669144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "zhngl180356",
+          "id": "1743637177630601216"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1831604503692669144",
+    "in_reply_to_user_id": "1743637177630601216",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1831604422239309929"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhngl180356 硕了 晶哥😱"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8117,
+          "following_count": 399,
+          "tweet_count": 9422,
+          "listed_count": 24,
+          "like_count": 5471
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-06T14:15:01.000Z",
+        "description": "我打算去叶老师那整点促智药吃，你们呢https://t.co/De3ccJqzcR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 18,
+                "end": 41,
+                "url": "https://t.co/De3ccJqzcR",
+                "expanded_url": "https://x.com/paitangcuzhi?s=21",
+                "display_url": "x.com/paitangcuzhi?s…"
+              }
+            ]
+          }
+        },
+        "id": "1743637177630601216",
+        "name": "GABA",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745123935451250688/qpWOXoDT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 29,
+          "tweet_count": 92,
+          "listed_count": 0,
+          "like_count": 225
+        },
+        "username": "zhngl180356",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1831604275476369867",
+        "created_at": "2024-09-05T08:05:17.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-05T09:05:17.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1831604503692669144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "zhngl180356",
+              "id": "1743637177630601216"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1831604503692669144",
+        "in_reply_to_user_id": "1743637177630601216",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1831604422239309929"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhngl180356 硕了 晶哥😱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1743637177630601216",
+        "conversation_id": "1831604275476369867",
+        "created_at": "2024-09-05T08:04:58.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-05T09:04:58.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1831604422239309929"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1831604422239309929",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1831604275476369867"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial nb了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1831604275476369867": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:05:56Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1831604275476369867",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1831604267494580224"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1831604275476369867",
+                "created_at": "2024-09-05T08:04:23.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-09-05T09:04:23.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1831604275476369867"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 24,
+                      "end": 47,
+                      "url": "https://t.co/DhGPqM9K5u",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1831604275476369867/photo/1",
+                      "display_url": "pic.x.com/dhgpqm9k5u",
+                      "media_key": "3_1831604267494580224"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1831604275476369867",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "好慌 座边的人在刷推 而且还给我的推点了个赞😱 https://t.co/DhGPqM9K5u"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1831604267494580224",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GWsqYIUaoAAr3et.jpg",
+                    "width": 1536
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD和抑郁症患者的耶稣",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1826563567556121041",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8117,
+                      "following_count": 399,
+                      "tweet_count": 9421,
+                      "listed_count": 24,
+                      "like_count": 5471
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1831604267494580224"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1831604275476369867",
+                    "created_at": "2024-09-05T08:04:23.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-09-05T09:04:23.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1831604275476369867"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 24,
+                          "end": 47,
+                          "url": "https://t.co/DhGPqM9K5u",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1831604275476369867/photo/1",
+                          "display_url": "pic.x.com/dhgpqm9k5u",
+                          "media_key": "3_1831604267494580224"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1831604275476369867",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "好慌 座边的人在刷推 而且还给我的推点了个赞😱 https://t.co/DhGPqM9K5u"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

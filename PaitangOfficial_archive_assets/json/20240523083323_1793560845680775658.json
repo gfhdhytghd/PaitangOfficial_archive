@@ -1,0 +1,575 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1793555743230280108",
+    "created_at": "2024-05-23T08:33:23.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-23T09:33:23.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1793560845680775658"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "ccnanoQAQ",
+          "id": "1695108682605080576"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1793560845680775658",
+    "in_reply_to_user_id": "1695108682605080576",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1793560766786031991"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ccnanoQAQ 女装没经验"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7023,
+          "following_count": 391,
+          "tweet_count": 7798,
+          "listed_count": 24,
+          "like_count": 5093
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-08-25T16:20:04.000Z",
+        "description": "一个在码头搬运薯条的日常推（人生はお疲れ様でした~",
+        "id": "1695108682605080576",
+        "location": "浙江。",
+        "name": "ccnano🇫🇷（加油减肥版）",
+        "pinned_tweet_id": "1779609957475680724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1759962566225481728/ktAnhzqh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1980,
+          "following_count": 859,
+          "tweet_count": 8202,
+          "listed_count": 6,
+          "like_count": 55774
+        },
+        "username": "ccnanoQAQ",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1793555743230280108",
+        "created_at": "2024-05-23T08:33:23.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-23T09:33:23.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1793560845680775658"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "ccnanoQAQ",
+              "id": "1695108682605080576"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1793560845680775658",
+        "in_reply_to_user_id": "1695108682605080576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1793560766786031991"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ccnanoQAQ 女装没经验"
+      },
+      {
+        "attachments": {},
+        "author_id": "1695108682605080576",
+        "conversation_id": "1793555743230280108",
+        "created_at": "2024-05-23T08:33:04.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-23T09:33:04.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1793560766786031991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1793560766786031991",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1793560047861244345"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 😿码小了一码裙子好紧"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1793560047861244345": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:34:31Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1793560047861244345",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1793555743230280108",
+                "created_at": "2024-05-23T08:30:12.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-05-23T09:30:12.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1793560047861244345"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "ccnanoQAQ",
+                      "id": "1695108682605080576"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1793560047861244345",
+                "in_reply_to_user_id": "1695108682605080576",
+                "lang": "qme",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1793555743230280108"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@ccnanoQAQ 😡😡😡😡"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7023,
+                      "following_count": 391,
+                      "tweet_count": 7797,
+                      "listed_count": 24,
+                      "like_count": 5093
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-08-25T16:20:04.000Z",
+                    "description": "一个在码头搬运薯条的日常推（人生はお疲れ様でした~",
+                    "id": "1695108682605080576",
+                    "location": "浙江。",
+                    "name": "ccnano🇫🇷（加油减肥版）",
+                    "pinned_tweet_id": "1779609957475680724",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759962566225481728/ktAnhzqh_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1980,
+                      "following_count": 859,
+                      "tweet_count": 8199,
+                      "listed_count": 6,
+                      "like_count": 55767
+                    },
+                    "username": "ccnanoQAQ",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1793555743230280108",
+                    "created_at": "2024-05-23T08:30:12.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-05-23T09:30:12.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1793560047861244345"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "ccnanoQAQ",
+                          "id": "1695108682605080576"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1793560047861244345",
+                    "in_reply_to_user_id": "1695108682605080576",
+                    "lang": "qme",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1793555743230280108"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@ccnanoQAQ 😡😡😡😡"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1793555740512444416",
+                        "3_1793555739950325760"
+                      ]
+                    },
+                    "author_id": "1695108682605080576",
+                    "conversation_id": "1793555743230280108",
+                    "created_at": "2024-05-23T08:13:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-23T09:13:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1793555743230280108"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 11,
+                          "end": 34,
+                          "url": "https://t.co/vpmJOFsqHU",
+                          "expanded_url": "https://twitter.com/ccnanoQAQ/status/1793555743230280108/photo/1",
+                          "display_url": "pic.twitter.com/vpmJOFsqHU",
+                          "media_key": "3_1793555740512444416"
+                        },
+                        {
+                          "start": 11,
+                          "end": 34,
+                          "url": "https://t.co/vpmJOFsqHU",
+                          "expanded_url": "https://twitter.com/ccnanoQAQ/status/1793555743230280108/photo/1",
+                          "display_url": "pic.twitter.com/vpmJOFsqHU",
+                          "media_key": "3_1793555739950325760"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1793555743230280108",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 7,
+                      "like_count": 20,
+                      "quote_count": 0,
+                      "bookmark_count": 1,
+                      "impression_count": 161
+                    },
+                    "reply_settings": "everyone",
+                    "text": "衣服买小，心态崩了😿 https://t.co/vpmJOFsqHU"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1793555743230280108",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1793555743230280108",
+                "created_at": "2024-05-23T08:30:12.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-05-23T09:30:12.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1793560047861244345"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "ccnanoQAQ",
+                      "id": "1695108682605080576"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1793560047861244345",
+                "in_reply_to_user_id": "1695108682605080576",
+                "lang": "qme",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1793555743230280108"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@ccnanoQAQ 😡😡😡😡"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7023,
+                      "following_count": 391,
+                      "tweet_count": 7797,
+                      "listed_count": 24,
+                      "like_count": 5093
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-08-25T16:20:04.000Z",
+                    "description": "一个在码头搬运薯条的日常推（人生はお疲れ様でした~",
+                    "id": "1695108682605080576",
+                    "location": "浙江。",
+                    "name": "ccnano🇫🇷（加油减肥版）",
+                    "pinned_tweet_id": "1779609957475680724",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1759962566225481728/ktAnhzqh_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1980,
+                      "following_count": 859,
+                      "tweet_count": 8199,
+                      "listed_count": 6,
+                      "like_count": 55767
+                    },
+                    "username": "ccnanoQAQ",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1793555743230280108",
+                    "created_at": "2024-05-23T08:30:12.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-05-23T09:30:12.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1793560047861244345"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "ccnanoQAQ",
+                          "id": "1695108682605080576"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1793560047861244345",
+                    "in_reply_to_user_id": "1695108682605080576",
+                    "lang": "qme",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1793555743230280108"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@ccnanoQAQ 😡😡😡😡"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1793555740512444416",
+                        "3_1793555739950325760"
+                      ]
+                    },
+                    "author_id": "1695108682605080576",
+                    "conversation_id": "1793555743230280108",
+                    "created_at": "2024-05-23T08:13:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-23T09:13:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1793555743230280108"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 11,
+                          "end": 34,
+                          "url": "https://t.co/vpmJOFsqHU",
+                          "expanded_url": "https://twitter.com/ccnanoQAQ/status/1793555743230280108/photo/1",
+                          "display_url": "pic.twitter.com/vpmJOFsqHU",
+                          "media_key": "3_1793555740512444416"
+                        },
+                        {
+                          "start": 11,
+                          "end": 34,
+                          "url": "https://t.co/vpmJOFsqHU",
+                          "expanded_url": "https://twitter.com/ccnanoQAQ/status/1793555743230280108/photo/1",
+                          "display_url": "pic.twitter.com/vpmJOFsqHU",
+                          "media_key": "3_1793555739950325760"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1793555743230280108",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 7,
+                      "like_count": 20,
+                      "quote_count": 0,
+                      "bookmark_count": 1,
+                      "impression_count": 161
+                    },
+                    "reply_settings": "everyone",
+                    "text": "衣服买小，心态崩了😿 https://t.co/vpmJOFsqHU"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

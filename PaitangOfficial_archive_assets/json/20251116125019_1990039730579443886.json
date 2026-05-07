@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1990030504553513040",
+    "created_at": "2025-11-16T12:50:19.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-11-16T13:50:19.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1990039730579443886"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "stood4me",
+          "id": "1216875140308291584"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1990039730579443886",
+    "in_reply_to_user_id": "1216875140308291584",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1990035622166511883"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@stood4me 帮我买点iso😭😭😭😭😭😢😢😭😢"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9888,
+          "following_count": 545,
+          "tweet_count": 13752,
+          "listed_count": 27,
+          "like_count": 8065,
+          "media_count": 1639
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2020-01-14T00:10:27.000Z",
+        "description": "student /四爱男/乱想家/INFJ/English/简体中文/正體中文/日本語N5/Stand with 🇺🇦/欢迎互fo /7*24 DM开放/请不要将我的任何言论转载至墙内谢谢/匿问在下方⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/1VcOR3T0S9",
+                "expanded_url": "https://ngl.link/stoodwithme",
+                "display_url": "ngl.link/stoodwithme"
+              }
+            ]
+          }
+        },
+        "id": "1216875140308291584",
+        "location": "Toronto, Ontario, Canada",
+        "name": "stand4me",
+        "pinned_tweet_id": "1799848339019857974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1956664036042625025/9yjtvVJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86,
+          "following_count": 298,
+          "tweet_count": 2901,
+          "listed_count": 2,
+          "like_count": 5617,
+          "media_count": 344
+        },
+        "url": "https://t.co/1VcOR3T0S9",
+        "username": "stood4me",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1990030504553513040",
+        "created_at": "2025-11-16T12:50:19.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-16T13:50:19.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1990039730579443886"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "stood4me",
+              "id": "1216875140308291584"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1990039730579443886",
+        "in_reply_to_user_id": "1216875140308291584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1990035622166511883"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@stood4me 帮我买点iso😭😭😭😭😭😢😢😭😢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1216875140308291584",
+        "conversation_id": "1990030504553513040",
+        "created_at": "2025-11-16T12:34:00.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-16T13:34:00.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1990035622166511883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1990035622166511883",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 3,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1990030504553513040"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 不要啊叶经理 孩子马上就要高考了 我们老客户怎么办😭😭"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1990030504553513040": {
+        "version": 1,
+        "fetched_at": "2026-05-07T08:16:44Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1990030504553513040",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1990030504553513040",
+                "created_at": "2025-11-16T12:13:39.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-11-16T13:13:39.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1990030504553513040"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1990030504553513040",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "喜报：无极要倒闭了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9888,
+                      "following_count": 545,
+                      "tweet_count": 13746,
+                      "listed_count": 27,
+                      "like_count": 8064,
+                      "media_count": 1639
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1990030504553513040",
+                    "created_at": "2025-11-16T12:13:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-11-16T13:13:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1990030504553513040"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1990030504553513040",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "喜报：无极要倒闭了"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

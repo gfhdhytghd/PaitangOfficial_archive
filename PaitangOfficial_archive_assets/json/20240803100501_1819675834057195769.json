@@ -1,0 +1,425 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1819377071803846677",
+    "created_at": "2024-08-03T10:05:01.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-03T11:05:01.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1819675834057195769"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 11,
+          "username": "Faboideae_",
+          "id": "1796427186557100032"
+        },
+        {
+          "start": 12,
+          "end": 27,
+          "username": "Futuristic2007",
+          "id": "1573863666000224256"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1819675834057195769",
+    "in_reply_to_user_id": "1796427186557100032",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1819429090187006000"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Faboideae_ @Futuristic2007 工作的时候称植物！"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8006,
+          "following_count": 357,
+          "tweet_count": 8979,
+          "listed_count": 24,
+          "like_count": 5370
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-31T06:23:36.000Z",
+        "description": "Plant taxonomy/phylogenetics",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/fmLC8A6vL1",
+                "expanded_url": "http://t.me/lamiids",
+                "display_url": "t.me/lamiids"
+              }
+            ]
+          }
+        },
+        "id": "1796427186557100032",
+        "location": "Province of Moscow, Russia",
+        "name": "Faboideae",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1816135122426699776/3tQS-ono_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 116,
+          "tweet_count": 100,
+          "listed_count": 0,
+          "like_count": 125
+        },
+        "url": "https://t.co/fmLC8A6vL1",
+        "username": "Faboideae_",
+        "verified": false
+      },
+      {
+        "created_at": "2022-09-25T02:36:14.000Z",
+        "description": "07/准高二/一只不太会用正常语气说话的fw/希望能变可爱(๑＞ڡ＜)☆/只要是能相互尊重的友友们都可以和我交朋友啦❤️❤️我爱大家❤️❤️",
+        "id": "1573863666000224256",
+        "location": "People's Republic of China",
+        "name": "过客·Futuristic History",
+        "pinned_tweet_id": "1813069847242416183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798018678686162944/Jv_koOjg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 455,
+          "following_count": 295,
+          "tweet_count": 12619,
+          "listed_count": 2,
+          "like_count": 69619
+        },
+        "username": "Futuristic2007",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1819377071803846677",
+        "created_at": "2024-08-03T10:05:01.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-03T11:05:01.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819675834057195769"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "Faboideae_",
+              "id": "1796427186557100032"
+            },
+            {
+              "start": 12,
+              "end": 27,
+              "username": "Futuristic2007",
+              "id": "1573863666000224256"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819675834057195769",
+        "in_reply_to_user_id": "1796427186557100032",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819429090187006000"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Faboideae_ @Futuristic2007 工作的时候称植物！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1796427186557100032",
+        "conversation_id": "1819377071803846677",
+        "created_at": "2024-08-02T17:44:33.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-02T18:44:33.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1819429090187006000"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "Futuristic2007",
+              "id": "1573863666000224256"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1819429090187006000",
+        "in_reply_to_user_id": "1573863666000224256",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 62
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1819377071803846677"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Futuristic2007 是不是突然加了一堆植物不认识了()"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1819377071803846677": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:13:53Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1819377071803846677",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1819377071803846677",
+                "created_at": "2024-08-03T10:05:29.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-03T11:05:29.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1819675950914945367"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "Futuristic2007",
+                      "id": "1573863666000224256"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1819675950914945367",
+                "in_reply_to_user_id": "1573863666000224256",
+                "lang": "ja",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1819377071803846677"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Futuristic2007 还有叶洪文6/4/2020"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8006,
+                      "following_count": 357,
+                      "tweet_count": 8980,
+                      "listed_count": 24,
+                      "like_count": 5370
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-09-25T02:36:14.000Z",
+                    "description": "07/准高二/一只不太会用正常语气说话的fw/希望能变可爱(๑＞ڡ＜)☆/只要是能相互尊重的友友们都可以和我交朋友啦❤️❤️我爱大家❤️❤️",
+                    "id": "1573863666000224256",
+                    "location": "People's Republic of China",
+                    "name": "过客·Futuristic History",
+                    "pinned_tweet_id": "1813069847242416183",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1798018678686162944/Jv_koOjg_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 455,
+                      "following_count": 295,
+                      "tweet_count": 12619,
+                      "listed_count": 2,
+                      "like_count": 69619
+                    },
+                    "username": "Futuristic2007",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1819377071803846677",
+                    "created_at": "2024-08-03T10:05:29.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-03T11:05:29.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819675950914945367"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "Futuristic2007",
+                          "id": "1573863666000224256"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819675950914945367",
+                    "in_reply_to_user_id": "1573863666000224256",
+                    "lang": "ja",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1819377071803846677"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Futuristic2007 还有叶洪文6/4/2020"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1573863666000224256",
+                    "conversation_id": "1819377071803846677",
+                    "created_at": "2024-08-02T14:17:50.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-08-02T15:17:50.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1819377071803846677"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 26,
+                          "end": 49,
+                          "url": "https://t.co/fhfeT1HGZS",
+                          "expanded_url": "https://twitter.com/Futuristic2007/status/1819376543539585163",
+                          "display_url": "x.com/Futuristic2007…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1819377071803846677",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 6,
+                      "like_count": 29,
+                      "quote_count": 1,
+                      "bookmark_count": 1,
+                      "impression_count": 745
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1819376543539585163"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "当时还有spring风，efan，彩霞，和好多好多 https://t.co/fhfeT1HGZS"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

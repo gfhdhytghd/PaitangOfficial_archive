@@ -1,0 +1,415 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1933196454115627354",
+    "created_at": "2025-06-29T15:59:15.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-06-29T16:59:15.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1939352974813217107"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "MouseHUA",
+          "id": "1730253548984934400"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1939352974813217107",
+    "in_reply_to_user_id": "1730253548984934400",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1939348210293874733"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MouseHUA 我在"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 叶经理",
+        "pinned_tweet_id": "1932088309427450260",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9088,
+          "following_count": 403,
+          "tweet_count": 12431,
+          "listed_count": 24,
+          "like_count": 7405,
+          "media_count": 1510
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-30T15:53:21.000Z",
+        "description": "社科向/温和汉本位/无政府主义/反对侵略战争🇺🇦🇵🇸/支持平权运动/跨性别友好/绘画艺术爱好/药理爱好/INFJ-T",
+        "id": "1730253548984934400",
+        "location": "SIDE 3",
+        "name": "隐逸",
+        "pinned_tweet_id": "1780016151092949457",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1931685132265766912/3jKvNdv3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 313,
+          "tweet_count": 4238,
+          "listed_count": 0,
+          "like_count": 34197,
+          "media_count": 193
+        },
+        "username": "MouseHUA",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1933196454115627354",
+        "created_at": "2025-06-29T15:59:15.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-06-29T16:59:15.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1939352974813217107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "MouseHUA",
+              "id": "1730253548984934400"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1939352974813217107",
+        "in_reply_to_user_id": "1730253548984934400",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1939348210293874733"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MouseHUA 我在"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1730253548984934400",
+        "conversation_id": "1933196454115627354",
+        "created_at": "2025-06-29T15:40:19.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-06-29T16:40:19.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1939348210293874733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1939348210293874733",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1933196454115627354"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 烧香第一天（复活吧牢叶😭）"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1933196454115627354": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:43:19Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1933196454115627354",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1933196454115627354",
+                "created_at": "2025-06-12T16:15:26.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-06-12T17:15:26.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1933196454115627354"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 22,
+                      "end": 45,
+                      "url": "https://t.co/DjsKGqYCYI",
+                      "expanded_url": "https://twitter.com/paitangofficial/status/1933185754324251122",
+                      "display_url": "x.com/paitangofficia…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1933196454115627354",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 38
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1933185754324251122"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "感觉自己像传火者一样\n\n区别是我没有防火女 https://t.co/DjsKGqYCYI"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 叶经理",
+                    "pinned_tweet_id": "1932088309427450260",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9115,
+                      "following_count": 403,
+                      "tweet_count": 12425,
+                      "listed_count": 25,
+                      "like_count": 7411,
+                      "media_count": 1511
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1933196454115627354",
+                    "created_at": "2025-06-12T16:15:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-06-12T17:15:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1933196454115627354"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 22,
+                          "end": 45,
+                          "url": "https://t.co/DjsKGqYCYI",
+                          "expanded_url": "https://twitter.com/paitangofficial/status/1933185754324251122",
+                          "display_url": "x.com/paitangofficia…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1933196454115627354",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 38
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1933185754324251122"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "感觉自己像传火者一样\n\n区别是我没有防火女 https://t.co/DjsKGqYCYI"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1933185754324251122",
+                    "created_at": "2025-06-12T15:32:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-06-12T16:32:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1933185754324251122"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1933185754324251122",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 3,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 202
+                    },
+                    "reply_settings": "everyone",
+                    "text": "好tm黑暗 为身边所有人负责 身边所有人却只想利用我"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

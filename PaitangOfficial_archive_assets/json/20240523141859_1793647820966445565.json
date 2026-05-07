@@ -1,0 +1,376 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1791676462917103843",
+    "created_at": "2024-05-23T14:18:59.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-23T15:18:59.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1793647820966445565"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "delterfln",
+          "id": "1274158125520613376"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1793647820966445565",
+    "in_reply_to_user_id": "1274158125520613376",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1793647720093381078"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@delterfln 这个比喻绝了"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7027,
+          "following_count": 325,
+          "tweet_count": 7804,
+          "listed_count": 24,
+          "like_count": 5095
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2020-06-20T01:52:31.000Z",
+        "description": "Attention is all you need. Transformer.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/2VbwPAI9va",
+                "expanded_url": "http://biorxiv.org",
+                "display_url": "biorxiv.org"
+              }
+            ]
+          }
+        },
+        "id": "1274158125520613376",
+        "location": "Cortex_layer_V",
+        "name": "делтерфлн",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1603422849066479617/VR26Vi4j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 913,
+          "following_count": 343,
+          "tweet_count": 4775,
+          "listed_count": 3,
+          "like_count": 6116
+        },
+        "url": "https://t.co/2VbwPAI9va",
+        "username": "delterfln",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1791676462917103843",
+        "created_at": "2024-05-23T14:18:59.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-23T15:18:59.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1793647820966445565"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "delterfln",
+              "id": "1274158125520613376"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1793647820966445565",
+        "in_reply_to_user_id": "1274158125520613376",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1793647720093381078"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@delterfln 这个比喻绝了"
+      },
+      {
+        "attachments": {},
+        "author_id": "1274158125520613376",
+        "conversation_id": "1791676462917103843",
+        "created_at": "2024-05-23T14:18:35.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-23T15:18:35.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1793647720093381078"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1793647720093381078",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1791676462917103843"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial ADHD治好了一半——变成AD了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1791676462917103843": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:34:24Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1791676462917103843",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1791676449390202880"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1791676462917103843",
+                "created_at": "2024-05-18T03:45:31.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-05-18T04:45:31.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1791676462917103843"
+                ],
+                "entities": {
+                  "hashtags": [
+                    {
+                      "start": 28,
+                      "end": 32,
+                      "tag": "利他林"
+                    },
+                    {
+                      "start": 33,
+                      "end": 38,
+                      "tag": "莫达非尼"
+                    },
+                    {
+                      "start": 39,
+                      "end": 47,
+                      "tag": "vyvanse"
+                    },
+                    {
+                      "start": 48,
+                      "end": 52,
+                      "tag": "聪明药"
+                    }
+                  ],
+                  "urls": [
+                    {
+                      "start": 53,
+                      "end": 76,
+                      "url": "https://t.co/UD4DgJdt0X",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1791676462917103843/photo/1",
+                      "display_url": "pic.twitter.com/UD4DgJdt0X",
+                      "media_key": "3_1791676449390202880"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1791676462917103843",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 1
+                },
+                "reply_settings": "everyone",
+                "text": "高考中考生看我！看我！\n\n我是去除ADHD的波尔布特\n\n#利他林 #莫达非尼 #vyvanse #聪明药 https://t.co/UD4DgJdt0X"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 773,
+                    "media_key": "3_1791676449390202880",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GN1QPO5WEAAgfv-.jpg",
+                    "width": 1489
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 6977,
+                      "following_count": 392,
+                      "tweet_count": 7748,
+                      "listed_count": 23,
+                      "like_count": 5081
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1791676449390202880"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1791676462917103843",
+                    "created_at": "2024-05-18T03:45:31.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-18T04:45:31.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1791676462917103843"
+                    ],
+                    "entities": {
+                      "hashtags": [
+                        {
+                          "start": 28,
+                          "end": 32,
+                          "tag": "利他林"
+                        },
+                        {
+                          "start": 33,
+                          "end": 38,
+                          "tag": "莫达非尼"
+                        },
+                        {
+                          "start": 39,
+                          "end": 47,
+                          "tag": "vyvanse"
+                        },
+                        {
+                          "start": 48,
+                          "end": 52,
+                          "tag": "聪明药"
+                        }
+                      ],
+                      "urls": [
+                        {
+                          "start": 53,
+                          "end": 76,
+                          "url": "https://t.co/UD4DgJdt0X",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1791676462917103843/photo/1",
+                          "display_url": "pic.twitter.com/UD4DgJdt0X",
+                          "media_key": "3_1791676449390202880"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1791676462917103843",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 1
+                    },
+                    "reply_settings": "everyone",
+                    "text": "高考中考生看我！看我！\n\n我是去除ADHD的波尔布特\n\n#利他林 #莫达非尼 #vyvanse #聪明药 https://t.co/UD4DgJdt0X"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

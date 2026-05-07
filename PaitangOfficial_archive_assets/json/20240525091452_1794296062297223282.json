@@ -1,0 +1,723 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1794265419848786376",
+    "created_at": "2024-05-25T09:14:52.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-25T10:14:52.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1794296062297223282"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "Usagiblueberry",
+          "id": "1506154024252448770"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1794296062297223282",
+    "in_reply_to_user_id": "1506154024252448770",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1794295920802382257"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Usagiblueberry 肯定是最近大降价三四万买的 也就7～12w"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7051,
+          "following_count": 328,
+          "tweet_count": 7813,
+          "listed_count": 24,
+          "like_count": 5094
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-03-22T06:21:54.000Z",
+        "description": "I stand with Iranians not Khamenei",
+        "id": "1506154024252448770",
+        "location": "Rabbit Hill",
+        "name": "ᕱᕱ",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1744245582183768065/fbPsnqHp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1524,
+          "following_count": 455,
+          "tweet_count": 2435,
+          "listed_count": 4,
+          "like_count": 48206
+        },
+        "username": "Usagiblueberry",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1794265419848786376",
+        "created_at": "2024-05-25T09:14:52.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-25T10:14:52.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1794296062297223282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "Usagiblueberry",
+              "id": "1506154024252448770"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1794296062297223282",
+        "in_reply_to_user_id": "1506154024252448770",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1794295920802382257"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Usagiblueberry 肯定是最近大降价三四万买的 也就7～12w"
+      },
+      {
+        "attachments": {},
+        "author_id": "1506154024252448770",
+        "conversation_id": "1794265419848786376",
+        "created_at": "2024-05-25T09:14:18.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-25T10:14:18.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1794295920802382257"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1794295920802382257",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1794293110828302648"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 原来是这样，味道确实超诡异"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1794293110828302648": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:34:19Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1794293110828302648",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1794265419848786376",
+                "created_at": "2024-05-25T09:03:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-05-25T10:03:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1794293110828302648"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "Usagiblueberry",
+                      "id": "1506154024252448770"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1794293110828302648",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1794290483830882398"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Usagiblueberry 新车皮具一般比较恶心闻着"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7052,
+                      "following_count": 328,
+                      "tweet_count": 7813,
+                      "listed_count": 24,
+                      "like_count": 5094
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-03-22T06:21:54.000Z",
+                    "description": "I stand with Iranians not Khamenei",
+                    "id": "1506154024252448770",
+                    "location": "Rabbit Hill",
+                    "name": "ᕱᕱ",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1744245582183768065/fbPsnqHp_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1524,
+                      "following_count": 455,
+                      "tweet_count": 2434,
+                      "listed_count": 4,
+                      "like_count": 48202
+                    },
+                    "username": "Usagiblueberry",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1794265419848786376",
+                    "created_at": "2024-05-25T09:03:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-05-25T10:03:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1794293110828302648"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "Usagiblueberry",
+                          "id": "1506154024252448770"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1794293110828302648",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1794290483830882398"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Usagiblueberry 新车皮具一般比较恶心闻着"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1794265419848786376",
+                    "created_at": "2024-05-25T08:52:42.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-05-25T09:52:42.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1794290483830882398"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "Usagiblueberry",
+                          "id": "1506154024252448770"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1794290483830882398",
+                    "in_reply_to_user_id": "1506154024252448770",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 8
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1794265419848786376"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Usagiblueberry 新车？"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1794290483830882398",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1794265419848786376",
+                "created_at": "2024-05-25T09:03:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-05-25T10:03:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1794293110828302648"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "Usagiblueberry",
+                      "id": "1506154024252448770"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1794293110828302648",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1794290483830882398"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Usagiblueberry 新车皮具一般比较恶心闻着"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7052,
+                      "following_count": 328,
+                      "tweet_count": 7813,
+                      "listed_count": 24,
+                      "like_count": 5094
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-03-22T06:21:54.000Z",
+                    "description": "I stand with Iranians not Khamenei",
+                    "id": "1506154024252448770",
+                    "location": "Rabbit Hill",
+                    "name": "ᕱᕱ",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1744245582183768065/fbPsnqHp_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1524,
+                      "following_count": 455,
+                      "tweet_count": 2434,
+                      "listed_count": 4,
+                      "like_count": 48202
+                    },
+                    "username": "Usagiblueberry",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1794265419848786376",
+                    "created_at": "2024-05-25T09:03:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-05-25T10:03:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1794293110828302648"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "Usagiblueberry",
+                          "id": "1506154024252448770"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1794293110828302648",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1794290483830882398"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Usagiblueberry 新车皮具一般比较恶心闻着"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1794265419848786376",
+                    "created_at": "2024-05-25T08:52:42.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-05-25T09:52:42.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1794290483830882398"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "Usagiblueberry",
+                          "id": "1506154024252448770"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1794290483830882398",
+                    "in_reply_to_user_id": "1506154024252448770",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 8
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1794265419848786376"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Usagiblueberry 新车？"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1794265419848786376",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1794265419848786376",
+                "created_at": "2024-05-25T08:52:42.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-05-25T09:52:42.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1794290483830882398"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "Usagiblueberry",
+                      "id": "1506154024252448770"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1794290483830882398",
+                "in_reply_to_user_id": "1506154024252448770",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1794265419848786376"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Usagiblueberry 新车？"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1777165457029783690",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7058,
+                      "following_count": 328,
+                      "tweet_count": 7812,
+                      "listed_count": 24,
+                      "like_count": 5094
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-03-22T06:21:54.000Z",
+                    "description": "I stand with Iranians not Khamenei",
+                    "id": "1506154024252448770",
+                    "location": "Rabbit Hill",
+                    "name": "ᕱᕱ",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1744245582183768065/fbPsnqHp_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1524,
+                      "following_count": 455,
+                      "tweet_count": 2433,
+                      "listed_count": 4,
+                      "like_count": 48198
+                    },
+                    "username": "Usagiblueberry",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1794265419848786376",
+                    "created_at": "2024-05-25T08:52:42.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-05-25T09:52:42.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1794290483830882398"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "Usagiblueberry",
+                          "id": "1506154024252448770"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1794290483830882398",
+                    "in_reply_to_user_id": "1506154024252448770",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1794265419848786376"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Usagiblueberry 新车？"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1506154024252448770",
+                    "conversation_id": "1794265419848786376",
+                    "created_at": "2024-05-25T07:13:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-05-25T08:13:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1794265419848786376"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1794265419848786376",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 94
+                    },
+                    "reply_settings": "everyone",
+                    "text": "比亚迪秦也太晕了，窝差点晕车吐了。责任都在秦始皇"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

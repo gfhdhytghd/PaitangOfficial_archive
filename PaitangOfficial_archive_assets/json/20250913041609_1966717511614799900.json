@@ -1,0 +1,776 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1966515740858572903",
+    "created_at": "2025-09-13T04:16:09.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-09-13T05:16:09.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1966717511614799900"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "CoilofFaraday",
+          "id": "1355178308460187653"
+        },
+        {
+          "start": 15,
+          "end": 27,
+          "username": "Yoselindead",
+          "id": "1279702935102865409"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1966717511614799900",
+    "in_reply_to_user_id": "1355178308460187653",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1966625379583426880"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CoilofFaraday @Yoselindead 那确实是"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1965978169992691781",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9537,
+          "following_count": 525,
+          "tweet_count": 13354,
+          "listed_count": 26,
+          "like_count": 7708,
+          "media_count": 1599
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2021-01-29T15:37:49.000Z",
+        "description": "no I don’t have a fucking profile 🦁@yoselindead",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/dtOyzU6pkE",
+                "expanded_url": "http://www.github.com/coiloffaraday",
+                "display_url": "github.com/coiloffaraday"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 35,
+                "end": 47,
+                "username": "yoselindead"
+              }
+            ]
+          }
+        },
+        "id": "1355178308460187653",
+        "location": "Zhejiang",
+        "name": "Faraday",
+        "pinned_tweet_id": "1957155056010289461",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1701293293311762432/aTu-krXp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 340,
+          "following_count": 461,
+          "tweet_count": 2209,
+          "listed_count": 1,
+          "like_count": 399,
+          "media_count": 74
+        },
+        "url": "https://t.co/dtOyzU6pkE",
+        "username": "CoilofFaraday",
+        "verified": false
+      },
+      {
+        "created_at": "2020-07-05T09:05:40.000Z",
+        "description": "ISFP, 168/50kg, 07, LGBTQ+友好but sorry I’m一爱顺直女, 重抑重焦, 双向存疑, Brat(BDSM), 中文/ENG OK, 买美瞳外烟电子烟请找我,不贩卖任何药物",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/R0EDK2Lhy4",
+                "expanded_url": "https://t.me/mylifeallfuckedup",
+                "display_url": "t.me/mylifeallfucke…"
+              }
+            ]
+          }
+        },
+        "id": "1279702935102865409",
+        "location": "🚪288/588，线下过门后详问",
+        "name": "Yoselin🪬💊🩸",
+        "pinned_tweet_id": "1946090177505689972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947177584891936768/JyIXTLSH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1221,
+          "following_count": 352,
+          "tweet_count": 3028,
+          "listed_count": 2,
+          "like_count": 12772,
+          "media_count": 119
+        },
+        "url": "https://t.co/R0EDK2Lhy4",
+        "username": "Yoselindead",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1966515740858572903",
+        "created_at": "2025-09-13T04:16:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-13T05:16:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1966717511614799900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "CoilofFaraday",
+              "id": "1355178308460187653"
+            },
+            {
+              "start": 15,
+              "end": 27,
+              "username": "Yoselindead",
+              "id": "1279702935102865409"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1966717511614799900",
+        "in_reply_to_user_id": "1355178308460187653",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1966625379583426880"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CoilofFaraday @Yoselindead 那确实是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1355178308460187653",
+        "conversation_id": "1966515740858572903",
+        "created_at": "2025-09-12T22:10:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-12T23:10:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1966625379583426880"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 29,
+              "username": "Yoselindead",
+              "id": "1279702935102865409"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1966625379583426880",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1966519668656468415"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @Yoselindead 我是苹果老公"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1966519668656468415": {
+        "version": 1,
+        "fetched_at": "2026-05-07T09:15:02Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1966519668656468415",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1966515740858572903",
+                "created_at": "2025-09-12T15:09:59.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-12T16:09:59.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1966519668656468415"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "Yoselindead",
+                      "id": "1279702935102865409"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1966519668656468415",
+                "in_reply_to_user_id": "1279702935102865409",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1966515740858572903"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Yoselindead 苹果人"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1965978169992691781",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9537,
+                      "following_count": 525,
+                      "tweet_count": 13351,
+                      "listed_count": 26,
+                      "like_count": 7699,
+                      "media_count": 1599
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2020-07-05T09:05:40.000Z",
+                    "description": "ISFP, 168/50kg, 07, LGBTQ+友好but sorry I’m一爱顺直女, 重抑重焦, 双向存疑, Brat(BDSM), 中文/ENG OK, 买美瞳外烟电子烟请找我,不贩卖任何药物",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/R0EDK2Lhy4",
+                            "expanded_url": "https://t.me/mylifeallfuckedup",
+                            "display_url": "t.me/mylifeallfucke…"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1279702935102865409",
+                    "location": "🚪288/588，线下过门后详问",
+                    "name": "Yoselin🪬💊🩸",
+                    "pinned_tweet_id": "1946090177505689972",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1947177584891936768/JyIXTLSH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1210,
+                      "following_count": 352,
+                      "tweet_count": 3023,
+                      "listed_count": 2,
+                      "like_count": 12770,
+                      "media_count": 119
+                    },
+                    "url": "https://t.co/R0EDK2Lhy4",
+                    "username": "Yoselindead",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1966515740858572903",
+                    "created_at": "2025-09-12T15:09:59.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-12T16:09:59.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966519668656468415"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "Yoselindead",
+                          "id": "1279702935102865409"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966519668656468415",
+                    "in_reply_to_user_id": "1279702935102865409",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1966515740858572903"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Yoselindead 苹果人"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1279702935102865409",
+                    "conversation_id": "1966515740858572903",
+                    "created_at": "2025-09-12T14:54:23.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-09-12T15:54:23.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966515740858572903"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 20,
+                          "end": 43,
+                          "url": "https://t.co/KLy97gOiJO",
+                          "expanded_url": "https://twitter.com/coiloffaraday/status/1966481642673012898",
+                          "display_url": "x.com/coiloffaraday/…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966515740858572903",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 78
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1966481642673012898"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "我老公给我卖iPhone17pm呵呵哒 https://t.co/KLy97gOiJO"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1966515740858572903",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1966515740858572903",
+                "created_at": "2025-09-12T15:09:59.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-12T16:09:59.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1966519668656468415"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "Yoselindead",
+                      "id": "1279702935102865409"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1966519668656468415",
+                "in_reply_to_user_id": "1279702935102865409",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1966515740858572903"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Yoselindead 苹果人"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1965978169992691781",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9537,
+                      "following_count": 525,
+                      "tweet_count": 13351,
+                      "listed_count": 26,
+                      "like_count": 7699,
+                      "media_count": 1599
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2020-07-05T09:05:40.000Z",
+                    "description": "ISFP, 168/50kg, 07, LGBTQ+友好but sorry I’m一爱顺直女, 重抑重焦, 双向存疑, Brat(BDSM), 中文/ENG OK, 买美瞳外烟电子烟请找我,不贩卖任何药物",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/R0EDK2Lhy4",
+                            "expanded_url": "https://t.me/mylifeallfuckedup",
+                            "display_url": "t.me/mylifeallfucke…"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1279702935102865409",
+                    "location": "🚪288/588，线下过门后详问",
+                    "name": "Yoselin🪬💊🩸",
+                    "pinned_tweet_id": "1946090177505689972",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1947177584891936768/JyIXTLSH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1210,
+                      "following_count": 352,
+                      "tweet_count": 3023,
+                      "listed_count": 2,
+                      "like_count": 12770,
+                      "media_count": 119
+                    },
+                    "url": "https://t.co/R0EDK2Lhy4",
+                    "username": "Yoselindead",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1966515740858572903",
+                    "created_at": "2025-09-12T15:09:59.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-12T16:09:59.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966519668656468415"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "Yoselindead",
+                          "id": "1279702935102865409"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966519668656468415",
+                    "in_reply_to_user_id": "1279702935102865409",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1966515740858572903"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Yoselindead 苹果人"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1279702935102865409",
+                    "conversation_id": "1966515740858572903",
+                    "created_at": "2025-09-12T14:54:23.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-09-12T15:54:23.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1966515740858572903"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 20,
+                          "end": 43,
+                          "url": "https://t.co/KLy97gOiJO",
+                          "expanded_url": "https://twitter.com/coiloffaraday/status/1966481642673012898",
+                          "display_url": "x.com/coiloffaraday/…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1966515740858572903",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 3,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 78
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1966481642673012898"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "我老公给我卖iPhone17pm呵呵哒 https://t.co/KLy97gOiJO"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

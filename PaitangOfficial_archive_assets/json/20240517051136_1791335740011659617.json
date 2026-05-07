@@ -1,0 +1,597 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1791305812889206883",
+    "created_at": "2024-05-17T05:11:36.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-05-17T06:11:36.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1791335740011659617"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "delterfln",
+          "id": "1274158125520613376"
+        },
+        {
+          "start": 11,
+          "end": 23,
+          "username": "VSanxi18865",
+          "id": "1679805896967483393"
+        },
+        {
+          "start": 24,
+          "end": 38,
+          "username": "RxOnlyWarrior",
+          "id": "1542848202931458050"
+        },
+        {
+          "start": 39,
+          "end": 52,
+          "username": "pear14525902",
+          "id": "1381523094087507974"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1791335740011659617",
+    "in_reply_to_user_id": "1274158125520613376",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1791335617307283737"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@delterfln @VSanxi18865 @RxOnlyWarrior @pear14525902 你这样说了等于没说"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1777165457029783690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787213307243642880/SuH715LQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6960,
+          "following_count": 393,
+          "tweet_count": 7730,
+          "listed_count": 23,
+          "like_count": 5075
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2020-06-20T01:52:31.000Z",
+        "description": "/",
+        "id": "1274158125520613376",
+        "location": "/",
+        "name": "делтерфлн",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1603422849066479617/VR26Vi4j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 883,
+          "following_count": 337,
+          "tweet_count": 4641,
+          "listed_count": 3,
+          "like_count": 6082
+        },
+        "username": "delterfln",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-14T10:51:58.000Z",
+        "description": "MtX/Non-binary/性别不明 | 取向不明 | INFP-T/INFP-O-H总之是INFP | 情绪不稳 边缘人格可能性警告 | 阿斯伯格可能性警告 | 发病时随机b人 被我b掉不一定是你的错 | 在我推文下回复黄推的直接b | 不键政 | 以上全部为虚假人设，大号@LemuCat_87",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 139,
+                "end": 150,
+                "username": "LemuCat_87"
+              }
+            ]
+          }
+        },
+        "id": "1679805896967483393",
+        "location": "南唐金陵",
+        "name": "雨晴守望Vack🏳️‍⚧️",
+        "pinned_tweet_id": "1774496789351293113",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1679815423523692544/1GyMUJlk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 691,
+          "following_count": 380,
+          "tweet_count": 3484,
+          "listed_count": 3,
+          "like_count": 8452
+        },
+        "username": "VSanxi18865",
+        "verified": false
+      },
+      {
+        "created_at": "2022-07-01T12:31:02.000Z",
+        "description": "情感淡漠……情感模块加载失败，请补充药物后重启/叫我麻酱",
+        "id": "1542848202931458050",
+        "location": "國立流浪動物撲殺所",
+        "name": "處方藥🏳️‍⚧️猫猫",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1626532905496489986/5WS0QpAq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 703,
+          "following_count": 1183,
+          "tweet_count": 2573,
+          "listed_count": 12,
+          "like_count": 22052
+        },
+        "username": "RxOnlyWarrior",
+        "verified": false
+      },
+      {
+        "created_at": "2021-04-12T08:22:37.000Z",
+        "description": "在美国佛州养老。政治经济学者，现代马克思主义者，新左派，现代毛派。数十次预言成功。支持高福利社会+毒品合法化+自由开明独裁。爱中国人民，反对今天腐化的中共。人比较复杂介绍不完。tg群：https://t.co/yofG5Z0M7z 个人tg：https://t.co/GShUlP4pC4 长毛象：pear14525。男，双性恋",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "start": 92,
+                "end": 115,
+                "url": "https://t.co/yofG5Z0M7z",
+                "expanded_url": "http://t.me/pearfan",
+                "display_url": "t.me/pearfan"
+              },
+              {
+                "start": 121,
+                "end": 144,
+                "url": "https://t.co/GShUlP4pC4",
+                "expanded_url": "http://t.me/orange113",
+                "display_url": "t.me/orange113"
+              }
+            ]
+          }
+        },
+        "id": "1381523094087507974",
+        "location": "Florida, USA",
+        "name": "🍐老师🔮",
+        "pinned_tweet_id": "1743138079928713661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1621701647465594882/YyRdZJ5c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44833,
+          "following_count": 1575,
+          "tweet_count": 120709,
+          "listed_count": 211,
+          "like_count": 142257
+        },
+        "username": "pear14525902",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1791305812889206883",
+        "created_at": "2024-05-17T05:11:36.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-17T06:11:36.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1791335740011659617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "delterfln",
+              "id": "1274158125520613376"
+            },
+            {
+              "start": 11,
+              "end": 23,
+              "username": "VSanxi18865",
+              "id": "1679805896967483393"
+            },
+            {
+              "start": 24,
+              "end": 38,
+              "username": "RxOnlyWarrior",
+              "id": "1542848202931458050"
+            },
+            {
+              "start": 39,
+              "end": 52,
+              "username": "pear14525902",
+              "id": "1381523094087507974"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1791335740011659617",
+        "in_reply_to_user_id": "1274158125520613376",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1791335617307283737"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@delterfln @VSanxi18865 @RxOnlyWarrior @pear14525902 你这样说了等于没说"
+      },
+      {
+        "attachments": {},
+        "author_id": "1274158125520613376",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "65",
+              "name": "Interests and Hobbies Vertical",
+              "description": "Top level interests and hobbies groupings, like Food or Travel"
+            },
+            "entity": {
+              "id": "903303816698671104",
+              "name": "Wellness and health",
+              "description": "Wellness & Health"
+            }
+          }
+        ],
+        "conversation_id": "1791305812889206883",
+        "created_at": "2024-05-17T05:11:07.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-05-17T06:11:07.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1791335617307283737"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "VSanxi18865",
+              "id": "1679805896967483393"
+            },
+            {
+              "start": 13,
+              "end": 27,
+              "username": "RxOnlyWarrior",
+              "id": "1542848202931458050"
+            },
+            {
+              "start": 28,
+              "end": 41,
+              "username": "pear14525902",
+              "id": "1381523094087507974"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1791335617307283737",
+        "in_reply_to_user_id": "1679805896967483393",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1791332696817639722"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@VSanxi18865 @RxOnlyWarrior @pear14525902 mTOR抑制剂这个是靠谱的，饮食限制的健康益处就是通过抑制mTORC1，6-8mg每周或者是更高剂量每两周，抑制雄性的mTORC2会促进胰岛素不耐受阻碍雄性存活所以会产生雷帕霉素延寿程度的性别二态性，但mTORC2是急性抑制不敏感的，雌性是因为通过ERα下游基因调控网络对抗了mTORC2抑制所以不受影响"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1791332696817639722": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:41:25Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1791332696817639722",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 3,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 102
+                },
+                "in_reply_to_user_id": "1274158125520613376",
+                "conversation_id": "1791305812889206883",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 26,
+                      "end": 39,
+                      "username": "pear14525902",
+                      "id": "1381523094087507974"
+                    }
+                  ]
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1791330211340140670"
+                  }
+                ],
+                "author_id": "1679805896967483393",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-05-17T05:59:30.000Z"
+                },
+                "possibly_sensitive": false,
+                "id": "1791332696817639722",
+                "edit_history_tweet_ids": [
+                  "1791332696817639722"
+                ],
+                "reply_settings": "everyone",
+                "created_at": "2024-05-17T04:59:30.000Z",
+                "text": "@delterfln @RxOnlyWarrior @pear14525902 还有西罗莫司，免疫抑制剂抗衰，你觉得靠谱吗？",
+                "lang": "zh"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "location": "Melbourne, Victoria",
+                    "protected": false,
+                    "id": "1679805896967483393",
+                    "public_metrics": {
+                      "followers_count": 1122,
+                      "following_count": 494,
+                      "tweet_count": 5875,
+                      "listed_count": 6,
+                      "like_count": 22883,
+                      "media_count": 324
+                    },
+                    "username": "VSanxi18865",
+                    "created_at": "2023-07-14T10:51:58.000Z",
+                    "name": "雨晴守望Vack",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2033003555121209344/i-Ez5-cI_normal.jpg",
+                    "url": "https://t.co/PmvsNW3cTq",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/PmvsNW3cTq",
+                            "expanded_url": "https://overspeed.wiki/",
+                            "display_url": "overspeed.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "verified": false,
+                    "description": "INFP | ASD | ADHD | Transhumanism | Postgenderism | Biohacker"
+                  },
+                  {
+                    "location": "320台湾桃園市中壢區中大路300號",
+                    "protected": true,
+                    "id": "1274158125520613376",
+                    "public_metrics": {
+                      "followers_count": 145,
+                      "following_count": 319,
+                      "tweet_count": 4719,
+                      "listed_count": 1,
+                      "like_count": 5768,
+                      "media_count": 236
+                    },
+                    "username": "Duparquetia",
+                    "created_at": "2020-06-20T01:52:31.000Z",
+                    "name": "delterfln",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1983910611248685056/a0gcKpus_normal.jpg",
+                    "url": "https://t.co/bKSEIciMp7",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/bKSEIciMp7",
+                            "expanded_url": "http://www.4399.com",
+                            "display_url": "4399.com"
+                          }
+                        ]
+                      }
+                    },
+                    "verified": false,
+                    "description": "."
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1791330211340140670",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1791330211340140670",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1791330211340140670].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1791305812889206883",
+            "source": "conversation_recovery:x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1791305802588041216"
+                  ]
+                },
+                "possibly_sensitive": false,
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 54,
+                      "end": 77,
+                      "url": "https://t.co/fXeABpMM9h",
+                      "expanded_url": "https://x.com/VSanxi18865/status/1791305812889206883/photo/1",
+                      "display_url": "pic.x.com/fXeABpMM9h",
+                      "media_key": "3_1791305802588041216"
+                    },
+                    {
+                      "start": 78,
+                      "end": 101,
+                      "url": "https://t.co/U7A2G96yzD",
+                      "expanded_url": "https://twitter.com/delterfln/status/1791253156518916455",
+                      "display_url": "x.com/delterfln/stat…"
+                    }
+                  ]
+                },
+                "author_id": "1679805896967483393",
+                "created_at": "2024-05-17T03:12:41.000Z",
+                "edit_history_tweet_ids": [
+                  "1791305812889206883"
+                ],
+                "id": "1791305812889206883",
+                "reply_settings": "everyone",
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1791253156518916455"
+                  }
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 8,
+                  "quote_count": 0,
+                  "bookmark_count": 3,
+                  "impression_count": 5826
+                },
+                "text": "hrt用的雌激素是17βE2（CAS：50-28-2），不是17αE2（CAS：57-91-0），望周知。 https://t.co/fXeABpMM9h https://t.co/U7A2G96yzD",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-05-17T04:12:41.000Z"
+                },
+                "lang": "ja",
+                "conversation_id": "1791305812889206883"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "media_key": "3_1791305802588041216",
+                    "width": 1260,
+                    "height": 2515,
+                    "url": "https://pbs.twimg.com/media/GNv_Iv9bMAAxHj9.jpg",
+                    "type": "photo"
+                  }
+                ],
+                "users": [
+                  {
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2033003555121209344/i-Ez5-cI_normal.jpg",
+                    "created_at": "2023-07-14T10:51:58.000Z",
+                    "verified": false,
+                    "protected": false,
+                    "url": "https://t.co/PmvsNW3cTq",
+                    "username": "VSanxi18865",
+                    "description": "INFP | ASD | ADHD | Transhumanism | Postgenderism | Biohacker",
+                    "location": "Melbourne, Victoria",
+                    "id": "1679805896967483393",
+                    "name": "雨晴守望Vack",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/PmvsNW3cTq",
+                            "expanded_url": "https://overspeed.wiki/",
+                            "display_url": "overspeed.wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "public_metrics": {
+                      "followers_count": 1122,
+                      "following_count": 494,
+                      "tweet_count": 5875,
+                      "listed_count": 6,
+                      "like_count": 22883,
+                      "media_count": 324
+                    }
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "value": "1791253156518916455",
+                  "detail": "Could not find tweet with referenced_tweets.id: [1791253156518916455].",
+                  "title": "Not Found Error",
+                  "resource_type": "tweet",
+                  "parameter": "referenced_tweets.id",
+                  "resource_id": "1791253156518916455",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                }
+              ]
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1791330211340140670",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1791330211340140670]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1791330211340140670]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1791330211340140670"
+        }
+      }
+    }
+  }
+}

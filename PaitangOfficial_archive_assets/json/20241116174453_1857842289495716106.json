@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1857766610431316020",
+    "created_at": "2024-11-16T17:44:53.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-16T18:44:53.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1857842289495716106"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 7,
+          "username": "T0U886",
+          "id": "1792178729365430272"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1857842289495716106",
+    "in_reply_to_user_id": "1792178729365430272",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1857839949472739684"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@T0U886 不是"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5% #本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 107,
+                "end": 117,
+                "tag": "本店只销售合法物品"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 128,
+                "end": 137,
+                "username": "Hagakuru"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理是普羅米修斯嗎？",
+        "pinned_tweet_id": "1857715962784473292",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8337,
+          "following_count": 331,
+          "tweet_count": 10006,
+          "listed_count": 25,
+          "like_count": 5538
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-19T13:01:27.000Z",
+        "description": "",
+        "id": "1792178729365430272",
+        "name": "BPW’s R",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1792179484310855680/aCLFNMOL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 49,
+          "tweet_count": 32,
+          "listed_count": 0,
+          "like_count": 107
+        },
+        "username": "T0U886",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1857766610431316020",
+        "created_at": "2024-11-16T17:44:53.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-16T18:44:53.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1857842289495716106"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 7,
+              "username": "T0U886",
+              "id": "1792178729365430272"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1857842289495716106",
+        "in_reply_to_user_id": "1792178729365430272",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1857839949472739684"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@T0U886 不是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792178729365430272",
+        "conversation_id": "1857766610431316020",
+        "created_at": "2024-11-16T17:35:35.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-16T18:35:35.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1857839949472739684"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1857839949472739684",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1857766610431316020"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial ？这么快"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1857766610431316020": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:51:08Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1857766610431316020",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1857766610431316020",
+                "created_at": "2024-11-16T12:44:10.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-11-16T13:44:10.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1857766610431316020"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1857766610431316020",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "分手了。"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "推特最大促智药商，有效帮助过732位（目前）ADHDer学业和工作| 雅牧主义者|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5% #本店只销售合法物品 想快速回复TG✈️：@Hagakuru",
+                    "entities": {
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 107,
+                            "end": 117,
+                            "tag": "本店只销售合法物品"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 128,
+                            "end": 137,
+                            "username": "Hagakuru"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理是普羅米修斯嗎？",
+                    "pinned_tweet_id": "1857715962784473292",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1838947042334486528/LXUKJSLc_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8332,
+                      "following_count": 331,
+                      "tweet_count": 9998,
+                      "listed_count": 25,
+                      "like_count": 5538
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1857766610431316020",
+                    "created_at": "2024-11-16T12:44:10.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-16T13:44:10.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1857766610431316020"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1857766610431316020",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "分手了。"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

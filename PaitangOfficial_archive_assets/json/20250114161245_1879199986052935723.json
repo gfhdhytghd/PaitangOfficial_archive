@@ -1,0 +1,181 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1879199976548651475",
+    "created_at": "2025-01-14T16:12:45.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-01-14T17:12:45.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1879199986052935723"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "1879199986052935723",
+    "in_reply_to_user_id": "1272405078683430913",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1879199976548651475"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "身材焦虑致歉🥺"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "有利他林合法替代品，有大量ADHD 高性价比促智药、抗抑郁药（抗抑郁促智双效）、BioHack Nationalist不销售任何非法产品想快速回复TG✈️：@paitangcuzhi2｜初级生物黑客｜低质量健康科学媒体｜低级科学工作者｜高级促智药供应服务商",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 78,
+                "end": 92,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🇹🇼 ☯️Ye·Hagakure葉經理不是利他林",
+        "pinned_tweet_id": "1879138583011090751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8526,
+          "following_count": 366,
+          "tweet_count": 10933,
+          "listed_count": 25,
+          "like_count": 6113,
+          "media_count": 1316
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1879199976548651475",
+        "created_at": "2025-01-14T16:12:45.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-01-14T17:12:45.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1879199986052935723"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1879199986052935723",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1879199976548651475"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "身材焦虑致歉🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1879199953865863168"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1879199976548651475",
+        "created_at": "2025-01-14T16:12:42.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-01-14T17:12:42.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1879199976548651475"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 13,
+              "end": 36,
+              "url": "https://t.co/57o6MRP2QK",
+              "expanded_url": "https://x.com/PaitangOfficial/status/1879199976548651475/photo/1",
+              "display_url": "pic.x.com/57o6MRP2QK",
+              "media_key": "3_1879199953865863168"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1879199976548651475",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "腰围68 belike： https://t.co/57o6MRP2QK"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1879199976548651475": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:34:03Z",
+        "max_depth": 1,
+        "posts": [],
+        "terminal_error": {
+          "id": "1879199976548651475",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1879199976548651475]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1879199976548651475]."
+        }
+      }
+    }
+  }
+}

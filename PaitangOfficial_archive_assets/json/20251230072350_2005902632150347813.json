@@ -1,0 +1,808 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "2005892764412588189",
+    "created_at": "2025-12-30T07:23:50.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-12-30T08:23:50.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "2005902632150347813"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "NashiMoe233",
+          "id": "1726969617850286080"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2005902632150347813",
+    "in_reply_to_user_id": "1726969617850286080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "2005902543038374359"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NashiMoe233 之前没搞清楚情况"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10071,
+          "following_count": 540,
+          "tweet_count": 14166,
+          "listed_count": 26,
+          "like_count": 8411,
+          "media_count": 1690
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-21T14:23:48.000Z",
+        "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨osdd-1a丨碎碎念推丨不回答药物滥用相关问题",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/8KaGgpc8w6",
+                "expanded_url": "http://t.me/NashiMoe233",
+                "display_url": "t.me/NashiMoe233"
+              }
+            ]
+          }
+        },
+        "id": "1726969617850286080",
+        "location": "天目山路305号",
+        "name": "涙の販売機",
+        "pinned_tweet_id": "2005891403902247004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2003554412254625797/ITFTv6MD_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1848,
+          "following_count": 207,
+          "tweet_count": 12992,
+          "listed_count": 3,
+          "like_count": 24364,
+          "media_count": 636
+        },
+        "url": "https://t.co/8KaGgpc8w6",
+        "username": "NashiMoe233",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "2005892764412588189",
+        "created_at": "2025-12-30T07:23:50.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-12-30T08:23:50.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2005902632150347813"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "NashiMoe233",
+              "id": "1726969617850286080"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2005902632150347813",
+        "in_reply_to_user_id": "1726969617850286080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2005902543038374359"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NashiMoe233 之前没搞清楚情况"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "2005902543038374359",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "2005902543038374359",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2005902543038374359].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "2005902543038374359": {
+        "version": 1,
+        "fetched_at": "2026-05-07T06:53:29Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "2005902543038374359",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "possibly_sensitive": false,
+                "created_at": "2025-12-30T07:23:28.000Z",
+                "id": "2005902543038374359",
+                "reply_settings": "everyone",
+                "in_reply_to_user_id": "1272405078683430913",
+                "edit_history_tweet_ids": [
+                  "2005902543038374359"
+                ],
+                "text": "@PaitangOfficial 哦牛逼",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "lang": "ja",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2005902206520942891"
+                  }
+                ],
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-12-30T08:23:28.000Z"
+                },
+                "conversation_id": "2005892764412588189",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 87
+                },
+                "author_id": "1726969617850286080"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/5udd6ZTiV6",
+                            "expanded_url": "http://t.me/Kikunashi",
+                            "display_url": "t.me/Kikunashi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 69,
+                            "username": "Yesmynamehaer1"
+                          },
+                          {
+                            "start": 70,
+                            "end": 80,
+                            "username": "MukugeOvO"
+                          },
+                          {
+                            "start": 81,
+                            "end": 93,
+                            "username": "Nijika_Dark"
+                          },
+                          {
+                            "start": 94,
+                            "end": 108,
+                            "username": "winterfruit_1"
+                          },
+                          {
+                            "start": 109,
+                            "end": 122,
+                            "username": "tianxiao0502"
+                          },
+                          {
+                            "start": 123,
+                            "end": 136,
+                            "username": "Akinoyo_desu"
+                          }
+                        ]
+                      }
+                    },
+                    "public_metrics": {
+                      "followers_count": 1865,
+                      "following_count": 218,
+                      "tweet_count": 13816,
+                      "listed_count": 3,
+                      "like_count": 25040,
+                      "media_count": 689
+                    },
+                    "username": "Kikunashi30712",
+                    "location": "天目山路305号",
+                    "verified": false,
+                    "id": "1726969617850286080",
+                    "name": "涙の販売機",
+                    "protected": false,
+                    "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨osdd-1a丨碎碎念推\n关注@Yesmynamehaer1 @MukugeOvO @Nijika_Dark @winterfruit_1 @tianxiao0502 @Akinoyo_desu谢谢喵！",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2042151256266043392/ZqvxTlaY_normal.jpg",
+                    "url": "https://t.co/5udd6ZTiV6",
+                    "created_at": "2023-11-21T14:23:48.000Z"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "2005902206520942891",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "2005902206520942891",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2005902206520942891].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "2005902206520942891",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "2005892764412588189",
+                "created_at": "2025-12-30T07:22:08.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-12-30T08:22:08.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2005902206520942891"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 12,
+                      "username": "NashiMoe233",
+                      "id": "1726969617850286080"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2005902206520942891",
+                "in_reply_to_user_id": "1726969617850286080",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2005901766559424907"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@NashiMoe233 延迟发推"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10071,
+                      "following_count": 540,
+                      "tweet_count": 14165,
+                      "listed_count": 26,
+                      "like_count": 8411,
+                      "media_count": 1690
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-11-21T14:23:48.000Z",
+                    "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨osdd-1a丨碎碎念推丨不回答药物滥用相关问题",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/8KaGgpc8w6",
+                            "expanded_url": "http://t.me/NashiMoe233",
+                            "display_url": "t.me/NashiMoe233"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1726969617850286080",
+                    "location": "天目山路305号",
+                    "name": "涙の販売機",
+                    "pinned_tweet_id": "2005891403902247004",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2003554412254625797/ITFTv6MD_normal.jpg",
+                    "protected": true,
+                    "public_metrics": {
+                      "followers_count": 1848,
+                      "following_count": 207,
+                      "tweet_count": 12990,
+                      "listed_count": 3,
+                      "like_count": 24361,
+                      "media_count": 636
+                    },
+                    "url": "https://t.co/8KaGgpc8w6",
+                    "username": "NashiMoe233",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2005892764412588189",
+                    "created_at": "2025-12-30T07:22:08.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-12-30T08:22:08.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2005902206520942891"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 12,
+                          "username": "NashiMoe233",
+                          "id": "1726969617850286080"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2005902206520942891",
+                    "in_reply_to_user_id": "1726969617850286080",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2005901766559424907"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@NashiMoe233 延迟发推"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "2005901766559424907",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "2005901766559424907",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2005901766559424907].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "2005901766559424907",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "possibly_sensitive": false,
+                "edit_history_tweet_ids": [
+                  "2005901766559424907"
+                ],
+                "text": "@PaitangOfficial 一个星期了都你才知道（",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "reply_settings": "everyone",
+                "created_at": "2025-12-30T07:20:23.000Z",
+                "lang": "zh",
+                "conversation_id": "2005892764412588189",
+                "author_id": "1726969617850286080",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-12-30T08:20:23.000Z"
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 147
+                },
+                "in_reply_to_user_id": "1272405078683430913",
+                "id": "2005901766559424907",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2005892764412588189"
+                  }
+                ]
+              },
+              "includes": {
+                "users": [
+                  {
+                    "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨osdd-1a丨碎碎念推\n关注@Yesmynamehaer1 @MukugeOvO @Nijika_Dark @winterfruit_1 @tianxiao0502 @Akinoyo_desu谢谢喵！",
+                    "url": "https://t.co/5udd6ZTiV6",
+                    "id": "1726969617850286080",
+                    "verified": false,
+                    "public_metrics": {
+                      "followers_count": 1865,
+                      "following_count": 218,
+                      "tweet_count": 13816,
+                      "listed_count": 3,
+                      "like_count": 25040,
+                      "media_count": 689
+                    },
+                    "username": "Kikunashi30712",
+                    "location": "天目山路305号",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2042151256266043392/ZqvxTlaY_normal.jpg",
+                    "created_at": "2023-11-21T14:23:48.000Z",
+                    "protected": false,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/5udd6ZTiV6",
+                            "expanded_url": "http://t.me/Kikunashi",
+                            "display_url": "t.me/Kikunashi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 69,
+                            "username": "Yesmynamehaer1"
+                          },
+                          {
+                            "start": 70,
+                            "end": 80,
+                            "username": "MukugeOvO"
+                          },
+                          {
+                            "start": 81,
+                            "end": 93,
+                            "username": "Nijika_Dark"
+                          },
+                          {
+                            "start": 94,
+                            "end": 108,
+                            "username": "winterfruit_1"
+                          },
+                          {
+                            "start": 109,
+                            "end": 122,
+                            "username": "tianxiao0502"
+                          },
+                          {
+                            "start": 123,
+                            "end": 136,
+                            "username": "Akinoyo_desu"
+                          }
+                        ]
+                      }
+                    },
+                    "name": "涙の販売機"
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "2005892764412588189",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "2005892764412588189",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2005892764412588189].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "2005892764412588189",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "2005892764412588189",
+                "created_at": "2025-12-30T06:44:37.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-12-30T07:44:37.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2005892764412588189"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "2005892764412588189",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "一觉醒来药圈小情侣没了一个😭😭😭都还是我的亲友"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10071,
+                      "following_count": 540,
+                      "tweet_count": 14164,
+                      "listed_count": 26,
+                      "like_count": 8409,
+                      "media_count": 1690
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2005892764412588189",
+                    "created_at": "2025-12-30T06:44:37.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-12-30T07:44:37.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2005892764412588189"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "2005892764412588189",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "一觉醒来药圈小情侣没了一个😭😭😭都还是我的亲友"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,936 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1963096000274563252",
+    "created_at": "2025-09-03T12:08:54.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-09-03T13:08:54.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1963212603527684271"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "HydrogenNeko",
+          "id": "1962156064734138368"
+        },
+        {
+          "start": 14,
+          "end": 27,
+          "username": "uranus_chaos",
+          "id": "1502654786453204994"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1963212603527684271",
+    "in_reply_to_user_id": "1962156064734138368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1963209993546809374"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HydrogenNeko @uranus_chaos 我觉得我非常了解他"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1962519388361486363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9482,
+          "following_count": 518,
+          "tweet_count": 13199,
+          "listed_count": 27,
+          "like_count": 7636,
+          "media_count": 1588
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2025-08-31T14:10:44.000Z",
+        "description": "MTF🍥・我喜欢动漫和计算机・想和所有人成为朋友・仍在学习日语・ACGN+・才15岁x ・「すべてを癒す万能薬になりたい」・服务器、交换机、补佳乐！ #BBC最高通緝",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 75,
+                "end": 83,
+                "tag": "BBC最高通緝"
+              }
+            ]
+          }
+        },
+        "id": "1962156064734138368",
+        "name": "葉加瀬 水素🏳️‍⚧️ #數位遊民的自我修養",
+        "pinned_tweet_id": "1962163704134549962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1962156244841709568/SgYFPIvk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 204,
+          "following_count": 113,
+          "tweet_count": 160,
+          "listed_count": 0,
+          "like_count": 346,
+          "media_count": 52
+        },
+        "username": "HydrogenNeko",
+        "verified": false
+      },
+      {
+        "created_at": "2022-03-12T14:36:45.000Z",
+        "description": "拯救，陪伴，热爱，绝不抛弃。 ‖ 双星系统/主恒星/Venus：@shiyulin_‖药学毕业/医学生/护理学毕业/心理学二专‖里推：@不告诉你！ 自己猜！‖客服瑶光猫：@yaoguangmao（在线时间am11:30-pm10:30❗）点击进入无限循环：@uranus_chaos",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/ResOORYIIS",
+                "expanded_url": "https://t.me/mtf_great",
+                "display_url": "t.me/mtf_great"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 32,
+                "end": 42,
+                "username": "shiyulin_"
+              },
+              {
+                "start": 85,
+                "end": 97,
+                "username": "yaoguangmao"
+              },
+              {
+                "start": 128,
+                "end": 141,
+                "username": "uranus_chaos"
+              }
+            ]
+          }
+        },
+        "id": "1502654786453204994",
+        "location": "是一个无条件接受倾诉的树洞，休息时间是a.m 01：00。",
+        "name": "🪼猫诺诺好烫喵🍥🏴🏳️‍🌈【学术推】【南河三】",
+        "pinned_tweet_id": "1958099694309048384",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958164515515957248/htMD0p97_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1364,
+          "following_count": 300,
+          "tweet_count": 7226,
+          "listed_count": 0,
+          "like_count": 26668,
+          "media_count": 913
+        },
+        "url": "https://t.co/ResOORYIIS",
+        "username": "uranus_chaos",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1963096000274563252",
+        "created_at": "2025-09-03T12:08:54.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-03T13:08:54.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1963212603527684271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "HydrogenNeko",
+              "id": "1962156064734138368"
+            },
+            {
+              "start": 14,
+              "end": 27,
+              "username": "uranus_chaos",
+              "id": "1502654786453204994"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1963212603527684271",
+        "in_reply_to_user_id": "1962156064734138368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1963209993546809374"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HydrogenNeko @uranus_chaos 我觉得我非常了解他"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962156064734138368",
+        "conversation_id": "1963096000274563252",
+        "created_at": "2025-09-03T11:58:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-03T12:58:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1963209993546809374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 30,
+              "username": "uranus_chaos",
+              "id": "1502654786453204994"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1963209993546809374",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1963201414898860440"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @uranus_chaos 僅供參考 其實我覺得你更好"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1963201414898860440": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:10:56Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1963201414898860440",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1963096000274563252",
+                "created_at": "2025-09-03T11:24:26.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-03T12:24:26.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1963201414898860440"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "HydrogenNeko",
+                      "id": "1962156064734138368"
+                    },
+                    {
+                      "start": 14,
+                      "end": 27,
+                      "username": "uranus_chaos",
+                      "id": "1502654786453204994"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1963201414898860440",
+                "in_reply_to_user_id": "1962156064734138368",
+                "lang": "en",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1963126860537082101"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@HydrogenNeko @uranus_chaos Bull Shit"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1962519388361486363",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9482,
+                      "following_count": 518,
+                      "tweet_count": 13195,
+                      "listed_count": 27,
+                      "like_count": 7634,
+                      "media_count": 1589
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-08-31T14:10:44.000Z",
+                    "description": "MTF🍥・我喜欢动漫和计算机・想和所有人成为朋友・仍在学习日语・ACGN+・才15岁x ・「すべてを癒す万能薬になりたい」・服务器、交换机、补佳乐！ #BBC最高通緝",
+                    "entities": {
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 75,
+                            "end": 83,
+                            "tag": "BBC最高通緝"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1962156064734138368",
+                    "name": "葉加瀬 水素🏳️‍⚧️ #數位遊民的自我修養",
+                    "pinned_tweet_id": "1962163704134549962",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1962156244841709568/SgYFPIvk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 204,
+                      "following_count": 113,
+                      "tweet_count": 157,
+                      "listed_count": 0,
+                      "like_count": 337,
+                      "media_count": 51
+                    },
+                    "username": "HydrogenNeko",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-03-12T14:36:45.000Z",
+                    "description": "拯救，陪伴，热爱，绝不抛弃。 ‖ 双星系统/主恒星/Venus：@shiyulin_‖药学毕业/医学生/护理学毕业/心理学二专‖里推：@不告诉你！ 自己猜！‖客服瑶光猫：@yaoguangmao（在线时间am11:30-pm10:30❗）点击进入无限循环：@uranus_chaos",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/ResOORYIIS",
+                            "expanded_url": "https://t.me/mtf_great",
+                            "display_url": "t.me/mtf_great"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 32,
+                            "end": 42,
+                            "username": "shiyulin_"
+                          },
+                          {
+                            "start": 85,
+                            "end": 97,
+                            "username": "yaoguangmao"
+                          },
+                          {
+                            "start": 128,
+                            "end": 141,
+                            "username": "uranus_chaos"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1502654786453204994",
+                    "location": "是一个无条件接受倾诉的树洞，休息时间是a.m 01：00。",
+                    "name": "🪼猫诺诺好烫喵🍥🏴🏳️‍🌈【学术推】【南河三】",
+                    "pinned_tweet_id": "1958099694309048384",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1958164515515957248/htMD0p97_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1364,
+                      "following_count": 300,
+                      "tweet_count": 7225,
+                      "listed_count": 0,
+                      "like_count": 26657,
+                      "media_count": 913
+                    },
+                    "url": "https://t.co/ResOORYIIS",
+                    "username": "uranus_chaos",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1963096000274563252",
+                    "created_at": "2025-09-03T11:24:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-03T12:24:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1963201414898860440"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "HydrogenNeko",
+                          "id": "1962156064734138368"
+                        },
+                        {
+                          "start": 14,
+                          "end": 27,
+                          "username": "uranus_chaos",
+                          "id": "1502654786453204994"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1963201414898860440",
+                    "in_reply_to_user_id": "1962156064734138368",
+                    "lang": "en",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1963126860537082101"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@HydrogenNeko @uranus_chaos Bull Shit"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1962156064734138368",
+                    "conversation_id": "1963096000274563252",
+                    "created_at": "2025-09-03T06:28:11.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-03T07:28:11.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1963126860537082101"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "uranus_chaos",
+                          "id": "1502654786453204994"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1963126860537082101",
+                    "in_reply_to_user_id": "1502654786453204994",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 21
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1963096000274563252"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@uranus_chaos efan是好孩子"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1963096000274563252": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T09:42:15Z",
+                    "max_depth": 63,
+                    "posts": [],
+                    "terminal_error": {
+                      "id": "1963096000274563252",
+                      "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1963096000274563252]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1963096000274563252]. Wayback fallback: Wayback fallback did not find archived JSON for tweet id 1963096000274563252."
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1963126860537082101",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1963096000274563252",
+                "created_at": "2025-09-03T11:24:26.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-09-03T12:24:26.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1963201414898860440"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "HydrogenNeko",
+                      "id": "1962156064734138368"
+                    },
+                    {
+                      "start": 14,
+                      "end": 27,
+                      "username": "uranus_chaos",
+                      "id": "1502654786453204994"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1963201414898860440",
+                "in_reply_to_user_id": "1962156064734138368",
+                "lang": "en",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1963126860537082101"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@HydrogenNeko @uranus_chaos Bull Shit"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1962519388361486363",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9482,
+                      "following_count": 518,
+                      "tweet_count": 13195,
+                      "listed_count": 27,
+                      "like_count": 7634,
+                      "media_count": 1589
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2025-08-31T14:10:44.000Z",
+                    "description": "MTF🍥・我喜欢动漫和计算机・想和所有人成为朋友・仍在学习日语・ACGN+・才15岁x ・「すべてを癒す万能薬になりたい」・服务器、交换机、补佳乐！ #BBC最高通緝",
+                    "entities": {
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 75,
+                            "end": 83,
+                            "tag": "BBC最高通緝"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1962156064734138368",
+                    "name": "葉加瀬 水素🏳️‍⚧️ #數位遊民的自我修養",
+                    "pinned_tweet_id": "1962163704134549962",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1962156244841709568/SgYFPIvk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 204,
+                      "following_count": 113,
+                      "tweet_count": 157,
+                      "listed_count": 0,
+                      "like_count": 337,
+                      "media_count": 51
+                    },
+                    "username": "HydrogenNeko",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-03-12T14:36:45.000Z",
+                    "description": "拯救，陪伴，热爱，绝不抛弃。 ‖ 双星系统/主恒星/Venus：@shiyulin_‖药学毕业/医学生/护理学毕业/心理学二专‖里推：@不告诉你！ 自己猜！‖客服瑶光猫：@yaoguangmao（在线时间am11:30-pm10:30❗）点击进入无限循环：@uranus_chaos",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/ResOORYIIS",
+                            "expanded_url": "https://t.me/mtf_great",
+                            "display_url": "t.me/mtf_great"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 32,
+                            "end": 42,
+                            "username": "shiyulin_"
+                          },
+                          {
+                            "start": 85,
+                            "end": 97,
+                            "username": "yaoguangmao"
+                          },
+                          {
+                            "start": 128,
+                            "end": 141,
+                            "username": "uranus_chaos"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1502654786453204994",
+                    "location": "是一个无条件接受倾诉的树洞，休息时间是a.m 01：00。",
+                    "name": "🪼猫诺诺好烫喵🍥🏴🏳️‍🌈【学术推】【南河三】",
+                    "pinned_tweet_id": "1958099694309048384",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1958164515515957248/htMD0p97_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1364,
+                      "following_count": 300,
+                      "tweet_count": 7225,
+                      "listed_count": 0,
+                      "like_count": 26657,
+                      "media_count": 913
+                    },
+                    "url": "https://t.co/ResOORYIIS",
+                    "username": "uranus_chaos",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1963096000274563252",
+                    "created_at": "2025-09-03T11:24:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-03T12:24:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1963201414898860440"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "HydrogenNeko",
+                          "id": "1962156064734138368"
+                        },
+                        {
+                          "start": 14,
+                          "end": 27,
+                          "username": "uranus_chaos",
+                          "id": "1502654786453204994"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1963201414898860440",
+                    "in_reply_to_user_id": "1962156064734138368",
+                    "lang": "en",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1963126860537082101"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@HydrogenNeko @uranus_chaos Bull Shit"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1962156064734138368",
+                    "conversation_id": "1963096000274563252",
+                    "created_at": "2025-09-03T06:28:11.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-09-03T07:28:11.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1963126860537082101"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "uranus_chaos",
+                          "id": "1502654786453204994"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1963126860537082101",
+                    "in_reply_to_user_id": "1502654786453204994",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 21
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1963096000274563252"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@uranus_chaos efan是好孩子"
+                  }
+                ]
+              },
+              "_pale_fire": {
+                "x_api_reply_chains": {
+                  "1963096000274563252": {
+                    "version": 1,
+                    "fetched_at": "2026-05-07T09:42:15Z",
+                    "max_depth": 63,
+                    "posts": [],
+                    "terminal_error": {
+                      "id": "1963096000274563252",
+                      "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1963096000274563252]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1963096000274563252]. Wayback fallback: Wayback fallback did not find archived JSON for tweet id 1963096000274563252."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1963096000274563252",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1963096000274563252]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1963096000274563252]."
+        }
+      }
+    }
+  }
+}

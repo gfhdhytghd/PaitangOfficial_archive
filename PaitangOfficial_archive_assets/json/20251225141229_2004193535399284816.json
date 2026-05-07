@@ -1,0 +1,1677 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "47",
+          "name": "Brand",
+          "description": "Brands and Companies"
+        },
+        "entity": {
+          "id": "10041367948",
+          "name": "Xiaomi"
+        }
+      },
+      {
+        "domain": {
+          "id": "131",
+          "name": "Unified Twitter Taxonomy",
+          "description": "A taxonomy of user interests. "
+        },
+        "entity": {
+          "id": "10041367948",
+          "name": "Xiaomi"
+        }
+      }
+    ],
+    "conversation_id": "2004188220498829435",
+    "created_at": "2025-12-25T14:12:29.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-12-25T15:12:29.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "2004193535399284816"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "Cheese_Ghostfox",
+          "id": "1620506107306479617"
+        },
+        {
+          "start": 17,
+          "end": 24,
+          "username": "Xiaomi",
+          "id": "377228272"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2004193535399284816",
+    "in_reply_to_user_id": "1620506107306479617",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "2004193442084409837"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cheese_Ghostfox @Xiaomi iphone17pro系列"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10077,
+          "following_count": 544,
+          "tweet_count": 14146,
+          "listed_count": 26,
+          "like_count": 8381,
+          "media_count": 1683
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「白山 望」与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨非二元 MtFutanari 无证药娘(?)🏳️‍⚧️丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨大道五十，天衍四九丨裡推@HEX_Ghostfox",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/COn8ugHLJi",
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "display_url": "github.com/CheeseGhostfox"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 129,
+                "end": 142,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "location": "-0.15m",
+        "name": "☯️🧬暗号通貨戦士霊狐🏳️‍⚧️",
+        "pinned_tweet_id": "1999356338649104574",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2003275522047168512/eHhAdruU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 817,
+          "following_count": 1091,
+          "tweet_count": 3192,
+          "listed_count": 2,
+          "like_count": 10767,
+          "media_count": 340
+        },
+        "url": "https://t.co/COn8ugHLJi",
+        "username": "Cheese_Ghostfox",
+        "verified": false
+      },
+      {
+        "created_at": "2011-09-21T07:09:28.000Z",
+        "description": "Masterpieces far closer. 🟠📷🔴\n\n#Xiaomi15TSeries, co-engineered with Leica.\n\nFor support, please contact @XiaomiSupport",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/U0ZmlXboGc",
+                "expanded_url": "http://s.mi.com/_jidM8Z0",
+                "display_url": "s.mi.com/_jidM8Z0"
+              }
+            ]
+          },
+          "description": {
+            "hashtags": [
+              {
+                "start": 30,
+                "end": 46,
+                "tag": "Xiaomi15TSeries"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 103,
+                "end": 117,
+                "username": "XiaomiSupport"
+              }
+            ]
+          }
+        },
+        "id": "377228272",
+        "name": "Xiaomi",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1384363472259928071/zXb55Bwo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4348234,
+          "following_count": 363,
+          "tweet_count": 14514,
+          "listed_count": 3794,
+          "like_count": 9929,
+          "media_count": 9700
+        },
+        "url": "https://t.co/U0ZmlXboGc",
+        "username": "Xiaomi",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "10041367948",
+              "name": "Xiaomi"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "10041367948",
+              "name": "Xiaomi"
+            }
+          }
+        ],
+        "conversation_id": "2004188220498829435",
+        "created_at": "2025-12-25T14:12:29.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-12-25T15:12:29.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2004193535399284816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "Cheese_Ghostfox",
+              "id": "1620506107306479617"
+            },
+            {
+              "start": 17,
+              "end": 24,
+              "username": "Xiaomi",
+              "id": "377228272"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2004193535399284816",
+        "in_reply_to_user_id": "1620506107306479617",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2004193442084409837"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cheese_Ghostfox @Xiaomi iphone17pro系列"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "10041367948",
+              "name": "Xiaomi"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "10041367948",
+              "name": "Xiaomi"
+            }
+          }
+        ],
+        "conversation_id": "2004188220498829435",
+        "created_at": "2025-12-25T14:12:07.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-12-25T15:12:07.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "2004193442084409837"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 24,
+              "username": "Xiaomi",
+              "id": "377228272"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2004193442084409837",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "2004193204326088898"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @Xiaomi 狐现在还在钉子mix4\n小米不出mix5狐就不换手机了😭"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "2004193204326088898": {
+        "version": 1,
+        "fetched_at": "2026-05-07T06:59:40Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "2004193204326088898",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "47",
+                      "name": "Brand",
+                      "description": "Brands and Companies"
+                    },
+                    "entity": {
+                      "id": "10041367948",
+                      "name": "Xiaomi"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "10041367948",
+                      "name": "Xiaomi"
+                    }
+                  }
+                ],
+                "conversation_id": "2004188220498829435",
+                "created_at": "2025-12-25T14:11:10.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-12-25T15:11:10.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2004193204326088898"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cheese_Ghostfox",
+                      "id": "1620506107306479617"
+                    },
+                    {
+                      "start": 17,
+                      "end": 24,
+                      "username": "Xiaomi",
+                      "id": "377228272"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2004193204326088898",
+                "in_reply_to_user_id": "1620506107306479617",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2004189755303764138"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Cheese_Ghostfox @Xiaomi 11 ultra是巅峰之作（但是被火龙害死）5年前的手机放到今天配置都是亮眼"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10077,
+                      "following_count": 544,
+                      "tweet_count": 14145,
+                      "listed_count": 26,
+                      "like_count": 8381,
+                      "media_count": 1683
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "description": "狐狐「白山 望」与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨非二元 MtFutanari 无证药娘(?)🏳️‍⚧️丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨大道五十，天衍四九丨裡推@HEX_Ghostfox",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/COn8ugHLJi",
+                            "expanded_url": "https://github.com/CheeseGhostfox",
+                            "display_url": "github.com/CheeseGhostfox"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 129,
+                            "end": 142,
+                            "username": "HEX_Ghostfox"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1620506107306479617",
+                    "location": "-0.15m",
+                    "name": "☯️🧬暗号通貨戦士霊狐🏳️‍⚧️",
+                    "pinned_tweet_id": "1999356338649104574",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2003275522047168512/eHhAdruU_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 817,
+                      "following_count": 1091,
+                      "tweet_count": 3191,
+                      "listed_count": 2,
+                      "like_count": 10766,
+                      "media_count": 340
+                    },
+                    "url": "https://t.co/COn8ugHLJi",
+                    "username": "Cheese_Ghostfox",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2011-09-21T07:09:28.000Z",
+                    "description": "Masterpieces far closer. 🟠📷🔴\n\n#Xiaomi15TSeries, co-engineered with Leica.\n\nFor support, please contact @XiaomiSupport",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/U0ZmlXboGc",
+                            "expanded_url": "http://s.mi.com/_jidM8Z0",
+                            "display_url": "s.mi.com/_jidM8Z0"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 30,
+                            "end": 46,
+                            "tag": "Xiaomi15TSeries"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 103,
+                            "end": 117,
+                            "username": "XiaomiSupport"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "377228272",
+                    "name": "Xiaomi",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1384363472259928071/zXb55Bwo_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4348234,
+                      "following_count": 363,
+                      "tweet_count": 14514,
+                      "listed_count": 3794,
+                      "like_count": 9929,
+                      "media_count": 9700
+                    },
+                    "url": "https://t.co/U0ZmlXboGc",
+                    "username": "Xiaomi",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      }
+                    ],
+                    "conversation_id": "2004188220498829435",
+                    "created_at": "2025-12-25T14:11:10.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-12-25T15:11:10.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2004193204326088898"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "Cheese_Ghostfox",
+                          "id": "1620506107306479617"
+                        },
+                        {
+                          "start": 17,
+                          "end": 24,
+                          "username": "Xiaomi",
+                          "id": "377228272"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2004193204326088898",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2004189755303764138"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Cheese_Ghostfox @Xiaomi 11 ultra是巅峰之作（但是被火龙害死）5年前的手机放到今天配置都是亮眼"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1620506107306479617",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10045225402",
+                          "name": "X"
+                        }
+                      }
+                    ],
+                    "conversation_id": "2004188220498829435",
+                    "created_at": "2025-12-25T13:57:28.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-12-25T14:57:28.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2004189755303764138"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 7,
+                          "username": "Xiaomi",
+                          "id": "377228272"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2004189755303764138",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 14
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2004189267632050367"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Xiaomi Tweets on Xiaomi MIX 4\nby 芝士灵狐:一位过去，现在与未来的小米忠实客户"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "2004189755303764138",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "47",
+                      "name": "Brand",
+                      "description": "Brands and Companies"
+                    },
+                    "entity": {
+                      "id": "10041367948",
+                      "name": "Xiaomi"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "10041367948",
+                      "name": "Xiaomi"
+                    }
+                  }
+                ],
+                "conversation_id": "2004188220498829435",
+                "created_at": "2025-12-25T14:11:10.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-12-25T15:11:10.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2004193204326088898"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cheese_Ghostfox",
+                      "id": "1620506107306479617"
+                    },
+                    {
+                      "start": 17,
+                      "end": 24,
+                      "username": "Xiaomi",
+                      "id": "377228272"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2004193204326088898",
+                "in_reply_to_user_id": "1620506107306479617",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2004189755303764138"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Cheese_Ghostfox @Xiaomi 11 ultra是巅峰之作（但是被火龙害死）5年前的手机放到今天配置都是亮眼"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10077,
+                      "following_count": 544,
+                      "tweet_count": 14145,
+                      "listed_count": 26,
+                      "like_count": 8381,
+                      "media_count": 1683
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "description": "狐狐「白山 望」与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨非二元 MtFutanari 无证药娘(?)🏳️‍⚧️丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨大道五十，天衍四九丨裡推@HEX_Ghostfox",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/COn8ugHLJi",
+                            "expanded_url": "https://github.com/CheeseGhostfox",
+                            "display_url": "github.com/CheeseGhostfox"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 129,
+                            "end": 142,
+                            "username": "HEX_Ghostfox"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1620506107306479617",
+                    "location": "-0.15m",
+                    "name": "☯️🧬暗号通貨戦士霊狐🏳️‍⚧️",
+                    "pinned_tweet_id": "1999356338649104574",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2003275522047168512/eHhAdruU_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 817,
+                      "following_count": 1091,
+                      "tweet_count": 3191,
+                      "listed_count": 2,
+                      "like_count": 10766,
+                      "media_count": 340
+                    },
+                    "url": "https://t.co/COn8ugHLJi",
+                    "username": "Cheese_Ghostfox",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2011-09-21T07:09:28.000Z",
+                    "description": "Masterpieces far closer. 🟠📷🔴\n\n#Xiaomi15TSeries, co-engineered with Leica.\n\nFor support, please contact @XiaomiSupport",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/U0ZmlXboGc",
+                            "expanded_url": "http://s.mi.com/_jidM8Z0",
+                            "display_url": "s.mi.com/_jidM8Z0"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 30,
+                            "end": 46,
+                            "tag": "Xiaomi15TSeries"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 103,
+                            "end": 117,
+                            "username": "XiaomiSupport"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "377228272",
+                    "name": "Xiaomi",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1384363472259928071/zXb55Bwo_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4348234,
+                      "following_count": 363,
+                      "tweet_count": 14514,
+                      "listed_count": 3794,
+                      "like_count": 9929,
+                      "media_count": 9700
+                    },
+                    "url": "https://t.co/U0ZmlXboGc",
+                    "username": "Xiaomi",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      }
+                    ],
+                    "conversation_id": "2004188220498829435",
+                    "created_at": "2025-12-25T14:11:10.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-12-25T15:11:10.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2004193204326088898"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "Cheese_Ghostfox",
+                          "id": "1620506107306479617"
+                        },
+                        {
+                          "start": 17,
+                          "end": 24,
+                          "username": "Xiaomi",
+                          "id": "377228272"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2004193204326088898",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2004189755303764138"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Cheese_Ghostfox @Xiaomi 11 ultra是巅峰之作（但是被火龙害死）5年前的手机放到今天配置都是亮眼"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1620506107306479617",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10045225402",
+                          "name": "X"
+                        }
+                      }
+                    ],
+                    "conversation_id": "2004188220498829435",
+                    "created_at": "2025-12-25T13:57:28.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-12-25T14:57:28.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2004189755303764138"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 7,
+                          "username": "Xiaomi",
+                          "id": "377228272"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2004189755303764138",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 14
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2004189267632050367"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Xiaomi Tweets on Xiaomi MIX 4\nby 芝士灵狐:一位过去，现在与未来的小米忠实客户"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "2004189267632050367",
+            "source": "wayback:20251225135532:https://twitter.com/Cheese_Ghostfox/status/2004189267632050367",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1620506107306479617",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "47",
+                      "name": "Brand",
+                      "description": "Brands and Companies"
+                    },
+                    "entity": {
+                      "id": "10041367948",
+                      "name": "Xiaomi"
+                    }
+                  },
+                  {
+                    "domain": {
+                      "id": "131",
+                      "name": "Unified Twitter Taxonomy",
+                      "description": "A taxonomy of user interests. "
+                    },
+                    "entity": {
+                      "id": "10041367948",
+                      "name": "Xiaomi"
+                    }
+                  }
+                ],
+                "conversation_id": "2004188220498829435",
+                "created_at": "2025-12-25T13:55:32.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-12-25T14:55:32.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2004189267632050367"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 107,
+                      "end": 114,
+                      "username": "Xiaomi",
+                      "id": "377228272"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2004189267632050367",
+                "in_reply_to_user_id": "1620506107306479617",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2004188220498829435"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "这一切的一切，让狐感到了莫大的悲哀，既是哀其不幸，又是怒其不争\n当一家科技公司陷入了「少做少错」的陷阱，它的未来便只能趋近那个令人感到无尽大恐怖的绝望收敛…\n概念做得振奋人心，但是产品却依然进行着无聊的绝望循环…\n@Xiaomi ，你背弃初心使命，再不是那个能标榜「为发烧而生」的小米了!"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "description": "狐狐「白山 望」与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨非二元 MtFutanari 无证药娘(?)🏳️‍⚧️丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨大道五十，天衍四九丨裡推@HEX_Ghostfox",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/COn8ugHLJi",
+                            "expanded_url": "https://github.com/CheeseGhostfox",
+                            "display_url": "github.com/CheeseGhostfox"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 129,
+                            "end": 142,
+                            "username": "HEX_Ghostfox"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1620506107306479617",
+                    "location": "-0.15m",
+                    "name": "☯️🧬暗号通貨戦士霊狐🏳️‍⚧️",
+                    "pinned_tweet_id": "1999356338649104574",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2003275522047168512/eHhAdruU_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 817,
+                      "following_count": 1091,
+                      "tweet_count": 3190,
+                      "listed_count": 2,
+                      "like_count": 10764,
+                      "media_count": 340
+                    },
+                    "url": "https://t.co/COn8ugHLJi",
+                    "username": "Cheese_Ghostfox",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2011-09-21T07:09:28.000Z",
+                    "description": "Masterpieces far closer. 🟠📷🔴\n\n#Xiaomi15TSeries, co-engineered with Leica.\n\nFor support, please contact @XiaomiSupport",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/U0ZmlXboGc",
+                            "expanded_url": "http://s.mi.com/_jidM8Z0",
+                            "display_url": "s.mi.com/_jidM8Z0"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "hashtags": [
+                          {
+                            "start": 30,
+                            "end": 46,
+                            "tag": "Xiaomi15TSeries"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 103,
+                            "end": 117,
+                            "username": "XiaomiSupport"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "377228272",
+                    "name": "Xiaomi",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1384363472259928071/zXb55Bwo_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 4348233,
+                      "following_count": 363,
+                      "tweet_count": 14513,
+                      "listed_count": 3794,
+                      "like_count": 9929,
+                      "media_count": 9699
+                    },
+                    "url": "https://t.co/U0ZmlXboGc",
+                    "username": "Xiaomi",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1620506107306479617",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10041367948",
+                          "name": "Xiaomi"
+                        }
+                      }
+                    ],
+                    "conversation_id": "2004188220498829435",
+                    "created_at": "2025-12-25T13:55:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-12-25T14:55:32.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2004189267632050367"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 107,
+                          "end": 114,
+                          "username": "Xiaomi",
+                          "id": "377228272"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2004189267632050367",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2004188220498829435"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "这一切的一切，让狐感到了莫大的悲哀，既是哀其不幸，又是怒其不争\n当一家科技公司陷入了「少做少错」的陷阱，它的未来便只能趋近那个令人感到无尽大恐怖的绝望收敛…\n概念做得振奋人心，但是产品却依然进行着无聊的绝望循环…\n@Xiaomi ，你背弃初心使命，再不是那个能标榜「为发烧而生」的小米了!"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1620506107306479617",
+                    "conversation_id": "2004188220498829435",
+                    "created_at": "2025-12-25T13:51:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-12-25T14:51:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2004188220498829435"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "2004188220498829435",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 7
+                    },
+                    "reply_settings": "everyone",
+                    "text": "小米大抵是似了罢，死在雷军放手手机业务的那个赤色黄昏…\n每年用同质化的产品搪塞着消费者难满的欲壑，再没有曾经那个令人兴奋的科技公司的…灵魂\n失去了激情与创造力的小米，就像是失去了乔布斯的Apple，心电血压记录仪失去了ECG，最新发布的手表有了ECG却失去了血压与体温记录，遥遥无期的mix5…"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "2004188220498829435",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "2004188220498829435",
+                "created_at": "2025-12-25T14:09:59.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-12-25T15:09:59.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "2004192906920476881"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "Cheese_Ghostfox",
+                      "id": "1620506107306479617"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "2004192906920476881",
+                "in_reply_to_user_id": "1620506107306479617",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "2004188220498829435"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Cheese_Ghostfox 心思都在造车上面了，手机已经是快进入尾声的红海市场，15年的日日夜夜早把这个少年的热情磨成老头了"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 10077,
+                      "following_count": 544,
+                      "tweet_count": 14144,
+                      "listed_count": 26,
+                      "like_count": 8381,
+                      "media_count": 1683
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-01-31T19:36:01.000Z",
+                    "description": "狐狐「白山 望」与您同在~ 丨☯Survivalist 生存主義者 醫學/電子工程學🆙 丨INTP–T丨非二元 MtFutanari 无证药娘(?)🏳️‍⚧️丨私人實驗室「靈狐製作所」創始人(建設ing…)🧬丨技術加速主義/超友好🥰丨大道五十，天衍四九丨裡推@HEX_Ghostfox",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/COn8ugHLJi",
+                            "expanded_url": "https://github.com/CheeseGhostfox",
+                            "display_url": "github.com/CheeseGhostfox"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 129,
+                            "end": 142,
+                            "username": "HEX_Ghostfox"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1620506107306479617",
+                    "location": "-0.15m",
+                    "name": "☯️🧬暗号通貨戦士霊狐🏳️‍⚧️",
+                    "pinned_tweet_id": "1999356338649104574",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2003275522047168512/eHhAdruU_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 817,
+                      "following_count": 1091,
+                      "tweet_count": 3191,
+                      "listed_count": 2,
+                      "like_count": 10765,
+                      "media_count": 340
+                    },
+                    "url": "https://t.co/COn8ugHLJi",
+                    "username": "Cheese_Ghostfox",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "2004188220498829435",
+                    "created_at": "2025-12-25T14:09:59.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-12-25T15:09:59.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2004192906920476881"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "Cheese_Ghostfox",
+                          "id": "1620506107306479617"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "2004192906920476881",
+                    "in_reply_to_user_id": "1620506107306479617",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "2004188220498829435"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Cheese_Ghostfox 心思都在造车上面了，手机已经是快进入尾声的红海市场，15年的日日夜夜早把这个少年的热情磨成老头了"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1620506107306479617",
+                    "conversation_id": "2004188220498829435",
+                    "created_at": "2025-12-25T13:51:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-12-25T14:51:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "2004188220498829435"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "2004188220498829435",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 23
+                    },
+                    "reply_settings": "everyone",
+                    "text": "小米大抵是似了罢，死在雷军放手手机业务的那个赤色黄昏…\n每年用同质化的产品搪塞着消费者难满的欲壑，再没有曾经那个令人兴奋的科技公司的…灵魂\n失去了激情与创造力的小米，就像是失去了乔布斯的Apple，心电血压记录仪失去了ECG，最新发布的手表有了ECG却失去了血压与体温记录，遥遥无期的mix5…"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,862 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1927939983727276114",
+    "created_at": "2025-05-29T09:38:07.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-29T10:38:07.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1928023037300912559"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 9,
+          "username": "MouseHUA",
+          "id": "1730253548984934400"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1928023037300912559",
+    "in_reply_to_user_id": "1730253548984934400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1928022962596151498"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MouseHUA 聚酯纤维"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqN78M",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 54,
+                "end": 68,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 NSFW Art",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9108,
+          "following_count": 390,
+          "tweet_count": 12411,
+          "listed_count": 25,
+          "like_count": 7429,
+          "media_count": 1504
+        },
+        "url": "https://t.co/r6ojtqN78M",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-30T15:53:21.000Z",
+        "description": "社科向/温和汉本位/无政府主义/反对侵略战争🇺🇦🇵🇸/支持平权运动/跨性别友好/绘画艺术爱好/药理爱好/INFJ-T",
+        "id": "1730253548984934400",
+        "location": "SIDE 3",
+        "name": "☯️🧬隐逸",
+        "pinned_tweet_id": "1780016151092949457",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907273945084301312/-bwzuA66_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 303,
+          "tweet_count": 4044,
+          "listed_count": 0,
+          "like_count": 31330,
+          "media_count": 184
+        },
+        "username": "MouseHUA",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1927939983727276114",
+        "created_at": "2025-05-29T09:38:07.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-29T10:38:07.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1928023037300912559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 9,
+              "username": "MouseHUA",
+              "id": "1730253548984934400"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1928023037300912559",
+        "in_reply_to_user_id": "1730253548984934400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1928022962596151498"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MouseHUA 聚酯纤维"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1730253548984934400",
+        "conversation_id": "1927939983727276114",
+        "created_at": "2025-05-29T09:37:49.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-29T10:37:49.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1928022962596151498"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1928022962596151498",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1928022554024825024"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 棉纤维嘎巴甸吗"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1928022554024825024": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:47:14Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1928022554024825024",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1927939983727276114",
+                "created_at": "2025-05-29T09:36:12.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-29T10:36:12.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1928022554024825024"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 9,
+                      "username": "MouseHUA",
+                      "id": "1730253548984934400"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1928022554024825024",
+                "in_reply_to_user_id": "1730253548984934400",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1928019690107838470"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@MouseHUA 纤维"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 NSFW Art",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9108,
+                      "following_count": 390,
+                      "tweet_count": 12410,
+                      "listed_count": 25,
+                      "like_count": 7429,
+                      "media_count": 1504
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-11-30T15:53:21.000Z",
+                    "description": "社科向/温和汉本位/无政府主义/反对侵略战争🇺🇦🇵🇸/支持平权运动/跨性别友好/绘画艺术爱好/药理爱好/INFJ-T",
+                    "id": "1730253548984934400",
+                    "location": "SIDE 3",
+                    "name": "☯️🧬隐逸",
+                    "pinned_tweet_id": "1780016151092949457",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1907273945084301312/-bwzuA66_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 316,
+                      "following_count": 303,
+                      "tweet_count": 4043,
+                      "listed_count": 0,
+                      "like_count": 31329,
+                      "media_count": 184
+                    },
+                    "username": "MouseHUA",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1927939983727276114",
+                    "created_at": "2025-05-29T09:36:12.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-29T10:36:12.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1928022554024825024"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 9,
+                          "username": "MouseHUA",
+                          "id": "1730253548984934400"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1928022554024825024",
+                    "in_reply_to_user_id": "1730253548984934400",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1928019690107838470"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@MouseHUA 纤维"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1730253548984934400",
+                    "conversation_id": "1927939983727276114",
+                    "created_at": "2025-05-29T09:24:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-29T10:24:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1928019690107838470"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1928019690107838470",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 9
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1927939983727276114"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 戳戳捞叶，马甲面料（好奇）"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1928019690107838470",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1927939983727276114",
+                "created_at": "2025-05-29T09:36:12.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-29T10:36:12.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1928022554024825024"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 9,
+                      "username": "MouseHUA",
+                      "id": "1730253548984934400"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1928022554024825024",
+                "in_reply_to_user_id": "1730253548984934400",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1928019690107838470"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@MouseHUA 纤维"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 54,
+                            "end": 68,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 NSFW Art",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9108,
+                      "following_count": 390,
+                      "tweet_count": 12410,
+                      "listed_count": 25,
+                      "like_count": 7429,
+                      "media_count": 1504
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-11-30T15:53:21.000Z",
+                    "description": "社科向/温和汉本位/无政府主义/反对侵略战争🇺🇦🇵🇸/支持平权运动/跨性别友好/绘画艺术爱好/药理爱好/INFJ-T",
+                    "id": "1730253548984934400",
+                    "location": "SIDE 3",
+                    "name": "☯️🧬隐逸",
+                    "pinned_tweet_id": "1780016151092949457",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1907273945084301312/-bwzuA66_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 316,
+                      "following_count": 303,
+                      "tweet_count": 4043,
+                      "listed_count": 0,
+                      "like_count": 31329,
+                      "media_count": 184
+                    },
+                    "username": "MouseHUA",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1927939983727276114",
+                    "created_at": "2025-05-29T09:36:12.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-29T10:36:12.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1928022554024825024"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 9,
+                          "username": "MouseHUA",
+                          "id": "1730253548984934400"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1928022554024825024",
+                    "in_reply_to_user_id": "1730253548984934400",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1928019690107838470"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@MouseHUA 纤维"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1730253548984934400",
+                    "conversation_id": "1927939983727276114",
+                    "created_at": "2025-05-29T09:24:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-29T10:24:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1928019690107838470"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1928019690107838470",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 9
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1927939983727276114"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 戳戳捞叶，马甲面料（好奇）"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1927939983727276114",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1927939983727276114",
+                "created_at": "2025-05-29T04:09:16.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-29T05:09:16.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1927940280663052491"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1927940280663052491",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1927939983727276114"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "我补药碰乙游角色啊啊啊啊"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 1267,
+                    "media_key": "3_1927939966648094720",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GsFrL1xWkAATMJO.jpg",
+                    "width": 1240
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqN78M",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 137,
+                            "end": 151,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極 NSFW Art",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9114,
+                      "following_count": 376,
+                      "tweet_count": 12403,
+                      "listed_count": 25,
+                      "like_count": 7428,
+                      "media_count": 1504
+                    },
+                    "url": "https://t.co/r6ojtqN78M",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1927939983727276114",
+                    "created_at": "2025-05-29T04:09:16.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-29T05:09:16.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1927940280663052491"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1927940280663052491",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1927939983727276114"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "我补药碰乙游角色啊啊啊啊"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1927939966648094720"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1927939983727276114",
+                    "created_at": "2025-05-29T04:08:06.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-05-29T05:08:06.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1927939983727276114"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 6,
+                          "end": 29,
+                          "url": "https://t.co/JpNqBeueoH",
+                          "expanded_url": "https://x.com/PaitangOfficial/status/1927939983727276114/photo/1",
+                          "display_url": "pic.x.com/JpNqBeueoH",
+                          "media_key": "3_1927939966648094720"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1927939983727276114",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 8
+                    },
+                    "reply_settings": "everyone",
+                    "text": "被人包成🎄 https://t.co/JpNqBeueoH"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

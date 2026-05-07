@@ -1,0 +1,667 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1833214407406440861",
+    "created_at": "2024-09-09T18:58:27.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-09T19:58:27.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1833218430063022415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "dangshuang0508",
+          "id": "1393065220323647494"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1833218430063022415",
+    "in_reply_to_user_id": "1393065220323647494",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1833215919507837210"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dangshuang0508 本人就是"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8149,
+          "following_count": 401,
+          "tweet_count": 9492,
+          "listed_count": 24,
+          "like_count": 5487
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-05-14T04:46:55.000Z",
+        "description": "kl/北京/盘锦/无信仰人/无政治立场/站在客观的角度看待一切问题/人很暴躁/偶尔混数码和it圈/懒b/dji御2哈苏yyds，玩悟丧智/自组fpv菜🐔玩家/入门摄影师/随机刷新在地球的任何地方/常驻kl",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/EDCElUm0Qp",
+                "expanded_url": "http://t.me/woshishabi0608",
+                "display_url": "t.me/woshishabi0608"
+              }
+            ]
+          }
+        },
+        "id": "1393065220323647494",
+        "location": "Kuala Lumpur",
+        "name": "我是煞笔",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1833119548117319680/63fWi4wI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 537,
+          "following_count": 453,
+          "tweet_count": 4107,
+          "listed_count": 0,
+          "like_count": 3182
+        },
+        "url": "https://t.co/EDCElUm0Qp",
+        "username": "dangshuang0508",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1833214407406440861",
+        "created_at": "2024-09-09T18:58:27.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-09T19:58:27.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1833218430063022415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "dangshuang0508",
+              "id": "1393065220323647494"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1833218430063022415",
+        "in_reply_to_user_id": "1393065220323647494",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1833215919507837210"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dangshuang0508 本人就是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1393065220323647494",
+        "conversation_id": "1833214407406440861",
+        "created_at": "2024-09-09T18:48:29.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-09T19:48:29.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1833215919507837210"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1833215919507837210",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1833215388437655961"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 我的评价是，王守义十三香"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1833215388437655961": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:04:26Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1833215388437655961",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1833214407406440861",
+                "created_at": "2024-09-09T18:46:22.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-09-09T19:46:22.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1833215388437655961"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "dangshuang0508",
+                      "id": "1393065220323647494"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1833215388437655961",
+                "in_reply_to_user_id": "1393065220323647494",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1833214407406440861"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@dangshuang0508 苹果x以后都是单数牛逼"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD和抑郁症患者的耶稣",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1826563567556121041",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8149,
+                      "following_count": 401,
+                      "tweet_count": 9491,
+                      "listed_count": 24,
+                      "like_count": 5487
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-14T04:46:55.000Z",
+                    "description": "kl/北京/盘锦/无信仰人/无政治立场/站在客观的角度看待一切问题/人很暴躁/偶尔混数码和it圈/懒b/dji御2哈苏yyds，玩悟丧智/自组fpv菜🐔玩家/入门摄影师/随机刷新在地球的任何地方/常驻kl",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/EDCElUm0Qp",
+                            "expanded_url": "http://t.me/woshishabi0608",
+                            "display_url": "t.me/woshishabi0608"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1393065220323647494",
+                    "location": "Kuala Lumpur",
+                    "name": "我是煞笔",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1833119548117319680/63fWi4wI_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 537,
+                      "following_count": 453,
+                      "tweet_count": 4105,
+                      "listed_count": 0,
+                      "like_count": 3181
+                    },
+                    "url": "https://t.co/EDCElUm0Qp",
+                    "username": "dangshuang0508",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1833214407406440861",
+                    "created_at": "2024-09-09T18:46:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-09-09T19:46:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1833215388437655961"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "dangshuang0508",
+                          "id": "1393065220323647494"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1833215388437655961",
+                    "in_reply_to_user_id": "1393065220323647494",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1833214407406440861"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@dangshuang0508 苹果x以后都是单数牛逼"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1393065220323647494",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "45",
+                          "name": "Brand Vertical",
+                          "description": "Top level entities that describe a Brands industry"
+                        },
+                        "entity": {
+                          "id": "781974597226799105",
+                          "name": "B2B"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "30",
+                          "name": "Entities [Entity Service]",
+                          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                        },
+                        "entity": {
+                          "id": "781974597172203520",
+                          "name": "Services - B2B"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10029202046",
+                          "name": "Huawei"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10029202046",
+                          "name": "Huawei"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1833214407406440861",
+                    "created_at": "2024-09-09T18:42:28.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-09-09T19:42:28.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1833214407406440861"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1833214407406440861",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 19
+                    },
+                    "reply_settings": "everyone",
+                    "text": "熬夜看了apple发布会，感觉太失望了我敲，感觉是这么多年以来最无聊的一次了，真不如明天看华为"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1833214407406440861",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1833214407406440861",
+                "created_at": "2024-09-09T18:46:22.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-09-09T19:46:22.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1833215388437655961"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "dangshuang0508",
+                      "id": "1393065220323647494"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1833215388437655961",
+                "in_reply_to_user_id": "1393065220323647494",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1833214407406440861"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@dangshuang0508 苹果x以后都是单数牛逼"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD和抑郁症患者的耶稣",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1826563567556121041",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8149,
+                      "following_count": 401,
+                      "tweet_count": 9491,
+                      "listed_count": 24,
+                      "like_count": 5487
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2021-05-14T04:46:55.000Z",
+                    "description": "kl/北京/盘锦/无信仰人/无政治立场/站在客观的角度看待一切问题/人很暴躁/偶尔混数码和it圈/懒b/dji御2哈苏yyds，玩悟丧智/自组fpv菜🐔玩家/入门摄影师/随机刷新在地球的任何地方/常驻kl",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/EDCElUm0Qp",
+                            "expanded_url": "http://t.me/woshishabi0608",
+                            "display_url": "t.me/woshishabi0608"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1393065220323647494",
+                    "location": "Kuala Lumpur",
+                    "name": "我是煞笔",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1833119548117319680/63fWi4wI_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 537,
+                      "following_count": 453,
+                      "tweet_count": 4105,
+                      "listed_count": 0,
+                      "like_count": 3181
+                    },
+                    "url": "https://t.co/EDCElUm0Qp",
+                    "username": "dangshuang0508",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1833214407406440861",
+                    "created_at": "2024-09-09T18:46:22.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-09-09T19:46:22.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1833215388437655961"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "dangshuang0508",
+                          "id": "1393065220323647494"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1833215388437655961",
+                    "in_reply_to_user_id": "1393065220323647494",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1833214407406440861"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@dangshuang0508 苹果x以后都是单数牛逼"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1393065220323647494",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "45",
+                          "name": "Brand Vertical",
+                          "description": "Top level entities that describe a Brands industry"
+                        },
+                        "entity": {
+                          "id": "781974597226799105",
+                          "name": "B2B"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "30",
+                          "name": "Entities [Entity Service]",
+                          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain"
+                        },
+                        "entity": {
+                          "id": "781974597172203520",
+                          "name": "Services - B2B"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10029202046",
+                          "name": "Huawei"
+                        }
+                      },
+                      {
+                        "domain": {
+                          "id": "131",
+                          "name": "Unified Twitter Taxonomy",
+                          "description": "A taxonomy of user interests. "
+                        },
+                        "entity": {
+                          "id": "10029202046",
+                          "name": "Huawei"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1833214407406440861",
+                    "created_at": "2024-09-09T18:42:28.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-09-09T19:42:28.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1833214407406440861"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1833214407406440861",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 19
+                    },
+                    "reply_settings": "everyone",
+                    "text": "熬夜看了apple发布会，感觉太失望了我敲，感觉是这么多年以来最无聊的一次了，真不如明天看华为"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,755 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1801810247931113672",
+    "created_at": "2024-06-15T02:57:23.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-15T03:57:23.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1801811212956799453"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "zhngl180356",
+          "id": "1743637177630601216"
+        },
+        {
+          "start": 13,
+          "end": 23,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1801811212956799453",
+    "in_reply_to_user_id": "1743637177630601216",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1801811159621976118"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhngl180356 @yusanyyy8 给💰"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1801542838938714430",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7263,
+          "following_count": 332,
+          "tweet_count": 8181,
+          "listed_count": 24,
+          "like_count": 5202
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-01-06T14:15:01.000Z",
+        "description": "学习中适应能力强肉体修炼者，强大意志力下限低，提高上限中，神经科学初学者，药理学初学者，骇道教，理性主义，生物黑客，反对滥用药物，娱乐用药",
+        "id": "1743637177630601216",
+        "name": "GABA",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745123935451250688/qpWOXoDT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 27,
+          "tweet_count": 57,
+          "listed_count": 0,
+          "like_count": 109
+        },
+        "username": "zhngl180356",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "我是仓鼠 你是谁啊\n🐹🐹🐹🐹 👀❓🐹🐹🐹🐹\n\n发画的小号@NANnan868",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 28,
+                "end": 38,
+                "username": "NANnan868"
+              }
+            ]
+          }
+        },
+        "id": "1650760116918943744",
+        "location": "紫罗兰的美 在于它的细小",
+        "name": "献给阿尔吉侬的一束紫罗兰💉",
+        "pinned_tweet_id": "1768907734731145524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1768862505885974528/xzZHstNr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1918,
+          "following_count": 931,
+          "tweet_count": 8952,
+          "listed_count": 2,
+          "like_count": 18323
+        },
+        "username": "yusanyyy8",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1801810247931113672",
+        "created_at": "2024-06-15T02:57:23.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-15T03:57:23.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1801811212956799453"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "zhngl180356",
+              "id": "1743637177630601216"
+            },
+            {
+              "start": 13,
+              "end": 23,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1801811212956799453",
+        "in_reply_to_user_id": "1743637177630601216",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1801811159621976118"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhngl180356 @yusanyyy8 给💰"
+      },
+      {
+        "attachments": {},
+        "author_id": "1743637177630601216",
+        "conversation_id": "1801810247931113672",
+        "created_at": "2024-06-15T02:57:11.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-15T03:57:11.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1801811159621976118"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 27,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1801811159621976118",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1801810884433743919"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @yusanyyy8 整点"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1801810884433743919": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:26:49Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1801810884433743919",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1801810247931113672",
+                "created_at": "2024-06-15T02:56:05.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-15T03:56:05.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1801810884433743919"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1801810884433743919",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1801810553180172317"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 全合成99.89%原料药级 蘑菇"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1801542838938714430",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7263,
+                      "following_count": 332,
+                      "tweet_count": 8180,
+                      "listed_count": 24,
+                      "like_count": 5202
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "我是仓鼠 你是谁啊\n🐹🐹🐹🐹 👀❓🐹🐹🐹🐹\n\n发画的小号@NANnan868",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 28,
+                            "end": 38,
+                            "username": "NANnan868"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1650760116918943744",
+                    "location": "紫罗兰的美 在于它的细小",
+                    "name": "献给阿尔吉侬的一束紫罗兰💉",
+                    "pinned_tweet_id": "1768907734731145524",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1768862505885974528/xzZHstNr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1918,
+                      "following_count": 931,
+                      "tweet_count": 8952,
+                      "listed_count": 2,
+                      "like_count": 18323
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1801810247931113672",
+                    "created_at": "2024-06-15T02:56:05.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-15T03:56:05.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1801810884433743919"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1801810884433743919",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1801810553180172317"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 全合成99.89%原料药级 蘑菇"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1801810247931113672",
+                    "created_at": "2024-06-15T02:54:46.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-15T03:54:46.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1801810553180172317"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1801810553180172317",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1801810247931113672"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 居然真的卖🍄了"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1801810553180172317",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1801810247931113672",
+                "created_at": "2024-06-15T02:56:05.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-06-15T03:56:05.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1801810884433743919"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1801810884433743919",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1801810553180172317"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 全合成99.89%原料药级 蘑菇"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1801542838938714430",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7263,
+                      "following_count": 332,
+                      "tweet_count": 8180,
+                      "listed_count": 24,
+                      "like_count": 5202
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "我是仓鼠 你是谁啊\n🐹🐹🐹🐹 👀❓🐹🐹🐹🐹\n\n发画的小号@NANnan868",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 28,
+                            "end": 38,
+                            "username": "NANnan868"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1650760116918943744",
+                    "location": "紫罗兰的美 在于它的细小",
+                    "name": "献给阿尔吉侬的一束紫罗兰💉",
+                    "pinned_tweet_id": "1768907734731145524",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1768862505885974528/xzZHstNr_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1918,
+                      "following_count": 931,
+                      "tweet_count": 8952,
+                      "listed_count": 2,
+                      "like_count": 18323
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1801810247931113672",
+                    "created_at": "2024-06-15T02:56:05.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-15T03:56:05.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1801810884433743919"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1801810884433743919",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1801810553180172317"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 全合成99.89%原料药级 蘑菇"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "conversation_id": "1801810247931113672",
+                    "created_at": "2024-06-15T02:54:46.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-06-15T03:54:46.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1801810553180172317"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1801810553180172317",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1801810247931113672"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 居然真的卖🍄了"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1801810247931113672",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1801810241883127808"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1801810247931113672",
+                "created_at": "2024-06-15T02:53:33.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-06-15T03:53:33.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1801810247931113672"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 124,
+                      "end": 147,
+                      "url": "https://t.co/tInBrZvmHB",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1801810247931113672/photo/1",
+                      "display_url": "pic.twitter.com/tInBrZvmHB",
+                      "media_key": "3_1801810241883127808"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1801810247931113672",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "预售蘑菇🍄\n\n180一粒 20mg（片剂）\n\n4粒起发 被用于临床治疗重度抑郁\n\n药效4-6小时 请做好旅行准备和保姆\n\n抗抑郁效果至少一个月\n\n4-Aco-Met（合法未列管结构\n\n4-Ho-Met  （合法未列管结构\n\n祝您不再饱受抑郁症折磨 https://t.co/tInBrZvmHB"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 425,
+                    "media_key": "3_1801810241883127808",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GQFQ3lwawAA1Oea.jpg",
+                    "width": 425
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1801542838938714430",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7264,
+                      "following_count": 332,
+                      "tweet_count": 8179,
+                      "listed_count": 24,
+                      "like_count": 5202
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1801810241883127808"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1801810247931113672",
+                    "created_at": "2024-06-15T02:53:33.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-06-15T03:53:33.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1801810247931113672"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 124,
+                          "end": 147,
+                          "url": "https://t.co/tInBrZvmHB",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1801810247931113672/photo/1",
+                          "display_url": "pic.twitter.com/tInBrZvmHB",
+                          "media_key": "3_1801810241883127808"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1801810247931113672",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "预售蘑菇🍄\n\n180一粒 20mg（片剂）\n\n4粒起发 被用于临床治疗重度抑郁\n\n药效4-6小时 请做好旅行准备和保姆\n\n抗抑郁效果至少一个月\n\n4-Aco-Met（合法未列管结构\n\n4-Ho-Met  （合法未列管结构\n\n祝您不再饱受抑郁症折磨 https://t.co/tInBrZvmHB"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

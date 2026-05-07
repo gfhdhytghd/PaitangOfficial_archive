@@ -1,0 +1,307 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "3_1799833337806336000"
+      ]
+    },
+    "author_id": "1272405078683430913",
+    "conversation_id": "1799495521054445914",
+    "created_at": "2024-06-09T15:58:03.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-06-09T16:58:03.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1799833343586177426"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "YINGIsNotGnu",
+          "id": "1498281208182050817"
+        }
+      ],
+      "urls": [
+        {
+          "start": 14,
+          "end": 37,
+          "url": "https://t.co/JhvS4EZz7g",
+          "expanded_url": "https://twitter.com/PaitangOfficial/status/1799833343586177426/photo/1",
+          "display_url": "pic.twitter.com/JhvS4EZz7g",
+          "media_key": "3_1799833337806336000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1799833343586177426",
+    "in_reply_to_user_id": "1498281208182050817",
+    "lang": "qme",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1799495521054445914"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YINGIsNotGnu https://t.co/JhvS4EZz7g"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 389,
+        "media_key": "3_1799833337806336000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GPpK4oLaMAAlNzU.jpg",
+        "width": 434
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生 （没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 ｜雅牧和Efan最喜欢的学生｜不一定要卖药 但是一定要解决你的问题｜是服务不是零售｜擅长认知神经科学 精神药理学｜曾经的政治公众人物｜梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🏳️‍⚧️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1795821275992269003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798561273178992640/zl2Fo9-7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7240,
+          "following_count": 325,
+          "tweet_count": 8035,
+          "listed_count": 23,
+          "like_count": 5156
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-02-28T12:58:00.000Z",
+        "description": "非二元｜性别自决｜笨蛋｜猫猫｜摄影",
+        "id": "1498281208182050817",
+        "name": "荧 YING",
+        "pinned_tweet_id": "1792995487378760141",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1780179481778642944/N88BElCt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3303,
+          "following_count": 1198,
+          "tweet_count": 13414,
+          "listed_count": 12,
+          "like_count": 34773
+        },
+        "username": "YINGIsNotGnu",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1799833337806336000"
+          ]
+        },
+        "author_id": "1272405078683430913",
+        "conversation_id": "1799495521054445914",
+        "created_at": "2024-06-09T15:58:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-06-09T16:58:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1799833343586177426"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "YINGIsNotGnu",
+              "id": "1498281208182050817"
+            }
+          ],
+          "urls": [
+            {
+              "start": 14,
+              "end": 37,
+              "url": "https://t.co/JhvS4EZz7g",
+              "expanded_url": "https://twitter.com/PaitangOfficial/status/1799833343586177426/photo/1",
+              "display_url": "pic.twitter.com/JhvS4EZz7g",
+              "media_key": "3_1799833337806336000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1799833343586177426",
+        "in_reply_to_user_id": "1498281208182050817",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1799495521054445914"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YINGIsNotGnu https://t.co/JhvS4EZz7g"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1799495505338380288"
+          ]
+        },
+        "author_id": "1498281208182050817",
+        "conversation_id": "1799495521054445914",
+        "created_at": "2024-06-08T17:35:39.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-06-08T18:35:39.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1799495521054445914"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 11,
+              "end": 34,
+              "url": "https://t.co/57ZikIcmBM",
+              "expanded_url": "https://twitter.com/YINGIsNotGnu/status/1799495521054445914/photo/1",
+              "display_url": "pic.twitter.com/57ZikIcmBM",
+              "media_key": "3_1799495505338380288"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1799495521054445914",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 4,
+          "like_count": 14,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 615
+        },
+        "reply_settings": "everyone",
+        "text": "我要疯了，我该吃哪个 https://t.co/57ZikIcmBM"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1799495521054445914": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:30:01Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1799495521054445914",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1799495521054445914",
+                "created_at": "2024-06-08T17:35:39.000Z",
+                "reply_settings": "everyone",
+                "lang": "zh",
+                "attachments": {
+                  "media_keys": [
+                    "3_1799495505338380288"
+                  ]
+                },
+                "author_id": "1498281208182050817",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 11,
+                      "end": 34,
+                      "url": "https://t.co/57ZikIcmBM",
+                      "expanded_url": "https://x.com/YINGIsNotGnu/status/1799495521054445914/photo/1",
+                      "display_url": "pic.x.com/57ZikIcmBM",
+                      "media_key": "3_1799495505338380288"
+                    }
+                  ]
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-06-08T18:35:39.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1799495521054445914"
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 4,
+                  "like_count": 18,
+                  "quote_count": 1,
+                  "bookmark_count": 0,
+                  "impression_count": 1359
+                },
+                "possibly_sensitive": false,
+                "conversation_id": "1799495521054445914",
+                "text": "我要疯了，我该吃哪个 https://t.co/57ZikIcmBM"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "width": 2048,
+                    "height": 1148,
+                    "media_key": "3_1799495505338380288",
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GPkXoMKbMAAZ-pK.jpg"
+                  }
+                ],
+                "users": [
+                  {
+                    "description": "",
+                    "name": "荧 YING",
+                    "id": "1498281208182050817",
+                    "public_metrics": {
+                      "followers_count": 3752,
+                      "following_count": 1073,
+                      "tweet_count": 14288,
+                      "listed_count": 14,
+                      "like_count": 34797,
+                      "media_count": 1412
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1975558674312577024/m8onnqKJ_normal.jpg",
+                    "verified": false,
+                    "created_at": "2022-02-28T12:58:00.000Z",
+                    "username": "YINGIsNotGnu",
+                    "protected": false
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

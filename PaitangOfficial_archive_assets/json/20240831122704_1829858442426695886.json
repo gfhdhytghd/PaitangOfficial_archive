@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1829521456222634408",
+    "created_at": "2024-08-31T12:27:04.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-31T13:27:04.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1829858442426695886"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "huan0502j",
+          "id": "1595840964802723840"
+        },
+        {
+          "start": 11,
+          "end": 26,
+          "username": "xiaoluoluomiao",
+          "id": "1609986602851532800"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1829858442426695886",
+    "in_reply_to_user_id": "1595840964802723840",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1829678797375013097"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@huan0502j @xiaoluoluomiao 啊？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8092,
+          "following_count": 396,
+          "tweet_count": 9385,
+          "listed_count": 24,
+          "like_count": 5461
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-11-24T18:05:10.000Z",
+        "description": "💖06‖辍学‖od‖中焦中抑‖友跨顺女‖🚪50 互关免费‖直fo查成分回‖欢迎来交友！爱所有互关！",
+        "id": "1595840964802723840",
+        "name": "✟幻音凌✟",
+        "pinned_tweet_id": "1827331610095878292",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1626300970006355969/yYBClncU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 651,
+          "following_count": 1082,
+          "tweet_count": 2575,
+          "listed_count": 1,
+          "like_count": 13649
+        },
+        "username": "huan0502j",
+        "verified": false
+      },
+      {
+        "created_at": "2023-01-02T18:55:01.000Z",
+        "description": "落落/INFP-T/梦想是有一个自己的房子而且厨房很大（）如果能有亲友一起就更好了（瘫）\n    有一定的抑郁和自杀自残倾向（悲）是一个死死死死肥肥肥宅，性别是有牛（？）喜欢幻想小说剧情但是从来没有动笔写过，在情绪激动的时候会说一些暴论，嗯（阿巴阿巴）\n     因为是新号）？所以关注比较少，正在捕捉关注对象ing",
+        "id": "1609986602851532800",
+        "name": "陈心旧忆",
+        "pinned_tweet_id": "1826595605856354568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826288421968695296/JCP6Dtyi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 161,
+          "following_count": 47,
+          "tweet_count": 541,
+          "listed_count": 0,
+          "like_count": 752
+        },
+        "username": "xiaoluoluomiao",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1829521456222634408",
+        "created_at": "2024-08-31T12:27:04.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-31T13:27:04.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1829858442426695886"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "huan0502j",
+              "id": "1595840964802723840"
+            },
+            {
+              "start": 11,
+              "end": 26,
+              "username": "xiaoluoluomiao",
+              "id": "1609986602851532800"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1829858442426695886",
+        "in_reply_to_user_id": "1595840964802723840",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1829678797375013097"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@huan0502j @xiaoluoluomiao 啊？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1595840964802723840",
+        "conversation_id": "1829521456222634408",
+        "created_at": "2024-08-31T00:33:13.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-31T01:33:13.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1829678797375013097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "xiaoluoluomiao",
+              "id": "1609986602851532800"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1829678797375013097",
+        "in_reply_to_user_id": "1609986602851532800",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 6,
+          "like_count": 13,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2754
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1829521456222634408"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoluoluomiao 没有艾过草，但是11岁那年被强健了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1829521456222634408": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:06:04Z",
+        "max_depth": 63,
+        "posts": [],
+        "terminal_error": {
+          "id": "1829521456222634408",
+          "message": "./.env: Could not find tweet with id: [1829521456222634408]. ./env.pale-fire: Could not find tweet with id: [1829521456222634408]."
+        }
+      }
+    }
+  }
+}

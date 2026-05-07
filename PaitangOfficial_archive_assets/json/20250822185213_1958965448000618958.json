@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1918536888996028687",
+    "created_at": "2025-08-22T18:52:13.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-08-22T19:52:13.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1958965448000618958"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "getout_ofmymind",
+          "id": "1545898408858161154"
+        },
+        {
+          "start": 17,
+          "end": 33,
+          "username": "whydoyouwantlsd",
+          "id": "1728798875593654272"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1958965448000618958",
+    "in_reply_to_user_id": "1545898408858161154",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1918566495317061749"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@getout_ofmymind @whydoyouwantlsd ？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1957434176543858930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9367,
+          "following_count": 512,
+          "tweet_count": 12957,
+          "listed_count": 25,
+          "like_count": 7559,
+          "media_count": 1547
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2022-07-09T22:31:24.000Z",
+        "description": "一般路过互联网猫,你的赛博网上邻居 / 不擅长社交互动果咩 !!但欢迎互关想认识更多朋友w/ #od #drugtwt #shtwt #ftx 💊🩸✍️🏳️‍🌈🏳️‍⚧️/画画大号@StrawberryC208，这边算专门看中文推用的-w-",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "start": 47,
+                "end": 50,
+                "tag": "od"
+              },
+              {
+                "start": 51,
+                "end": 59,
+                "tag": "drugtwt"
+              },
+              {
+                "start": 60,
+                "end": 66,
+                "tag": "shtwt"
+              },
+              {
+                "start": 67,
+                "end": 71,
+                "tag": "ftx"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 90,
+                "end": 105,
+                "username": "StrawberryC208"
+              }
+            ]
+          }
+        },
+        "id": "1545898408858161154",
+        "location": "💛🤍💜🖤They/Them afab",
+        "name": "❔",
+        "pinned_tweet_id": "1949949614720721405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950017897885274112/ggj8EDJ-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 160,
+          "following_count": 357,
+          "tweet_count": 407,
+          "listed_count": 0,
+          "like_count": 228,
+          "media_count": 62
+        },
+        "username": "getout_ofmymind",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-26T15:32:33.000Z",
+        "description": "天空形成的最初形状是纽扣。enby，FTX，碎碎念博主，诗歌，文学，精神医学，ASD。",
+        "id": "1728798875593654272",
+        "name": "纽扣已死",
+        "pinned_tweet_id": "1883210749490892983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918322343925190656/yNQg5Qx3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 242,
+          "tweet_count": 705,
+          "listed_count": 1,
+          "like_count": 1563,
+          "media_count": 85
+        },
+        "username": "whydoyouwantlsd",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1918536888996028687",
+        "created_at": "2025-08-22T18:52:13.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-22T19:52:13.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1958965448000618958"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "getout_ofmymind",
+              "id": "1545898408858161154"
+            },
+            {
+              "start": 17,
+              "end": 33,
+              "username": "whydoyouwantlsd",
+              "id": "1728798875593654272"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1958965448000618958",
+        "in_reply_to_user_id": "1545898408858161154",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1918566495317061749"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@getout_ofmymind @whydoyouwantlsd ？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545898408858161154",
+        "conversation_id": "1918536888996028687",
+        "created_at": "2025-05-03T07:21:12.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-03T08:21:12.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1918566495317061749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "whydoyouwantlsd",
+              "id": "1728798875593654272"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1918566495317061749",
+        "in_reply_to_user_id": "1728798875593654272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 346
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1918566151660999028"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whydoyouwantlsd 非常垃圾&gt;&lt; 我吃出精分体验卡了\n那个蘑菇只是之前tb那个蘑菇软糖？🌵是之前叶经理那买的好像现在没看见他买了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1918566151660999028": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:14:29Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1918566151660999028",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1918536888996028687"
+                  }
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 655
+                },
+                "author_id": "1728798875593654272",
+                "created_at": "2025-05-03T07:19:50.000Z",
+                "possibly_sensitive": false,
+                "conversation_id": "1918536888996028687",
+                "edit_history_tweet_ids": [
+                  "1918566151660999028"
+                ],
+                "lang": "zh",
+                "in_reply_to_user_id": "1545898408858161154",
+                "reply_settings": "everyone",
+                "text": "@Stayed_in_12yo 哇塞好多有趣的药，居然能搞到麦司卡林和裸盖菇素诶好棒，苯海拉明苯海索金刚烷胺这些垃圾是真的，我吃连药效都没有光难受了😣",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-05-03T08:19:50.000Z"
+                },
+                "id": "1918566151660999028"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2023-11-26T15:32:33.000Z",
+                    "username": "whydoyouwantlsd",
+                    "protected": true,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2014427806932074496/1KDfhoun_normal.jpg",
+                    "id": "1728798875593654272",
+                    "name": "眼球已死",
+                    "public_metrics": {
+                      "followers_count": 285,
+                      "following_count": 261,
+                      "tweet_count": 925,
+                      "listed_count": 1,
+                      "like_count": 2122,
+                      "media_count": 144
+                    },
+                    "description": "天空形成的最初形状是纽扣。enby，■TX，退役oder，碎碎念博主，诗歌，文学，精神医学，ASD。永冇正反之分，水中月中月無月。",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-07-09T22:31:24.000Z",
+                    "username": "D3XTR0M3TH_0w0",
+                    "protected": true,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2051338286296387587/A6mOoIbE_normal.jpg",
+                    "id": "1545898408858161154",
+                    "name": "🐱",
+                    "public_metrics": {
+                      "followers_count": 730,
+                      "following_count": 1205,
+                      "tweet_count": 3530,
+                      "listed_count": 1,
+                      "like_count": 5693,
+                      "media_count": 539
+                    },
+                    "description": "退役oder🐱\n锁推只是防止被推送出去！欢迎互fo",
+                    "verified": false
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1918536888996028687",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1918536888996028687",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1918536888996028687].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1918536888996028687",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1918536888996028687]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1918536888996028687]."
+        }
+      }
+    }
+  }
+}

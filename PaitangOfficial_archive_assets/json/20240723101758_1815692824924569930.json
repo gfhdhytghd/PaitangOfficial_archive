@@ -1,0 +1,277 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1814517540040605987",
+    "created_at": "2024-07-23T10:17:58.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-23T11:17:58.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1815692824924569930"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 11,
+          "username": "egcg989515",
+          "id": "1273637885791449088"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1815692824924569930",
+    "in_reply_to_user_id": "1273637885791449088",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1815682598183575909"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@egcg989515 剂量太大失眠"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7992,
+          "following_count": 356,
+          "tweet_count": 8894,
+          "listed_count": 25,
+          "like_count": 5354
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2020-06-18T15:25:24.000Z",
+        "description": "",
+        "id": "1273637885791449088",
+        "name": "表没食子儿茶素没食子酸酯🏳️‍⚧️",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741100478983987200/s3OqFzXJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 104,
+          "following_count": 64,
+          "tweet_count": 210,
+          "listed_count": 1,
+          "like_count": 957
+        },
+        "username": "egcg989515",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1814517540040605987",
+        "created_at": "2024-07-23T10:17:58.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-23T11:17:58.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1815692824924569930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "egcg989515",
+              "id": "1273637885791449088"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1815692824924569930",
+        "in_reply_to_user_id": "1273637885791449088",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1815682598183575909"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@egcg989515 剂量太大失眠"
+      },
+      {
+        "attachments": {},
+        "author_id": "1273637885791449088",
+        "conversation_id": "1814517540040605987",
+        "created_at": "2024-07-23T09:37:19.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-23T10:37:19.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1815682598183575909"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1815682598183575909",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1814517540040605987"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 为啥"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1814517540040605987": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:14:28Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1814517540040605987",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1814517540040605987",
+                "created_at": "2024-07-20T04:27:48.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-20T05:27:48.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1814517540040605987"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1814517540040605987",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "永久下架20mg ipph"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有任何营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作 | 雅牧和Efan最喜欢的学生| 不一定要卖药 但是一定要解决你的问题 |是服务不是零售| 擅长认知神经科学 精神药理学 | 曾经的政治公众人物| 梦想是人类智力总和+5%|",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7945,
+                      "following_count": 356,
+                      "tweet_count": 8847,
+                      "listed_count": 25,
+                      "like_count": 5344
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1814517540040605987",
+                    "created_at": "2024-07-20T04:27:48.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-20T05:27:48.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1814517540040605987"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1814517540040605987",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "永久下架20mg ipph"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

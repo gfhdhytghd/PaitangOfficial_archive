@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1836694272621310043",
+    "created_at": "2024-09-19T09:12:13.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-19T10:12:13.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1836694777330618783"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "zqtlovekris99",
+          "id": "1390652924481527810"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836694777330618783",
+    "in_reply_to_user_id": "1390652924481527810",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1836694272621310043"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zqtlovekris99 你还是爱男的❤️"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "推特最大促智药商",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1836660995026198748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8165,
+          "following_count": 405,
+          "tweet_count": 9533,
+          "listed_count": 25,
+          "like_count": 5510
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "猫蜻蜓/猫咪四叶草/🐱🍀 翻车顺女 | HRT 2023.05.29 | OD💊软件名是PsychonautWiki Journal | 里号 @RinkokoroQwQ 只通过认识人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/Svj1Xc1cJ0",
+                "expanded_url": "http://t.me/RinNeKokoTonbo",
+                "display_url": "t.me/RinNeKokoTonbo"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 72,
+                "end": 85,
+                "username": "RinkokoroQwQ"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "location": "They/them",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4455,
+          "following_count": 517,
+          "tweet_count": 10763,
+          "listed_count": 5,
+          "like_count": 13871
+        },
+        "url": "https://t.co/Svj1Xc1cJ0",
+        "username": "zqtlovekris99",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1836694272621310043",
+        "created_at": "2024-09-19T09:12:13.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-19T10:12:13.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1836694777330618783"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "zqtlovekris99",
+              "id": "1390652924481527810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1836694777330618783",
+        "in_reply_to_user_id": "1390652924481527810",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1836694272621310043"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zqtlovekris99 你还是爱男的❤️"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1836694268418658304",
+            "3_1836694268628361216",
+            "3_1836694268712214528"
+          ]
+        },
+        "author_id": "1390652924481527810",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696940178935808",
+              "name": "Gaming Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+            }
+          }
+        ],
+        "conversation_id": "1836694272621310043",
+        "created_at": "2024-09-19T09:10:13.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-09-19T10:10:13.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1836694272621310043"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 37,
+              "end": 60,
+              "url": "https://t.co/IENMD1apl2",
+              "expanded_url": "https://twitter.com/zqtlovekris99/status/1836694272621310043/photo/1",
+              "display_url": "pic.x.com/ienmd1apl2",
+              "media_key": "3_1836694268418658304"
+            },
+            {
+              "start": 37,
+              "end": 60,
+              "url": "https://t.co/IENMD1apl2",
+              "expanded_url": "https://twitter.com/zqtlovekris99/status/1836694272621310043/photo/1",
+              "display_url": "pic.x.com/ienmd1apl2",
+              "media_key": "3_1836694268628361216"
+            },
+            {
+              "start": 37,
+              "end": 60,
+              "url": "https://t.co/IENMD1apl2",
+              "expanded_url": "https://twitter.com/zqtlovekris99/status/1836694272621310043/photo/1",
+              "display_url": "pic.x.com/ienmd1apl2",
+              "media_key": "3_1836694268712214528"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1836694272621310043",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 2,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "这个联动卡质量好好，不枉我花了65块钱的工本费和15km的油费去中信银行 https://t.co/IENMD1apl2"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1836694272621310043": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:02:30Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1836694272621310043",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "lang": "zh",
+                "id": "1836694272621310043",
+                "created_at": "2024-09-19T09:10:13.000Z",
+                "possibly_sensitive": false,
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-09-19T10:10:13.000Z"
+                },
+                "conversation_id": "1836694272621310043",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 2,
+                  "like_count": 13,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 2202
+                },
+                "attachments": {
+                  "media_keys": [
+                    "3_1836694268418658304",
+                    "3_1836694268628361216",
+                    "3_1836694268712214528"
+                  ]
+                },
+                "author_id": "1390652924481527810",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696940178935808",
+                      "name": "Gaming Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers"
+                    }
+                  }
+                ],
+                "reply_settings": "everyone",
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 37,
+                      "end": 60,
+                      "url": "https://t.co/IENMD1apl2",
+                      "expanded_url": "https://x.com/zqtlovekris99/status/1836694272621310043/photo/1",
+                      "display_url": "pic.x.com/IENMD1apl2",
+                      "media_key": "3_1836694268418658304"
+                    },
+                    {
+                      "start": 37,
+                      "end": 60,
+                      "url": "https://t.co/IENMD1apl2",
+                      "expanded_url": "https://x.com/zqtlovekris99/status/1836694272621310043/photo/1",
+                      "display_url": "pic.x.com/IENMD1apl2",
+                      "media_key": "3_1836694268628361216"
+                    },
+                    {
+                      "start": 37,
+                      "end": 60,
+                      "url": "https://t.co/IENMD1apl2",
+                      "expanded_url": "https://x.com/zqtlovekris99/status/1836694272621310043/photo/1",
+                      "display_url": "pic.x.com/IENMD1apl2",
+                      "media_key": "3_1836694268712214528"
+                    }
+                  ]
+                },
+                "edit_history_tweet_ids": [
+                  "1836694272621310043"
+                ],
+                "text": "这个联动卡质量好好，不枉我花了65块钱的工本费和15km的油费去中信银行 https://t.co/IENMD1apl2"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "type": "photo",
+                    "media_key": "3_1836694268418658304",
+                    "url": "https://pbs.twimg.com/media/GX0_tLYXEAAnnBl.jpg",
+                    "width": 2048,
+                    "height": 1536
+                  },
+                  {
+                    "type": "photo",
+                    "media_key": "3_1836694268628361216",
+                    "url": "https://pbs.twimg.com/media/GX0_tMKW4AAzsIE.jpg",
+                    "width": 1536,
+                    "height": 2048
+                  },
+                  {
+                    "type": "photo",
+                    "media_key": "3_1836694268712214528",
+                    "url": "https://pbs.twimg.com/media/GX0_tMeWYAAmV2m.jpg",
+                    "width": 1536,
+                    "height": 2048
+                  }
+                ],
+                "users": [
+                  {
+                    "username": "zqtlovekris99",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/WeibacoXza",
+                            "expanded_url": "http://ngl.link/nekotonbo1",
+                            "display_url": "ngl.link/nekotonbo1"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 13,
+                            "end": 21,
+                            "username": "Grtr_nk"
+                          },
+                          {
+                            "start": 51,
+                            "end": 63,
+                            "username": "Misako_25ji"
+                          },
+                          {
+                            "start": 67,
+                            "end": 79,
+                            "username": "maoxian1527"
+                          },
+                          {
+                            "start": 82,
+                            "end": 95,
+                            "username": "Citrus_amara"
+                          }
+                        ]
+                      }
+                    },
+                    "description": "出卖了灵魂的空壳，日常号 @Grtr_nk\n🍀关注竹蜻蜓喵谢谢喵🍀蓝v互关其他回fo请私信 | 闺蜜 @Misako_25ji 诡秘 @maoxian1527 🐱 @Citrus_amara",
+                    "created_at": "2021-05-07T13:02:12.000Z",
+                    "protected": false,
+                    "id": "1390652924481527810",
+                    "name": "🍀🍥竹蜻蜓🍥🍀",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2005202233164709888/10McwBTc_normal.jpg",
+                    "verified": false,
+                    "location": "找我提问箱！",
+                    "url": "https://t.co/WeibacoXza",
+                    "public_metrics": {
+                      "followers_count": 12815,
+                      "following_count": 1569,
+                      "tweet_count": 27868,
+                      "listed_count": 18,
+                      "like_count": 25630,
+                      "media_count": 4869
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

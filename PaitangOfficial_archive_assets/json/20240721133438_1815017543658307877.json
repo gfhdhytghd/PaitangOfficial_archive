@@ -1,0 +1,379 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1814705154442269168",
+    "created_at": "2024-07-21T13:34:38.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-21T14:34:38.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1815017543658307877"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1815017543658307877",
+    "in_reply_to_user_id": "1456231777224347651",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1814781696941961375"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dDguwkiRkZcCSrt 无可奉告"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7976,
+          "following_count": 354,
+          "tweet_count": 8883,
+          "listed_count": 25,
+          "like_count": 5353
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "",
+        "id": "1456231777224347651",
+        "name": "徐翔",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1456231862645428232/EwsAhO0p_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 17,
+          "tweet_count": 143,
+          "listed_count": 0,
+          "like_count": 94
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1814705154442269168",
+        "created_at": "2024-07-21T13:34:38.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-21T14:34:38.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1815017543658307877"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1815017543658307877",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1814781696941961375"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt 无可奉告"
+      },
+      {
+        "attachments": {},
+        "author_id": "1456231777224347651",
+        "conversation_id": "1814705154442269168",
+        "created_at": "2024-07-20T21:57:28.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-20T22:57:28.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1814781696941961375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1814781696941961375",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 99
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1814705154442269168"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 哪一类。抗抑郁？兴奋剂？安帕金？"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1814705154442269168": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:14:33Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1814714835294433485",
+            "source": "conversation_recovery:local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1814705154442269168",
+                "created_at": "2024-07-21T13:34:32.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-21T14:34:32.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1815017520405024998"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 14,
+                      "username": "Heinrich77818",
+                      "id": "1648431573967028231"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1815017520405024998",
+                "in_reply_to_user_id": "1648431573967028231",
+                "lang": "qme",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1814714835294433485"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@Heinrich77818 👀"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7976,
+                      "following_count": 354,
+                      "tweet_count": 8882,
+                      "listed_count": 25,
+                      "like_count": 5353
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-04-18T21:01:35.000Z",
+                    "description": "别烦我",
+                    "id": "1648431573967028231",
+                    "name": "Heinrich",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1658465447564685312/O_aPRhYP_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 16,
+                      "following_count": 79,
+                      "tweet_count": 15,
+                      "listed_count": 0,
+                      "like_count": 11
+                    },
+                    "username": "Heinrich77818",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1814705154442269168",
+                    "created_at": "2024-07-21T13:34:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-21T14:34:32.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1815017520405024998"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 14,
+                          "username": "Heinrich77818",
+                          "id": "1648431573967028231"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1815017520405024998",
+                    "in_reply_to_user_id": "1648431573967028231",
+                    "lang": "qme",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1814714835294433485"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@Heinrich77818 👀"
+                  },
+                  {
+                    "attachments": {},
+                    "author_id": "1648431573967028231",
+                    "conversation_id": "1814705154442269168",
+                    "created_at": "2024-07-20T17:31:47.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-20T18:31:47.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1814714835294433485"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1814714835294433485",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 123
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1814705154442269168"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 太棒了 我能当试药员吗"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1814705154442269168",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1814705154442269168]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1814705154442269168]."
+        },
+        "recovery": {
+          "method": "conversation_id_timestamp",
+          "missing_id": "1814705154442269168"
+        }
+      }
+    }
+  }
+}

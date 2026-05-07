@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1963588385575985605",
+    "created_at": "2025-09-04T13:05:36.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-09-04T14:05:36.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1963589261732508153"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1963589261732508153",
+    "in_reply_to_user_id": "1456231777224347651",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1963588385575985605"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dDguwkiRkZcCSrt Zinc确实能"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1962519388361486363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955346918139432960/NdXnRHYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9484,
+          "following_count": 524,
+          "tweet_count": 13222,
+          "listed_count": 27,
+          "like_count": 7649,
+          "media_count": 1589
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "",
+        "id": "1456231777224347651",
+        "name": "无名",
+        "pinned_tweet_id": "1922871209764560922",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 61,
+          "tweet_count": 8354,
+          "listed_count": 0,
+          "like_count": 3038,
+          "media_count": 594
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1963588385575985605",
+        "created_at": "2025-09-04T13:05:36.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-09-04T14:05:36.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1963589261732508153"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1963589261732508153",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1963588385575985605"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt Zinc确实能"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1963588385575985605",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1963588385575985605",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1963588385575985605].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1963588385575985605": {
+        "version": 1,
+        "fetched_at": "2026-05-07T09:30:34Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1963588385575985605",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "reply_settings": "everyone",
+                "id": "1963588385575985605",
+                "conversation_id": "1963588385575985605",
+                "text": "抗抑郁有影响的补充剂汇总。看看就好。具体也不知道怎么个评价标准。\nadt代表抗抑郁药。 https://t.co/1hFvYQFrzz",
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 2,
+                  "like_count": 7,
+                  "quote_count": 0,
+                  "bookmark_count": 2,
+                  "impression_count": 199
+                },
+                "author_id": "1456231777224347651",
+                "edit_history_tweet_ids": [
+                  "1963588385575985605"
+                ],
+                "created_at": "2025-09-04T13:02:07.000Z",
+                "attachments": {
+                  "media_keys": [
+                    "3_1963587402892718080"
+                  ]
+                },
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 44,
+                      "end": 67,
+                      "url": "https://t.co/1hFvYQFrzz",
+                      "expanded_url": "https://x.com/dDguwkiRkZcCSrt/status/1963588385575985605/photo/1",
+                      "display_url": "pic.x.com/1hFvYQFrzz",
+                      "media_key": "3_1963587402892718080"
+                    }
+                  ]
+                },
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-09-04T14:02:07.000Z"
+                },
+                "possibly_sensitive": false,
+                "lang": "zh"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 841,
+                    "media_key": "3_1963587402892718080",
+                    "type": "photo",
+                    "width": 640,
+                    "url": "https://pbs.twimg.com/media/G0AQVuLaMAAmFy4.jpg"
+                  }
+                ],
+                "users": [
+                  {
+                    "id": "1456231777224347651",
+                    "created_at": "2021-11-04T12:08:26.000Z",
+                    "name": "无名",
+                    "protected": false,
+                    "verified": false,
+                    "description": "江湖有缘再见",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg",
+                    "public_metrics": {
+                      "followers_count": 326,
+                      "following_count": 78,
+                      "tweet_count": 11138,
+                      "listed_count": 0,
+                      "like_count": 4164,
+                      "media_count": 797
+                    },
+                    "username": "dDguwkiRkZcCSrt"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

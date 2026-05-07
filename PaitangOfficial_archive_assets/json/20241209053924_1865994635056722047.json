@@ -1,0 +1,844 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1865979573445210151",
+    "created_at": "2024-12-09T05:39:24.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-09T06:39:24.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1865994635056722047"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 7,
+          "username": "xijiu_",
+          "id": "1560129932524544000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1865994635056722047",
+    "in_reply_to_user_id": "1560129932524544000",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1865994584863437092"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xijiu_ 喊死了！"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "鉴证圈最会药理的 药圈最会冲塔的 ADHD+轻躁狂 “能救一个是一个” 本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 56,
+                "end": 70,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8399,
+          "following_count": 349,
+          "tweet_count": 10292,
+          "listed_count": 25,
+          "like_count": 5663,
+          "media_count": 1212
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2022-08-18T05:02:26.000Z",
+        "description": "",
+        "id": "1560129932524544000",
+        "location": "中国 山东省",
+        "name": "希玖.🏳️‍⚧️",
+        "pinned_tweet_id": "1858024741422117307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1799273016024846336/s8YOvPfF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2765,
+          "following_count": 793,
+          "tweet_count": 5451,
+          "listed_count": 1,
+          "like_count": 100253,
+          "media_count": 360
+        },
+        "username": "xijiu_",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1865979573445210151",
+        "created_at": "2024-12-09T05:39:24.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-09T06:39:24.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1865994635056722047"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 7,
+              "username": "xijiu_",
+              "id": "1560129932524544000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1865994635056722047",
+        "in_reply_to_user_id": "1560129932524544000",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1865994584863437092"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xijiu_ 喊死了！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560129932524544000",
+        "conversation_id": "1865979573445210151",
+        "created_at": "2024-12-09T05:39:12.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-09T06:39:12.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1865994584863437092"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1865994584863437092",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1865982435470561754"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 并没有"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1865982435470561754": {
+        "version": 1,
+        "fetched_at": "2026-05-07T16:00:49Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1865982435470561754",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1865979573445210151",
+                "created_at": "2024-12-09T04:50:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-09T05:50:55.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1865982435470561754"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 7,
+                      "username": "xijiu_",
+                      "id": "1560129932524544000"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1865982435470561754",
+                "in_reply_to_user_id": "1560129932524544000",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1865981885039378927"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@xijiu_ 你吃bzd吗"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "鉴证圈最会药理的 药圈最会冲塔的 ADHD+轻躁狂 “能救一个是一个” 本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 56,
+                            "end": 70,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1862726921609781496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8398,
+                      "following_count": 347,
+                      "tweet_count": 10286,
+                      "listed_count": 25,
+                      "like_count": 5660,
+                      "media_count": 1211
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2022-08-18T05:02:26.000Z",
+                    "description": "",
+                    "id": "1560129932524544000",
+                    "location": "中国 山东省",
+                    "name": "希玖.🏳️‍⚧️",
+                    "pinned_tweet_id": "1858024741422117307",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1799273016024846336/s8YOvPfF_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2764,
+                      "following_count": 793,
+                      "tweet_count": 5450,
+                      "listed_count": 1,
+                      "like_count": 100252,
+                      "media_count": 360
+                    },
+                    "username": "xijiu_",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1865979573445210151",
+                    "created_at": "2024-12-09T04:50:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-09T05:50:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1865982435470561754"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 7,
+                          "username": "xijiu_",
+                          "id": "1560129932524544000"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1865982435470561754",
+                    "in_reply_to_user_id": "1560129932524544000",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1865981885039378927"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@xijiu_ 你吃bzd吗"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1560129932524544000",
+                    "conversation_id": "1865979573445210151",
+                    "created_at": "2024-12-09T04:48:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-09T05:48:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1865981885039378927"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1865981885039378927",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1865979573445210151"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 我吃或者o巴氯芬为什么完全没有效果😭"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1865981885039378927",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1865979573445210151",
+                "created_at": "2024-12-09T04:50:55.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-09T05:50:55.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1865982435470561754"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 7,
+                      "username": "xijiu_",
+                      "id": "1560129932524544000"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1865982435470561754",
+                "in_reply_to_user_id": "1560129932524544000",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1865981885039378927"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@xijiu_ 你吃bzd吗"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "鉴证圈最会药理的 药圈最会冲塔的 ADHD+轻躁狂 “能救一个是一个” 本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 56,
+                            "end": 70,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1862726921609781496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8398,
+                      "following_count": 347,
+                      "tweet_count": 10286,
+                      "listed_count": 25,
+                      "like_count": 5660,
+                      "media_count": 1211
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2022-08-18T05:02:26.000Z",
+                    "description": "",
+                    "id": "1560129932524544000",
+                    "location": "中国 山东省",
+                    "name": "希玖.🏳️‍⚧️",
+                    "pinned_tweet_id": "1858024741422117307",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1799273016024846336/s8YOvPfF_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2764,
+                      "following_count": 793,
+                      "tweet_count": 5450,
+                      "listed_count": 1,
+                      "like_count": 100252,
+                      "media_count": 360
+                    },
+                    "username": "xijiu_",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1865979573445210151",
+                    "created_at": "2024-12-09T04:50:55.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-09T05:50:55.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1865982435470561754"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 7,
+                          "username": "xijiu_",
+                          "id": "1560129932524544000"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1865982435470561754",
+                    "in_reply_to_user_id": "1560129932524544000",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1865981885039378927"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@xijiu_ 你吃bzd吗"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1560129932524544000",
+                    "conversation_id": "1865979573445210151",
+                    "created_at": "2024-12-09T04:48:44.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-09T05:48:44.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1865981885039378927"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1865981885039378927",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1865979573445210151"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 我吃或者o巴氯芬为什么完全没有效果😭"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1865979573445210151",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1865979573445210151",
+                "created_at": "2024-12-09T04:39:33.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-12-09T05:39:33.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1865979573445210151"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 99,
+                      "end": 122,
+                      "url": "https://t.co/dFP1UqA3um",
+                      "expanded_url": "https://twitter.com/rxdruglab/status/1865821258904195104",
+                      "display_url": "x.com/rxdruglab/stat…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1865979573445210151",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1865821258904195104"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "臣附议 \n\n例如有降低压力激素“皮质醇”的南非醉茄（sensoril type）\n\n有GABA-B正变 药店、pdd 美团外卖里都有巴氯芬\n\n起到抗焦虑 药物滥用者保护神NAC\n\n普瑞巴林更不用说 https://t.co/dFP1UqA3um"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1862726921609781496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8398,
+                      "following_count": 346,
+                      "tweet_count": 10283,
+                      "listed_count": 25,
+                      "like_count": 5660,
+                      "media_count": 1211
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2015-02-16T15:27:54.000Z",
+                    "description": "本账号不一定什么时候就没，请添加下方网址的telegram频道以获得持续更新。\n以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/71vzzaVErr",
+                            "expanded_url": "https://t.me/XDrugLab",
+                            "display_url": "t.me/XDrugLab"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "3022697779",
+                    "name": "药物实验室",
+                    "pinned_tweet_id": "1861564676557152611",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1854259369203879954/nxgmCDHX_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1559,
+                      "following_count": 10,
+                      "tweet_count": 223,
+                      "listed_count": 1,
+                      "like_count": 2,
+                      "media_count": 12
+                    },
+                    "url": "https://t.co/71vzzaVErr",
+                    "username": "RXdruglab",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1865979573445210151",
+                    "created_at": "2024-12-09T04:39:33.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-09T05:39:33.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1865979573445210151"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 99,
+                          "end": 122,
+                          "url": "https://t.co/dFP1UqA3um",
+                          "expanded_url": "https://twitter.com/rxdruglab/status/1865821258904195104",
+                          "display_url": "x.com/rxdruglab/stat…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1865979573445210151",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1865821258904195104"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "臣附议 \n\n例如有降低压力激素“皮质醇”的南非醉茄（sensoril type）\n\n有GABA-B正变 药店、pdd 美团外卖里都有巴氯芬\n\n起到抗焦虑 药物滥用者保护神NAC\n\n普瑞巴林更不用说 https://t.co/dFP1UqA3um"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "3022697779",
+                    "conversation_id": "1865821258904195104",
+                    "created_at": "2024-12-08T18:10:28.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-08T19:10:28.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1865821258904195104"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1865821258904195104",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 4,
+                      "like_count": 14,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 847
+                    },
+                    "reply_settings": "everyone",
+                    "text": "可以导致人困倦的药物有很多，但并不都是安眠药。\n尤其喹硫平不是安眠药，吃喹硫平睡觉，本质上是得不偿失的，甚至不如褪黑素。"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

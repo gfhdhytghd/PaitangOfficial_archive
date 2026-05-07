@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1831963405143695373",
+    "created_at": "2024-09-06T07:57:37.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-09-06T08:57:37.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1831964958655181189"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 10,
+          "username": "ZAIIIgogo",
+          "id": "1759600771744579584"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1831964958655181189",
+    "in_reply_to_user_id": "1759600771744579584",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1831964762613412175"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZAIIIgogo 哪里😎"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD和抑郁症患者的耶稣",
+        "id": "1272405078683430913",
+        "name": "🏴⬜️葉經理不是ADHD之王",
+        "pinned_tweet_id": "1826563567556121041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8139,
+          "following_count": 400,
+          "tweet_count": 9451,
+          "listed_count": 24,
+          "like_count": 5483
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-19T15:28:21.000Z",
+        "description": "信靠耶稣，爱人如己",
+        "id": "1759600771744579584",
+        "name": "心老师不是宜老师✝️",
+        "pinned_tweet_id": "1768667775877488659",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1831532737708388352/qKS3L7uR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 523,
+          "following_count": 435,
+          "tweet_count": 1764,
+          "listed_count": 5,
+          "like_count": 21891
+        },
+        "username": "ZAIIIgogo",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1831963405143695373",
+        "created_at": "2024-09-06T07:57:37.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-06T08:57:37.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1831964958655181189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "ZAIIIgogo",
+              "id": "1759600771744579584"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1831964958655181189",
+        "in_reply_to_user_id": "1759600771744579584",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1831964762613412175"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZAIIIgogo 哪里😎"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1759600771744579584",
+        "conversation_id": "1831963405143695373",
+        "created_at": "2024-09-06T07:56:50.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-09-06T08:56:50.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1831964762613412175"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1831964762613412175",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1831963405143695373"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 已定位"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1831963405143695373": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:05:40Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1831963405143695373",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {
+                  "media_keys": [
+                    "3_1831963393055653888"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1831963405143695373",
+                "created_at": "2024-09-06T07:51:26.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-09-06T08:51:26.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1831963405143695373"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/mhaVAVFmy0",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1831963405143695373/photo/1",
+                      "display_url": "pic.x.com/mhavavfmy0",
+                      "media_key": "3_1831963393055653888"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1831963405143695373",
+                "lang": "zxx",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "https://t.co/mhaVAVFmy0"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 2048,
+                    "media_key": "3_1831963393055653888",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GWxw__SaAAAmKgh.jpg",
+                    "width": 1536
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD和抑郁症患者的耶稣",
+                    "id": "1272405078683430913",
+                    "name": "🏴⬜️葉經理不是ADHD之王",
+                    "pinned_tweet_id": "1826563567556121041",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1826679087383158784/NTFTJ9RH_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8139,
+                      "following_count": 400,
+                      "tweet_count": 9450,
+                      "listed_count": 24,
+                      "like_count": 5481
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1831963393055653888"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1831963405143695373",
+                    "created_at": "2024-09-06T07:51:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-09-06T08:51:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1831963405143695373"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/mhaVAVFmy0",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1831963405143695373/photo/1",
+                          "display_url": "pic.x.com/mhavavfmy0",
+                          "media_key": "3_1831963393055653888"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1831963405143695373",
+                    "lang": "zxx",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/mhaVAVFmy0"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

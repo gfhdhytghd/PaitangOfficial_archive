@@ -1,0 +1,319 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1814695051873952169",
+    "created_at": "2024-07-20T16:16:58.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-20T17:16:58.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1814696009722998865"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "dont_stareatme",
+          "id": "1441272389522771968"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1814696009722998865",
+    "in_reply_to_user_id": "1441272389522771968",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1814695648383676478"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dont_stareatme 能认识说明深圈人"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客",
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1812109753830813727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7951,
+          "following_count": 356,
+          "tweet_count": 8869,
+          "listed_count": 25,
+          "like_count": 5346
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-09-24T05:25:01.000Z",
+        "description": "祝我快快死",
+        "id": "1441272389522771968",
+        "location": "天国驻华大使馆",
+        "name": "越远越好",
+        "pinned_tweet_id": "1546762650775760896",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1545779702572654593/U_64tZDy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 198,
+          "tweet_count": 338,
+          "listed_count": 0,
+          "like_count": 902
+        },
+        "username": "dont_stareatme",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1814695051873952169",
+        "created_at": "2024-07-20T16:16:58.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-20T17:16:58.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1814696009722998865"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "dont_stareatme",
+              "id": "1441272389522771968"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1814696009722998865",
+        "in_reply_to_user_id": "1441272389522771968",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1814695648383676478"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dont_stareatme 能认识说明深圈人"
+      },
+      {
+        "attachments": {},
+        "author_id": "1441272389522771968",
+        "conversation_id": "1814695051873952169",
+        "created_at": "2024-07-20T16:15:32.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-20T17:15:32.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1814695648383676478"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1814695648383676478",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1814695051873952169"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 最右二位是谁😮"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1814695051873952169": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:14:39Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1814695051873952169",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1814695041287528450"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1814695051873952169",
+                "created_at": "2024-07-20T16:13:10.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-20T17:13:10.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1814695051873952169"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 7,
+                      "end": 30,
+                      "url": "https://t.co/nvIqpb7Pnz",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1814695051873952169/photo/1",
+                      "display_url": "pic.twitter.com/nvIqpb7Pnz",
+                      "media_key": "3_1814695041287528450"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1814695051873952169",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "笑了一个晚上 https://t.co/nvIqpb7Pnz"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 756,
+                    "media_key": "3_1814695041287528450",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GS8Xhn-bIAIktBM.jpg",
+                    "width": 1024
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客",
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1812109753830813727",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7951,
+                      "following_count": 356,
+                      "tweet_count": 8868,
+                      "listed_count": 25,
+                      "like_count": 5346
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1814695041287528450"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1814695051873952169",
+                    "created_at": "2024-07-20T16:13:10.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-20T17:13:10.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1814695051873952169"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 7,
+                          "end": 30,
+                          "url": "https://t.co/nvIqpb7Pnz",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1814695051873952169/photo/1",
+                          "display_url": "pic.twitter.com/nvIqpb7Pnz",
+                          "media_key": "3_1814695041287528450"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1814695051873952169",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "笑了一个晚上 https://t.co/nvIqpb7Pnz"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

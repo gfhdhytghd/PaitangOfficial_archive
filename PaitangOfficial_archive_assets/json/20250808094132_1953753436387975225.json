@@ -1,0 +1,432 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1953739089397882992",
+    "created_at": "2025-08-08T09:41:32.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-08-08T10:41:32.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1953753436387975225"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "suk1202xwast3d",
+          "id": "1909859675530797056"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1953753436387975225",
+    "in_reply_to_user_id": "1909859675530797056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1953752958287720784"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@suk1202xwast3d 哪个😭"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\nいつもさみしいから絡み増やしたい遠慮なく絡みきて！！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1953721420837732620",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9261,
+          "following_count": 494,
+          "tweet_count": 12722,
+          "listed_count": 24,
+          "like_count": 7492,
+          "media_count": 1521
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2025-04-09T06:43:41.000Z",
+        "description": "",
+        "id": "1909859675530797056",
+        "name": ".",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1945843375824883712/T2PFrMVv_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 570,
+          "following_count": 329,
+          "tweet_count": 1020,
+          "listed_count": 0,
+          "like_count": 4522,
+          "media_count": 50
+        },
+        "username": "suk1202xwast3d",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1953739089397882992",
+        "created_at": "2025-08-08T09:41:32.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-08-08T10:41:32.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1953753436387975225"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "suk1202xwast3d",
+              "id": "1909859675530797056"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1953753436387975225",
+        "in_reply_to_user_id": "1909859675530797056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1953752958287720784"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@suk1202xwast3d 哪个😭"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1953752958287720784",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1953752958287720784",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1953752958287720784].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1953752958287720784": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:22:11Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1953752958287720784",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "in_reply_to_user_id": "1272405078683430913",
+                "id": "1953752958287720784",
+                "created_at": "2025-08-08T09:39:38.000Z",
+                "reply_settings": "everyone",
+                "lang": "ja",
+                "author_id": "1909859675530797056",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-08-08T10:39:38.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1953752958287720784"
+                ],
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1953739089397882992"
+                  }
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 1,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 345
+                },
+                "possibly_sensitive": false,
+                "conversation_id": "1953739089397882992",
+                "text": "@PaitangOfficial 扯",
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                }
+              },
+              "includes": {
+                "users": [
+                  {
+                    "description": "",
+                    "name": ".",
+                    "id": "1909859675530797056",
+                    "public_metrics": {
+                      "followers_count": 582,
+                      "following_count": 310,
+                      "tweet_count": 1213,
+                      "listed_count": 2,
+                      "like_count": 4643,
+                      "media_count": 64
+                    },
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1945843375824883712/T2PFrMVv_normal.jpg",
+                    "verified": false,
+                    "created_at": "2025-04-09T06:43:41.000Z",
+                    "username": "suk1202xwast3d",
+                    "protected": false
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1953739089397882992",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1953739089397882992",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1953739089397882992].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1953739089397882992",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1953739089397882992",
+                "created_at": "2025-08-08T08:45:58.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-08-08T09:45:58.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1953739451903226193"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1953739451903226193",
+                "in_reply_to_user_id": "1272405078683430913",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1953739089397882992"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "普瑞巴林一生污点🌚"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\nいつもさみしいから絡み増やしたい遠慮なく絡みきて！！",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1953721420837732620",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9262,
+                      "following_count": 494,
+                      "tweet_count": 12711,
+                      "listed_count": 24,
+                      "like_count": 7486,
+                      "media_count": 1520
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1953739089397882992",
+                    "created_at": "2025-08-08T08:45:58.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-08-08T09:45:58.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1953739451903226193"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1953739451903226193",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1953739089397882992"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "普瑞巴林一生污点🌚"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1953739089397882992",
+                    "created_at": "2025-08-08T08:44:32.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-08-08T09:44:32.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1953739089397882992"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1953739089397882992",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 1,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 2
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我从来没有使用过的药物\n\n右美沙芬\n\n所有BZD（地西泮、劳拉西泮等）\n\n任何解离剂（如K、O-PCE）\n\n任何阿片（曲马多 奥斯康定、包括白兔）\n\n任何谵妄剂。\n\n美金刚 金刚烷胺\n\n佐匹克隆 右佐匹克隆等\n\n笑气 |大麻（包括任何合成的）\n\n甲基/右/左苯丙胺 卡西酮 MDMA 可卡因等"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

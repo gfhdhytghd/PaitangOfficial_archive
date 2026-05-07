@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1926471005767139558",
+    "created_at": "2025-05-25T05:56:51.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-05-25T06:56:51.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1926517801277124991"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 13,
+          "username": "xiaosong23_3",
+          "id": "1658222935717580800"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1926517801277124991",
+    "in_reply_to_user_id": "1658222935717580800",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1926471005767139558"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaosong23_3 true"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/促智药 （nootropics）发烧/神经科学 精神药理学习中/娱乐用药反对/不择手段的自我提升/睡眠科学狂热研究中/抗衰研究中/重度ADHD+阿斯伯格/TO级创造力者/化学物理白痴/极端的营养食物和补剂/博弈论&逻辑学 擅长/科学主义者 X/✈️客服：@paipaipaitang",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 137,
+                "end": 151,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極 Hanshirō Tsugumo",
+        "pinned_tweet_id": "1925445267727556873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9103,
+          "following_count": 373,
+          "tweet_count": 12378,
+          "listed_count": 25,
+          "like_count": 7403,
+          "media_count": 1501
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2023-05-15T21:29:02.000Z",
+        "description": "@mizuame19953",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 0,
+                "end": 13,
+                "username": "mizuame19953"
+              }
+            ]
+          }
+        },
+        "id": "1658222935717580800",
+        "location": "度数45度の泥の中",
+        "name": "バタフライ",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1921549785045270528/B8l_3U0I_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1229,
+          "following_count": 389,
+          "tweet_count": 3365,
+          "listed_count": 2,
+          "like_count": 24509,
+          "media_count": 120
+        },
+        "username": "xiaosong23_3",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1926471005767139558",
+        "created_at": "2025-05-25T05:56:51.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-05-25T06:56:51.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1926517801277124991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 13,
+              "username": "xiaosong23_3",
+              "id": "1658222935717580800"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1926517801277124991",
+        "in_reply_to_user_id": "1658222935717580800",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1926471005767139558"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaosong23_3 true"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1926471005767139558",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1926471005767139558",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1926471005767139558].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1926471005767139558": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:16:12Z",
+        "max_depth": 64,
+        "posts": [],
+        "terminal_error": {
+          "id": "1926471005767139558",
+          "message": "./.env: Could not find tweet with id: [1926471005767139558]. ./env.pale-fire: Could not find tweet with id: [1926471005767139558]."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1861707164940984740",
+    "created_at": "2024-11-27T11:09:15.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-11-27T12:09:15.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1861728990576468064"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "dDguwkiRkZcCSrt",
+          "id": "1456231777224347651"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1861728990576468064",
+    "in_reply_to_user_id": "1456231777224347651",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1861727056494821636"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dDguwkiRkZcCSrt 不卖 有nac"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1861692574358196534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8382,
+          "following_count": 338,
+          "tweet_count": 10100,
+          "listed_count": 25,
+          "like_count": 5565
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-11-04T12:08:26.000Z",
+        "description": "intp",
+        "id": "1456231777224347651",
+        "name": "徐翔",
+        "pinned_tweet_id": "1859300589068484657",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1456231862645428232/EwsAhO0p_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 36,
+          "tweet_count": 1018,
+          "listed_count": 0,
+          "like_count": 530
+        },
+        "username": "dDguwkiRkZcCSrt",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1861707164940984740",
+        "created_at": "2024-11-27T11:09:15.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-27T12:09:15.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1861728990576468064"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "dDguwkiRkZcCSrt",
+              "id": "1456231777224347651"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1861728990576468064",
+        "in_reply_to_user_id": "1456231777224347651",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1861727056494821636"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dDguwkiRkZcCSrt 不卖 有nac"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1456231777224347651",
+        "conversation_id": "1861707164940984740",
+        "created_at": "2024-11-27T11:01:34.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-11-27T12:01:34.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1861727056494821636"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1861727056494821636",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1861707164940984740"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial lsd怎么卖"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1861707164940984740": {
+        "version": 1,
+        "fetched_at": "2026-05-07T17:50:01Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1861707164940984740",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1861707164940984740",
+                "created_at": "2024-11-27T09:42:31.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-11-27T10:42:31.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1861707164940984740"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "end": 23,
+                      "url": "https://t.co/YnOhEmGj2a",
+                      "expanded_url": "https://x.com/i/spaces/1gqxvNndvmRxB",
+                      "display_url": "x.com/i/spaces/1gqxv…",
+                      "images": [
+                        {
+                          "url": "https://pbs.twimg.com/news_img/1861707166627115008/M4KBwzSH?format=jpg&name=orig",
+                          "width": 1200,
+                          "height": 630
+                        },
+                        {
+                          "url": "https://pbs.twimg.com/news_img/1861707166627115008/M4KBwzSH?format=jpg&name=150x150",
+                          "width": 150,
+                          "height": 150
+                        }
+                      ],
+                      "status": 200,
+                      "title": "Happening now: 卖LSD的直播间",
+                      "description": "🏴☯️葉經理不是利他林’s Space · 0 listening · Where live audio conversations happen",
+                      "unwound_url": "https://twitter.com/i/spaces/1gqxvNndvmRxB/peek"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1861707164940984740",
+                "lang": "zxx",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "https://t.co/YnOhEmGj2a"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1861692574358196534",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8380,
+                      "following_count": 338,
+                      "tweet_count": 10098,
+                      "listed_count": 25,
+                      "like_count": 5563
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1861707164940984740",
+                    "created_at": "2024-11-27T09:42:31.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-11-27T10:42:31.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1861707164940984740"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 0,
+                          "end": 23,
+                          "url": "https://t.co/YnOhEmGj2a",
+                          "expanded_url": "https://x.com/i/spaces/1gqxvNndvmRxB",
+                          "display_url": "x.com/i/spaces/1gqxv…",
+                          "images": [
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861707166627115008/M4KBwzSH?format=jpg&name=orig",
+                              "width": 1200,
+                              "height": 630
+                            },
+                            {
+                              "url": "https://pbs.twimg.com/news_img/1861707166627115008/M4KBwzSH?format=jpg&name=150x150",
+                              "width": 150,
+                              "height": 150
+                            }
+                          ],
+                          "status": 200,
+                          "title": "Happening now: 卖LSD的直播间",
+                          "description": "🏴☯️葉經理不是利他林’s Space · 0 listening · Where live audio conversations happen",
+                          "unwound_url": "https://twitter.com/i/spaces/1gqxvNndvmRxB/peek"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1861707164940984740",
+                    "lang": "zxx",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "https://t.co/YnOhEmGj2a"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

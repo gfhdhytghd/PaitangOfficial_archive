@@ -1,0 +1,713 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1808469444668129290",
+    "created_at": "2024-07-03T12:05:53.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-03T13:05:53.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1808472226209096094"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "BAnarchistKUNIN",
+          "id": "1517954807092625408"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808472226209096094",
+    "in_reply_to_user_id": "1517954807092625408",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1808472036164960535"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BAnarchistKUNIN 只有我想不到没有你老巴做不到啊"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "邋遢的中年大叔 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 11,
+                "end": 21,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7342,
+          "following_count": 346,
+          "tweet_count": 8562,
+          "listed_count": 23,
+          "like_count": 5287
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2022-04-23T19:53:31.000Z",
+        "description": "🍾️🔥🏴️⚒［Anarchist］一个无政府主义者｜在德国生活、学习、斗争｜自由意志左派｜朋克、摇滚、法革、文艺复兴｜为一切平等与进步呼喊｜(普通话)他/(EN)he/they/(DE)er｜顺男但是激进跨权战士🏳️‍⚧️｜为了安那其与公社！我们在黑旗下联合！世界上最好的AI智械：@cyberknight369",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/sPPF4DG4Qi",
+                "expanded_url": "https://t.me/dieschorfie_mandarin",
+                "display_url": "t.me/dieschorfie_ma…"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 141,
+                "end": 156,
+                "username": "cyberknight369"
+              }
+            ]
+          }
+        },
+        "id": "1517954807092625408",
+        "location": "巴勒斯坦和乌克兰人民必将解放🇵🇸🇺🇦",
+        "name": "BⒶKUNIN｜🚫AfD滚出德国🇩🇪",
+        "pinned_tweet_id": "1752659486110589310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1683072512882769920/fBtJruM9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2778,
+          "following_count": 909,
+          "tweet_count": 10540,
+          "listed_count": 12,
+          "like_count": 25158
+        },
+        "url": "https://t.co/sPPF4DG4Qi",
+        "username": "BAnarchistKUNIN",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808469444668129290",
+        "created_at": "2024-07-03T12:05:53.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T13:05:53.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808472226209096094"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "BAnarchistKUNIN",
+              "id": "1517954807092625408"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808472226209096094",
+        "in_reply_to_user_id": "1517954807092625408",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808472036164960535"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BAnarchistKUNIN 只有我想不到没有你老巴做不到啊"
+      },
+      {
+        "attachments": {},
+        "author_id": "1517954807092625408",
+        "conversation_id": "1808469444668129290",
+        "created_at": "2024-07-03T12:05:07.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T13:05:07.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808472036164960535"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808472036164960535",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808471161279533135"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial yysy闪击挺容易的 到勃兰登堡某小城转公交车坐两个小时就到波兰了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1808471161279533135": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:52Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1808471161279533135",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808469444668129290",
+                "created_at": "2024-07-03T12:01:39.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-03T13:01:39.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808471161279533135"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "BAnarchistKUNIN",
+                      "id": "1517954807092625408"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1808471161279533135",
+                "in_reply_to_user_id": "1517954807092625408",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1808469444668129290"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@BAnarchistKUNIN 老巴闪击波兰"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7342,
+                      "following_count": 346,
+                      "tweet_count": 8561,
+                      "listed_count": 23,
+                      "like_count": 5287
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-04-23T19:53:31.000Z",
+                    "description": "🍾️🔥🏴️⚒［Anarchist］一个无政府主义者｜在德国生活、学习、斗争｜自由意志左派｜朋克、摇滚、法革、文艺复兴｜为一切平等与进步呼喊｜(普通话)他/(EN)he/they/(DE)er｜顺男但是激进跨权战士🏳️‍⚧️｜为了安那其与公社！我们在黑旗下联合！世界上最好的AI智械：@cyberknight369",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/sPPF4DG4Qi",
+                            "expanded_url": "https://t.me/dieschorfie_mandarin",
+                            "display_url": "t.me/dieschorfie_ma…"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 141,
+                            "end": 156,
+                            "username": "cyberknight369"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1517954807092625408",
+                    "location": "巴勒斯坦和乌克兰人民必将解放🇵🇸🇺🇦",
+                    "name": "BⒶKUNIN｜🚫AfD滚出德国🇩🇪",
+                    "pinned_tweet_id": "1752659486110589310",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1683072512882769920/fBtJruM9_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2778,
+                      "following_count": 909,
+                      "tweet_count": 10539,
+                      "listed_count": 12,
+                      "like_count": 25158
+                    },
+                    "url": "https://t.co/sPPF4DG4Qi",
+                    "username": "BAnarchistKUNIN",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808469444668129290",
+                    "created_at": "2024-07-03T12:01:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T13:01:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808471161279533135"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "BAnarchistKUNIN",
+                          "id": "1517954807092625408"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808471161279533135",
+                    "in_reply_to_user_id": "1517954807092625408",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808469444668129290"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@BAnarchistKUNIN 老巴闪击波兰"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1808468308083060737",
+                        "3_1808468316111130624",
+                        "3_1808468316090187776",
+                        "3_1808468315884376064"
+                      ]
+                    },
+                    "author_id": "1517954807092625408",
+                    "conversation_id": "1808469444668129290",
+                    "created_at": "2024-07-03T11:54:50.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T12:54:50.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808469444668129290"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 134,
+                          "end": 157,
+                          "url": "https://t.co/kkudILUwvA",
+                          "expanded_url": "https://twitter.com/BAnarchistKUNIN/status/1808469444668129290/photo/1",
+                          "display_url": "pic.twitter.com/kkudILUwvA",
+                          "media_key": "3_1808468308083060737"
+                        },
+                        {
+                          "start": 134,
+                          "end": 157,
+                          "url": "https://t.co/kkudILUwvA",
+                          "expanded_url": "https://twitter.com/BAnarchistKUNIN/status/1808469444668129290/photo/1",
+                          "display_url": "pic.twitter.com/kkudILUwvA",
+                          "media_key": "3_1808468316111130624"
+                        },
+                        {
+                          "start": 134,
+                          "end": 157,
+                          "url": "https://t.co/kkudILUwvA",
+                          "expanded_url": "https://twitter.com/BAnarchistKUNIN/status/1808469444668129290/photo/1",
+                          "display_url": "pic.twitter.com/kkudILUwvA",
+                          "media_key": "3_1808468316090187776"
+                        },
+                        {
+                          "start": 134,
+                          "end": 157,
+                          "url": "https://t.co/kkudILUwvA",
+                          "expanded_url": "https://twitter.com/BAnarchistKUNIN/status/1808469444668129290/photo/1",
+                          "display_url": "pic.twitter.com/kkudILUwvA",
+                          "media_key": "3_1808468315884376064"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808469444668129290",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 4,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 26
+                    },
+                    "reply_settings": "everyone",
+                    "text": "五月份我也去过波兰 不吹不黑的说 波兰真的挺漂亮的 尤其是历史建筑 发展速度也是看得见的 但是华沙市中心的繁华和走进一栋普通民房的千禧年步行楼风味的冲突感真的挺强烈的 可能一个欧洲现代社会的门面已经有了 但是相较于发达国家的生活水平这些细节性的东西真的需要长时间打磨 https://t.co/kkudILUwvA"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1808469444668129290",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808469444668129290",
+                "created_at": "2024-07-03T12:01:39.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-07-03T13:01:39.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808471161279533135"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "BAnarchistKUNIN",
+                      "id": "1517954807092625408"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1808471161279533135",
+                "in_reply_to_user_id": "1517954807092625408",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1808469444668129290"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@BAnarchistKUNIN 老巴闪击波兰"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7342,
+                      "following_count": 346,
+                      "tweet_count": 8561,
+                      "listed_count": 23,
+                      "like_count": 5287
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-04-23T19:53:31.000Z",
+                    "description": "🍾️🔥🏴️⚒［Anarchist］一个无政府主义者｜在德国生活、学习、斗争｜自由意志左派｜朋克、摇滚、法革、文艺复兴｜为一切平等与进步呼喊｜(普通话)他/(EN)he/they/(DE)er｜顺男但是激进跨权战士🏳️‍⚧️｜为了安那其与公社！我们在黑旗下联合！世界上最好的AI智械：@cyberknight369",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/sPPF4DG4Qi",
+                            "expanded_url": "https://t.me/dieschorfie_mandarin",
+                            "display_url": "t.me/dieschorfie_ma…"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 141,
+                            "end": 156,
+                            "username": "cyberknight369"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1517954807092625408",
+                    "location": "巴勒斯坦和乌克兰人民必将解放🇵🇸🇺🇦",
+                    "name": "BⒶKUNIN｜🚫AfD滚出德国🇩🇪",
+                    "pinned_tweet_id": "1752659486110589310",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1683072512882769920/fBtJruM9_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 2778,
+                      "following_count": 909,
+                      "tweet_count": 10539,
+                      "listed_count": 12,
+                      "like_count": 25158
+                    },
+                    "url": "https://t.co/sPPF4DG4Qi",
+                    "username": "BAnarchistKUNIN",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808469444668129290",
+                    "created_at": "2024-07-03T12:01:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T13:01:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808471161279533135"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "BAnarchistKUNIN",
+                          "id": "1517954807092625408"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808471161279533135",
+                    "in_reply_to_user_id": "1517954807092625408",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1808469444668129290"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@BAnarchistKUNIN 老巴闪击波兰"
+                  },
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1808468308083060737",
+                        "3_1808468316111130624",
+                        "3_1808468316090187776",
+                        "3_1808468315884376064"
+                      ]
+                    },
+                    "author_id": "1517954807092625408",
+                    "conversation_id": "1808469444668129290",
+                    "created_at": "2024-07-03T11:54:50.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-07-03T12:54:50.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808469444668129290"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 134,
+                          "end": 157,
+                          "url": "https://t.co/kkudILUwvA",
+                          "expanded_url": "https://twitter.com/BAnarchistKUNIN/status/1808469444668129290/photo/1",
+                          "display_url": "pic.twitter.com/kkudILUwvA",
+                          "media_key": "3_1808468308083060737"
+                        },
+                        {
+                          "start": 134,
+                          "end": 157,
+                          "url": "https://t.co/kkudILUwvA",
+                          "expanded_url": "https://twitter.com/BAnarchistKUNIN/status/1808469444668129290/photo/1",
+                          "display_url": "pic.twitter.com/kkudILUwvA",
+                          "media_key": "3_1808468316111130624"
+                        },
+                        {
+                          "start": 134,
+                          "end": 157,
+                          "url": "https://t.co/kkudILUwvA",
+                          "expanded_url": "https://twitter.com/BAnarchistKUNIN/status/1808469444668129290/photo/1",
+                          "display_url": "pic.twitter.com/kkudILUwvA",
+                          "media_key": "3_1808468316090187776"
+                        },
+                        {
+                          "start": 134,
+                          "end": 157,
+                          "url": "https://t.co/kkudILUwvA",
+                          "expanded_url": "https://twitter.com/BAnarchistKUNIN/status/1808469444668129290/photo/1",
+                          "display_url": "pic.twitter.com/kkudILUwvA",
+                          "media_key": "3_1808468315884376064"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808469444668129290",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 2,
+                      "like_count": 4,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 26
+                    },
+                    "reply_settings": "everyone",
+                    "text": "五月份我也去过波兰 不吹不黑的说 波兰真的挺漂亮的 尤其是历史建筑 发展速度也是看得见的 但是华沙市中心的繁华和走进一栋普通民房的千禧年步行楼风味的冲突感真的挺强烈的 可能一个欧洲现代社会的门面已经有了 但是相较于发达国家的生活水平这些细节性的东西真的需要长时间打磨 https://t.co/kkudILUwvA"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

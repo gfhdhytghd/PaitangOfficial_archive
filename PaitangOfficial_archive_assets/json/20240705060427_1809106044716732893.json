@@ -1,0 +1,299 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1808543428743213424",
+    "created_at": "2024-07-05T06:04:27.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-05T07:04:27.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1809106044716732893"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 8,
+          "username": "mgxy921",
+          "id": "1194986701753446401"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1809106044716732893",
+    "in_reply_to_user_id": "1194986701753446401",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1809103207605678276"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mgxy921 怎么了"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7362,
+          "following_count": 346,
+          "tweet_count": 8606,
+          "listed_count": 23,
+          "like_count": 5293
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2019-11-14T14:33:34.000Z",
+        "description": "",
+        "id": "1194986701753446401",
+        "name": "玫瑰星云",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1479480544404467713/ulBt5u2g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 194,
+          "tweet_count": 756,
+          "listed_count": 1,
+          "like_count": 2540
+        },
+        "username": "mgxy921",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808543428743213424",
+        "created_at": "2024-07-05T06:04:27.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-05T07:04:27.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809106044716732893"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 8,
+              "username": "mgxy921",
+              "id": "1194986701753446401"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809106044716732893",
+        "in_reply_to_user_id": "1194986701753446401",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1809103207605678276"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mgxy921 怎么了"
+      },
+      {
+        "attachments": {},
+        "author_id": "1194986701753446401",
+        "conversation_id": "1808543428743213424",
+        "created_at": "2024-07-05T05:53:10.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-05T06:53:10.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809103207605678276"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809103207605678276",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808543428743213424"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 😱"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1808543428743213424": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:40Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1808543428743213424",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808543428743213424",
+                "created_at": "2024-07-03T16:48:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-03T17:48:49.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808543428743213424"
+                ],
+                "entities": {},
+                "geo": {},
+                "id": "1808543428743213424",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "吃了三次🍄\n\n三次看到的东西都不一样"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1808449354614906926",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7346,
+                      "following_count": 345,
+                      "tweet_count": 8568,
+                      "listed_count": 24,
+                      "like_count": 5287
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808543428743213424",
+                    "created_at": "2024-07-03T16:48:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-03T17:48:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808543428743213424"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1808543428743213424",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "吃了三次🍄\n\n三次看到的东西都不一样"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

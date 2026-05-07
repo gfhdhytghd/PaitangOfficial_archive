@@ -1,0 +1,572 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1822166227604689110",
+    "created_at": "2024-08-10T07:39:04.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-08-10T08:39:04.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1822175820271473058"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "xiaosansanmiao",
+          "id": "1787145453769011201"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1822175820271473058",
+    "in_reply_to_user_id": "1787145453769011201",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1822174421077127665"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaosansanmiao 你永远是中国人🤓☝️"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+        "id": "1272405078683430913",
+        "name": "🈹中国精神病人",
+        "pinned_tweet_id": "1821780348117905811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821803757698506752/DGJqi5ZB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8078,
+          "following_count": 362,
+          "tweet_count": 9085,
+          "listed_count": 24,
+          "like_count": 5391
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-05T15:41:21.000Z",
+        "description": "懒得喷。。。不是黄推哈不捞钱",
+        "id": "1787145453769011201",
+        "location": "无政府主义",
+        "name": "33不是三三",
+        "pinned_tweet_id": "1818943232954585098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821219150146236419/PxE4ac8x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 272,
+          "tweet_count": 1069,
+          "listed_count": 0,
+          "like_count": 4771
+        },
+        "username": "xiaosansanmiao",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1822166227604689110",
+        "created_at": "2024-08-10T07:39:04.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-10T08:39:04.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1822175820271473058"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "xiaosansanmiao",
+              "id": "1787145453769011201"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1822175820271473058",
+        "in_reply_to_user_id": "1787145453769011201",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1822174421077127665"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaosansanmiao 你永远是中国人🤓☝️"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1787145453769011201",
+        "conversation_id": "1822166227604689110",
+        "created_at": "2024-08-10T07:33:31.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-08-10T08:33:31.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1822174421077127665"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1822174421077127665",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1822174331306172744"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 我去😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨😨"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1822174331306172744": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:12:03Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1822174331306172744",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1822166227604689110",
+                "created_at": "2024-08-10T07:33:09.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-10T08:33:09.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1822174331306172744"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "xiaosansanmiao",
+                      "id": "1787145453769011201"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1822174331306172744",
+                "in_reply_to_user_id": "1787145453769011201",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1822174261706142030"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@xiaosansanmiao 🤓🤓☝️☝️☝️我是你对象"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🈹中国精神病人",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1821803757698506752/DGJqi5ZB_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8077,
+                      "following_count": 362,
+                      "tweet_count": 9084,
+                      "listed_count": 24,
+                      "like_count": 5391
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-05-05T15:41:21.000Z",
+                    "description": "懒得喷。。。不是黄推哈不捞钱",
+                    "id": "1787145453769011201",
+                    "location": "无政府主义",
+                    "name": "33不是三三",
+                    "pinned_tweet_id": "1818943232954585098",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1821219150146236419/PxE4ac8x_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 266,
+                      "following_count": 272,
+                      "tweet_count": 1068,
+                      "listed_count": 0,
+                      "like_count": 4760
+                    },
+                    "username": "xiaosansanmiao",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1822166227604689110",
+                    "created_at": "2024-08-10T07:33:09.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-10T08:33:09.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1822174331306172744"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "xiaosansanmiao",
+                          "id": "1787145453769011201"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1822174331306172744",
+                    "in_reply_to_user_id": "1787145453769011201",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1822174261706142030"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@xiaosansanmiao 🤓🤓☝️☝️☝️我是你对象"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1787145453769011201",
+                    "conversation_id": "1822166227604689110",
+                    "created_at": "2024-08-10T07:32:53.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-10T08:32:53.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1822174261706142030"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1822174261706142030",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1822166227604689110"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 我勒个雷 看错了吓晕"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1822174261706142030",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1822166227604689110",
+                "created_at": "2024-08-10T07:33:09.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-08-10T08:33:09.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1822174331306172744"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 15,
+                      "username": "xiaosansanmiao",
+                      "id": "1787145453769011201"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1822174331306172744",
+                "in_reply_to_user_id": "1787145453769011201",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1822174261706142030"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@xiaosansanmiao 🤓🤓☝️☝️☝️我是你对象"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "ADHD/ASD生物黑客 也是一名ADHD网络医生（没有然后营业执照及学历）但是有效帮助过732位（目前）ADHDer学业和工作| 雅牧最喜欢的学生|不一定要卖药但是一定要解决你的问题|是服务不是零售|擅长认知神经科学 精神药理学 | 曾经的政治公众人物|梦想是人类智力总和+5%",
+                    "id": "1272405078683430913",
+                    "name": "🈹中国精神病人",
+                    "pinned_tweet_id": "1821780348117905811",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1821803757698506752/DGJqi5ZB_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8077,
+                      "following_count": 362,
+                      "tweet_count": 9084,
+                      "listed_count": 24,
+                      "like_count": 5391
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-05-05T15:41:21.000Z",
+                    "description": "懒得喷。。。不是黄推哈不捞钱",
+                    "id": "1787145453769011201",
+                    "location": "无政府主义",
+                    "name": "33不是三三",
+                    "pinned_tweet_id": "1818943232954585098",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1821219150146236419/PxE4ac8x_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 266,
+                      "following_count": 272,
+                      "tweet_count": 1068,
+                      "listed_count": 0,
+                      "like_count": 4760
+                    },
+                    "username": "xiaosansanmiao",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1822166227604689110",
+                    "created_at": "2024-08-10T07:33:09.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-10T08:33:09.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1822174331306172744"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 15,
+                          "username": "xiaosansanmiao",
+                          "id": "1787145453769011201"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1822174331306172744",
+                    "in_reply_to_user_id": "1787145453769011201",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1822174261706142030"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@xiaosansanmiao 🤓🤓☝️☝️☝️我是你对象"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1787145453769011201",
+                    "conversation_id": "1822166227604689110",
+                    "created_at": "2024-08-10T07:32:53.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-08-10T08:32:53.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1822174261706142030"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 16,
+                          "username": "PaitangOfficial",
+                          "id": "1272405078683430913"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1822174261706142030",
+                    "in_reply_to_user_id": "1272405078683430913",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1822166227604689110"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@PaitangOfficial 我勒个雷 看错了吓晕"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "terminal_error": {
+          "id": "1822166227604689110",
+          "message": "./.env: Sorry, you are not authorized to see the Tweet with id: [1822166227604689110]. ./env.pale-fire: Sorry, you are not authorized to see the Tweet with id: [1822166227604689110]."
+        }
+      }
+    }
+  }
+}

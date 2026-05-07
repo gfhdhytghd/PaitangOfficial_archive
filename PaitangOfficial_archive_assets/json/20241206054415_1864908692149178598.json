@@ -1,0 +1,741 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1864711836685516865",
+    "created_at": "2024-12-06T05:44:15.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-06T06:44:15.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1864908692149178598"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "SupernovaLLan",
+          "id": "1639996371879985157"
+        },
+        {
+          "start": 15,
+          "end": 25,
+          "username": "yusanyyy8",
+          "id": "1650760116918943744"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1864908692149178598",
+    "in_reply_to_user_id": "1639996371879985157",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1864904136975880195"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SupernovaLLan @yusanyyy8 想活到亲眼看见中共倒台那天"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1864735700303695975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8409,
+          "following_count": 345,
+          "tweet_count": 10246,
+          "listed_count": 25,
+          "like_count": 5631,
+          "media_count": 1208
+        },
+        "username": "PaitangOfficial",
+        "verified": true
+      },
+      {
+        "created_at": "2023-03-26T14:23:40.000Z",
+        "description": "",
+        "id": "1639996371879985157",
+        "location": "Laniakea Supercluster ",
+        "name": "*⁂汐渋鈴蘭⁂*.･ﾟﾟ",
+        "pinned_tweet_id": "1835705937086333243",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745757156874534912/z8Gowc7Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 485,
+          "tweet_count": 9006,
+          "listed_count": 2,
+          "like_count": 22379,
+          "media_count": 992
+        },
+        "username": "SupernovaLLan",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-25T07:14:30.000Z",
+        "description": "",
+        "id": "1650760116918943744",
+        "location": "   ",
+        "name": "TFEI终端机",
+        "pinned_tweet_id": "1851282744200015873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3445,
+          "following_count": 885,
+          "tweet_count": 8498,
+          "listed_count": 5,
+          "like_count": 43170,
+          "media_count": 289
+        },
+        "username": "yusanyyy8",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1864711836685516865",
+        "created_at": "2024-12-06T05:44:15.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-06T06:44:15.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1864908692149178598"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "SupernovaLLan",
+              "id": "1639996371879985157"
+            },
+            {
+              "start": 15,
+              "end": 25,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1864908692149178598",
+        "in_reply_to_user_id": "1639996371879985157",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1864904136975880195"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SupernovaLLan @yusanyyy8 想活到亲眼看见中共倒台那天"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1639996371879985157",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "65",
+              "name": "Interests and Hobbies Vertical",
+              "description": "Top level interests and hobbies groupings, like Food or Travel"
+            },
+            "entity": {
+              "id": "903303816698671104",
+              "name": "Wellness and health",
+              "description": "Wellness & Health"
+            }
+          }
+        ],
+        "conversation_id": "1864711836685516865",
+        "created_at": "2024-12-06T05:26:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-06T06:26:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1864904136975880195"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 27,
+              "username": "yusanyyy8",
+              "id": "1650760116918943744"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1864904136975880195",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1864713702533996934"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @yusanyyy8 叶经理如此注重健康是准备万寿无疆吗🙀"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1864713702533996934": {
+        "version": 1,
+        "fetched_at": "2026-05-07T16:12:55Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1864713702533996934",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "65",
+                      "name": "Interests and Hobbies Vertical",
+                      "description": "Top level interests and hobbies groupings, like Food or Travel"
+                    },
+                    "entity": {
+                      "id": "903303816698671104",
+                      "name": "Wellness and health",
+                      "description": "Wellness & Health"
+                    }
+                  }
+                ],
+                "conversation_id": "1864711836685516865",
+                "created_at": "2024-12-05T16:49:26.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-05T17:49:26.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1864713702533996934"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1864713702533996934",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1864711836685516865"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 其实身体健康焦虑更多\n目前很多问题"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1862726921609781496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8405,
+                      "following_count": 345,
+                      "tweet_count": 10240,
+                      "listed_count": 25,
+                      "like_count": 5630,
+                      "media_count": 1208
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "",
+                    "id": "1650760116918943744",
+                    "location": "   ",
+                    "name": "TFEI终端机",
+                    "pinned_tweet_id": "1851282744200015873",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3447,
+                      "following_count": 883,
+                      "tweet_count": 8490,
+                      "listed_count": 5,
+                      "like_count": 43129,
+                      "media_count": 289
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "903303816698671104",
+                          "name": "Wellness and health",
+                          "description": "Wellness & Health"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1864711836685516865",
+                    "created_at": "2024-12-05T16:49:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-05T17:49:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1864713702533996934"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1864713702533996934",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1864711836685516865"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 其实身体健康焦虑更多\n目前很多问题"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "903303816698671104",
+                          "name": "Wellness and health",
+                          "description": "Wellness & Health"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1864711836685516865",
+                    "created_at": "2024-12-05T16:42:01.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-05T17:42:01.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1864711836685516865"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1864711836685516865",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 39
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我的小男友太焦虑食品健康了 相比之下苯鼠基本不太管这个 吃得非常不健康 不知道怎么让小男友好点(⁠｡⁠•́⁠︿⁠•̀⁠｡⁠)"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "1864711836685516865",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "65",
+                      "name": "Interests and Hobbies Vertical",
+                      "description": "Top level interests and hobbies groupings, like Food or Travel"
+                    },
+                    "entity": {
+                      "id": "903303816698671104",
+                      "name": "Wellness and health",
+                      "description": "Wellness & Health"
+                    }
+                  }
+                ],
+                "conversation_id": "1864711836685516865",
+                "created_at": "2024-12-05T16:49:26.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-05T17:49:26.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1864713702533996934"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 10,
+                      "username": "yusanyyy8",
+                      "id": "1650760116918943744"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1864713702533996934",
+                "in_reply_to_user_id": "1650760116918943744",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1864711836685516865"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@yusanyyy8 其实身体健康焦虑更多\n目前很多问题"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1862726921609781496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8405,
+                      "following_count": 345,
+                      "tweet_count": 10240,
+                      "listed_count": 25,
+                      "like_count": 5630,
+                      "media_count": 1208
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": true
+                  },
+                  {
+                    "created_at": "2023-04-25T07:14:30.000Z",
+                    "description": "",
+                    "id": "1650760116918943744",
+                    "location": "   ",
+                    "name": "TFEI终端机",
+                    "pinned_tweet_id": "1851282744200015873",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1861060221797605376/eCnGL3pL_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3447,
+                      "following_count": 883,
+                      "tweet_count": 8490,
+                      "listed_count": 5,
+                      "like_count": 43129,
+                      "media_count": 289
+                    },
+                    "username": "yusanyyy8",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "903303816698671104",
+                          "name": "Wellness and health",
+                          "description": "Wellness & Health"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1864711836685516865",
+                    "created_at": "2024-12-05T16:49:26.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2024-12-05T17:49:26.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1864713702533996934"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 10,
+                          "username": "yusanyyy8",
+                          "id": "1650760116918943744"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1864713702533996934",
+                    "in_reply_to_user_id": "1650760116918943744",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1864711836685516865"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@yusanyyy8 其实身体健康焦虑更多\n目前很多问题"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1650760116918943744",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "65",
+                          "name": "Interests and Hobbies Vertical",
+                          "description": "Top level interests and hobbies groupings, like Food or Travel"
+                        },
+                        "entity": {
+                          "id": "903303816698671104",
+                          "name": "Wellness and health",
+                          "description": "Wellness & Health"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1864711836685516865",
+                    "created_at": "2024-12-05T16:42:01.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-05T17:42:01.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1864711836685516865"
+                    ],
+                    "entities": {},
+                    "geo": {},
+                    "id": "1864711836685516865",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 1,
+                      "like_count": 2,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 39
+                    },
+                    "reply_settings": "everyone",
+                    "text": "我的小男友太焦虑食品健康了 相比之下苯鼠基本不太管这个 吃得非常不健康 不知道怎么让小男友好点(⁠｡⁠•́⁠︿⁠•̀⁠｡⁠)"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

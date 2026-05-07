@@ -1,0 +1,750 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1991585029529694701",
+    "created_at": "2025-11-21T12:27:57.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-11-21T13:27:57.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1991846039285063721"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 15,
+          "username": "Rinko_zero8964",
+          "id": "1849043039496617984"
+        },
+        {
+          "start": 16,
+          "end": 30,
+          "username": "godspeedyou50",
+          "id": "1518404201168007168"
+        },
+        {
+          "start": 31,
+          "end": 44,
+          "username": "overdosewiki",
+          "id": "1798724969695977472"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1991846039285063721",
+    "in_reply_to_user_id": "1849043039496617984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1991830569618227429"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rinko_zero8964 @godspeedyou50 @overdosewiki 超新兴产业"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/r6ojtqNEYk",
+                "expanded_url": "https://t.me/paitangcuzhi",
+                "display_url": "t.me/paitangcuzhi"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 82,
+                "end": 96,
+                "username": "paipaipaitang"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "下ネタ〇 |病み垢|不登校|",
+        "name": "☯️🧬無極 利他林和专注达",
+        "pinned_tweet_id": "1903330051837530420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9997,
+          "following_count": 543,
+          "tweet_count": 13859,
+          "listed_count": 27,
+          "like_count": 8162,
+          "media_count": 1652
+        },
+        "url": "https://t.co/r6ojtqNEYk",
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思即我在｜我是林子｜🥺@NashiMoe233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 12,
+                "end": 24,
+                "username": "NashiMoe233"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "location": "宛平南路600号",
+        "name": "Rinko",
+        "pinned_tweet_id": "1967335109767692560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1965923999197921280/V0d6smjx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 352,
+          "following_count": 322,
+          "tweet_count": 4531,
+          "listed_count": 1,
+          "like_count": 4527,
+          "media_count": 89
+        },
+        "username": "Rinko_zero8964",
+        "verified": false
+      },
+      {
+        "created_at": "2022-04-25T01:39:19.000Z",
+        "description": "路人。and这段日子我愿意聊天，欢迎找我解惑，定期批量回fo或者私我",
+        "id": "1518404201168007168",
+        "name": "Jahseh",
+        "pinned_tweet_id": "1983757018830663844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1990279769297149952/3r34Cj2f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 616,
+          "following_count": 305,
+          "tweet_count": 893,
+          "listed_count": 0,
+          "like_count": 259,
+          "media_count": 71
+        },
+        "username": "godspeedyou50",
+        "verified": true
+      },
+      {
+        "created_at": "2024-06-06T14:33:54.000Z",
+        "description": "网站已经被鸡哥的DDoS Bomber炸成筛子了，没有制空权飞不起来。\nhttps://t.co/1UhiZIz90O —— odwiki直属群。\nhttps://t.co/0rL89PcGcg —— 后藤直属频道 高原整活观景台。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/6fVCD4QQ92",
+                "expanded_url": "https://overdose.wiki",
+                "display_url": "overdose.wiki"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 36,
+                "end": 59,
+                "url": "https://t.co/1UhiZIz90O",
+                "expanded_url": "http://t.me/o_d_wiki",
+                "display_url": "t.me/o_d_wiki"
+              },
+              {
+                "start": 74,
+                "end": 97,
+                "url": "https://t.co/0rL89PcGcg",
+                "expanded_url": "http://t.me/HWA_FK1",
+                "display_url": "t.me/HWA_FK1"
+              }
+            ]
+          }
+        },
+        "id": "1798724969695977472",
+        "location": "但愿世间人无病 何妨架上药生尘",
+        "name": "Overdosewiki",
+        "pinned_tweet_id": "1970498537562742884",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1988123432157114368/v5c6Wjqz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3912,
+          "following_count": 11,
+          "tweet_count": 718,
+          "listed_count": 6,
+          "like_count": 446,
+          "media_count": 130
+        },
+        "url": "https://t.co/6fVCD4QQ92",
+        "username": "overdosewiki",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1991585029529694701",
+        "created_at": "2025-11-21T12:27:57.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-21T13:27:57.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1991846039285063721"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 15,
+              "username": "Rinko_zero8964",
+              "id": "1849043039496617984"
+            },
+            {
+              "start": 16,
+              "end": 30,
+              "username": "godspeedyou50",
+              "id": "1518404201168007168"
+            },
+            {
+              "start": 31,
+              "end": 44,
+              "username": "overdosewiki",
+              "id": "1798724969695977472"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1991846039285063721",
+        "in_reply_to_user_id": "1849043039496617984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1991830569618227429"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rinko_zero8964 @godspeedyou50 @overdosewiki 超新兴产业"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "1991585029529694701",
+        "created_at": "2025-11-21T11:26:28.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-11-21T12:26:28.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1991830569618227429"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "godspeedyou50",
+              "id": "1518404201168007168"
+            },
+            {
+              "start": 15,
+              "end": 28,
+              "username": "overdosewiki",
+              "id": "1798724969695977472"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1991830569618227429",
+        "in_reply_to_user_id": "1518404201168007168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 33
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1991599592090296525"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@godspeedyou50 @overdosewiki 低龄化严重所以没学历，根本原因是老的都o死了"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1991599592090296525": {
+        "version": 1,
+        "fetched_at": "2026-05-07T07:53:24Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1991599592090296525",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "id": "1991599592090296525",
+                "possibly_sensitive": false,
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-11-20T21:08:39.000Z"
+                },
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 11,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 571
+                },
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "overdosewiki",
+                      "id": "1798724969695977472"
+                    }
+                  ]
+                },
+                "author_id": "1518404201168007168",
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1991585029529694701"
+                  }
+                ],
+                "edit_history_tweet_ids": [
+                  "1991599592090296525"
+                ],
+                "lang": "zh",
+                "reply_settings": "everyone",
+                "conversation_id": "1991585029529694701",
+                "text": "@overdosewiki 我一直说我学历低没文化 原来我特么烂大学都可以当高精尖了吗",
+                "in_reply_to_user_id": "1798724969695977472",
+                "created_at": "2025-11-20T20:08:39.000Z"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "name": "Jahseh",
+                    "created_at": "2022-04-25T01:39:19.000Z",
+                    "username": "godspeedyou50",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1995041133718806528/w9GwOku2_normal.jpg",
+                    "description": "一个od喝大酒的修士。/欢迎提问/@OvooLOO3o/@salmon__sukiii",
+                    "public_metrics": {
+                      "followers_count": 1224,
+                      "following_count": 265,
+                      "tweet_count": 2351,
+                      "listed_count": 0,
+                      "like_count": 1018,
+                      "media_count": 161
+                    },
+                    "url": "https://t.co/xaz6T7v19q",
+                    "verified": false,
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/xaz6T7v19q",
+                            "expanded_url": "https://ngl.link/jahseh79919",
+                            "display_url": "ngl.link/jahseh79919"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 17,
+                            "end": 27,
+                            "username": "OvooLOO3o"
+                          },
+                          {
+                            "start": 28,
+                            "end": 43,
+                            "username": "salmon__sukiii"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1518404201168007168",
+                    "protected": false
+                  },
+                  {
+                    "name": "高原观察团-Overdosewiki",
+                    "created_at": "2024-06-06T14:33:54.000Z",
+                    "username": "overdosewiki",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/2032041612306714624/7Edegs7__normal.jpg",
+                    "description": "我们没有计划运营站点\nhttps://t.co/SGI5vYiiyX —— odw直属群",
+                    "public_metrics": {
+                      "followers_count": 3690,
+                      "following_count": 6,
+                      "tweet_count": 721,
+                      "listed_count": 6,
+                      "like_count": 427,
+                      "media_count": 133
+                    },
+                    "url": "https://t.co/TROICqEroT",
+                    "verified": false,
+                    "location": "但愿世间人无病 何妨架上药生尘",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/TROICqEroT",
+                            "expanded_url": "https://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 11,
+                            "end": 34,
+                            "url": "https://t.co/SGI5vYiiyX",
+                            "expanded_url": "http://t.me/o_d_wiki",
+                            "display_url": "t.me/o_d_wiki"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1798724969695977472",
+                    "protected": true
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "resource_id": "1991585029529694701",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1991585029529694701",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1991585029529694701].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1991585029529694701",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1991585029529694701",
+                "created_at": "2025-11-21T12:13:14.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2025-11-21T13:13:14.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1991842338151505957"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 13,
+                      "username": "overdosewiki",
+                      "id": "1798724969695977472"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1991842338151505957",
+                "in_reply_to_user_id": "1798724969695977472",
+                "lang": "zh",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1991585029529694701"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "@overdosewiki Efan只是成绩万里挑一的顶尖的高中生，但是纯仲永一个"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商 “本研究化合物仅供实验室研究使用，严禁用于人体和动物” \n\n客服 @paipaipaitang ⚠️TG客服已死 不要联系⚠️",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/r6ojtqNEYk",
+                            "expanded_url": "https://t.me/paitangcuzhi",
+                            "display_url": "t.me/paitangcuzhi"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 82,
+                            "end": 96,
+                            "username": "paipaipaitang"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "下ネタ〇 |病み垢|不登校|",
+                    "name": "☯️🧬無極 利他林和专注达",
+                    "pinned_tweet_id": "1903330051837530420",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1985270408904376320/SHUUETVl_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9997,
+                      "following_count": 543,
+                      "tweet_count": 13849,
+                      "listed_count": 27,
+                      "like_count": 8161,
+                      "media_count": 1652
+                    },
+                    "url": "https://t.co/r6ojtqNEYk",
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2024-06-06T14:33:54.000Z",
+                    "description": "网站已经被鸡哥的DDoS Bomber炸成筛子了，没有制空权飞不起来。\nhttps://t.co/1UhiZIz90O —— odwiki直属群。\nhttps://t.co/0rL89PcGcg —— 后藤直属频道 高原整活观景台。",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/6fVCD4QQ92",
+                            "expanded_url": "https://overdose.wiki",
+                            "display_url": "overdose.wiki"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 36,
+                            "end": 59,
+                            "url": "https://t.co/1UhiZIz90O",
+                            "expanded_url": "http://t.me/o_d_wiki",
+                            "display_url": "t.me/o_d_wiki"
+                          },
+                          {
+                            "start": 74,
+                            "end": 97,
+                            "url": "https://t.co/0rL89PcGcg",
+                            "expanded_url": "http://t.me/HWA_FK1",
+                            "display_url": "t.me/HWA_FK1"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1798724969695977472",
+                    "location": "但愿世间人无病 何妨架上药生尘",
+                    "name": "Overdosewiki",
+                    "pinned_tweet_id": "1970498537562742884",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1988123432157114368/v5c6Wjqz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 3912,
+                      "following_count": 11,
+                      "tweet_count": 718,
+                      "listed_count": 6,
+                      "like_count": 446,
+                      "media_count": 130
+                    },
+                    "url": "https://t.co/6fVCD4QQ92",
+                    "username": "overdosewiki",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1991585029529694701",
+                    "created_at": "2025-11-21T12:13:14.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": false,
+                      "editable_until": "2025-11-21T13:13:14.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1991842338151505957"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 0,
+                          "end": 13,
+                          "username": "overdosewiki",
+                          "id": "1798724969695977472"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1991842338151505957",
+                    "in_reply_to_user_id": "1798724969695977472",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "replied_to",
+                        "id": "1991585029529694701"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "@overdosewiki Efan只是成绩万里挑一的顶尖的高中生，但是纯仲永一个"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1798724969695977472",
+                    "conversation_id": "1991585029529694701",
+                    "created_at": "2025-11-20T19:10:47.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-11-20T20:10:47.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1991585029529694701"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 132,
+                          "end": 155,
+                          "url": "https://t.co/NBHRBVxt2B",
+                          "expanded_url": "https://twitter.com/momoko8964/status/1991460456716988594",
+                          "display_url": "x.com/momoko8964/sta…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1991585029529694701",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 3,
+                      "reply_count": 12,
+                      "like_count": 37,
+                      "quote_count": 4,
+                      "bookmark_count": 1,
+                      "impression_count": 6580
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1991460456716988594"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "我来数几个。春风后藤都是高中生（一个读完前死了，一个还在读），efan Vack 诺喵 都是大学生（Vack似乎还是南医大的），叶药商至少有大学学历。六个，数这些就够了。\n\n你们这些印象多半来自 现在化百鸡百或者民间团体的一群蠢人。至少24上半年圈子都没这么弱智 https://t.co/NBHRBVxt2B"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

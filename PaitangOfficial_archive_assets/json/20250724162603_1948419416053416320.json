@@ -1,0 +1,549 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1948078111104598117",
+    "created_at": "2025-07-24T16:26:03.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2025-07-24T17:26:03.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1948419416053416320"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 14,
+          "username": "zqtlovekris99",
+          "id": "1390652924481527810"
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "username": "grok",
+          "id": "1720665183188922368"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1948419416053416320",
+    "in_reply_to_user_id": "1390652924481527810",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1948094818779033797"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zqtlovekris99 @grok 其实我是i的"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商",
+        "id": "1272405078683430913",
+        "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+        "name": "☯️🧬無極",
+        "pinned_tweet_id": "1947056887876497745",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9158,
+          "following_count": 418,
+          "tweet_count": 12494,
+          "listed_count": 24,
+          "like_count": 7359,
+          "media_count": 1513
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "翻车顺女 HRT 2023.05.29 | 求求你们关注竹蜻蜓吧，关注竹蜻蜓谢谢喵🐱 | ❤️ @04177_realname 小狗 @Misako_25ji 第二人格 @Luminme_SL | 墙内好友位🚪68搞黄128",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/fYYZhHGMBx",
+                "expanded_url": "https://ngl.link/nekotonbo",
+                "display_url": "ngl.link/nekotonbo"
+              }
+            ]
+          },
+          "description": {
+            "mentions": [
+              {
+                "start": 48,
+                "end": 63,
+                "username": "04177_realname"
+              },
+              {
+                "start": 67,
+                "end": 79,
+                "username": "Misako_25ji"
+              },
+              {
+                "start": 85,
+                "end": 96,
+                "username": "Luminme_SL"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "location": "They/them",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "pinned_tweet_id": "1926184805332320661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9441,
+          "following_count": 842,
+          "tweet_count": 20466,
+          "listed_count": 10,
+          "like_count": 20244,
+          "media_count": 3113
+        },
+        "url": "https://t.co/fYYZhHGMBx",
+        "username": "zqtlovekris99",
+        "verified": true
+      },
+      {
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "https://t.co/fqNKQSiLQB\n@grok it",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/BFoTHXcJ8D",
+                "expanded_url": "https://grok.com",
+                "display_url": "grok.com"
+              }
+            ]
+          },
+          "description": {
+            "urls": [
+              {
+                "start": 0,
+                "end": 23,
+                "url": "https://t.co/fqNKQSiLQB",
+                "expanded_url": "http://grok.com/download",
+                "display_url": "grok.com/download"
+              }
+            ],
+            "mentions": [
+              {
+                "start": 24,
+                "end": 29,
+                "username": "grok"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "location": "wherever you are",
+        "name": "Grok",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5437798,
+          "following_count": 3,
+          "tweet_count": 24397684,
+          "listed_count": 4443,
+          "like_count": 73,
+          "media_count": 2396525
+        },
+        "url": "https://t.co/BFoTHXcJ8D",
+        "username": "grok",
+        "verified": true
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1948078111104598117",
+        "created_at": "2025-07-24T16:26:03.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-07-24T17:26:03.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1948419416053416320"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 14,
+              "username": "zqtlovekris99",
+              "id": "1390652924481527810"
+            },
+            {
+              "start": 15,
+              "end": 20,
+              "username": "grok",
+              "id": "1720665183188922368"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1948419416053416320",
+        "in_reply_to_user_id": "1390652924481527810",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1948094818779033797"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zqtlovekris99 @grok 其实我是i的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1390652924481527810",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557697333571112960",
+              "name": "Technology Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares"
+            }
+          },
+          {
+            "domain": {
+              "id": "47",
+              "name": "Brand",
+              "description": "Brands and Companies"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "id": "48",
+              "name": "Product",
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone."
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "id": "131",
+              "name": "Unified Twitter Taxonomy",
+              "description": "A taxonomy of user interests. "
+            },
+            "entity": {
+              "id": "848920371311001600",
+              "name": "Technology",
+              "description": "Technology and computing"
+            }
+          }
+        ],
+        "conversation_id": "1948078111104598117",
+        "created_at": "2025-07-23T18:56:13.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2025-07-23T19:56:13.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1948094818779033797"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            },
+            {
+              "start": 17,
+              "end": 22,
+              "username": "grok",
+              "id": "1720665183188922368"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1948094818779033797",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 2,
+          "like_count": 3,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 158
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1948078111104598117"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial @grok 我觉得你像E，grok说你是I，我明明是I，它非说我是E"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1948078111104598117": {
+        "version": 1,
+        "fetched_at": "2026-05-07T10:40:09Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1948078111104598117",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "47",
+                      "name": "Brand",
+                      "description": "Brands and Companies"
+                    },
+                    "entity": {
+                      "id": "10045225402",
+                      "name": "X"
+                    }
+                  }
+                ],
+                "conversation_id": "1948078111104598117",
+                "created_at": "2025-07-23T17:49:49.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2025-07-23T18:49:49.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1948078111104598117"
+                ],
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 3,
+                      "end": 8,
+                      "username": "grok",
+                      "id": "1720665183188922368"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1948078111104598117",
+                "lang": "en",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "Hi @grok , based on my tweets, what's my MBTI?"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "Biohacker/认知提升剂 （nootropics）X/ADHD 专注商品/推特第二大促智商",
+                    "id": "1272405078683430913",
+                    "location": "一个ADHD、从事逆转衰老、认知提升剂研发",
+                    "name": "☯️🧬無極",
+                    "pinned_tweet_id": "1947056887876497745",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1926133014615973888/2PZOG3cM_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 9160,
+                      "following_count": 418,
+                      "tweet_count": 12493,
+                      "listed_count": 24,
+                      "like_count": 7361,
+                      "media_count": 1513
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2023-11-04T04:52:34.000Z",
+                    "description": "https://t.co/fqNKQSiLQB\n@grok it",
+                    "entities": {
+                      "url": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/BFoTHXcJ8D",
+                            "expanded_url": "https://grok.com",
+                            "display_url": "grok.com"
+                          }
+                        ]
+                      },
+                      "description": {
+                        "urls": [
+                          {
+                            "start": 0,
+                            "end": 23,
+                            "url": "https://t.co/fqNKQSiLQB",
+                            "expanded_url": "http://grok.com/download",
+                            "display_url": "grok.com/download"
+                          }
+                        ],
+                        "mentions": [
+                          {
+                            "start": 24,
+                            "end": 29,
+                            "username": "grok"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1720665183188922368",
+                    "location": "wherever you are",
+                    "name": "Grok",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 5401507,
+                      "following_count": 3,
+                      "tweet_count": 23581456,
+                      "listed_count": 4431,
+                      "like_count": 73,
+                      "media_count": 2394354
+                    },
+                    "url": "https://t.co/BFoTHXcJ8D",
+                    "username": "grok",
+                    "verified": true
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "context_annotations": [
+                      {
+                        "domain": {
+                          "id": "47",
+                          "name": "Brand",
+                          "description": "Brands and Companies"
+                        },
+                        "entity": {
+                          "id": "10045225402",
+                          "name": "X"
+                        }
+                      }
+                    ],
+                    "conversation_id": "1948078111104598117",
+                    "created_at": "2025-07-23T17:49:49.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2025-07-23T18:49:49.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1948078111104598117"
+                    ],
+                    "entities": {
+                      "mentions": [
+                        {
+                          "start": 3,
+                          "end": 8,
+                          "username": "grok",
+                          "id": "1720665183188922368"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1948078111104598117",
+                    "lang": "en",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "Hi @grok , based on my tweets, what's my MBTI?"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

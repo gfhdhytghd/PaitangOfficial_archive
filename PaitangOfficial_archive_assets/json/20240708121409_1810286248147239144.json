@@ -1,0 +1,326 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1810286248147239144",
+    "created_at": "2024-07-08T12:14:09.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": true,
+      "editable_until": "2024-07-08T13:14:09.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1810286248147239144"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "start": 19,
+          "end": 42,
+          "url": "https://t.co/IZjy97hkA0",
+          "expanded_url": "https://twitter.com/neko_linchang/status/1809905923819028888",
+          "display_url": "x.com/neko_linchang/…"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1810286248147239144",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "quoted",
+        "id": "1809905923819028888"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我吃0.5t （32.5mg）也很好 https://t.co/IZjy97hkA0"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "ADHD 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 8,
+                "end": 18,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1808449354614906926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7372,
+          "following_count": 348,
+          "tweet_count": 8669,
+          "listed_count": 23,
+          "like_count": 5315
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-06-09T19:07:39.000Z",
+        "description": "無證含糖🍥/hrt2024.6.21/06/175/114/重度抑郁/中度焦虑/双向情感障碍（被单方面确诊/轻度自残/轻度m/可愛的妹妹：@kali22383038289/微信：_1725810443aek，加微備註推特id！/舊賬號@linyan973",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 69,
+                "end": 85,
+                "username": "kali22383038289"
+              },
+              {
+                "start": 117,
+                "end": 127,
+                "username": "linyan973"
+              }
+            ]
+          }
+        },
+        "id": "1799881023788052480",
+        "location": "中國安徽郎溪",
+        "name": "悲傷ねこ修咪貓🍥🏳️‍⚧️",
+        "pinned_tweet_id": "1808393307019698615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806001074274492416/CJcik7V9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 101,
+          "tweet_count": 318,
+          "listed_count": 0,
+          "like_count": 1242
+        },
+        "username": "neko_linchang",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1810286248147239144",
+        "created_at": "2024-07-08T12:14:09.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-08T13:14:09.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1810286248147239144"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 19,
+              "end": 42,
+              "url": "https://t.co/IZjy97hkA0",
+              "expanded_url": "https://twitter.com/neko_linchang/status/1809905923819028888",
+              "display_url": "x.com/neko_linchang/…"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1810286248147239144",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1809905923819028888"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我吃0.5t （32.5mg）也很好 https://t.co/IZjy97hkA0"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1809905920320864257"
+          ]
+        },
+        "author_id": "1799881023788052480",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "46",
+              "name": "Business Taxonomy",
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+            },
+            "entity": {
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business",
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+            }
+          }
+        ],
+        "conversation_id": "1809905923819028888",
+        "created_at": "2024-07-07T11:02:53.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": true,
+          "editable_until": "2024-07-07T12:02:53.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1809905923819028888"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "start": 12,
+              "end": 35,
+              "url": "https://t.co/hUiUMKuzRH",
+              "expanded_url": "https://twitter.com/neko_linchang/status/1809905923819028888/photo/1",
+              "display_url": "pic.twitter.com/hUiUMKuzRH",
+              "media_key": "3_1809905920320864257"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809905923819028888",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 7,
+          "reply_count": 41,
+          "like_count": 151,
+          "quote_count": 7,
+          "bookmark_count": 9,
+          "impression_count": 18427
+        },
+        "reply_settings": "everyone",
+        "text": "84t普瑞巴林，晚安哦 https://t.co/hUiUMKuzRH"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1809905923819028888": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:19:56Z",
+        "max_depth": 1,
+        "posts": [
+          {
+            "id": "1809905923819028888",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "conversation_id": "1809905923819028888",
+                "context_annotations": [
+                  {
+                    "domain": {
+                      "id": "46",
+                      "name": "Business Taxonomy",
+                      "description": "Categories within Brand Verticals that narrow down the scope of Brands"
+                    },
+                    "entity": {
+                      "id": "1557696888568045569",
+                      "name": "Food & Beverage Business",
+                      "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers."
+                    }
+                  }
+                ],
+                "attachments": {
+                  "media_keys": [
+                    "3_1809905920320864257"
+                  ]
+                },
+                "edit_history_tweet_ids": [
+                  "1809905923819028888"
+                ],
+                "reply_settings": "everyone",
+                "author_id": "1799881023788052480",
+                "lang": "ja",
+                "text": "84t普瑞巴林，晚安哦 https://t.co/hUiUMKuzRH",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-07T12:02:53.000Z"
+                },
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 12,
+                      "end": 35,
+                      "url": "https://t.co/hUiUMKuzRH",
+                      "expanded_url": "https://x.com/neko_linchang/status/1809905923819028888/photo/1",
+                      "display_url": "pic.x.com/hUiUMKuzRH",
+                      "media_key": "3_1809905920320864257"
+                    }
+                  ]
+                },
+                "public_metrics": {
+                  "retweet_count": 3,
+                  "reply_count": 42,
+                  "like_count": 158,
+                  "quote_count": 5,
+                  "bookmark_count": 16,
+                  "impression_count": 64857
+                },
+                "id": "1809905923819028888",
+                "possibly_sensitive": false,
+                "created_at": "2024-07-07T11:02:53.000Z"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "width": 2048,
+                    "type": "photo",
+                    "height": 1536,
+                    "url": "https://pbs.twimg.com/media/GR4T2GGaAAED6_I.jpg",
+                    "media_key": "3_1809905920320864257"
+                  }
+                ],
+                "users": [
+                  {
+                    "name": "悲傷ねこ修咪貓🍥🏳️‍⚧️🏳️‍🌈",
+                    "id": "1799881023788052480",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1832022270421938176/w-MIrlPW_normal.jpg",
+                    "username": "neko_linchang",
+                    "location": "中國安徽郎溪",
+                    "description": "唯餘恨意",
+                    "verified": false,
+                    "protected": false,
+                    "created_at": "2024-06-09T19:07:39.000Z",
+                    "public_metrics": {
+                      "followers_count": 185,
+                      "following_count": 184,
+                      "tweet_count": 637,
+                      "listed_count": 0,
+                      "like_count": 3928,
+                      "media_count": 114
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

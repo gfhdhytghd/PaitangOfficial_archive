@@ -1,0 +1,339 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1808418448508346535",
+    "created_at": "2024-07-03T08:38:49.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-07-03T09:38:49.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1808420118285984126"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 16,
+          "username": "baobaobaobao173",
+          "id": "1050657707697401857"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808420118285984126",
+    "in_reply_to_user_id": "1050657707697401857",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1808419977353212248"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@baobaobaobao173 这么简单？"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "邋遢的中年大叔 小女友@yusanyyy8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 11,
+                "end": 21,
+                "username": "yusanyyy8"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "name": "☯️葉經理🧬利他林 ADHD之王",
+        "pinned_tweet_id": "1807749310538547655",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7352,
+          "following_count": 346,
+          "tweet_count": 8548,
+          "listed_count": 24,
+          "like_count": 5285
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2018-10-12T08:01:32.000Z",
+        "description": "",
+        "id": "1050657707697401857",
+        "name": "抱抱豹豹",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1509111452430667778/DNXIaDQz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 257,
+          "tweet_count": 74,
+          "listed_count": 4,
+          "like_count": 45
+        },
+        "username": "baobaobaobao173",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1808418448508346535",
+        "created_at": "2024-07-03T08:38:49.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T09:38:49.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808420118285984126"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "baobaobaobao173",
+              "id": "1050657707697401857"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808420118285984126",
+        "in_reply_to_user_id": "1050657707697401857",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808419977353212248"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@baobaobaobao173 这么简单？"
+      },
+      {
+        "attachments": {},
+        "author_id": "1050657707697401857",
+        "conversation_id": "1808418448508346535",
+        "created_at": "2024-07-03T08:38:16.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-07-03T09:38:16.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1808419977353212248"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 16,
+              "username": "PaitangOfficial",
+              "id": "1272405078683430913"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1808419977353212248",
+        "in_reply_to_user_id": "1272405078683430913",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1808418448508346535"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaitangOfficial 存十万在银行里 让银行出个存款单就行 不用冻结"
+      }
+    ]
+  },
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1808418448508346535": {
+        "version": 1,
+        "fetched_at": "2026-05-07T18:20:57Z",
+        "max_depth": 63,
+        "posts": [
+          {
+            "id": "1808418448508346535",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "attachments": {
+                  "media_keys": [
+                    "3_1808418439675142144"
+                  ]
+                },
+                "author_id": "1272405078683430913",
+                "conversation_id": "1808418448508346535",
+                "created_at": "2024-07-03T08:32:11.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-07-03T09:32:11.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1808418448508346535"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 35,
+                      "end": 58,
+                      "url": "https://t.co/U2igGUra1g",
+                      "expanded_url": "https://twitter.com/PaitangOfficial/status/1808418448508346535/photo/1",
+                      "display_url": "pic.twitter.com/U2igGUra1g",
+                      "media_key": "3_1808418439675142144"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1808418448508346535",
+                "lang": "zh",
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "reply_settings": "everyone",
+                "text": "有没有人指导我一下这个日本旅游签10万存款怎么操作👀\n\n要存多久？👀 https://t.co/U2igGUra1g"
+              },
+              "includes": {
+                "media": [
+                  {
+                    "height": 301,
+                    "media_key": "3_1808418439675142144",
+                    "public_metrics": {},
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/GRjK_U4aYAAL0xu.jpg",
+                    "width": 421
+                  }
+                ],
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "邋遢的中年大叔 小女友@yusanyyy8",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 11,
+                            "end": 21,
+                            "username": "yusanyyy8"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "name": "☯️葉經理🧬利他林 ADHD之王",
+                    "pinned_tweet_id": "1807749310538547655",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1803980924381728768/Yu8bvLBk_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 7352,
+                      "following_count": 346,
+                      "tweet_count": 8544,
+                      "listed_count": 24,
+                      "like_count": 5284
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "attachments": {
+                      "media_keys": [
+                        "3_1808418439675142144"
+                      ]
+                    },
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1808418448508346535",
+                    "created_at": "2024-07-03T08:32:11.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-07-03T09:32:11.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1808418448508346535"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 35,
+                          "end": 58,
+                          "url": "https://t.co/U2igGUra1g",
+                          "expanded_url": "https://twitter.com/PaitangOfficial/status/1808418448508346535/photo/1",
+                          "display_url": "pic.twitter.com/U2igGUra1g",
+                          "media_key": "3_1808418439675142144"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1808418448508346535",
+                    "lang": "zh",
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "reply_settings": "everyone",
+                    "text": "有没有人指导我一下这个日本旅游签10万存款怎么操作👀\n\n要存多久？👀 https://t.co/U2igGUra1g"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1272405078683430913",
+    "conversation_id": "1863136932588388433",
+    "created_at": "2024-12-01T15:47:10.000Z",
+    "edit_controls": {
+      "edits_remaining": 5,
+      "is_edit_eligible": false,
+      "editable_until": "2024-12-01T16:47:10.000Z"
+    },
+    "edit_history_tweet_ids": [
+      "1863248481676132624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "start": 0,
+          "end": 12,
+          "username": "han_zi53015",
+          "id": "1756228033558843392"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1863248481676132624",
+    "in_reply_to_user_id": "1756228033558843392",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "retweet_count": 0,
+      "reply_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "bookmark_count": 0,
+      "impression_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "type": "replied_to",
+        "id": "1863248405499453782"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@han_zi53015 扎你皮鼓上差不多"
+  },
+  "includes": {
+    "users": [
+      {
+        "created_at": "2020-06-15T05:46:41.000Z",
+        "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "start": 20,
+                "end": 34,
+                "username": "paitangcuzhi2"
+              }
+            ]
+          }
+        },
+        "id": "1272405078683430913",
+        "location": "既見未來 為何不拜？",
+        "name": "🏴☯️葉經理不是利他林",
+        "pinned_tweet_id": "1862726921609781496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8388,
+          "following_count": 345,
+          "tweet_count": 10189,
+          "listed_count": 25,
+          "like_count": 5586,
+          "media_count": 1200
+        },
+        "username": "PaitangOfficial",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-10T08:06:25.000Z",
+        "description": "阴暗b罢了（）",
+        "id": "1756228033558843392",
+        "name": "星语",
+        "pinned_tweet_id": "1857289377023774871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 363,
+          "following_count": 426,
+          "tweet_count": 5322,
+          "listed_count": 1,
+          "like_count": 23825,
+          "media_count": 309
+        },
+        "username": "han_zi53015",
+        "verified": false
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1272405078683430913",
+        "conversation_id": "1863136932588388433",
+        "created_at": "2024-12-01T15:47:10.000Z",
+        "edit_controls": {
+          "edits_remaining": 5,
+          "is_edit_eligible": false,
+          "editable_until": "2024-12-01T16:47:10.000Z"
+        },
+        "edit_history_tweet_ids": [
+          "1863248481676132624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "han_zi53015",
+              "id": "1756228033558843392"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1863248481676132624",
+        "in_reply_to_user_id": "1756228033558843392",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1863248405499453782"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@han_zi53015 扎你皮鼓上差不多"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "resource_id": "1863248405499453782",
+      "parameter": "referenced_tweets.id",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "value": "1863248405499453782",
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1863248405499453782].",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+    }
+  ],
+  "_pale_fire": {
+    "x_api_reply_chains": {
+      "1863248405499453782": {
+        "version": 1,
+        "fetched_at": "2026-05-07T16:30:39Z",
+        "max_depth": 64,
+        "posts": [
+          {
+            "id": "1863248405499453782",
+            "source": "x_api_oauth1:./.env",
+            "payload": {
+              "data": {
+                "referenced_tweets": [
+                  {
+                    "type": "replied_to",
+                    "id": "1863136932588388433"
+                  }
+                ],
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 1,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 50
+                },
+                "author_id": "1756228033558843392",
+                "created_at": "2024-12-01T15:46:52.000Z",
+                "possibly_sensitive": false,
+                "conversation_id": "1863136932588388433",
+                "edit_history_tweet_ids": [
+                  "1863248405499453782"
+                ],
+                "lang": "zh",
+                "in_reply_to_user_id": "1272405078683430913",
+                "reply_settings": "everyone",
+                "text": "@PaitangOfficial 不是你也要吗？",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": false,
+                  "editable_until": "2024-12-01T16:46:52.000Z"
+                },
+                "entities": {
+                  "mentions": [
+                    {
+                      "start": 0,
+                      "end": 16,
+                      "username": "PaitangOfficial",
+                      "id": "1272405078683430913"
+                    }
+                  ]
+                },
+                "id": "1863248405499453782"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2024-02-10T08:06:25.000Z",
+                    "username": "han_zi53015",
+                    "protected": false,
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1760543342449004544/faw3yf31_normal.jpg",
+                    "id": "1756228033558843392",
+                    "name": "星语",
+                    "public_metrics": {
+                      "followers_count": 394,
+                      "following_count": 537,
+                      "tweet_count": 7056,
+                      "listed_count": 1,
+                      "like_count": 29107,
+                      "media_count": 423
+                    },
+                    "description": "我将成为我自身唯一的信仰",
+                    "verified": false
+                  }
+                ]
+              },
+              "errors": [
+                {
+                  "parameter": "in_reply_to_user_id",
+                  "resource_id": "1272405078683430913",
+                  "value": "1272405078683430913",
+                  "detail": "User has been suspended: [1272405078683430913].",
+                  "title": "Forbidden",
+                  "resource_type": "user",
+                  "type": "https://api.twitter.com/2/problems/resource-not-found"
+                },
+                {
+                  "resource_id": "1863136932588388433",
+                  "parameter": "referenced_tweets.id",
+                  "resource_type": "tweet",
+                  "section": "includes",
+                  "title": "Authorization Error",
+                  "value": "1863136932588388433",
+                  "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1863136932588388433].",
+                  "type": "https://api.twitter.com/2/problems/not-authorized-for-resource"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1863136932588388433",
+            "source": "local_json",
+            "payload": {
+              "data": {
+                "article": {},
+                "attachments": {},
+                "author_id": "1272405078683430913",
+                "conversation_id": "1863136932588388433",
+                "created_at": "2024-12-01T08:23:54.000Z",
+                "edit_controls": {
+                  "edits_remaining": 5,
+                  "is_edit_eligible": true,
+                  "editable_until": "2024-12-01T09:23:54.000Z"
+                },
+                "edit_history_tweet_ids": [
+                  "1863136932588388433"
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "start": 4,
+                      "end": 27,
+                      "url": "https://t.co/cxxrd068CI",
+                      "expanded_url": "https://twitter.com/minokakay/status/1863125040579141632",
+                      "display_url": "x.com/minokakay/stat…"
+                    }
+                  ]
+                },
+                "geo": {},
+                "id": "1863136932588388433",
+                "lang": "ja",
+                "note_tweet": {
+                  "entities": {}
+                },
+                "possibly_sensitive": false,
+                "public_metrics": {
+                  "retweet_count": 0,
+                  "reply_count": 0,
+                  "like_count": 0,
+                  "quote_count": 0,
+                  "bookmark_count": 0,
+                  "impression_count": 0
+                },
+                "referenced_tweets": [
+                  {
+                    "type": "quoted",
+                    "id": "1863125040579141632"
+                  }
+                ],
+                "reply_settings": "everyone",
+                "text": "搞了嘛 https://t.co/cxxrd068CI"
+              },
+              "includes": {
+                "users": [
+                  {
+                    "created_at": "2020-06-15T05:46:41.000Z",
+                    "description": "本店只销售合法物品 想快速回复TG✈️：@paitangcuzhi2",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 20,
+                            "end": 34,
+                            "username": "paitangcuzhi2"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1272405078683430913",
+                    "location": "既見未來 為何不拜？",
+                    "name": "🏴☯️葉經理不是利他林",
+                    "pinned_tweet_id": "1862726921609781496",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1860951392808030209/VyIc2tlz_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 8386,
+                      "following_count": 345,
+                      "tweet_count": 10160,
+                      "listed_count": 25,
+                      "like_count": 5571,
+                      "media_count": 1197
+                    },
+                    "username": "PaitangOfficial",
+                    "verified": false
+                  },
+                  {
+                    "created_at": "2022-11-28T15:54:46.000Z",
+                    "description": "悲しくなるならそれでもいいなら，\nずっと一人で笑えよ。成渝半休学陰暗比高三生 阿斯ADHD Pansexual INFP MtX🇺🇦🏳️‍⚧️🏳️‍🌈LGBTQ+友好 小号：@Minokakay2nd 裡推：@Minokakaysex2nd 需要美白成分找我",
+                    "entities": {
+                      "description": {
+                        "mentions": [
+                          {
+                            "start": 87,
+                            "end": 100,
+                            "username": "Minokakay2nd"
+                          },
+                          {
+                            "start": 104,
+                            "end": 120,
+                            "username": "Minokakaysex2nd"
+                          }
+                        ]
+                      }
+                    },
+                    "id": "1597257668313260033",
+                    "location": "中華陰暗民國總統府",
+                    "name": "Minokakay（藥物版）",
+                    "pinned_tweet_id": "1858231079683182919",
+                    "profile_image_url": "https://pbs.twimg.com/profile_images/1789594344930099200/wrFOWSe3_normal.jpg",
+                    "protected": false,
+                    "public_metrics": {
+                      "followers_count": 1922,
+                      "following_count": 657,
+                      "tweet_count": 12759,
+                      "listed_count": 5,
+                      "like_count": 28782,
+                      "media_count": 619
+                    },
+                    "username": "Minokakay",
+                    "verified": false
+                  }
+                ],
+                "tweets": [
+                  {
+                    "article": {},
+                    "attachments": {},
+                    "author_id": "1272405078683430913",
+                    "conversation_id": "1863136932588388433",
+                    "created_at": "2024-12-01T08:23:54.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-01T09:23:54.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1863136932588388433"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 4,
+                          "end": 27,
+                          "url": "https://t.co/cxxrd068CI",
+                          "expanded_url": "https://twitter.com/minokakay/status/1863125040579141632",
+                          "display_url": "x.com/minokakay/stat…"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1863136932588388433",
+                    "lang": "ja",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 0,
+                      "like_count": 0,
+                      "quote_count": 0,
+                      "bookmark_count": 0,
+                      "impression_count": 0
+                    },
+                    "referenced_tweets": [
+                      {
+                        "type": "quoted",
+                        "id": "1863125040579141632"
+                      }
+                    ],
+                    "reply_settings": "everyone",
+                    "text": "搞了嘛 https://t.co/cxxrd068CI"
+                  },
+                  {
+                    "article": {},
+                    "attachments": {
+                      "media_keys": [
+                        "3_1863125034014765056"
+                      ]
+                    },
+                    "author_id": "1597257668313260033",
+                    "conversation_id": "1863125040579141632",
+                    "created_at": "2024-12-01T07:36:39.000Z",
+                    "edit_controls": {
+                      "edits_remaining": 5,
+                      "is_edit_eligible": true,
+                      "editable_until": "2024-12-01T08:36:39.000Z"
+                    },
+                    "edit_history_tweet_ids": [
+                      "1863125040579141632"
+                    ],
+                    "entities": {
+                      "urls": [
+                        {
+                          "start": 38,
+                          "end": 61,
+                          "url": "https://t.co/CYDVI1k3iC",
+                          "expanded_url": "https://x.com/Minokakay/status/1863125040579141632/photo/1",
+                          "display_url": "pic.x.com/CYDVI1k3iC",
+                          "media_key": "3_1863125034014765056"
+                        }
+                      ]
+                    },
+                    "geo": {},
+                    "id": "1863125040579141632",
+                    "lang": "zh",
+                    "note_tweet": {
+                      "entities": {}
+                    },
+                    "possibly_sensitive": false,
+                    "public_metrics": {
+                      "retweet_count": 0,
+                      "reply_count": 4,
+                      "like_count": 17,
+                      "quote_count": 1,
+                      "bookmark_count": 0,
+                      "impression_count": 218
+                    },
+                    "reply_settings": "everyone",
+                    "text": "日雌390，邮费12，三盒包邮，这个价格大家意向如何？有了渠道想试着卖一些 https://t.co/CYDVI1k3iC"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
